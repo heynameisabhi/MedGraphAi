@@ -1,0 +1,4220 @@
+id,name
+1,22Q11 Deletion Syndrome
+2,"46, Xx Disorders Of Sex Development"
+3,"46, Xy Disorders Of Sex Development"
+4,Abdominal Abscess
+5,Abdominal Injuries
+6,Abdominal Neoplasms
+7,Abducens Nerve Diseases
+8,Abducens Nerve Injury
+9,Abetalipoproteinemia
+10,"Abnormalities, Drug-Induced"
+11,"Abnormalities, Multiple"
+12,"Abnormalities, Radiation-Induced"
+13,"Abnormalities, Severe Teratoid"
+14,"Abortion, Habitual"
+15,"Abortion, Incomplete"
+16,"Abortion, Missed"
+17,"Abortion, Septic"
+18,"Abortion, Spontaneous"
+19,"Abortion, Threatened"
+20,"Abortion, Veterinary"
+21,Abruptio Placentae
+22,Abscess
+23,Acalculous Cholecystitis
+24,Acanthamoeba Keratitis
+25,Acantholysis
+26,Acanthosis Nigricans
+27,Acatalasia
+28,Accelerated Idioventricular Rhythm
+29,Accessory Nerve Diseases
+30,Achlorhydria
+31,Achondroplasia
+32,Acid-Base Imbalance
+33,Acidosis
+34,"Acidosis, Lactic"
+35,"Acidosis, Renal Tubular"
+36,"Acidosis, Respiratory"
+37,Acinetobacter Infections
+38,Acne Keloid
+39,Acne Vulgaris
+40,Acneiform Eruptions
+41,Acquired Hyperostosis Syndrome
+42,Acquired Immunodeficiency Syndrome
+43,Acro-Osteolysis
+44,Acrocallosal Syndrome
+45,Acrocephalosyndactylia
+46,Acrodermatitis
+47,Acrodynia
+48,Acromegaly
+49,Acrospiroma
+50,"Acth Syndrome, Ectopic"
+51,Acth-Secreting Pituitary Adenoma
+52,Actinobacillus Infections
+53,Actinomycetales Infections
+54,Actinomycosis
+55,"Actinomycosis, Cervicofacial"
+56,Activated Protein C Resistance
+57,Acute Chest Syndrome
+58,Acute Coronary Syndrome
+59,Acute Disease
+60,Acute Generalized Exanthematous Pustulosis
+61,Acute Kidney Injury
+62,Acute Lung Injury
+63,Acute-Phase Reaction
+64,Adamantinoma
+65,Adams-Stokes Syndrome
+66,Addison Disease
+67,Adenocarcinoma
+68,"Adenocarcinoma, Bronchiolo-Alveolar"
+69,"Adenocarcinoma, Clear Cell"
+70,"Adenocarcinoma, Follicular"
+71,"Adenocarcinoma, Mucinous"
+72,"Adenocarcinoma, Papillary"
+73,"Adenocarcinoma, Scirrhous"
+74,"Adenocarcinoma, Sebaceous"
+75,Adenofibroma
+76,Adenolymphoma
+77,Adenoma
+78,"Adenoma, Acidophil"
+79,"Adenoma, Basophil"
+80,"Adenoma, Bile Duct"
+81,"Adenoma, Chromophobe"
+82,"Adenoma, Islet Cell"
+83,"Adenoma, Liver Cell"
+84,"Adenoma, Oxyphilic"
+85,"Adenoma, Pleomorphic"
+86,"Adenoma, Sweat Gland"
+87,"Adenoma, Villous"
+88,Adenomatoid Tumor
+89,Adenomatous Polyposis Coli
+90,Adenomatous Polyps
+91,Adenomyoma
+92,Adenosarcoma
+93,Adenoviridae Infections
+94,"Adenovirus Infections, Human"
+95,Adie Syndrome
+96,Adiposis Dolorosa
+97,Adjustment Disorders
+98,Adnexal Diseases
+99,Adrenal Cortex Diseases
+100,Adrenal Cortex Neoplasms
+101,Adrenal Gland Diseases
+102,Adrenal Gland Neoplasms
+103,"Adrenal Hyperplasia, Congenital"
+104,Adrenal Insufficiency
+105,Adrenal Rest Tumor
+106,Adrenocortical Adenoma
+107,Adrenocortical Carcinoma
+108,Adrenocortical Hyperfunction
+109,Adrenogenital Syndrome
+110,Adrenoleukodystrophy
+111,"Affective Disorders, Psychotic"
+112,Afferent Loop Syndrome
+113,Afibrinogenemia
+114,African Swine Fever
+115,Agammaglobulinemia
+116,Ageusia
+117,Aggressive Periodontitis
+118,Agnosia
+119,Agoraphobia
+120,Agranulocytosis
+121,Agraphia
+122,Agricultural Workers' Diseases
+123,Aicardi Syndrome
+124,"Aids Arteritis, Central Nervous System"
+125,Aids Dementia Complex
+126,Aids-Associated Nephropathy
+127,Aids-Related Complex
+128,Aids-Related Opportunistic Infections
+129,Ainhum
+130,Airway Obstruction
+131,"Akathisia, Drug-Induced"
+132,Akinetic Mutism
+133,Alagille Syndrome
+134,Albinism
+135,"Albinism, Ocular"
+136,"Albinism, Oculocutaneous"
+137,Albuminuria
+138,Alcohol Amnestic Disorder
+139,Alcohol Withdrawal Delirium
+140,Alcohol Withdrawal Seizures
+141,Alcohol-Induced Disorders
+142,"Alcohol-Induced Disorders, Nervous System"
+143,Alcohol-Related Disorders
+144,Alcoholic Intoxication
+145,Alcoholic Neuropathy
+146,Alcoholism
+147,Aleutian Mink Disease
+148,Alexander Disease
+149,"Alexia, Pure"
+150,Alien Hand Syndrome
+151,Alkalosis
+152,"Alkalosis, Respiratory"
+153,Alkaptonuria
+154,Alopecia
+155,Alopecia Areata
+156,Alpha 1-Antitrypsin Deficiency
+157,Alpha-Mannosidosis
+158,Alpha-Thalassemia
+159,Alphavirus Infections
+160,Alstrom Syndrome
+161,Altitude Sickness
+162,Alveolar Bone Loss
+163,"Alveolitis, Extrinsic Allergic"
+164,Alzheimer Disease
+165,Amaurosis Fugax
+166,Amblyopia
+167,Amebiasis
+168,Ameloblastoma
+169,Amelogenesis Imperfecta
+170,Amenorrhea
+171,"Amino Acid Metabolism, Inborn Errors"
+172,"Amino Acid Transport Disorders, Inborn"
+173,Amnesia
+174,"Amnesia, Anterograde"
+175,"Amnesia, Retrograde"
+176,"Amnesia, Transient Global"
+177,Amniotic Band Syndrome
+178,Amphetamine-Related Disorders
+179,"Amputation, Traumatic"
+180,Amyloid Neuropathies
+181,"Amyloid Neuropathies, Familial"
+182,Amyloidosis
+183,"Amyloidosis, Familial"
+184,Amyotrophic Lateral Sclerosis
+185,Anal Gland Neoplasms
+186,Anaphylaxis
+187,Anaplasia
+188,Anaplasmataceae Infections
+189,Anaplasmosis
+190,Anastomotic Leak
+191,Ancylostomiasis
+192,Andersen Syndrome
+193,Androgen-Insensitivity Syndrome
+194,Anemia
+195,"Anemia, Aplastic"
+196,"Anemia, Diamond-Blackfan"
+197,"Anemia, Dyserythropoietic, Congenital"
+198,"Anemia, Hemolytic"
+199,"Anemia, Hemolytic, Autoimmune"
+200,"Anemia, Hemolytic, Congenital"
+201,"Anemia, Hemolytic, Congenital Nonspherocytic"
+202,"Anemia, Hypochromic"
+203,"Anemia, Iron-Deficiency"
+204,"Anemia, Macrocytic"
+205,"Anemia, Megaloblastic"
+206,"Anemia, Myelophthisic"
+207,"Anemia, Neonatal"
+208,"Anemia, Pernicious"
+209,"Anemia, Refractory"
+210,"Anemia, Refractory, With Excess Of Blasts"
+211,"Anemia, Sickle Cell"
+212,"Anemia, Sideroblastic"
+213,Anencephaly
+214,Aneurysm
+215,"Aneurysm, Dissecting"
+216,"Aneurysm, False"
+217,"Aneurysm, Infected"
+218,"Aneurysm, Ruptured"
+219,Angelman Syndrome
+220,Angina Pectoris
+221,"Angina Pectoris, Variant"
+222,"Angina, Unstable"
+223,Angiodysplasia
+224,Angioedema
+225,"Angioedemas, Hereditary"
+226,Angiofibroma
+227,Angioid Streaks
+228,Angiokeratoma
+229,Angiolipoma
+230,Angiolymphoid Hyperplasia With Eosinophilia
+231,Angiomatosis
+232,"Angiomatosis, Bacillary"
+233,Angiomyolipoma
+234,Angiomyoma
+235,Aniridia
+236,Anisakiasis
+237,Aniseikonia
+238,Anisocoria
+239,Anisometropia
+240,Ankle Injuries
+241,Ankylosis
+242,Anodontia
+243,Anomia
+244,Anophthalmos
+245,Anorexia Nervosa
+246,Anovulation
+247,Anterior Compartment Syndrome
+248,Anterior Spinal Artery Syndrome
+249,Anterior Wall Myocardial Infarction
+250,Anthracosilicosis
+251,Anthracosis
+252,Anthrax
+253,Anti-Glomerular Basement Membrane Disease
+254,Anti-Neutrophil Cytoplasmic Antibody-Associated Vasculitis
+255,"Anticipation, Genetic"
+256,Antiphospholipid Syndrome
+257,Antisocial Personality Disorder
+258,Antithrombin Iii Deficiency
+259,Antley-Bixler Syndrome Phenotype
+260,Anuria
+261,Anus Diseases
+262,Anus Neoplasms
+263,"Anus, Imperforate"
+264,Anxiety Disorders
+265,"Anxiety, Separation"
+266,Aortic Aneurysm
+267,"Aortic Aneurysm, Abdominal"
+268,"Aortic Aneurysm, Thoracic"
+269,Aortic Arch Syndromes
+270,Aortic Coarctation
+271,Aortic Diseases
+272,Aortic Rupture
+273,"Aortic Stenosis, Subvalvular"
+274,"Aortic Stenosis, Supravalvular"
+275,Aortic Valve Insufficiency
+276,Aortic Valve Prolapse
+277,Aortic Valve Stenosis
+278,Aortitis
+279,Aortopulmonary Septal Defect
+280,Aphakia
+281,"Aphakia, Postcataract"
+282,Aphasia
+283,"Aphasia, Broca"
+284,"Aphasia, Conduction"
+285,"Aphasia, Primary Progressive"
+286,"Aphasia, Wernicke"
+287,Aphonia
+288,Apnea
+289,Appendiceal Neoplasms
+290,Appendicitis
+291,"Apraxia, Ideomotor"
+292,Apraxias
+293,Apudoma
+294,Arachnidism
+295,Arachnodactyly
+296,Arachnoid Cysts
+297,Arachnoiditis
+298,Arbovirus Infections
+299,Arcus Senilis
+300,Arenaviridae Infections
+301,Argyria
+302,Arm Injuries
+303,Arnold-Chiari Malformation
+304,"Arrhythmia, Sinus"
+305,"Arrhythmias, Cardiac"
+306,Arrhythmogenic Right Ventricular Dysplasia
+307,Arsenic Poisoning
+308,Arterial Occlusive Diseases
+309,Arterio-Arterial Fistula
+310,Arteriolosclerosis
+311,Arteriosclerosis
+312,Arteriosclerosis Obliterans
+313,Arteriovenous Fistula
+314,Arteriovenous Malformations
+315,Arteritis
+316,Arterivirus Infections
+317,Arthralgia
+318,Arthritis
+319,"Arthritis, Experimental"
+320,"Arthritis, Gouty"
+321,"Arthritis, Infectious"
+322,"Arthritis, Juvenile Rheumatoid"
+323,"Arthritis, Psoriatic"
+324,"Arthritis, Reactive"
+325,"Arthritis, Rheumatoid"
+326,Arthrogryposis
+327,"Arthropathy, Neurogenic"
+328,Arthus Reaction
+329,Articulation Disorders
+330,Asbestosis
+331,Ascariasis
+332,Ascaridiasis
+333,Ascaridida Infections
+334,Ascites
+335,Ascorbic Acid Deficiency
+336,Aspartylglucosaminuria
+337,Asperger Syndrome
+338,Aspergillosis
+339,"Aspergillosis, Allergic Bronchopulmonary"
+340,Asphyxia
+341,Asphyxia Neonatorum
+342,Asthenopia
+343,Asthma
+344,"Asthma, Aspirin-Induced"
+345,"Asthma, Exercise-Induced"
+346,Astigmatism
+347,Astrocytoma
+348,Astroviridae Infections
+349,Ataxia
+350,Ataxia Telangiectasia
+351,Atherosclerosis
+352,Athetosis
+353,Athletic Injuries
+354,Atrial Fibrillation
+355,Atrial Flutter
+356,Atrial Premature Complexes
+357,Atrioventricular Block
+358,Atrophy
+359,Attention Deficit And Disruptive Behavior Disorders
+360,Attention Deficit Disorder With Hyperactivity
+361,"Auditory Diseases, Central"
+362,Auditory Perceptual Disorders
+363,Autistic Disorder
+364,Autoimmune Diseases
+365,Autoimmune Diseases Of The Nervous System
+366,Autoimmune Lymphoproliferative Syndrome
+367,Autolysis
+368,Autonomic Dysreflexia
+369,Autonomic Nervous System Diseases
+370,Avian Leukosis
+371,Avitaminosis
+372,Azoospermia
+373,Azotemia
+374,Babesiosis
+375,Bacillaceae Infections
+376,Back Injuries
+377,Back Pain
+378,Bacteremia
+379,Bacterial Infections
+380,Bacteriuria
+381,Bacteroidaceae Infections
+382,Bacteroides Infections
+383,Balanitis
+384,Balantidiasis
+385,Balkan Nephropathy
+386,Bardet-Biedl Syndrome
+387,Barotrauma
+388,Barrett Esophagus
+389,Bartonella Infections
+390,Bartter Syndrome
+391,Basal Cell Nevus Syndrome
+392,Basal Ganglia Cerebrovascular Disease
+393,Basal Ganglia Diseases
+394,Basal Ganglia Hemorrhage
+395,Beckwith-Wiedemann Syndrome
+396,Behcet Syndrome
+397,Bell Palsy
+398,Beriberi
+399,Bernard-Soulier Syndrome
+400,Berylliosis
+401,Beta-Mannosidosis
+402,Beta-Thalassemia
+403,Bezoars
+404,Bile Duct Diseases
+405,Bile Duct Neoplasms
+406,Bile Reflux
+407,Biliary Atresia
+408,Biliary Dyskinesia
+409,Biliary Fistula
+410,Biliary Tract Diseases
+411,Biliary Tract Neoplasms
+412,Binge-Eating Disorder
+413,Biotinidase Deficiency
+414,Bipolar Disorder
+415,Bird Fancier'S Lung
+416,Birnaviridae Infections
+417,Birth Injuries
+418,Bites And Stings
+419,"Bites, Human"
+420,Blackwater Fever
+421,Bladder Exstrophy
+422,Blast Crisis
+423,Blast Injuries
+424,Blastocystis Infections
+425,Blastomycosis
+426,Blepharitis
+427,Blepharophimosis
+428,Blepharoptosis
+429,Blepharospasm
+430,Blind Loop Syndrome
+431,Blindness
+432,"Blindness, Cortical"
+433,Blister
+434,Blood Coagulation Disorders
+435,"Blood Coagulation Disorders, Inherited"
+436,Blood Group Incompatibility
+437,"Blood Loss, Surgical"
+438,Blood Platelet Disorders
+439,Blood Protein Disorders
+440,Bloom Syndrome
+441,Blue Toe Syndrome
+442,Bluetongue
+443,Body Dysmorphic Disorders
+444,Bone Cysts
+445,"Bone Cysts, Aneurysmal"
+446,"Bone Demineralization, Pathologic"
+447,Bone Diseases
+448,"Bone Diseases, Developmental"
+449,"Bone Diseases, Endocrine"
+450,"Bone Diseases, Infectious"
+451,"Bone Diseases, Metabolic"
+452,Bone Malalignment
+453,Bone Marrow Diseases
+454,Bone Marrow Neoplasms
+455,Bone Neoplasms
+456,Bone Resorption
+457,Border Disease
+458,Borderline Personality Disorder
+459,Bordetella Infections
+460,Borna Disease
+461,Borrelia Infections
+462,Botulism
+463,Boutonneuse Fever
+464,Bovine Respiratory Disease Complex
+465,Bovine Virus Diarrhea-Mucosal Disease
+466,Bowen'S Disease
+467,Brachial Plexus Neuritis
+468,Brachial Plexus Neuropathies
+469,Bradycardia
+470,Brain Abscess
+471,Brain Concussion
+472,"Brain Damage, Chronic"
+473,Brain Death
+474,Brain Diseases
+475,"Brain Diseases, Metabolic"
+476,"Brain Diseases, Metabolic, Inborn"
+477,Brain Edema
+478,"Brain Hemorrhage, Traumatic"
+479,Brain Infarction
+480,Brain Injuries
+481,"Brain Injury, Chronic"
+482,Brain Ischemia
+483,Brain Neoplasms
+484,"Brain Stem Hemorrhage, Traumatic"
+485,Brain Stem Infarctions
+486,Brain Stem Neoplasms
+487,Branchio-Oto-Renal Syndrome
+488,Branchioma
+489,Breast Diseases
+490,Breast Neoplasms
+491,"Breast Neoplasms, Male"
+492,Breech Presentation
+493,Brenner Tumor
+494,Bronchial Diseases
+495,Bronchial Fistula
+496,Bronchial Hyperreactivity
+497,Bronchial Neoplasms
+498,Bronchial Spasm
+499,Bronchiectasis
+500,Bronchiolitis
+501,Bronchiolitis Obliterans
+502,"Bronchiolitis, Viral"
+503,Bronchitis
+504,"Bronchitis, Chronic"
+505,Bronchogenic Cyst
+506,Bronchomalacia
+507,Bronchopneumonia
+508,Bronchopulmonary Dysplasia
+509,Bronchopulmonary Sequestration
+510,Brown-Sequard Syndrome
+511,Brucellosis
+512,"Brucellosis, Bovine"
+513,Brugada Syndrome
+514,Bruxism
+515,Budd-Chiari Syndrome
+516,"Bulbar Palsy, Progressive"
+517,"Bulbo-Spinal Atrophy, X-Linked"
+518,Bulimia Nervosa
+519,Bundle-Branch Block
+520,Bunyaviridae Infections
+521,Burkholderia Infections
+522,Burkitt Lymphoma
+523,Burning Mouth Syndrome
+524,Burns
+525,"Burns, Chemical"
+526,"Burns, Electric"
+527,"Burns, Inhalation"
+528,Bursitis
+529,Buruli Ulcer
+530,Byssinosis
+531,Cadasil
+532,Cadmium Poisoning
+533,Cafe-Au-Lait Spots
+534,Calcinosis
+535,Calciphylaxis
+536,Calcium Metabolism Disorders
+537,Calculi
+538,Caliciviridae Infections
+539,Callosities
+540,Campylobacter Infections
+541,Camurati-Engelmann Syndrome
+542,Canavan Disease
+543,Candidiasis
+544,"Candidiasis, Chronic Mucocutaneous"
+545,"Candidiasis, Cutaneous"
+546,"Candidiasis, Oral"
+547,"Candidiasis, Vulvovaginal"
+548,Capgras Syndrome
+549,Capillary Leak Syndrome
+550,Capsule Opacification
+551,Carbamoyl-Phosphate Synthase I Deficiency Disease
+552,"Carbohydrate Metabolism, Inborn Errors"
+553,Carbon Monoxide Poisoning
+554,Carbon Tetrachloride Poisoning
+555,Carbuncle
+556,Carcinoid Heart Disease
+557,Carcinoid Tumor
+558,Carcinoma
+559,"Carcinoma 256, Walker"
+560,Carcinoma In Situ
+561,"Carcinoma, Acinar Cell"
+562,"Carcinoma, Adenoid Cystic"
+563,"Carcinoma, Adenosquamous"
+564,"Carcinoma, Basal Cell"
+565,"Carcinoma, Basosquamous"
+566,"Carcinoma, Bronchogenic"
+567,"Carcinoma, Brown-Pearce"
+568,"Carcinoma, Ductal"
+569,"Carcinoma, Ductal, Breast"
+570,"Carcinoma, Ehrlich Tumor"
+571,"Carcinoma, Embryonal"
+572,"Carcinoma, Endometrioid"
+573,"Carcinoma, Giant Cell"
+574,"Carcinoma, Hepatocellular"
+575,"Carcinoma, Intraductal, Noninfiltrating"
+576,"Carcinoma, Islet Cell"
+577,"Carcinoma, Krebs 2"
+578,"Carcinoma, Large Cell"
+579,"Carcinoma, Lewis Lung"
+580,"Carcinoma, Lobular"
+581,"Carcinoma, Medullary"
+582,"Carcinoma, Merkel Cell"
+583,"Carcinoma, Mucoepidermoid"
+584,"Carcinoma, Neuroendocrine"
+585,"Carcinoma, Non-Small-Cell Lung"
+586,"Carcinoma, Pancreatic Ductal"
+587,"Carcinoma, Papillary"
+588,"Carcinoma, Papillary, Follicular"
+589,"Carcinoma, Renal Cell"
+590,"Carcinoma, Signet Ring Cell"
+591,"Carcinoma, Skin Appendage"
+592,"Carcinoma, Small Cell"
+593,"Carcinoma, Squamous Cell"
+594,"Carcinoma, Transitional Cell"
+595,"Carcinoma, Verrucous"
+596,Carcinosarcoma
+597,"Cardiac Complexes, Premature"
+598,"Cardiac Output, High"
+599,"Cardiac Output, Low"
+600,Cardiac Tamponade
+601,Cardiomegaly
+602,Cardiomyopathies
+603,"Cardiomyopathy, Alcoholic"
+604,"Cardiomyopathy, Dilated"
+605,"Cardiomyopathy, Hypertrophic"
+606,"Cardiomyopathy, Hypertrophic, Familial"
+607,"Cardiomyopathy, Restrictive"
+608,Cardiovascular Abnormalities
+609,Cardiovirus Infections
+610,Caroli Disease
+611,Carotid Artery Diseases
+612,Carotid Artery Injuries
+613,Carotid Artery Thrombosis
+614,"Carotid Artery, Internal, Dissection"
+615,Carotid Body Tumor
+616,Carotid Stenosis
+617,Carotid-Cavernous Sinus Fistula
+618,Carpal Tunnel Syndrome
+619,Cartilage Diseases
+620,Cat-Scratch Disease
+621,Catalepsy
+622,Cataplexy
+623,Cataract
+624,Catastrophic Illness
+625,Catatonia
+626,Catheter-Related Infections
+627,Causalgia
+628,Cavernous Sinus Thrombosis
+629,Cecal Diseases
+630,Cecal Neoplasms
+631,Celiac Disease
+632,"Cell Transformation, Neoplastic"
+633,"Cell Transformation, Viral"
+634,Cellulitis
+635,Cementoma
+636,Central Cord Syndrome
+637,Central Nervous System Bacterial Infections
+638,Central Nervous System Cysts
+639,Central Nervous System Diseases
+640,Central Nervous System Fungal Infections
+641,Central Nervous System Helminthiasis
+642,Central Nervous System Infections
+643,Central Nervous System Neoplasms
+644,Central Nervous System Parasitic Infections
+645,Central Nervous System Protozoal Infections
+646,Central Nervous System Vascular Malformations
+647,Central Nervous System Venous Angioma
+648,Central Nervous System Viral Diseases
+649,Central Serous Chorioretinopathy
+650,Cephalopelvic Disproportion
+651,Cerebellar Ataxia
+652,Cerebellar Diseases
+653,Cerebellar Neoplasms
+654,Cerebral Amyloid Angiopathy
+655,"Cerebral Amyloid Angiopathy, Familial"
+656,Cerebral Arterial Diseases
+657,Cerebral Hemorrhage
+658,"Cerebral Hemorrhage, Traumatic"
+659,Cerebral Infarction
+660,Cerebral Palsy
+661,Cerebral Ventricle Neoplasms
+662,Cerebral Ventriculitis
+663,Cerebrospinal Fluid Otorrhea
+664,Cerebrospinal Fluid Rhinorrhea
+665,Cerebrovascular Disorders
+666,Cerebrovascular Trauma
+667,Cervical Intraepithelial Neoplasia
+668,Cervical Rib Syndrome
+669,Cestode Infections
+670,Chagas Cardiomyopathy
+671,Chagas Disease
+672,Chalazion
+673,Chancre
+674,Chancroid
+675,Channelopathies
+676,Charcot-Marie-Tooth Disease
+677,Chediak-Higashi Syndrome
+678,Cheilitis
+679,Cherubism
+680,Cheyne-Stokes Respiration
+681,Chiari-Frommel Syndrome
+682,Chickenpox
+683,Chilblains
+684,Child Behavior Disorders
+685,"Child Development Disorders, Pervasive"
+686,Child Nutrition Disorders
+687,Chlamydia Infections
+688,Chlamydophila Infections
+689,Choanal Atresia
+690,Cholangiocarcinoma
+691,Cholangitis
+692,"Cholangitis, Sclerosing"
+693,Cholecystitis
+694,"Cholecystitis, Acute"
+695,Cholecystolithiasis
+696,Choledochal Cyst
+697,Choledocholithiasis
+698,Cholelithiasis
+699,Cholera
+700,Cholestasis
+701,"Cholestasis, Extrahepatic"
+702,"Cholestasis, Intrahepatic"
+703,Cholesteatoma
+704,"Cholesteatoma, Middle Ear"
+705,Cholesterol Ester Storage Disease
+706,Choline Deficiency
+707,Chondroblastoma
+708,Chondrocalcinosis
+709,Chondrodysplasia Punctata
+710,"Chondrodysplasia Punctata, Rhizomelic"
+711,Chondroma
+712,Chondromalacia Patellae
+713,Chondromatosis
+714,"Chondromatosis, Synovial"
+715,Chondrosarcoma
+716,"Chondrosarcoma, Mesenchymal"
+717,Chordoma
+718,Chorea
+719,Chorea Gravidarum
+720,Chorioamnionitis
+721,Choriocarcinoma
+722,Chorioretinitis
+723,Choristoma
+724,Choroid Diseases
+725,Choroid Hemorrhage
+726,Choroid Neoplasms
+727,Choroid Plexus Neoplasms
+728,Choroidal Neovascularization
+729,Choroideremia
+730,Choroiditis
+731,Chromoblastomycosis
+732,Chromosomal Instability
+733,Chromosome Aberrations
+734,Chromosome Breakage
+735,Chromosome Disorders
+736,Chromosome Duplication
+737,Chromosome Fragility
+738,Chromosome Inversion
+739,Chronic Disease
+740,Chronic Periodontitis
+741,Chronobiology Disorders
+742,Churg-Strauss Syndrome
+743,Chylothorax
+744,Chylous Ascites
+745,Cicatrix
+746,"Cicatrix, Hypertrophic"
+747,Ciguatera Poisoning
+748,Ciliary Motility Disorders
+749,Circoviridae Infections
+750,Citrullinemia
+751,Classical Lissencephalies And Subcortical Band Heterotopias
+752,Classical Swine Fever
+753,Cleft Lip
+754,Cleft Palate
+755,Cleidocranial Dysplasia
+756,Clonorchiasis
+757,Clostridium Infections
+758,Clubfoot
+759,Cluster Headache
+760,Coagulation Protein Disorders
+761,Cocaine-Related Disorders
+762,Coccidioidomycosis
+763,Coccidiosis
+764,Cochlear Diseases
+765,Cockayne Syndrome
+766,Coffin-Lowry Syndrome
+767,Cogan Syndrome
+768,Cognition Disorders
+769,Colitis
+770,"Colitis, Collagenous"
+771,"Colitis, Ischemic"
+772,"Colitis, Lymphocytic"
+773,"Colitis, Microscopic"
+774,"Colitis, Ulcerative"
+775,Collagen Diseases
+776,Colles' Fracture
+777,Colloid Cysts
+778,Coloboma
+779,Colonic Diseases
+780,"Colonic Diseases, Functional"
+781,Colonic Neoplasms
+782,Colonic Polyps
+783,Colonic Pseudo-Obstruction
+784,Color Vision Defects
+785,Colorado Tick Fever
+786,Colorectal Neoplasms
+787,"Colorectal Neoplasms, Hereditary Nonpolyposis"
+788,Coma
+789,"Coma, Post-Head Injury"
+790,Combat Disorders
+791,Common Bile Duct Diseases
+792,Common Bile Duct Neoplasms
+793,Common Cold
+794,Common Variable Immunodeficiency
+795,Communicable Diseases
+796,"Communicable Diseases, Emerging"
+797,Communication Disorders
+798,Community-Acquired Infections
+799,Compartment Syndromes
+800,Complex Regional Pain Syndromes
+801,Compulsive Personality Disorder
+802,Conduct Disorder
+803,Condylomata Acuminata
+804,Confusion
+805,Congenital Abnormalities
+806,Congenital Disorders Of Glycosylation
+807,Congenital Hypothyroidism
+808,Conjunctival Diseases
+809,Conjunctival Neoplasms
+810,Conjunctivitis
+811,"Conjunctivitis, Acute Hemorrhagic"
+812,"Conjunctivitis, Allergic"
+813,"Conjunctivitis, Bacterial"
+814,"Conjunctivitis, Inclusion"
+815,"Conjunctivitis, Viral"
+816,Connective Tissue Diseases
+817,Consciousness Disorders
+818,"Constriction, Pathologic"
+819,Contracture
+820,Contusions
+821,Convalescence
+822,Conversion Disorder
+823,Coprophagia
+824,"Coproporphyria, Hereditary"
+825,Cor Triatriatum
+826,Corneal Diseases
+827,"Corneal Dystrophies, Hereditary"
+828,Corneal Edema
+829,Corneal Endothelial Cell Loss
+830,Corneal Neovascularization
+831,Corneal Opacity
+832,Corneal Ulcer
+833,Corneal Wavefront Aberration
+834,Coronary Aneurysm
+835,Coronary Artery Disease
+836,Coronary Disease
+837,Coronary Occlusion
+838,Coronary Restenosis
+839,Coronary Stenosis
+840,Coronary Thrombosis
+841,Coronary Vasospasm
+842,Coronary Vessel Anomalies
+843,Coronary-Subclavian Steal Syndrome
+844,Coronaviridae Infections
+845,Coronavirus Infections
+846,Corynebacterium Infections
+847,Cough
+848,Cowpox
+849,Coxsackievirus Infections
+850,Cracked Tooth Syndrome
+851,Cranial Nerve Diseases
+852,Cranial Nerve Injuries
+853,Cranial Nerve Neoplasms
+854,Craniocerebral Trauma
+855,Craniofacial Abnormalities
+856,Craniofacial Dysostosis
+857,Craniomandibular Disorders
+858,Craniopharyngioma
+859,Craniosynostoses
+860,Crest Syndrome
+861,Creutzfeldt-Jakob Syndrome
+862,Cri-Du-Chat Syndrome
+863,Crigler-Najjar Syndrome
+864,Critical Illness
+865,Crohn Disease
+866,Cross Infection
+867,Croup
+868,Crush Syndrome
+869,Cryoglobulinemia
+870,Cryopyrin-Associated Periodic Syndromes
+871,Cryptococcosis
+872,Cryptogenic Organizing Pneumonia
+873,Cryptorchidism
+874,Cryptosporidiosis
+875,Cubital Tunnel Syndrome
+876,Cumulative Trauma Disorders
+877,Cushing Syndrome
+878,Cutaneous Fistula
+879,Cutis Laxa
+880,Cyclosporiasis
+881,Cyclothymic Disorder
+882,Cystadenocarcinoma
+883,"Cystadenocarcinoma, Mucinous"
+884,"Cystadenocarcinoma, Papillary"
+885,"Cystadenocarcinoma, Serous"
+886,Cystadenoma
+887,"Cystadenoma, Mucinous"
+888,"Cystadenoma, Papillary"
+889,"Cystadenoma, Serous"
+890,"Cystic Adenomatoid Malformation Of Lung, Congenital"
+891,Cystic Fibrosis
+892,Cysticercosis
+893,Cystinosis
+894,Cystinuria
+895,Cystitis
+896,"Cystitis, Interstitial"
+897,Cystocele
+898,Cysts
+899,Cytochrome-C Oxidase Deficiency
+900,Cytomegalovirus Infections
+901,Cytomegalovirus Retinitis
+902,Dacryocystitis
+903,Dandy-Walker Syndrome
+904,Darier Disease
+905,De Lange Syndrome
+906,De Quervain Disease
+907,Deaf-Blind Disorders
+908,Deafness
+909,Death
+910,"Death, Sudden"
+911,"Death, Sudden, Cardiac"
+912,"Decalcification, Pathologic"
+913,Decapitation
+914,Decerebrate State
+915,Decompression Sickness
+916,Deficiency Diseases
+917,Deglutition Disorders
+918,Dehydration
+919,Delayed Emergence From Anesthesia
+920,Delayed Graft Function
+921,Delirium
+922,"Delirium, Dementia, Amnestic, Cognitive Disorders"
+923,Deltaretrovirus Infections
+924,Dementia
+925,"Dementia, Multi-Infarct"
+926,"Dementia, Vascular"
+927,"Demyelinating Autoimmune Diseases, Cns"
+928,Demyelinating Diseases
+929,"Dendritic Cell Sarcoma, Follicular"
+930,Dengue
+931,Dengue Hemorrhagic Fever
+932,Dens In Dente
+933,Dent Disease
+934,Dental Calculus
+935,Dental Caries
+936,Dental Deposits
+937,Dental Enamel Hypoplasia
+938,Dental Fissures
+939,Dental Fistula
+940,Dental Leakage
+941,"Dental Occlusion, Traumatic"
+942,Dental Plaque
+943,Dental Pulp Calcification
+944,Dental Pulp Diseases
+945,Dental Pulp Exposure
+946,Dental Pulp Necrosis
+947,Dentigerous Cyst
+948,Dentin Dysplasia
+949,Dentin Sensitivity
+950,"Dentin, Secondary"
+951,Dentinogenesis Imperfecta
+952,Denys-Drash Syndrome
+953,Dependent Personality Disorder
+954,"Depression, Postpartum"
+955,Depressive Disorder
+956,"Depressive Disorder, Major"
+957,Dermatitis
+958,Dermatitis Herpetiformis
+959,"Dermatitis, Allergic Contact"
+960,"Dermatitis, Atopic"
+961,"Dermatitis, Contact"
+962,"Dermatitis, Exfoliative"
+963,"Dermatitis, Irritant"
+964,"Dermatitis, Occupational"
+965,"Dermatitis, Perioral"
+966,"Dermatitis, Photoallergic"
+967,"Dermatitis, Phototoxic"
+968,"Dermatitis, Seborrheic"
+969,"Dermatitis, Toxicodendron"
+970,Dermatofibrosarcoma
+971,Dermatomycoses
+972,Dermatomyositis
+973,Dermoid Cyst
+974,Desmoplastic Small Round Cell Tumor
+975,Developmental Disabilities
+976,Dextrocardia
+977,Diabetes Complications
+978,Diabetes Insipidus
+979,"Diabetes Insipidus, Nephrogenic"
+980,"Diabetes Insipidus, Neurogenic"
+981,Diabetes Mellitus
+982,"Diabetes Mellitus, Experimental"
+983,"Diabetes Mellitus, Lipoatrophic"
+984,"Diabetes Mellitus, Type 1"
+985,"Diabetes Mellitus, Type 2"
+986,"Diabetes, Gestational"
+987,Diabetic Angiopathies
+988,Diabetic Cardiomyopathies
+989,Diabetic Coma
+990,Diabetic Foot
+991,Diabetic Ketoacidosis
+992,Diabetic Nephropathies
+993,Diabetic Neuropathies
+994,Diabetic Retinopathy
+995,Diaper Rash
+996,Diaphragmatic Eventration
+997,Dicrocoeliasis
+998,Dictyocaulus Infections
+999,Dientamoebiasis
+1000,Diffuse Axonal Injury
+1001,Diffuse Cerebral Sclerosis Of Schilder
+1002,Diffuse Neurofibrillary Tangles With Calcification
+1003,Digeorge Syndrome
+1004,Digestive System Abnormalities
+1005,Digestive System Fistula
+1006,Digestive System Neoplasms
+1007,Dihydropyrimidine Dehydrogenase Deficiency
+1008,"Dilatation, Pathologic"
+1009,Dipetalonema Infections
+1010,Diphtheria
+1011,Diphyllobothriasis
+1012,Diplopia
+1013,Dirofilariasis
+1014,Discitis
+1015,Discrete Subaortic Stenosis
+1016,Disease
+1017,Disease Susceptibility
+1018,Diseases In Twins
+1019,Dislocations
+1020,Disorders Of Excessive Somnolence
+1021,Disorders Of Sex Development
+1022,Disseminated Intravascular Coagulation
+1023,Dissociative Disorders
+1024,Distal Myopathies
+1025,Distemper
+1026,Diurnal Enuresis
+1027,Diverticulitis
+1028,"Diverticulitis, Colonic"
+1029,"Diverticulosis, Colonic"
+1030,"Diverticulosis, Esophageal"
+1031,Diverticulum
+1032,"Diverticulum, Colon"
+1033,"Diverticulum, Esophageal"
+1034,"Diverticulum, Stomach"
+1035,Dizziness
+1036,Dna Repair-Deficiency Disorders
+1037,Dna Virus Infections
+1038,Double Outlet Right Ventricle
+1039,Down Syndrome
+1040,Dracunculiasis
+1041,Drowning
+1042,Drug Eruptions
+1043,Drug Hypersensitivity
+1044,Drug Toxicity
+1045,Drug-Induced Liver Injury
+1046,"Drug-Induced Liver Injury, Chronic"
+1047,Dry Eye Syndromes
+1048,Dry Socket
+1049,Duane Retraction Syndrome
+1050,"Ductus Arteriosus, Patent"
+1051,Dumping Syndrome
+1052,Duodenal Diseases
+1053,Duodenal Neoplasms
+1054,Duodenal Obstruction
+1055,Duodenal Ulcer
+1056,Duodenitis
+1057,Duodenogastric Reflux
+1058,Dupuytren Contracture
+1059,Dwarfism
+1060,"Dwarfism, Pituitary"
+1061,Dysarthria
+1062,"Dysautonomia, Familial"
+1063,Dysentery
+1064,"Dysentery, Amebic"
+1065,"Dysentery, Bacillary"
+1066,Dysgammaglobulinemia
+1067,Dysgerminoma
+1068,Dysgeusia
+1069,Dyskeratosis Congenita
+1070,"Dyskinesia, Drug-Induced"
+1071,Dyskinesias
+1072,Dyslexia
+1073,"Dyslexia, Acquired"
+1074,Dyslipidemias
+1075,Dysmenorrhea
+1076,Dysostoses
+1077,Dyspareunia
+1078,Dysphonia
+1079,Dysplastic Nevus Syndrome
+1080,Dyspnea
+1081,"Dyspnea, Paroxysmal"
+1082,Dyssomnias
+1083,Dysthymic Disorder
+1084,Dystocia
+1085,Dystonia
+1086,Dystonia Musculorum Deformans
+1087,Dystonic Disorders
+1088,"Ear Deformities, Acquired"
+1089,Ear Diseases
+1090,Ear Neoplasms
+1091,Earache
+1092,Eating Disorders
+1093,Ebstein Anomaly
+1094,Ecchymosis
+1095,Echinococcosis
+1096,"Echinococcosis, Hepatic"
+1097,"Echinococcosis, Pulmonary"
+1098,Echinostomiasis
+1099,Echolalia
+1100,Echovirus Infections
+1101,Eclampsia
+1102,Ecthyma
+1103,"Ecthyma, Contagious"
+1104,Ectodermal Dysplasia
+1105,"Ectodermal Dysplasia 1, Anhidrotic"
+1106,"Ectodermal Dysplasia 3, Anhidrotic"
+1107,Ectoparasitic Infestations
+1108,Ectopia Lentis
+1109,Ectromelia
+1110,"Ectromelia, Infectious"
+1111,Ectropion
+1112,Eczema
+1113,"Eczema, Dyshidrotic"
+1114,"Edema, Cardiac"
+1115,Egg Hypersensitivity
+1116,Ehlers-Danlos Syndrome
+1117,Ehrlichiosis
+1118,Eisenmenger Complex
+1119,Electric Injuries
+1120,Elephantiasis
+1121,"Elephantiasis, Filarial"
+1122,Elimination Disorders
+1123,"Elliptocytosis, Hereditary"
+1124,Ellis-Van Creveld Syndrome
+1125,Embolism
+1126,"Embolism, Air"
+1127,"Embolism, Amniotic Fluid"
+1128,"Embolism, Cholesterol"
+1129,"Embolism, Fat"
+1130,"Embolism, Paradoxical"
+1131,Embryo Loss
+1132,Emergencies
+1133,Emphysema
+1134,Emphysematous Cholecystitis
+1135,Empty Sella Syndrome
+1136,Empyema
+1137,"Empyema, Pleural"
+1138,"Empyema, Subdural"
+1139,"Empyema, Tuberculous"
+1140,Encephalitis
+1141,"Encephalitis, Arbovirus"
+1142,"Encephalitis, California"
+1143,"Encephalitis, Herpes Simplex"
+1144,"Encephalitis, Japanese"
+1145,"Encephalitis, St. Louis"
+1146,"Encephalitis, Tick-Borne"
+1147,"Encephalitis, Varicella Zoster"
+1148,"Encephalitis, Viral"
+1149,Encephalitozoonosis
+1150,Encephalocele
+1151,Encephalomalacia
+1152,Encephalomyelitis
+1153,"Encephalomyelitis, Acute Disseminated"
+1154,"Encephalomyelitis, Autoimmune, Experimental"
+1155,"Encephalomyelitis, Eastern Equine"
+1156,"Encephalomyelitis, Enzootic Porcine"
+1157,"Encephalomyelitis, Equine"
+1158,"Encephalomyelitis, Venezuelan Equine"
+1159,"Encephalomyelitis, Western Equine"
+1160,"Encephalopathy, Bovine Spongiform"
+1161,Enchondromatosis
+1162,Encopresis
+1163,End Stage Liver Disease
+1164,Endarteritis
+1165,Endocardial Cushion Defects
+1166,Endocardial Fibroelastosis
+1167,Endocarditis
+1168,"Endocarditis, Bacterial"
+1169,"Endocarditis, Subacute Bacterial"
+1170,Endocrine Gland Neoplasms
+1171,Endodermal Sinus Tumor
+1172,Endoleak
+1173,Endolymphatic Hydrops
+1174,Endometrial Hyperplasia
+1175,Endometrial Neoplasms
+1176,Endometrial Stromal Tumors
+1177,Endometriosis
+1178,Endometritis
+1179,Endomyocardial Fibrosis
+1180,Endophthalmitis
+1181,Endotoxemia
+1182,Enophthalmos
+1183,Enoplida Infections
+1184,Entamoebiasis
+1185,Enteritis
+1186,"Enteritis, Transmissible, Of Turkeys"
+1187,Enterobacteriaceae Infections
+1188,Enterobiasis
+1189,Enterocolitis
+1190,"Enterocolitis, Necrotizing"
+1191,"Enterocolitis, Neutropenic"
+1192,"Enterocolitis, Pseudomembranous"
+1193,Enterotoxemia
+1194,Enterovirus Infections
+1195,Entropion
+1196,Enuresis
+1197,Environmental Illness
+1198,Enzootic Bovine Leukosis
+1199,Eosinophilia
+1200,Eosinophilia-Myalgia Syndrome
+1201,Eosinophilic Esophagitis
+1202,Eosinophilic Granuloma
+1203,Ependymoma
+1204,Ephemeral Fever
+1205,Epidermal Cyst
+1206,"Epidermal Necrolysis, Toxic"
+1207,Epidermodysplasia Verruciformis
+1208,Epidermolysis Bullosa
+1209,Epidermolysis Bullosa Acquisita
+1210,Epidermolysis Bullosa Dystrophica
+1211,Epidermolysis Bullosa Simplex
+1212,"Epidermolysis Bullosa, Junctional"
+1213,Epididymitis
+1214,Epidural Abscess
+1215,Epidural Neoplasms
+1216,Epiglottitis
+1217,Epilepsia Partialis Continua
+1218,"Epilepsies, Myoclonic"
+1219,"Epilepsies, Partial"
+1220,Epilepsy
+1221,"Epilepsy, Absence"
+1222,"Epilepsy, Benign Neonatal"
+1223,"Epilepsy, Complex Partial"
+1224,"Epilepsy, Frontal Lobe"
+1225,"Epilepsy, Generalized"
+1226,"Epilepsy, Partial, Motor"
+1227,"Epilepsy, Partial, Sensory"
+1228,"Epilepsy, Post-Traumatic"
+1229,"Epilepsy, Reflex"
+1230,"Epilepsy, Rolandic"
+1231,"Epilepsy, Temporal Lobe"
+1232,"Epilepsy, Tonic-Clonic"
+1233,"Epiphyses, Slipped"
+1234,Epiretinal Membrane
+1235,Epispadias
+1236,Epistaxis
+1237,Epstein-Barr Virus Infections
+1238,Equine Infectious Anemia
+1239,Equinus Deformity
+1240,Erdheim-Chester Disease
+1241,Erectile Dysfunction
+1242,Ergotism
+1243,Erysipelas
+1244,Erysipeloid
+1245,Erysipelothrix Infections
+1246,Erythema
+1247,Erythema Chronicum Migrans
+1248,Erythema Induratum
+1249,Erythema Infectiosum
+1250,Erythema Multiforme
+1251,Erythema Nodosum
+1252,Erythrasma
+1253,"Erythroblastosis, Fetal"
+1254,Erythrokeratodermia Variabilis
+1255,Erythromelalgia
+1256,Escherichia Coli Infections
+1257,Esophageal Achalasia
+1258,Esophageal And Gastric Varices
+1259,Esophageal Atresia
+1260,Esophageal Cyst
+1261,Esophageal Diseases
+1262,Esophageal Fistula
+1263,Esophageal Motility Disorders
+1264,Esophageal Neoplasms
+1265,Esophageal Perforation
+1266,"Esophageal Spasm, Diffuse"
+1267,Esophageal Stenosis
+1268,Esophagitis
+1269,"Esophagitis, Peptic"
+1270,Esotropia
+1271,Essential Tremor
+1272,"Esthesioneuroblastoma, Olfactory"
+1273,Ethmoid Sinusitis
+1274,Eunuchism
+1275,Euthyroid Sick Syndromes
+1276,Exanthema
+1277,Exanthema Subitum
+1278,Exfoliation Syndrome
+1279,Exhibitionism
+1280,Exocrine Pancreatic Insufficiency
+1281,Exophthalmos
+1282,Exostoses
+1283,"Exostoses, Multiple Hereditary"
+1284,Exotropia
+1285,Exsanguination
+1286,Extensively Drug-Resistant Tuberculosis
+1287,Extravasation Of Diagnostic And Therapeutic Materials
+1288,Eye Abnormalities
+1289,Eye Burns
+1290,"Eye Diseases, Hereditary"
+1291,Eye Foreign Bodies
+1292,Eye Hemorrhage
+1293,Eye Infections
+1294,"Eye Infections, Bacterial"
+1295,"Eye Infections, Fungal"
+1296,"Eye Infections, Parasitic"
+1297,"Eye Infections, Viral"
+1298,Eye Injuries
+1299,"Eye Injuries, Penetrating"
+1300,Eye Manifestations
+1301,Eye Neoplasms
+1302,Eye Pain
+1303,Eyelid Diseases
+1304,Eyelid Neoplasms
+1305,Fabry Disease
+1306,Facial Asymmetry
+1307,Facial Dermatoses
+1308,Facial Hemiatrophy
+1309,Facial Injuries
+1310,Facial Neoplasms
+1311,Facial Nerve Diseases
+1312,Facial Nerve Injuries
+1313,Facial Neuralgia
+1314,Facial Pain
+1315,Facial Paralysis
+1316,Facies
+1317,Factitious Disorders
+1318,Factor V Deficiency
+1319,Factor Vii Deficiency
+1320,Factor X Deficiency
+1321,Factor Xi Deficiency
+1322,Factor Xii Deficiency
+1323,Factor Xiii Deficiency
+1324,Failed Back Surgery Syndrome
+1325,Failure To Thrive
+1326,Fallopian Tube Diseases
+1327,Fallopian Tube Neoplasms
+1328,Familial Mediterranean Fever
+1329,Fanconi Anemia
+1330,Fanconi Syndrome
+1331,Farmer'S Lung
+1332,Fasciculation
+1333,Fasciitis
+1334,"Fasciitis, Necrotizing"
+1335,"Fasciitis, Plantar"
+1336,Fascioliasis
+1337,Fascioloidiasis
+1338,Fat Necrosis
+1339,"Fatigue Syndrome, Chronic"
+1340,Fatty Liver
+1341,"Fatty Liver, Alcoholic"
+1342,Favism
+1343,Fecal Impaction
+1344,Fecal Incontinence
+1345,Feeding And Eating Disorders Of Childhood
+1346,Feline Acquired Immunodeficiency Syndrome
+1347,Feline Infectious Peritonitis
+1348,Feline Panleukopenia
+1349,Felty'S Syndrome
+1350,Female Athlete Triad Syndrome
+1351,Female Urogenital Diseases
+1352,Femoracetabular Impingement
+1353,Femoral Fractures
+1354,Femoral Neck Fractures
+1355,Femoral Neoplasms
+1356,Femoral Neuropathy
+1357,Femur Head Necrosis
+1358,Fetal Alcohol Syndrome
+1359,Fetal Death
+1360,Fetal Diseases
+1361,Fetal Growth Retardation
+1362,Fetal Hypoxia
+1363,Fetal Macrosomia
+1364,"Fetal Membranes, Premature Rupture"
+1365,Fetal Nutrition Disorders
+1366,Fetal Resorption
+1367,Fetofetal Transfusion
+1368,Fetomaternal Transfusion
+1369,Fibroadenoma
+1370,Fibrocystic Breast Disease
+1371,Fibroma
+1372,"Fibroma, Desmoplastic"
+1373,"Fibroma, Ossifying"
+1374,"Fibromatosis, Abdominal"
+1375,"Fibromatosis, Aggressive"
+1376,"Fibromatosis, Gingival"
+1377,Fibromuscular Dysplasia
+1378,Fibromyalgia
+1379,Fibrosarcoma
+1380,Fibrosis
+1381,Fibrous Dysplasia Of Bone
+1382,"Fibrous Dysplasia, Monostotic"
+1383,"Fibrous Dysplasia, Polyostotic"
+1384,Filariasis
+1385,Filoviridae Infections
+1386,Finger Injuries
+1387,Firesetting Behavior
+1388,Fissure In Ano
+1389,Fistula
+1390,Flail Chest
+1391,Flatfoot
+1392,Flavivirus Infections
+1393,Flavobacteriaceae Infections
+1394,Fluoride Poisoning
+1395,"Fluorosis, Dental"
+1396,Focal Dermal Hypoplasia
+1397,Focal Infection
+1398,"Focal Infection, Dental"
+1399,Focal Nodular Hyperplasia
+1400,Folic Acid Deficiency
+1401,Follicular Cyst
+1402,Folliculitis
+1403,Food Hypersensitivity
+1404,Foodborne Diseases
+1405,Foot Deformities
+1406,"Foot Deformities, Acquired"
+1407,"Foot Deformities, Congenital"
+1408,Foot Dermatoses
+1409,Foot Diseases
+1410,Foot Injuries
+1411,Foot Ulcer
+1412,Foot-And-Mouth Disease
+1413,"Foramen Ovale, Patent"
+1414,Forearm Injuries
+1415,Foreign Bodies
+1416,Foreign-Body Migration
+1417,Foreign-Body Reaction
+1418,Fournier Gangrene
+1419,Fox-Fordyce Disease
+1420,"Fractures, Bone"
+1421,"Fractures, Cartilage"
+1422,"Fractures, Closed"
+1423,"Fractures, Comminuted"
+1424,"Fractures, Compression"
+1425,"Fractures, Malunited"
+1426,"Fractures, Open"
+1427,"Fractures, Spontaneous"
+1428,"Fractures, Stress"
+1429,"Fractures, Ununited"
+1430,Fragile X Syndrome
+1431,Frasier Syndrome
+1432,Freemartinism
+1433,Friedreich Ataxia
+1434,Frontal Sinusitis
+1435,Frontotemporal Dementia
+1436,Frontotemporal Lobar Degeneration
+1437,Frostbite
+1438,Fructose Intolerance
+1439,"Fructose Metabolism, Inborn Errors"
+1440,Fuchs' Endothelial Dystrophy
+1441,Fucosidosis
+1442,Fungemia
+1443,Funnel Chest
+1444,Furcation Defects
+1445,Furunculosis
+1446,Fused Teeth
+1447,Fusobacterium Infections
+1448,Gait Apraxia
+1449,Gait Ataxia
+1450,"Gait Disorders, Neurologic"
+1451,Galactorrhea
+1452,Galactosemias
+1453,Gallbladder Diseases
+1454,Gallbladder Neoplasms
+1455,Gallstones
+1456,Gambling
+1457,Ganglioglioma
+1458,Ganglion Cysts
+1459,Ganglioneuroblastoma
+1460,Ganglioneuroma
+1461,Gangliosidoses
+1462,"Gangliosidoses, Gm2"
+1463,"Gangliosidosis, Gm1"
+1464,Gangrene
+1465,Gardner Syndrome
+1466,Gas Gangrene
+1467,Gas Poisoning
+1468,Gastric Dilatation
+1469,Gastric Fistula
+1470,Gastric Outlet Obstruction
+1471,Gastrinoma
+1472,Gastritis
+1473,"Gastritis, Atrophic"
+1474,"Gastritis, Hypertrophic"
+1475,Gastroenteritis
+1476,"Gastroenteritis, Transmissible, Of Swine"
+1477,Gastroesophageal Reflux
+1478,Gastrointestinal Diseases
+1479,Gastrointestinal Hemorrhage
+1480,Gastrointestinal Neoplasms
+1481,Gastrointestinal Stromal Tumors
+1482,Gastroparesis
+1483,Gastroschisis
+1484,Gaucher Disease
+1485,"Genetic Diseases, Inborn"
+1486,"Genetic Diseases, X-Linked"
+1487,"Genetic Diseases, Y-Linked"
+1488,Genetic Predisposition To Disease
+1489,"Genital Diseases, Female"
+1490,"Genital Diseases, Male"
+1491,"Genital Neoplasms, Female"
+1492,"Genital Neoplasms, Male"
+1493,Genomic Instability
+1494,Geographic Atrophy
+1495,Germinoma
+1496,Gerstmann Syndrome
+1497,Gerstmann-Straussler-Scheinker Disease
+1498,Gestational Trophoblastic Neoplasms
+1499,Giant Axonal Neuropathy
+1500,Giant Cell Arteritis
+1501,Giant Cell Tumor Of Bone
+1502,Giant Cell Tumors
+1503,Giant Lymph Node Hyperplasia
+1504,Giardiasis
+1505,Gigantism
+1506,Gilbert Disease
+1507,Gingival Diseases
+1508,Gingival Hemorrhage
+1509,Gingival Hyperplasia
+1510,Gingival Hypertrophy
+1511,Gingival Neoplasms
+1512,Gingival Overgrowth
+1513,Gingival Pocket
+1514,Gingival Recession
+1515,Gingivitis
+1516,"Gingivitis, Necrotizing Ulcerative"
+1517,Gitelman Syndrome
+1518,Glaucoma
+1519,"Glaucoma, Angle-Closure"
+1520,"Glaucoma, Neovascular"
+1521,"Glaucoma, Open-Angle"
+1522,Glioblastoma
+1523,Glioma
+1524,"Glioma, Subependymal"
+1525,Gliosarcoma
+1526,Gliosis
+1527,Glomerulonephritis
+1528,"Glomerulonephritis, Iga"
+1529,"Glomerulonephritis, Membranoproliferative"
+1530,"Glomerulonephritis, Membranous"
+1531,"Glomerulosclerosis, Focal Segmental"
+1532,Glomus Jugulare Tumor
+1533,Glomus Tumor
+1534,Glomus Tympanicum Tumor
+1535,Glossalgia
+1536,Glossitis
+1537,"Glossitis, Benign Migratory"
+1538,Glossopharyngeal Nerve Diseases
+1539,Glucagonoma
+1540,Glucose Intolerance
+1541,Glucose Metabolism Disorders
+1542,Glucosephosphate Dehydrogenase Deficiency
+1543,Glycogen Storage Disease
+1544,Glycogen Storage Disease Type I
+1545,Glycogen Storage Disease Type Ii
+1546,Glycogen Storage Disease Type Iib
+1547,Glycogen Storage Disease Type Iii
+1548,Glycogen Storage Disease Type Iv
+1549,Glycogen Storage Disease Type V
+1550,Glycogen Storage Disease Type Vii
+1551,Glycogen Storage Disease Type Viii
+1552,Glycosuria
+1553,"Glycosuria, Renal"
+1554,Goiter
+1555,"Goiter, Endemic"
+1556,"Goiter, Nodular"
+1557,"Goiter, Substernal"
+1558,Goldenhar Syndrome
+1559,Gonadal Disorders
+1560,Gonadal Dysgenesis
+1561,"Gonadal Dysgenesis, 46,Xx"
+1562,"Gonadal Dysgenesis, 46,Xy"
+1563,"Gonadal Dysgenesis, Mixed"
+1564,Gonadoblastoma
+1565,Gonorrhea
+1566,Gout
+1567,"Graft Occlusion, Vascular"
+1568,Graft Vs Host Disease
+1569,Gram-Negative Bacterial Infections
+1570,Gram-Positive Bacterial Infections
+1571,Granular Cell Tumor
+1572,Granuloma
+1573,Granuloma Annulare
+1574,Granuloma Inguinale
+1575,"Granuloma, Foreign-Body"
+1576,"Granuloma, Giant Cell"
+1577,"Granuloma, Laryngeal"
+1578,"Granuloma, Lethal Midline"
+1579,"Granuloma, Plasma Cell"
+1580,"Granuloma, Pyogenic"
+1581,"Granuloma, Respiratory Tract"
+1582,"Granulomatosis, Orofacial"
+1583,"Granulomatous Disease, Chronic"
+1584,Granulosa Cell Tumor
+1585,Graves Disease
+1586,Graves Ophthalmopathy
+1587,Gray Platelet Syndrome
+1588,Growth Disorders
+1589,Growth Hormone-Secreting Pituitary Adenoma
+1590,Guillain-Barre Syndrome
+1591,Gynatresia
+1592,Gynecomastia
+1593,Gyrate Atrophy
+1594,Haemonchiasis
+1595,Haemophilus Infections
+1596,Hair Diseases
+1597,Hajdu-Cheney Syndrome
+1598,Hallermann'S Syndrome
+1599,Hallucinations
+1600,Hallux Limitus
+1601,Hallux Rigidus
+1602,Hallux Valgus
+1603,Hamartoma
+1604,"Hamartoma Syndrome, Multiple"
+1605,Hammer Toe Syndrome
+1606,Hand Deformities
+1607,"Hand Deformities, Acquired"
+1608,"Hand Deformities, Congenital"
+1609,Hand Dermatoses
+1610,Hand Injuries
+1611,"Hand, Foot And Mouth Disease"
+1612,Hand-Arm Vibration Syndrome
+1613,Hantavirus Infections
+1614,Hantavirus Pulmonary Syndrome
+1615,Hartnup Disease
+1616,Hashimoto Disease
+1617,Head And Neck Neoplasms
+1618,"Head Injuries, Closed"
+1619,"Head Injuries, Penetrating"
+1620,Headache
+1621,Headache Disorders
+1622,"Headache Disorders, Primary"
+1623,"Headache Disorders, Secondary"
+1624,Hearing Disorders
+1625,Hearing Loss
+1626,"Hearing Loss, Bilateral"
+1627,"Hearing Loss, Central"
+1628,"Hearing Loss, Conductive"
+1629,"Hearing Loss, Functional"
+1630,"Hearing Loss, High-Frequency"
+1631,"Hearing Loss, Mixed Conductive-Sensorineural"
+1632,"Hearing Loss, Noise-Induced"
+1633,"Hearing Loss, Sensorineural"
+1634,"Hearing Loss, Sudden"
+1635,"Hearing Loss, Unilateral"
+1636,Heart Aneurysm
+1637,Heart Arrest
+1638,Heart Block
+1639,"Heart Defects, Congenital"
+1640,Heart Diseases
+1641,Heart Failure
+1642,"Heart Failure, Diastolic"
+1643,"Heart Failure, Systolic"
+1644,Heart Injuries
+1645,Heart Neoplasms
+1646,Heart Rupture
+1647,"Heart Rupture, Post-Infarction"
+1648,Heart Septal Defects
+1649,"Heart Septal Defects, Atrial"
+1650,"Heart Septal Defects, Ventricular"
+1651,Heart Valve Diseases
+1652,Heartwater Disease
+1653,Heat Exhaustion
+1654,Heat Stress Disorders
+1655,Heat Stroke
+1656,Heavy Chain Disease
+1657,"Heavy Metal Poisoning, Nervous System"
+1658,Heel Spur
+1659,Helicobacter Infections
+1660,Hellp Syndrome
+1661,Helminthiasis
+1662,"Helminthiasis, Animal"
+1663,Hemangioblastoma
+1664,Hemangioendothelioma
+1665,"Hemangioendothelioma, Epithelioid"
+1666,Hemangioma
+1667,"Hemangioma, Capillary"
+1668,"Hemangioma, Cavernous"
+1669,"Hemangioma, Cavernous, Central Nervous System"
+1670,Hemangiopericytoma
+1671,Hemangiosarcoma
+1672,Hemarthrosis
+1673,Hematemesis
+1674,Hematocele
+1675,Hematocolpos
+1676,Hematologic Diseases
+1677,Hematologic Neoplasms
+1678,Hematoma
+1679,"Hematoma, Epidural, Cranial"
+1680,"Hematoma, Epidural, Spinal"
+1681,"Hematoma, Subdural"
+1682,"Hematoma, Subdural, Acute"
+1683,"Hematoma, Subdural, Chronic"
+1684,"Hematoma, Subdural, Intracranial"
+1685,"Hematoma, Subdural, Spinal"
+1686,Hematometra
+1687,Hematuria
+1688,Hemianopsia
+1689,Hemifacial Spasm
+1690,Hemiplegia
+1691,Hemobilia
+1692,Hemochromatosis
+1693,Hemoglobin C Disease
+1694,Hemoglobin Sc Disease
+1695,Hemoglobinopathies
+1696,Hemoglobinuria
+1697,"Hemoglobinuria, Paroxysmal"
+1698,Hemolysis
+1699,Hemolytic-Uremic Syndrome
+1700,Hemoperitoneum
+1701,Hemophilia A
+1702,Hemophilia B
+1703,Hemopneumothorax
+1704,Hemoptysis
+1705,Hemorrhage
+1706,Hemorrhagic Disorders
+1707,Hemorrhagic Fever With Renal Syndrome
+1708,"Hemorrhagic Fever, American"
+1709,"Hemorrhagic Fever, Crimean"
+1710,"Hemorrhagic Fever, Ebola"
+1711,"Hemorrhagic Fevers, Viral"
+1712,Hemorrhagic Septicemia
+1713,Hemorrhoids
+1714,Hemosiderosis
+1715,Hemospermia
+1716,Hemostatic Disorders
+1717,Hemothorax
+1718,Henipavirus Infections
+1719,Hepadnaviridae Infections
+1720,Hepatic Encephalopathy
+1721,Hepatic Insufficiency
+1722,Hepatic Veno-Occlusive Disease
+1723,Hepatitis
+1724,Hepatitis A
+1725,Hepatitis B
+1726,"Hepatitis B, Chronic"
+1727,Hepatitis C
+1728,"Hepatitis C, Chronic"
+1729,Hepatitis D
+1730,"Hepatitis D, Chronic"
+1731,Hepatitis E
+1732,"Hepatitis, Alcoholic"
+1733,"Hepatitis, Animal"
+1734,"Hepatitis, Autoimmune"
+1735,"Hepatitis, Chronic"
+1736,"Hepatitis, Infectious Canine"
+1737,"Hepatitis, Viral, Animal"
+1738,"Hepatitis, Viral, Human"
+1739,Hepatoblastoma
+1740,Hepatolenticular Degeneration
+1741,Hepatomegaly
+1742,Hepatopulmonary Syndrome
+1743,Hepatorenal Syndrome
+1744,Hereditary Angioedema Type Iii
+1745,Hereditary Autoinflammatory Diseases
+1746,Hereditary Central Nervous System Demyelinating Diseases
+1747,Hereditary Sensory And Autonomic Neuropathies
+1748,Hereditary Sensory And Motor Neuropathy
+1749,"Heredodegenerative Disorders, Nervous System"
+1750,Hermanski-Pudlak Syndrome
+1751,Hernia
+1752,"Hernia, Abdominal"
+1753,"Hernia, Diaphragmatic"
+1754,"Hernia, Diaphragmatic, Traumatic"
+1755,"Hernia, Femoral"
+1756,"Hernia, Hiatal"
+1757,"Hernia, Inguinal"
+1758,"Hernia, Obturator"
+1759,"Hernia, Umbilical"
+1760,"Hernia, Ventral"
+1761,Heroin Dependence
+1762,Herpangina
+1763,Herpes Genitalis
+1764,Herpes Labialis
+1765,Herpes Simplex
+1766,Herpes Zoster
+1767,Herpes Zoster Ophthalmicus
+1768,Herpes Zoster Oticus
+1769,Herpesviridae Infections
+1770,Hidradenitis
+1771,Hidradenitis Suppurativa
+1772,Hidrocystoma
+1773,High Pressure Neurological Syndrome
+1774,Hip Contracture
+1775,Hip Dislocation
+1776,"Hip Dislocation, Congenital"
+1777,Hip Fractures
+1778,Hip Injuries
+1779,Hirschsprung Disease
+1780,Hirsutism
+1781,Histiocytic Necrotizing Lymphadenitis
+1782,Histiocytic Sarcoma
+1783,Histiocytoma
+1784,"Histiocytoma, Benign Fibrous"
+1785,"Histiocytoma, Malignant Fibrous"
+1786,Histiocytosis
+1787,"Histiocytosis, Langerhans-Cell"
+1788,"Histiocytosis, Non-Langerhans-Cell"
+1789,"Histiocytosis, Sinus"
+1790,Histoplasmosis
+1791,Histrionic Personality Disorder
+1792,Hiv Enteropathy
+1793,Hiv Infections
+1794,Hiv Seropositivity
+1795,Hiv Wasting Syndrome
+1796,Hiv-Associated Lipodystrophy Syndrome
+1797,Hoarseness
+1798,Hodgkin Disease
+1799,Holocarboxylase Synthetase Deficiency
+1800,Holoprosencephaly
+1801,Homocystinuria
+1802,Hookworm Infections
+1803,Horner Syndrome
+1804,Htlv-I Infections
+1805,Htlv-Ii Infections
+1806,Humeral Fractures
+1807,Huntington Disease
+1808,Hyaline Membrane Disease
+1809,"Hyalinosis, Systemic"
+1810,Hydatidiform Mole
+1811,"Hydatidiform Mole, Invasive"
+1812,Hydranencephaly
+1813,Hydrarthrosis
+1814,Hydroa Vacciniforme
+1815,Hydrocephalus
+1816,"Hydrocephalus, Normal Pressure"
+1817,Hydronephrosis
+1818,Hydrophthalmos
+1819,Hydropneumothorax
+1820,Hydrops Fetalis
+1821,Hydrothorax
+1822,Hymenolepiasis
+1823,Hyper-Igm Immunodeficiency Syndrome
+1824,"Hyper-Igm Immunodeficiency Syndrome, Type 1"
+1825,Hyperacusis
+1826,Hyperaldosteronism
+1827,Hyperalgesia
+1828,Hyperammonemia
+1829,Hyperamylasemia
+1830,Hyperandrogenism
+1831,Hyperargininemia
+1832,Hyperbilirubinemia
+1833,"Hyperbilirubinemia, Hereditary"
+1834,"Hyperbilirubinemia, Neonatal"
+1835,Hypercalcemia
+1836,Hypercementosis
+1837,Hypercholesterolemia
+1838,Hyperemesis Gravidarum
+1839,Hyperemia
+1840,Hypereosinophilic Syndrome
+1841,Hyperesthesia
+1842,Hypergammaglobulinemia
+1843,Hyperglycemia
+1844,Hyperglycemic Hyperosmolar Nonketotic Coma
+1845,"Hyperglycinemia, Nonketotic"
+1846,Hyperhidrosis
+1847,Hyperhomocysteinemia
+1848,Hyperinsulinism
+1849,Hyperkalemia
+1850,"Hyperkeratosis, Epidermolytic"
+1851,Hyperkinesis
+1852,"Hyperlipidemia, Familial Combined"
+1853,Hyperlipidemias
+1854,Hyperlipoproteinemia Type I
+1855,Hyperlipoproteinemia Type Ii
+1856,Hyperlipoproteinemia Type Iii
+1857,Hyperlipoproteinemia Type Iv
+1858,Hyperlipoproteinemia Type V
+1859,Hyperlipoproteinemias
+1860,Hyperlysinemias
+1861,Hypernatremia
+1862,Hyperopia
+1863,Hyperostosis
+1864,Hyperostosis Frontalis Interna
+1865,"Hyperostosis, Cortical, Congenital"
+1866,"Hyperostosis, Diffuse Idiopathic Skeletal"
+1867,"Hyperostosis, Sternocostoclavicular"
+1868,Hyperoxaluria
+1869,"Hyperoxaluria, Primary"
+1870,Hyperparathyroidism
+1871,"Hyperparathyroidism, Primary"
+1872,"Hyperparathyroidism, Secondary"
+1873,Hyperphosphatemia
+1874,Hyperpigmentation
+1875,Hyperpituitarism
+1876,Hyperplasia
+1877,Hyperprolactinemia
+1878,Hypersensitivity
+1879,"Hypersensitivity, Delayed"
+1880,"Hypersensitivity, Immediate"
+1881,"Hypersomnolence, Idiopathic"
+1882,Hypersplenism
+1883,Hypertelorism
+1884,Hypertension
+1885,"Hypertension, Malignant"
+1886,"Hypertension, Portal"
+1887,"Hypertension, Pregnancy-Induced"
+1888,"Hypertension, Pulmonary"
+1889,"Hypertension, Renal"
+1890,"Hypertension, Renovascular"
+1891,Hypertensive Encephalopathy
+1892,Hyperthyroidism
+1893,Hyperthyroxinemia
+1894,Hypertrichosis
+1895,Hypertriglyceridemia
+1896,Hypertrophy
+1897,"Hypertrophy, Left Ventricular"
+1898,"Hypertrophy, Right Ventricular"
+1899,Hyperuricemia
+1900,Hyperventilation
+1901,Hypervitaminosis A
+1902,Hypesthesia
+1903,Hyphema
+1904,Hypoalbuminemia
+1905,Hypoaldosteronism
+1906,Hypoalphalipoproteinemias
+1907,"Hypobetalipoproteinemia, Familial, Apolipoprotein B"
+1908,Hypobetalipoproteinemias
+1909,Hypocalcemia
+1910,Hypochondriasis
+1911,Hypodermyiasis
+1912,Hypoglossal Nerve Diseases
+1913,Hypoglycemia
+1914,Hypogonadism
+1915,Hypohidrosis
+1916,Hypokalemia
+1917,Hypokalemic Periodic Paralysis
+1918,Hypokinesia
+1919,Hypolipoproteinemias
+1920,Hyponatremia
+1921,Hypoparathyroidism
+1922,Hypopharyngeal Neoplasms
+1923,Hypophosphatasia
+1924,Hypophosphatemia
+1925,"Hypophosphatemia, Familial"
+1926,"Hypophosphatemic Rickets, X-Linked Dominant"
+1927,Hypopigmentation
+1928,Hypopituitarism
+1929,Hypoplastic Left Heart Syndrome
+1930,Hypoproteinemia
+1931,Hypoprothrombinemias
+1932,Hypospadias
+1933,Hypotension
+1934,"Hypotension, Orthostatic"
+1935,Hypothalamic Diseases
+1936,Hypothalamic Neoplasms
+1937,Hypothyroidism
+1938,Hypotrichosis
+1939,Hypoventilation
+1940,Hypovolemia
+1941,"Hypoxia, Brain"
+1942,"Hypoxia-Ischemia, Brain"
+1943,Hysteria
+1944,Iatrogenic Disease
+1945,"Ichthyosiform Erythroderma, Congenital"
+1946,Ichthyosis
+1947,Ichthyosis Vulgaris
+1948,"Ichthyosis, Lamellar"
+1949,"Ichthyosis, X-Linked"
+1950,Idiopathic Pulmonary Fibrosis
+1951,Iga Deficiency
+1952,Igg Deficiency
+1953,Ileal Diseases
+1954,Ileal Neoplasms
+1955,Ileitis
+1956,Ileus
+1957,Iliac Aneurysm
+1958,Iliotibial Band Syndrome
+1959,Illusions
+1960,Immersion Foot
+1961,Immune Complex Diseases
+1962,Immune Reconstitution Inflammatory Syndrome
+1963,Immunoblastic Lymphadenopathy
+1964,Immunologic Deficiency Syndromes
+1965,Immunoproliferative Disorders
+1966,Immunoproliferative Small Intestinal Disease
+1967,Impetigo
+1968,"Impotence, Vasculogenic"
+1969,Impulse Control Disorders
+1970,Inappropriate Adh Syndrome
+1971,Incontinentia Pigmenti
+1972,Inert Gas Narcosis
+1973,Infant Nutrition Disorders
+1974,"Infant, Newborn, Diseases"
+1975,"Infant, Premature, Diseases"
+1976,Infantile Apparent Life-Threatening Event
+1977,Infarction
+1978,"Infarction, Anterior Cerebral Artery"
+1979,"Infarction, Middle Cerebral Artery"
+1980,"Infarction, Posterior Cerebral Artery"
+1981,Infection
+1982,Infectious Bovine Rhinotracheitis
+1983,Infectious Mononucleosis
+1984,Inferior Wall Myocardial Infarction
+1985,Infertility
+1986,"Infertility, Female"
+1987,"Infertility, Male"
+1988,Inflammation
+1989,Inflammatory Bowel Diseases
+1990,Inflammatory Breast Neoplasms
+1991,Influenza In Birds
+1992,"Influenza, Human"
+1993,Infratentorial Neoplasms
+1994,Insect Bites And Stings
+1995,"Insomnia, Fatal Familial"
+1996,Insulin Coma
+1997,Insulin Resistance
+1998,Insulinoma
+1999,Intermittent Claudication
+2000,Intertrigo
+2001,Intervertebral Disk Degeneration
+2002,Intervertebral Disk Displacement
+2003,Intestinal Atresia
+2004,Intestinal Diseases
+2005,"Intestinal Diseases, Parasitic"
+2006,Intestinal Fistula
+2007,Intestinal Neoplasms
+2008,Intestinal Obstruction
+2009,Intestinal Perforation
+2010,Intestinal Polyposis
+2011,Intestinal Polyps
+2012,Intestinal Pseudo-Obstruction
+2013,Intestinal Volvulus
+2014,Intra-Articular Fractures
+2015,Intracranial Aneurysm
+2016,Intracranial Arterial Diseases
+2017,Intracranial Arteriosclerosis
+2018,Intracranial Arteriovenous Malformations
+2019,Intracranial Embolism
+2020,Intracranial Embolism And Thrombosis
+2021,"Intracranial Hemorrhage, Hypertensive"
+2022,"Intracranial Hemorrhage, Traumatic"
+2023,Intracranial Hemorrhages
+2024,Intracranial Hypertension
+2025,Intracranial Hypotension
+2026,Intracranial Thrombosis
+2027,Intraoperative Complications
+2028,Intussusception
+2029,Invasive Pulmonary Aspergillosis
+2030,Iridocorneal Endothelial Syndrome
+2031,Iridocyclitis
+2032,Iris Diseases
+2033,Iris Neoplasms
+2034,Iritis
+2035,Iron Metabolism Disorders
+2036,Iron Overload
+2037,Irritable Bowel Syndrome
+2038,Isaacs Syndrome
+2039,Ischemia
+2040,"Ischemic Attack, Transient"
+2041,Isochromosomes
+2042,Isolated Noncompaction Of The Ventricular Myocardium
+2043,Isosporiasis
+2044,Jacobsen Distal 11Q Deletion Syndrome
+2045,Jaundice
+2046,"Jaundice, Chronic Idiopathic"
+2047,"Jaundice, Neonatal"
+2048,"Jaundice, Obstructive"
+2049,Jaw Abnormalities
+2050,Jaw Cysts
+2051,Jaw Diseases
+2052,Jaw Fractures
+2053,Jaw Neoplasms
+2054,"Jaw, Edentulous"
+2055,"Jaw, Edentulous, Partially"
+2056,Jejunal Diseases
+2057,Jejunal Neoplasms
+2058,Jervell-Lange Nielsen Syndrome
+2059,Jet Lag Syndrome
+2060,Job'S Syndrome
+2061,"Joint Deformities, Acquired"
+2062,Joint Diseases
+2063,Joint Instability
+2064,Joint Loose Bodies
+2065,Kallmann Syndrome
+2066,Kaposi Varicelliform Eruption
+2067,Kartagener Syndrome
+2068,Kashin-Beck Disease
+2069,Kearns-Sayre Syndrome
+2070,Keloid
+2071,Keratitis
+2072,"Keratitis, Dendritic"
+2073,"Keratitis, Herpetic"
+2074,Keratoacanthoma
+2075,Keratoconjunctivitis
+2076,Keratoconjunctivitis Sicca
+2077,"Keratoconjunctivitis, Infectious"
+2078,Keratoconus
+2079,"Keratoderma, Palmoplantar"
+2080,"Keratoderma, Palmoplantar, Diffuse"
+2081,Keratosis
+2082,"Keratosis, Actinic"
+2083,"Keratosis, Seborrheic"
+2084,Kernicterus
+2085,Ketosis
+2086,Kidney Calculi
+2087,Kidney Cortex Necrosis
+2088,Kidney Diseases
+2089,"Kidney Diseases, Cystic"
+2090,"Kidney Failure, Chronic"
+2091,Kidney Neoplasms
+2092,Kidney Papillary Necrosis
+2093,"Kidney Tubular Necrosis, Acute"
+2094,Klatskin'S Tumor
+2095,Klebsiella Infections
+2096,Kleine-Levin Syndrome
+2097,Klinefelter Syndrome
+2098,Klippel-Feil Syndrome
+2099,Klippel-Trenaunay-Weber Syndrome
+2100,Kluver-Bucy Syndrome
+2101,Knee Dislocation
+2102,Knee Injuries
+2103,Korsakoff Syndrome
+2104,Krukenberg Tumor
+2105,Kuru
+2106,Kwashiorkor
+2107,Kyphosis
+2108,Labor Pain
+2109,Laboratory Infection
+2110,Labyrinth Diseases
+2111,Labyrinthitis
+2112,Lacerations
+2113,Lacrimal Apparatus Diseases
+2114,Lacrimal Duct Obstruction
+2115,Lactation Disorders
+2116,Lactose Intolerance
+2117,Lafora Disease
+2118,Lambert-Eaton Myasthenic Syndrome
+2119,Landau-Kleffner Syndrome
+2120,Langer-Giedion Syndrome
+2121,Language Development Disorders
+2122,Language Disorders
+2123,Laron Syndrome
+2124,Larva Migrans
+2125,"Larva Migrans, Visceral"
+2126,Laryngeal Diseases
+2127,Laryngeal Edema
+2128,Laryngeal Neoplasms
+2129,Laryngismus
+2130,Laryngitis
+2131,Laryngomalacia
+2132,Laryngostenosis
+2133,Lassa Fever
+2134,Latent Tuberculosis
+2135,Lateral Medullary Syndrome
+2136,Lateral Sinus Thrombosis
+2137,Latex Hypersensitivity
+2138,Lathyrism
+2139,Laurence-Moon Syndrome
+2140,Lead Poisoning
+2141,"Lead Poisoning, Nervous System"
+2142,"Lead Poisoning, Nervous System, Adult"
+2143,"Lead Poisoning, Nervous System, Childhood"
+2144,Learning Disorders
+2145,Leber Congenital Amaurosis
+2146,Lecithin Acyltransferase Deficiency
+2147,Leg Dermatoses
+2148,Leg Injuries
+2149,Leg Length Inequality
+2150,Leg Ulcer
+2151,Legg-Perthes Disease
+2152,Legionellosis
+2153,Legionnaires' Disease
+2154,Leigh Disease
+2155,Leiomyoma
+2156,"Leiomyoma, Epithelioid"
+2157,Leiomyomatosis
+2158,Leiomyosarcoma
+2159,Leishmaniasis
+2160,"Leishmaniasis, Cutaneous"
+2161,"Leishmaniasis, Mucocutaneous"
+2162,"Leishmaniasis, Visceral"
+2163,Lemierre Syndrome
+2164,Lens Diseases
+2165,Lens Subluxation
+2166,Lentigo
+2167,Lentivirus Infections
+2168,Leopard Syndrome
+2169,Leprosy
+2170,"Leprosy, Borderline"
+2171,"Leprosy, Lepromatous"
+2172,"Leprosy, Multibacillary"
+2173,"Leprosy, Tuberculoid"
+2174,Leptospirosis
+2175,Leriche Syndrome
+2176,Lesch-Nyhan Syndrome
+2177,Lethargy
+2178,Leukemia
+2179,Leukemia L1210
+2180,Leukemia L5178
+2181,Leukemia P388
+2182,"Leukemia, B-Cell"
+2183,"Leukemia, Biphenotypic, Acute"
+2184,"Leukemia, Eosinophilic, Acute"
+2185,"Leukemia, Erythroblastic, Acute"
+2186,"Leukemia, Experimental"
+2187,"Leukemia, Feline"
+2188,"Leukemia, Hairy Cell"
+2189,"Leukemia, Large Granular Lymphocytic"
+2190,"Leukemia, Lymphocytic, Chronic, B-Cell"
+2191,"Leukemia, Lymphoid"
+2192,"Leukemia, Mast-Cell"
+2193,"Leukemia, Megakaryoblastic, Acute"
+2194,"Leukemia, Monocytic, Acute"
+2195,"Leukemia, Myelogenous, Chronic, Bcr-Abl Positive"
+2196,"Leukemia, Myeloid"
+2197,"Leukemia, Myeloid, Acute"
+2198,"Leukemia, Myeloid, Chronic, Atypical, Bcr-Abl Negative"
+2199,"Leukemia, Myeloid, Chronic-Phase"
+2200,"Leukemia, Myelomonocytic, Acute"
+2201,"Leukemia, Myelomonocytic, Chronic"
+2202,"Leukemia, Myelomonocytic, Juvenile"
+2203,"Leukemia, Neutrophilic, Chronic"
+2204,"Leukemia, Plasma Cell"
+2205,"Leukemia, Prolymphocytic"
+2206,"Leukemia, Prolymphocytic, T-Cell"
+2207,"Leukemia, Promyelocytic, Acute"
+2208,"Leukemia, Radiation-Induced"
+2209,"Leukemia, T-Cell"
+2210,"Leukemia-Lymphoma, Adult T-Cell"
+2211,Leukemic Infiltration
+2212,Leukemoid Reaction
+2213,Leukoaraiosis
+2214,Leukocyte Disorders
+2215,Leukocyte-Adhesion Deficiency Syndrome
+2216,Leukocytosis
+2217,"Leukodystrophy, Globoid Cell"
+2218,"Leukodystrophy, Metachromatic"
+2219,"Leukoencephalitis, Acute Hemorrhagic"
+2220,Leukoencephalopathies
+2221,"Leukoencephalopathy, Progressive Multifocal"
+2222,"Leukomalacia, Periventricular"
+2223,Leukopenia
+2224,Leukoplakia
+2225,"Leukoplakia, Oral"
+2226,Leukorrhea
+2227,Leukostasis
+2228,Levocardia
+2229,Lewy Body Disease
+2230,Leydig Cell Tumor
+2231,Li-Fraumeni Syndrome
+2232,Lice Infestations
+2233,Lichen Nitidus
+2234,Lichen Planus
+2235,"Lichen Planus, Oral"
+2236,Lichen Sclerosus Et Atrophicus
+2237,Lichenoid Eruptions
+2238,Liddle Syndrome
+2239,Lightning Injuries
+2240,"Limb Deformities, Congenital"
+2241,Limbic Encephalitis
+2242,Lingual Thyroid
+2243,Linitis Plastica
+2244,Lip Diseases
+2245,Lip Neoplasms
+2246,Lipid Metabolism Disorders
+2247,"Lipid Metabolism, Inborn Errors"
+2248,Lipidoses
+2249,Lipodystrophy
+2250,"Lipodystrophy, Congenital Generalized"
+2251,"Lipodystrophy, Familial Partial"
+2252,Lipoid Proteinosis Of Urbach And Wiethe
+2253,Lipoma
+2254,Lipomatosis
+2255,"Lipomatosis, Multiple Symmetrical"
+2256,Liposarcoma
+2257,"Liposarcoma, Myxoid"
+2258,Lissencephaly
+2259,Listeriosis
+2260,Lithiasis
+2261,Livedo Reticularis
+2262,Liver Abscess
+2263,"Liver Abscess, Amebic"
+2264,"Liver Abscess, Pyogenic"
+2265,Liver Cirrhosis
+2266,"Liver Cirrhosis, Alcoholic"
+2267,"Liver Cirrhosis, Biliary"
+2268,"Liver Cirrhosis, Experimental"
+2269,Liver Diseases
+2270,"Liver Diseases, Alcoholic"
+2271,"Liver Diseases, Parasitic"
+2272,Liver Failure
+2273,"Liver Failure, Acute"
+2274,Liver Neoplasms
+2275,"Liver Neoplasms, Experimental"
+2276,Loiasis
+2277,Long Qt Syndrome
+2278,Lordosis
+2279,Louping Ill
+2280,Low Back Pain
+2281,Low Tension Glaucoma
+2282,"Lower Extremity Deformities, Congenital"
+2283,Lown-Ganong-Levine Syndrome
+2284,Ludwig'S Angina
+2285,Lumpy Skin Disease
+2286,Lung Abscess
+2287,Lung Diseases
+2288,"Lung Diseases, Fungal"
+2289,"Lung Diseases, Interstitial"
+2290,"Lung Diseases, Obstructive"
+2291,"Lung Diseases, Parasitic"
+2292,Lung Injury
+2293,Lung Neoplasms
+2294,"Lung, Hyperlucent"
+2295,"Lupus Erythematosus, Cutaneous"
+2296,"Lupus Erythematosus, Discoid"
+2297,"Lupus Erythematosus, Systemic"
+2298,Lupus Nephritis
+2299,"Lupus Vasculitis, Central Nervous System"
+2300,Lupus Vulgaris
+2301,Lutembacher Syndrome
+2302,Luteoma
+2303,Lyme Disease
+2304,Lyme Neuroborreliosis
+2305,Lymphadenitis
+2306,Lymphangiectasis
+2307,"Lymphangiectasis, Intestinal"
+2308,Lymphangioleiomyomatosis
+2309,Lymphangioma
+2310,"Lymphangioma, Cystic"
+2311,Lymphangiomyoma
+2312,Lymphangiosarcoma
+2313,Lymphangitis
+2314,Lymphatic Abnormalities
+2315,Lymphatic Diseases
+2316,Lymphatic Metastasis
+2317,Lymphedema
+2318,Lymphocele
+2319,Lymphocytic Choriomeningitis
+2320,Lymphocytosis
+2321,Lymphogranuloma Venereum
+2322,"Lymphohistiocytosis, Hemophagocytic"
+2323,Lymphoma
+2324,"Lymphoma, Aids-Related"
+2325,"Lymphoma, B-Cell"
+2326,"Lymphoma, B-Cell, Marginal Zone"
+2327,"Lymphoma, Extranodal Nk-T-Cell"
+2328,"Lymphoma, Follicular"
+2329,"Lymphoma, Large B-Cell, Diffuse"
+2330,"Lymphoma, Large-Cell, Anaplastic"
+2331,"Lymphoma, Large-Cell, Immunoblastic"
+2332,"Lymphoma, Mantle-Cell"
+2333,"Lymphoma, Non-Hodgkin"
+2334,"Lymphoma, Primary Cutaneous Anaplastic Large Cell"
+2335,"Lymphoma, Primary Effusion"
+2336,"Lymphoma, T-Cell"
+2337,"Lymphoma, T-Cell, Cutaneous"
+2338,"Lymphoma, T-Cell, Peripheral"
+2339,Lymphomatoid Granulomatosis
+2340,Lymphomatoid Papulosis
+2341,Lymphopenia
+2342,Lymphoproliferative Disorders
+2343,Lysosomal Storage Diseases
+2344,"Lysosomal Storage Diseases, Nervous System"
+2345,Machado-Joseph Disease
+2346,Macrocephaly
+2347,Macroglossia
+2348,Macrophage Activation Syndrome
+2349,Macrostomia
+2350,Macular Degeneration
+2351,Macular Edema
+2352,Magnesium Deficiency
+2353,Malabsorption Syndromes
+2354,Malacoplakia
+2355,Malaria
+2356,"Malaria, Avian"
+2357,"Malaria, Cerebral"
+2358,"Malaria, Falciparum"
+2359,"Malaria, Vivax"
+2360,Malformations Of Cortical Development
+2361,Malignant Atrophic Papulosis
+2362,Malignant Carcinoid Syndrome
+2363,Malignant Catarrh
+2364,Malignant Hyperthermia
+2365,Mallory-Weiss Syndrome
+2366,Malnutrition
+2367,Malocclusion
+2368,"Malocclusion, Angle Class I"
+2369,"Malocclusion, Angle Class Ii"
+2370,"Malocclusion, Angle Class Iii"
+2371,"Mammary Neoplasms, Animal"
+2372,"Mammary Neoplasms, Experimental"
+2373,Mandibular Diseases
+2374,Mandibular Fractures
+2375,Mandibular Injuries
+2376,Mandibular Neoplasms
+2377,Mandibulofacial Dysostosis
+2378,Manganese Poisoning
+2379,Mansonelliasis
+2380,Maple Syrup Urine Disease
+2381,Marburg Virus Disease
+2382,Marchiafava-Bignami Disease
+2383,Marek Disease
+2384,Marfan Syndrome
+2385,Marijuana Abuse
+2386,Masochism
+2387,Massive Hepatic Necrosis
+2388,Mast-Cell Sarcoma
+2389,Mastitis
+2390,Mastocytoma
+2391,Mastocytosis
+2392,"Mastocytosis, Cutaneous"
+2393,"Mastocytosis, Systemic"
+2394,Mastoiditis
+2395,Maxillary Diseases
+2396,Maxillary Fractures
+2397,Maxillary Neoplasms
+2398,Maxillary Sinus Neoplasms
+2399,Maxillary Sinusitis
+2400,Maxillofacial Abnormalities
+2401,Maxillofacial Injuries
+2402,Measles
+2403,Meckel Diverticulum
+2404,Meconium Aspiration Syndrome
+2405,Median Neuropathy
+2406,Mediastinal Cyst
+2407,Mediastinal Diseases
+2408,Mediastinal Emphysema
+2409,Mediastinal Neoplasms
+2410,Mediastinitis
+2411,Medullary Sponge Kidney
+2412,Medulloblastoma
+2413,Megacolon
+2414,"Megacolon, Toxic"
+2415,Meige Syndrome
+2416,Meigs Syndrome
+2417,Melanoma
+2418,"Melanoma, Amelanotic"
+2419,"Melanoma, Experimental"
+2420,Melanosis
+2421,Melas Syndrome
+2422,Melena
+2423,Melioidosis
+2424,Melkersson-Rosenthal Syndrome
+2425,Melorheostosis
+2426,Memory Disorders
+2427,Meniere Disease
+2428,Meningeal Carcinomatosis
+2429,Meningeal Neoplasms
+2430,Meningioma
+2431,Meningism
+2432,Meningitis
+2433,"Meningitis, Aseptic"
+2434,"Meningitis, Bacterial"
+2435,"Meningitis, Cryptococcal"
+2436,"Meningitis, Escherichia Coli"
+2437,"Meningitis, Fungal"
+2438,"Meningitis, Haemophilus"
+2439,"Meningitis, Listeria"
+2440,"Meningitis, Meningococcal"
+2441,"Meningitis, Pneumococcal"
+2442,"Meningitis, Viral"
+2443,Meningocele
+2444,Meningococcal Infections
+2445,Meningoencephalitis
+2446,Meningomyelocele
+2447,Menkes Kinky Hair Syndrome
+2448,"Menopause, Premature"
+2449,Menorrhagia
+2450,Menstruation Disturbances
+2451,Mental Retardation
+2452,"Mental Retardation, X-Linked"
+2453,Mercury Poisoning
+2454,"Mercury Poisoning, Nervous System"
+2455,Merrf Syndrome
+2456,Mesenchymoma
+2457,Mesenteric Cyst
+2458,Mesenteric Lymphadenitis
+2459,Mesenteric Vascular Occlusion
+2460,Mesial Movement Of Teeth
+2461,Mesonephroma
+2462,Mesothelioma
+2463,"Mesothelioma, Cystic"
+2464,Metabolic Diseases
+2465,Metabolic Syndrome X
+2466,"Metabolism, Inborn Errors"
+2467,"Metal Metabolism, Inborn Errors"
+2468,Metaplasia
+2469,Metatarsalgia
+2470,Methemoglobinemia
+2471,Metrorrhagia
+2472,Mevalonate Kinase Deficiency
+2473,Microcephaly
+2474,Micrognathism
+2475,"Micronuclei, Chromosome-Defective"
+2476,Microphthalmos
+2477,Microscopic Polyangiitis
+2478,Microsporidiosis
+2479,Microstomia
+2480,Microvascular Angina
+2481,Middle Lobe Syndrome
+2482,Migraine Disorders
+2483,Migraine With Aura
+2484,Migraine Without Aura
+2485,Mikulicz' Disease
+2486,Miliaria
+2487,Milk Hypersensitivity
+2488,Milk Sickness
+2489,Miller Fisher Syndrome
+2490,"Mineralocorticoid Excess Syndrome, Apparent"
+2491,Miosis
+2492,Mirizzi Syndrome
+2493,Mite Infestations
+2494,Mitochondrial Diseases
+2495,Mitochondrial Encephalomyopathies
+2496,Mitochondrial Myopathies
+2497,Mitral Valve Insufficiency
+2498,Mitral Valve Prolapse
+2499,Mitral Valve Stenosis
+2500,Mixed Connective Tissue Disease
+2501,"Mixed Tumor, Malignant"
+2502,"Mixed Tumor, Mesodermal"
+2503,"Mixed Tumor, Mullerian"
+2504,Mobius Syndrome
+2505,Molluscum Contagiosum
+2506,Mongolian Spot
+2507,Monkeypox
+2508,Monoclonal Gammopathy Of Undetermined Significance
+2509,Mononeuropathies
+2510,Monosomy
+2511,Monteggia'S Fracture
+2512,Mood Disorders
+2513,Moraxellaceae Infections
+2514,Morbillivirus Infections
+2515,Morning Sickness
+2516,Morphine Dependence
+2517,Motor Neuron Disease
+2518,Motor Skills Disorders
+2519,Mouth Abnormalities
+2520,Mouth Breathing
+2521,Mouth Diseases
+2522,Mouth Neoplasms
+2523,"Mouth, Edentulous"
+2524,Movement Disorders
+2525,Moyamoya Disease
+2526,Mptp Poisoning
+2527,Mucinoses
+2528,"Mucinosis, Follicular"
+2529,Mucocele
+2530,Mucocutaneous Lymph Node Syndrome
+2531,Mucoepidermoid Tumor
+2532,Mucolipidoses
+2533,Mucopolysaccharidoses
+2534,Mucopolysaccharidosis I
+2535,Mucopolysaccharidosis Ii
+2536,Mucopolysaccharidosis Iii
+2537,Mucopolysaccharidosis Iv
+2538,Mucopolysaccharidosis Vi
+2539,Mucopolysaccharidosis Vii
+2540,Mucormycosis
+2541,Mucositis
+2542,Multicystic Dysplastic Kidney
+2543,Multiple Acyl Coenzyme A Dehydrogenase Deficiency
+2544,Multiple Carboxylase Deficiency
+2545,Multiple Chemical Sensitivity
+2546,Multiple Endocrine Neoplasia
+2547,Multiple Endocrine Neoplasia Type 1
+2548,Multiple Endocrine Neoplasia Type 2A
+2549,Multiple Endocrine Neoplasia Type 2B
+2550,Multiple Myeloma
+2551,Multiple Organ Failure
+2552,Multiple Personality Disorder
+2553,Multiple Pulmonary Nodules
+2554,Multiple Sclerosis
+2555,"Multiple Sclerosis, Chronic Progressive"
+2556,"Multiple Sclerosis, Relapsing-Remitting"
+2557,Multiple Sulfatase Deficiency Disease
+2558,Multiple System Atrophy
+2559,Multiple Trauma
+2560,Mumps
+2561,Munchausen Syndrome
+2562,Murine Acquired Immunodeficiency Syndrome
+2563,Muscle Cramp
+2564,Muscle Hypertonia
+2565,Muscle Hypotonia
+2566,Muscle Neoplasms
+2567,Muscle Rigidity
+2568,Muscle Spasticity
+2569,Muscle Weakness
+2570,Muscular Atrophy
+2571,"Muscular Atrophy, Spinal"
+2572,Muscular Diseases
+2573,"Muscular Disorders, Atrophic"
+2574,Muscular Dystrophies
+2575,"Muscular Dystrophies, Limb-Girdle"
+2576,"Muscular Dystrophy, Duchenne"
+2577,"Muscular Dystrophy, Emery-Dreifuss"
+2578,"Muscular Dystrophy, Facioscapulohumeral"
+2579,"Muscular Dystrophy, Oculopharyngeal"
+2580,Musculoskeletal Abnormalities
+2581,Mushroom Poisoning
+2582,Mutism
+2583,Myasthenia Gravis
+2584,"Myasthenia Gravis, Autoimmune, Experimental"
+2585,"Myasthenia Gravis, Neonatal"
+2586,"Myasthenic Syndromes, Congenital"
+2587,Mycetoma
+2588,Mycobacterium Avium-Intracellulare Infection
+2589,Mycobacterium Infections
+2590,"Mycobacterium Infections, Atypical"
+2591,Mycoplasma Infections
+2592,Mycoplasmatales Infections
+2593,Mycoses
+2594,Mycosis Fungoides
+2595,Mycotoxicosis
+2596,Mydriasis
+2597,"Myelinolysis, Central Pontine"
+2598,Myelitis
+2599,"Myelitis, Transverse"
+2600,Myelodysplastic Syndromes
+2601,Myelolipoma
+2602,Myeloproliferative Disorders
+2603,Myiasis
+2604,Myocardial Bridging
+2605,Myocardial Infarction
+2606,Myocardial Ischemia
+2607,Myocardial Reperfusion Injury
+2608,Myocardial Stunning
+2609,Myocarditis
+2610,Myoclonic Cerebellar Dyssynergia
+2611,"Myoclonic Epilepsies, Progressive"
+2612,"Myoclonic Epilepsy, Juvenile"
+2613,Myoclonus
+2614,Myoepithelioma
+2615,Myofascial Pain Syndromes
+2616,Myofibroma
+2617,Myofibromatosis
+2618,Myoglobinuria
+2619,Myokymia
+2620,Myoma
+2621,"Myopathies, Nemaline"
+2622,"Myopathies, Structural, Congenital"
+2623,"Myopathy, Central Core"
+2624,Myopia
+2625,"Myopia, Degenerative"
+2626,Myosarcoma
+2627,Myositis
+2628,Myositis Ossificans
+2629,"Myositis, Inclusion Body"
+2630,Myotonia
+2631,Myotonia Congenita
+2632,Myotonic Disorders
+2633,Myotonic Dystrophy
+2634,Myxedema
+2635,Myxoma
+2636,"Myxomatosis, Infectious"
+2637,Myxosarcoma
+2638,Nail Diseases
+2639,Nail-Patella Syndrome
+2640,"Nails, Ingrown"
+2641,"Nails, Malformed"
+2642,Narcolepsy
+2643,Nasal Obstruction
+2644,Nasal Polyps
+2645,Nasopharyngeal Diseases
+2646,Nasopharyngeal Neoplasms
+2647,Nasopharyngitis
+2648,Near Drowning
+2649,Necatoriasis
+2650,Neck Injuries
+2651,Neck Pain
+2652,Necrobiosis Lipoidica
+2653,Necrobiotic Disorders
+2654,Necrobiotic Xanthogranuloma
+2655,Necrolytic Migratory Erythema
+2656,Necrosis
+2657,Needlestick Injuries
+2658,Neisseriaceae Infections
+2659,Nelson Syndrome
+2660,Nematode Infections
+2661,Neointima
+2662,Neonatal Abstinence Syndrome
+2663,Neoplasm Invasiveness
+2664,Neoplasm Metastasis
+2665,"Neoplasm Recurrence, Local"
+2666,"Neoplasm Regression, Spontaneous"
+2667,"Neoplasm, Residual"
+2668,"Neoplasms, Adipose Tissue"
+2669,"Neoplasms, Adnexal And Skin Appendage"
+2670,"Neoplasms, Basal Cell"
+2671,"Neoplasms, Complex And Mixed"
+2672,"Neoplasms, Connective And Soft Tissue"
+2673,"Neoplasms, Connective Tissue"
+2674,"Neoplasms, Cystic, Mucinous, And Serous"
+2675,"Neoplasms, Experimental"
+2676,"Neoplasms, Fibroepithelial"
+2677,"Neoplasms, Fibrous Tissue"
+2678,"Neoplasms, Germ Cell And Embryonal"
+2679,"Neoplasms, Glandular And Epithelial"
+2680,"Neoplasms, Gonadal Tissue"
+2681,"Neoplasms, Hormone-Dependent"
+2682,"Neoplasms, Mesothelial"
+2683,"Neoplasms, Multiple Primary"
+2684,"Neoplasms, Muscle Tissue"
+2685,"Neoplasms, Nerve Tissue"
+2686,"Neoplasms, Neuroepithelial"
+2687,"Neoplasms, Post-Traumatic"
+2688,"Neoplasms, Radiation-Induced"
+2689,"Neoplasms, Second Primary"
+2690,"Neoplasms, Squamous Cell"
+2691,"Neoplasms, Unknown Primary"
+2692,"Neoplasms, Vascular Tissue"
+2693,"Neoplastic Cells, Circulating"
+2694,"Neoplastic Syndromes, Hereditary"
+2695,"Neovascularization, Pathologic"
+2696,Nephritis
+2697,"Nephritis, Hereditary"
+2698,"Nephritis, Interstitial"
+2699,Nephrocalcinosis
+2700,Nephrogenic Fibrosing Dermopathy
+2701,Nephrolithiasis
+2702,"Nephroma, Mesoblastic"
+2703,Nephrosclerosis
+2704,Nephrosis
+2705,"Nephrosis, Lipoid"
+2706,Nephrotic Syndrome
+2707,Nerve Compression Syndromes
+2708,Nerve Degeneration
+2709,Nerve Sheath Neoplasms
+2710,"Nervous System Autoimmune Disease, Experimental"
+2711,Nervous System Malformations
+2712,Nervous System Neoplasms
+2713,Nesidioblastosis
+2714,Neural Tube Defects
+2715,Neuralgia
+2716,"Neuralgia, Postherpetic"
+2717,Neurasthenia
+2718,Neurilemmoma
+2719,Neuritis
+2720,"Neuritis, Autoimmune, Experimental"
+2721,Neuroacanthocytosis
+2722,Neuroaspergillosis
+2723,Neuroaxonal Dystrophies
+2724,Neuroblastoma
+2725,Neurocirculatory Asthenia
+2726,Neurocutaneous Syndromes
+2727,Neurocysticercosis
+2728,Neurocytoma
+2729,Neurodegenerative Diseases
+2730,Neurodermatitis
+2731,"Neuroectodermal Tumor, Melanotic"
+2732,Neuroectodermal Tumors
+2733,"Neuroectodermal Tumors, Primitive"
+2734,"Neuroectodermal Tumors, Primitive, Peripheral"
+2735,Neuroendocrine Tumors
+2736,Neurofibroma
+2737,"Neurofibroma, Plexiform"
+2738,Neurofibromatoses
+2739,Neurofibromatosis 1
+2740,Neurofibromatosis 2
+2741,Neurofibrosarcoma
+2742,Neurogenic Bowel
+2743,Neurogenic Inflammation
+2744,Neuroleptic Malignant Syndrome
+2745,Neurologic Manifestations
+2746,Neuroma
+2747,"Neuroma, Acoustic"
+2748,Neuromuscular Diseases
+2749,Neuromuscular Junction Diseases
+2750,Neuromyelitis Optica
+2751,Neuronal Ceroid-Lipofuscinoses
+2752,Neuronal Migration Disorders
+2753,Neuroschistosomiasis
+2754,Neurosyphilis
+2755,Neurothekeoma
+2756,Neurotic Disorders
+2757,Neurotoxicity Syndromes
+2758,Neutropenia
+2759,Nevus
+2760,Nevus Of Ota
+2761,"Nevus, Blue"
+2762,"Nevus, Epithelioid And Spindle Cell"
+2763,"Nevus, Intradermal"
+2764,"Nevus, Pigmented"
+2765,Newcastle Disease
+2766,"Niemann-Pick Disease, Type B"
+2767,"Niemann-Pick Disease, Type C"
+2768,Niemann-Pick Diseases
+2769,Night Blindness
+2770,Night Terrors
+2771,Nijmegen Breakage Syndrome
+2772,No-Reflow Phenomenon
+2773,Nocardia Infections
+2774,Nocturnal Enuresis
+2775,Nocturnal Myoclonus Syndrome
+2776,Nocturnal Paroxysmal Dystonia
+2777,Noma
+2778,Noonan Syndrome
+2779,"Nose Deformities, Acquired"
+2780,Nose Diseases
+2781,Nose Neoplasms
+2782,Nuchal Cord
+2783,Nut Hypersensitivity
+2784,Nutrition Disorders
+2785,"Nystagmus, Congenital"
+2786,"Nystagmus, Pathologic"
+2787,Obesity
+2788,Obesity Hypoventilation Syndrome
+2789,"Obesity, Abdominal"
+2790,"Obesity, Morbid"
+2791,Obsessive-Compulsive Disorder
+2792,Obstetric Labor Complications
+2793,"Obstetric Labor, Premature"
+2794,Ochronosis
+2795,Ocular Hypertension
+2796,Ocular Hypotension
+2797,Ocular Motility Disorders
+2798,Oculocerebrorenal Syndrome
+2799,Oculomotor Nerve Diseases
+2800,Odontodysplasia
+2801,Odontogenic Cysts
+2802,Odontogenic Tumors
+2803,Odontoma
+2804,Oesophagostomiasis
+2805,Olfaction Disorders
+2806,Olfactory Nerve Diseases
+2807,Oligodendroglioma
+2808,Oligohydramnios
+2809,Oligomenorrhea
+2810,Oligospermia
+2811,Oliguria
+2812,Olivopontocerebellar Atrophies
+2813,Onchocerciasis
+2814,"Onchocerciasis, Ocular"
+2815,Onycholysis
+2816,Onychomycosis
+2817,Oophoritis
+2818,Open Bite
+2819,Ophthalmia Neonatorum
+2820,"Ophthalmia, Sympathetic"
+2821,Ophthalmoplegia
+2822,"Ophthalmoplegia, Chronic Progressive External"
+2823,Opioid-Related Disorders
+2824,Opisthorchiasis
+2825,Opportunistic Infections
+2826,Opsoclonus-Myoclonus Syndrome
+2827,"Optic Atrophies, Hereditary"
+2828,Optic Atrophy
+2829,"Optic Atrophy, Autosomal Dominant"
+2830,"Optic Atrophy, Hereditary, Leber"
+2831,Optic Disk Drusen
+2832,Optic Nerve Diseases
+2833,Optic Nerve Glioma
+2834,Optic Nerve Injuries
+2835,Optic Nerve Neoplasms
+2836,Optic Neuritis
+2837,"Optic Neuropathy, Ischemic"
+2838,Oral Fistula
+2839,Oral Hemorrhage
+2840,Oral Manifestations
+2841,Oral Submucous Fibrosis
+2842,Oral Ulcer
+2843,Orbital Cellulitis
+2844,Orbital Diseases
+2845,Orbital Fractures
+2846,Orbital Myositis
+2847,Orbital Neoplasms
+2848,Orbital Pseudotumor
+2849,Orchitis
+2850,Ornithine Carbamoyltransferase Deficiency Disease
+2851,Oroantral Fistula
+2852,Orofaciodigital Syndromes
+2853,Oropharyngeal Neoplasms
+2854,Orthomyxoviridae Infections
+2855,Orthostatic Intolerance
+2856,Ossification Of Posterior Longitudinal Ligament
+2857,"Ossification, Heterotopic"
+2858,Osteitis
+2859,Osteitis Deformans
+2860,Osteitis Fibrosa Cystica
+2861,Osteoarthritis
+2862,"Osteoarthritis, Hip"
+2863,"Osteoarthritis, Knee"
+2864,"Osteoarthritis, Spine"
+2865,"Osteoarthropathy, Primary Hypertrophic"
+2866,"Osteoarthropathy, Secondary Hypertrophic"
+2867,Osteoblastoma
+2868,Osteochondritis
+2869,Osteochondritis Dissecans
+2870,Osteochondrodysplasias
+2871,Osteochondroma
+2872,Osteochondromatosis
+2873,Osteochondrosis
+2874,Osteogenesis Imperfecta
+2875,Osteolysis
+2876,"Osteolysis, Essential"
+2877,Osteoma
+2878,"Osteoma, Osteoid"
+2879,Osteomalacia
+2880,Osteomyelitis
+2881,Osteonecrosis
+2882,Osteopetrosis
+2883,Osteophyte
+2884,Osteopoikilosis
+2885,Osteoporosis
+2886,"Osteoporosis, Postmenopausal"
+2887,Osteoporotic Fractures
+2888,Osteoradionecrosis
+2889,Osteosarcoma
+2890,"Osteosarcoma, Juxtacortical"
+2891,Osteosclerosis
+2892,Otitis
+2893,Otitis Externa
+2894,Otitis Media
+2895,Otitis Media With Effusion
+2896,"Otitis Media, Suppurative"
+2897,Otorhinolaryngologic Neoplasms
+2898,Otosclerosis
+2899,Out-Of-Hospital Cardiac Arrest
+2900,Ovarian Cysts
+2901,Ovarian Diseases
+2902,Ovarian Hyperstimulation Syndrome
+2903,Ovarian Neoplasms
+2904,Overbite
+2905,Overdose
+2906,Overnutrition
+2907,Ovotesticular Disorders Of Sex Development
+2908,Oxyuriasis
+2909,Pachyonychia Congenita
+2910,"Paget Disease, Extramammary"
+2911,"Paget'S Disease, Mammary"
+2912,Pain
+2913,"Pain Insensitivity, Congenital"
+2914,"Pain, Intractable"
+2915,"Pain, Postoperative"
+2916,"Pain, Referred"
+2917,Palatal Neoplasms
+2918,Pallister-Hall Syndrome
+2919,Pancoast Syndrome
+2920,Pancreatic Cyst
+2921,Pancreatic Diseases
+2922,Pancreatic Fistula
+2923,Pancreatic Neoplasms
+2924,Pancreatic Pseudocyst
+2925,Pancreatitis
+2926,"Pancreatitis, Acute Necrotizing"
+2927,"Pancreatitis, Alcoholic"
+2928,"Pancreatitis, Chronic"
+2929,Pancytopenia
+2930,Panic Disorder
+2931,Panniculitis
+2932,"Panniculitis, Lupus Erythematosus"
+2933,"Panniculitis, Nodular Nonsuppurative"
+2934,"Panniculitis, Peritoneal"
+2935,Panophthalmitis
+2936,Pantothenate Kinase-Associated Neurodegeneration
+2937,Panuveitis
+2938,Papilledema
+2939,Papilloma
+2940,"Papilloma, Choroid Plexus"
+2941,"Papilloma, Intraductal"
+2942,"Papilloma, Inverted"
+2943,Papillomavirus Infections
+2944,Papillon-Lefevre Disease
+2945,Paracoccidioidomycosis
+2946,Paraganglioma
+2947,"Paraganglioma, Extra-Adrenal"
+2948,Paragonimiasis
+2949,Parakeratosis
+2950,"Paralyses, Familial Periodic"
+2951,Paralysis
+2952,"Paralysis, Hyperkalemic Periodic"
+2953,"Paralysis, Obstetric"
+2954,Parametritis
+2955,Paramyxoviridae Infections
+2956,Paranasal Sinus Diseases
+2957,Paranasal Sinus Neoplasms
+2958,Paraneoplastic Cerebellar Degeneration
+2959,Paraneoplastic Endocrine Syndromes
+2960,Paraneoplastic Polyneuropathy
+2961,Paraneoplastic Syndromes
+2962,"Paraneoplastic Syndromes, Nervous System"
+2963,Paranoid Disorders
+2964,Paranoid Personality Disorder
+2965,Paraparesis
+2966,"Paraparesis, Spastic"
+2967,"Paraparesis, Tropical Spastic"
+2968,Paraphilias
+2969,Paraphimosis
+2970,Paraplegia
+2971,Paraproteinemias
+2972,Parapsoriasis
+2973,Parasitemia
+2974,"Parasitic Diseases, Animal"
+2975,Parasomnias
+2976,Parasystole
+2977,Parathyroid Diseases
+2978,Parathyroid Neoplasms
+2979,Paratuberculosis
+2980,Paratyphoid Fever
+2981,Paresis
+2982,Paresthesia
+2983,Parkinson Disease
+2984,"Parkinson Disease, Postencephalitic"
+2985,"Parkinson Disease, Secondary"
+2986,Parkinsonian Disorders
+2987,Paronychia
+2988,Parotid Diseases
+2989,Parotid Neoplasms
+2990,Parotitis
+2991,Parovarian Cyst
+2992,Paroxysmal Hemicrania
+2993,Pars Planitis
+2994,Parvoviridae Infections
+2995,Passive-Aggressive Personality Disorder
+2996,Pasteurella Infections
+2997,"Pasteurellosis, Pneumonic"
+2998,Patellar Dislocation
+2999,Patellofemoral Pain Syndrome
+3000,Pc12 Cells
+3001,Peanut Hypersensitivity
+3002,Pedophilia
+3003,Pelger-Huet Anomaly
+3004,Peliosis Hepatis
+3005,Pelizaeus-Merzbacher Disease
+3006,Pellagra
+3007,Pelvic Infection
+3008,Pelvic Inflammatory Disease
+3009,Pelvic Neoplasms
+3010,Pelvic Organ Prolapse
+3011,Pemphigoid Gestationis
+3012,"Pemphigoid, Benign Mucous Membrane"
+3013,"Pemphigoid, Bullous"
+3014,Pemphigus
+3015,"Pemphigus, Benign Familial"
+3016,Penile Diseases
+3017,Penile Induration
+3018,Penile Neoplasms
+3019,Peptic Ulcer
+3020,Peptic Ulcer Hemorrhage
+3021,Peptic Ulcer Perforation
+3022,Perceptual Disorders
+3023,Peri-Implantitis
+3024,Periapical Abscess
+3025,Periapical Diseases
+3026,Periapical Granuloma
+3027,Periapical Periodontitis
+3028,Periarthritis
+3029,Pericardial Effusion
+3030,Pericarditis
+3031,"Pericarditis, Constrictive"
+3032,"Pericarditis, Tuberculous"
+3033,Pericoronitis
+3034,Perinephritis
+3035,Periodontal Abscess
+3036,Periodontal Attachment Loss
+3037,Periodontal Cyst
+3038,Periodontal Diseases
+3039,Periodontal Pocket
+3040,Periodontitis
+3041,Periostitis
+3042,Peripheral Arterial Disease
+3043,Peripheral Nervous System Diseases
+3044,Peripheral Nervous System Neoplasms
+3045,Peripheral Vascular Diseases
+3046,Periprosthetic Fractures
+3047,Peritoneal Diseases
+3048,Peritoneal Neoplasms
+3049,Peritonitis
+3050,"Peritonitis, Tuberculous"
+3051,Peritonsillar Abscess
+3052,Perivascular Epithelioid Cell Neoplasms
+3053,Periventricular Nodular Heterotopia
+3054,Peroneal Neuropathies
+3055,Peroxisomal Disorders
+3056,Persian Gulf Syndrome
+3057,Persistent Fetal Circulation Syndrome
+3058,Persistent Hyperinsulinemia Hypoglycemia Of Infancy
+3059,Persistent Hyperplastic Primary Vitreous
+3060,Persistent Vegetative State
+3061,Personality Disorders
+3062,Peste-Des-Petits-Ruminants
+3063,Peutz-Jeghers Syndrome
+3064,Phagocyte Bactericidal Dysfunction
+3065,Phantom Limb
+3066,Pharyngeal Diseases
+3067,Pharyngeal Neoplasms
+3068,Pharyngitis
+3069,Phencyclidine Abuse
+3070,"Phenylketonuria, Maternal"
+3071,Phenylketonurias
+3072,Pheochromocytoma
+3073,Phimosis
+3074,Phlebitis
+3075,Phlebotomus Fever
+3076,Phobic Disorders
+3077,Phosphorus Metabolism Disorders
+3078,Photophobia
+3079,Photosensitivity Disorders
+3080,Phyllodes Tumor
+3081,Pica
+3082,Pick Disease Of The Brain
+3083,Picornaviridae Infections
+3084,Piebaldism
+3085,Piedra
+3086,Pierre Robin Syndrome
+3087,Pigmentation Disorders
+3088,Pilomatrixoma
+3089,Pilonidal Sinus
+3090,Pinealoma
+3091,Pinta
+3092,Piriformis Muscle Syndrome
+3093,Pituitary Acth Hypersecretion
+3094,Pituitary Apoplexy
+3095,Pituitary Diseases
+3096,Pituitary Neoplasms
+3097,Pityriasis
+3098,Pityriasis Lichenoides
+3099,Pityriasis Rosea
+3100,Pityriasis Rubra Pilaris
+3101,Placenta Accreta
+3102,Placenta Diseases
+3103,Placenta Previa
+3104,"Placenta, Retained"
+3105,Placental Insufficiency
+3106,"Plagiocephaly, Nonsynostotic"
+3107,Plague
+3108,Plant Poisoning
+3109,"Plaque, Amyloid"
+3110,"Plaque, Atherosclerotic"
+3111,"Plasma Cell Granuloma, Pulmonary"
+3112,Plasmacytoma
+3113,Platelet Storage Pool Deficiency
+3114,Platybasia
+3115,Pleural Diseases
+3116,Pleural Effusion
+3117,"Pleural Effusion, Malignant"
+3118,Pleural Neoplasms
+3119,Pleurisy
+3120,"Pleurodynia, Epidemic"
+3121,Pleuropneumonia
+3122,"Pleuropneumonia, Contagious"
+3123,Plummer-Vinson Syndrome
+3124,Pneumatosis Cystoides Intestinalis
+3125,Pneumocephalus
+3126,Pneumococcal Infections
+3127,Pneumoconiosis
+3128,Pneumocystis Infections
+3129,Pneumonia
+3130,"Pneumonia Of Swine, Mycoplasmal"
+3131,"Pneumonia, Aspiration"
+3132,"Pneumonia, Atypical Interstitial, Of Cattle"
+3133,"Pneumonia, Bacterial"
+3134,"Pneumonia, Lipid"
+3135,"Pneumonia, Mycoplasma"
+3136,"Pneumonia, Pneumococcal"
+3137,"Pneumonia, Pneumocystis"
+3138,"Pneumonia, Progressive Interstitial, Of Sheep"
+3139,"Pneumonia, Staphylococcal"
+3140,"Pneumonia, Ventilator-Associated"
+3141,"Pneumonia, Viral"
+3142,Pneumopericardium
+3143,Pneumoperitoneum
+3144,Pneumothorax
+3145,Pneumovirus Infections
+3146,Poems Syndrome
+3147,Poisoning
+3148,Poland Syndrome
+3149,Poliomyelitis
+3150,"Poliomyelitis, Bulbar"
+3151,Polyarteritis Nodosa
+3152,"Polychondritis, Relapsing"
+3153,Polycystic Kidney Diseases
+3154,"Polycystic Kidney, Autosomal Dominant"
+3155,"Polycystic Kidney, Autosomal Recessive"
+3156,Polycystic Ovary Syndrome
+3157,Polycythemia
+3158,Polycythemia Vera
+3159,Polydactyly
+3160,"Polyendocrinopathies, Autoimmune"
+3161,Polyhydramnios
+3162,Polymyalgia Rheumatica
+3163,Polymyositis
+3164,Polyneuropathies
+3165,Polyomavirus Infections
+3166,Polyps
+3167,Polyradiculoneuropathy
+3168,"Polyradiculoneuropathy, Chronic Inflammatory Demyelinating"
+3169,Polyradiculopathy
+3170,Polyuria
+3171,Popliteal Cyst
+3172,Porcine Reproductive And Respiratory Syndrome
+3173,Porokeratosis
+3174,Porphyria Cutanea Tarda
+3175,"Porphyria, Acute Intermittent"
+3176,"Porphyria, Erythropoietic"
+3177,"Porphyria, Hepatoerythropoietic"
+3178,"Porphyria, Variegate"
+3179,Porphyrias
+3180,"Porphyrias, Hepatic"
+3181,Port-Wine Stain
+3182,"Positive-Pressure Respiration, Intrinsic"
+3183,Post-Concussion Syndrome
+3184,Post-Dural Puncture Headache
+3185,Post-Traumatic Headache
+3186,Postcholecystectomy Syndrome
+3187,Posterior Leukoencephalopathy Syndrome
+3188,Posterior Tibial Tendon Dysfunction
+3189,Postgastrectomy Syndromes
+3190,Postmortem Changes
+3191,Postoperative Complications
+3192,Postoperative Hemorrhage
+3193,Postoperative Nausea And Vomiting
+3194,Postpartum Hemorrhage
+3195,Postpericardiotomy Syndrome
+3196,Postphlebitic Syndrome
+3197,Postpoliomyelitis Syndrome
+3198,Postthrombotic Syndrome
+3199,Postural Orthostatic Tachycardia Syndrome
+3200,Potassium Deficiency
+3201,Pouchitis
+3202,Poxviridae Infections
+3203,Prader-Willi Syndrome
+3204,Pre-Eclampsia
+3205,Pre-Excitation Syndromes
+3206,"Pre-Excitation, Mahaim-Type"
+3207,Precancerous Conditions
+3208,Precursor B-Cell Lymphoblastic Leukemia-Lymphoma
+3209,Precursor Cell Lymphoblastic Leukemia-Lymphoma
+3210,Precursor T-Cell Lymphoblastic Leukemia-Lymphoma
+3211,Prediabetic State
+3212,Pregnancy Complications
+3213,"Pregnancy Complications, Cardiovascular"
+3214,"Pregnancy Complications, Hematologic"
+3215,"Pregnancy Complications, Infectious"
+3216,"Pregnancy Complications, Neoplastic"
+3217,"Pregnancy Complications, Parasitic"
+3218,Pregnancy In Diabetics
+3219,"Pregnancy, Abdominal"
+3220,"Pregnancy, Ectopic"
+3221,"Pregnancy, Prolonged"
+3222,"Pregnancy, Tubal"
+3223,Prehypertension
+3224,Preleukemia
+3225,Premature Birth
+3226,Premenstrual Syndrome
+3227,Prenatal Exposure Delayed Effects
+3228,Prenatal Injuries
+3229,Presbycusis
+3230,Presbyopia
+3231,Pressure Ulcer
+3232,Priapism
+3233,Primary Dysautonomias
+3234,Primary Graft Dysfunction
+3235,Primary Myelofibrosis
+3236,Primary Ovarian Insufficiency
+3237,Primary Progressive Nonfluent Aphasia
+3238,Prion Diseases
+3239,Proctitis
+3240,Proctocolitis
+3241,Progeria
+3242,Prognathism
+3243,Prolactinoma
+3244,Prolapse
+3245,Propionic Acidemia
+3246,Prosopagnosia
+3247,Prostatic Diseases
+3248,Prostatic Hyperplasia
+3249,Prostatic Intraepithelial Neoplasia
+3250,Prostatic Neoplasms
+3251,Prostatitis
+3252,Prosthesis Failure
+3253,Prosthesis-Related Infections
+3254,Protein C Deficiency
+3255,Protein Deficiency
+3256,Protein S Deficiency
+3257,Protein-Energy Malnutrition
+3258,Protein-Losing Enteropathies
+3259,Proteinuria
+3260,Proteus Infections
+3261,Proteus Syndrome
+3262,"Protoporphyria, Erythropoietic"
+3263,Protozoan Infections
+3264,"Protozoan Infections, Animal"
+3265,Prune Belly Syndrome
+3266,Prurigo
+3267,Pruritus
+3268,Pruritus Ani
+3269,Pruritus Vulvae
+3270,Pseudarthrosis
+3271,Pseudobulbar Palsy
+3272,Pseudohypoaldosteronism
+3273,Pseudohypoparathyroidism
+3274,Pseudolymphoma
+3275,Pseudomonas Infections
+3276,Pseudomyxoma Peritonei
+3277,Pseudopseudohypoparathyroidism
+3278,Pseudorabies
+3279,Pseudotumor Cerebri
+3280,Pseudoxanthoma Elasticum
+3281,Psittacosis
+3282,Psoas Abscess
+3283,Psoriasis
+3284,Psychomotor Agitation
+3285,Psychomotor Disorders
+3286,"Psychoses, Alcoholic"
+3287,"Psychoses, Substance-Induced"
+3288,Psychotic Disorders
+3289,Pterygium
+3290,"Puberty, Delayed"
+3291,"Puberty, Precocious"
+3292,Pubic Symphysis Diastasis
+3293,Puerperal Disorders
+3294,Puerperal Infection
+3295,"Pulmonary Adenomatosis, Ovine"
+3296,Pulmonary Alveolar Proteinosis
+3297,Pulmonary Aspergillosis
+3298,Pulmonary Atelectasis
+3299,Pulmonary Atresia
+3300,Pulmonary Blastoma
+3301,"Pulmonary Disease, Chronic Obstructive"
+3302,Pulmonary Edema
+3303,Pulmonary Embolism
+3304,Pulmonary Emphysema
+3305,Pulmonary Eosinophilia
+3306,Pulmonary Fibrosis
+3307,Pulmonary Heart Disease
+3308,Pulmonary Infarction
+3309,Pulmonary Sclerosing Hemangioma
+3310,Pulmonary Subvalvular Stenosis
+3311,Pulmonary Valve Insufficiency
+3312,Pulmonary Valve Stenosis
+3313,Pulmonary Veno-Occlusive Disease
+3314,Pulpitis
+3315,Pupil Disorders
+3316,Pure Autonomic Failure
+3317,"Purine-Pyrimidine Metabolism, Inborn Errors"
+3318,Purpura
+3319,Purpura Fulminans
+3320,"Purpura, Hyperglobulinemic"
+3321,"Purpura, Schoenlein-Henoch"
+3322,"Purpura, Thrombocytopenic"
+3323,"Purpura, Thrombocytopenic, Idiopathic"
+3324,"Purpura, Thrombotic Thrombocytopenic"
+3325,Putaminal Hemorrhage
+3326,Pycnodysostosis
+3327,Pyelitis
+3328,Pyelonephritis
+3329,"Pyelonephritis, Xanthogranulomatous"
+3330,Pyloric Stenosis
+3331,"Pyloric Stenosis, Hypertrophic"
+3332,Pyoderma
+3333,Pyoderma Gangrenosum
+3334,Pyometra
+3335,Pyomyositis
+3336,Pyonephrosis
+3337,Pyruvate Carboxylase Deficiency Disease
+3338,Pyruvate Dehydrogenase Complex Deficiency Disease
+3339,"Pyruvate Metabolism, Inborn Errors"
+3340,Pyuria
+3341,Q Fever
+3342,Quadriplegia
+3343,Rabies
+3344,Radial Neuropathy
+3345,Radiation Injuries
+3346,"Radiation Injuries, Experimental"
+3347,Radiation Pneumonitis
+3348,Radicular Cyst
+3349,Radiculopathy
+3350,Radiodermatitis
+3351,Radius Fractures
+3352,Rare Diseases
+3353,Rat-Bite Fever
+3354,Raynaud Disease
+3355,Reactive Attachment Disorder
+3356,Rectal Diseases
+3357,Rectal Fistula
+3358,Rectal Neoplasms
+3359,Rectal Prolapse
+3360,Rectocele
+3361,Rectovaginal Fistula
+3362,"Red-Cell Aplasia, Pure"
+3363,Refeeding Syndrome
+3364,Reflex Sympathetic Dystrophy
+3365,"Reflex, Abnormal"
+3366,"Reflex, Babinski"
+3367,Refractive Errors
+3368,Refsum Disease
+3369,"Regurgitation, Gastric"
+3370,Relapsing Fever
+3371,Rem Sleep Behavior Disorder
+3372,Rem Sleep Parasomnias
+3373,Renal Aminoacidurias
+3374,Renal Artery Obstruction
+3375,Renal Insufficiency
+3376,"Renal Insufficiency, Chronic"
+3377,Renal Osteodystrophy
+3378,"Renal Tubular Transport, Inborn Errors"
+3379,Reoviridae Infections
+3380,Reperfusion Injury
+3381,Respiration Disorders
+3382,Respiratory Aspiration
+3383,"Respiratory Distress Syndrome, Adult"
+3384,"Respiratory Distress Syndrome, Newborn"
+3385,Respiratory Hypersensitivity
+3386,Respiratory Insufficiency
+3387,Respiratory Paralysis
+3388,Respiratory Syncytial Virus Infections
+3389,Respiratory System Abnormalities
+3390,Respiratory Tract Fistula
+3391,Respiratory Tract Infections
+3392,Respiratory Tract Neoplasms
+3393,Respirovirus Infections
+3394,Restless Legs Syndrome
+3395,Retinal Artery Occlusion
+3396,Retinal Degeneration
+3397,Retinal Detachment
+3398,Retinal Diseases
+3399,Retinal Drusen
+3400,Retinal Dysplasia
+3401,Retinal Dystrophies
+3402,Retinal Hemorrhage
+3403,"Retinal Necrosis Syndrome, Acute"
+3404,Retinal Neoplasms
+3405,Retinal Neovascularization
+3406,Retinal Perforations
+3407,Retinal Telangiectasis
+3408,Retinal Vasculitis
+3409,Retinal Vein Occlusion
+3410,Retinitis
+3411,Retinitis Pigmentosa
+3412,Retinoblastoma
+3413,Retinopathy Of Prematurity
+3414,Retinoschisis
+3415,Retrobulbar Hemorrhage
+3416,Retrocochlear Diseases
+3417,Retrognathism
+3418,Retrograde Degeneration
+3419,Retroperitoneal Fibrosis
+3420,Retroperitoneal Neoplasms
+3421,Retropharyngeal Abscess
+3422,Retropneumoperitoneum
+3423,Retroviridae Infections
+3424,Rett Syndrome
+3425,Reye Syndrome
+3426,Rh Isoimmunization
+3427,Rhabdoid Tumor
+3428,Rhabdomyolysis
+3429,Rhabdomyoma
+3430,Rhabdomyosarcoma
+3431,"Rhabdomyosarcoma, Alveolar"
+3432,"Rhabdomyosarcoma, Embryonal"
+3433,Rhabdoviridae Infections
+3434,Rheumatic Diseases
+3435,Rheumatic Fever
+3436,Rheumatic Heart Disease
+3437,Rheumatic Nodule
+3438,Rheumatoid Nodule
+3439,Rhinitis
+3440,"Rhinitis, Allergic, Perennial"
+3441,"Rhinitis, Allergic, Seasonal"
+3442,"Rhinitis, Atrophic"
+3443,"Rhinitis, Vasomotor"
+3444,Rhinophyma
+3445,Rhinoscleroma
+3446,Rhinosporidiosis
+3447,Rib Fractures
+3448,Riboflavin Deficiency
+3449,Rickets
+3450,Rickettsia Infections
+3451,Rickettsiaceae Infections
+3452,Rift Valley Fever
+3453,Rigor Mortis
+3454,Rinderpest
+3455,Rna Virus Infections
+3456,Rocky Mountain Spotted Fever
+3457,Romano-Ward Syndrome
+3458,Root Caries
+3459,Root Resorption
+3460,Rosacea
+3461,Roseolovirus Infections
+3462,Rotavirus Infections
+3463,Rothmund-Thomson Syndrome
+3464,Rubella
+3465,"Rubella Syndrome, Congenital"
+3466,Rubinstein-Taybi Syndrome
+3467,Rubulavirus Infections
+3468,Rupture
+3469,"Rupture, Spontaneous"
+3470,Sacroiliitis
+3471,Sadism
+3472,Sagittal Sinus Thrombosis
+3473,Salivary Duct Calculi
+3474,Salivary Gland Calculi
+3475,Salivary Gland Diseases
+3476,Salivary Gland Fistula
+3477,Salivary Gland Neoplasms
+3478,Salmonella Food Poisoning
+3479,Salmonella Infections
+3480,"Salmonella Infections, Animal"
+3481,Salpingitis
+3482,Sandhoff Disease
+3483,Sarcocystosis
+3484,Sarcoidosis
+3485,"Sarcoidosis, Pulmonary"
+3486,Sarcoma
+3487,Sarcoma 180
+3488,Sarcoma 37
+3489,"Sarcoma, Alveolar Soft Part"
+3490,"Sarcoma, Avian"
+3491,"Sarcoma, Clear Cell"
+3492,"Sarcoma, Endometrial Stromal"
+3493,"Sarcoma, Ewing'S"
+3494,"Sarcoma, Experimental"
+3495,"Sarcoma, Kaposi"
+3496,"Sarcoma, Myeloid"
+3497,"Sarcoma, Small Cell"
+3498,"Sarcoma, Synovial"
+3499,"Sarcoma, Yoshida"
+3500,Sarcopenia
+3501,Scabies
+3502,Scalp Dermatoses
+3503,Scarlet Fever
+3504,Scheuermann Disease
+3505,Schistosomiasis
+3506,Schistosomiasis Haematobia
+3507,Schistosomiasis Japonica
+3508,Schistosomiasis Mansoni
+3509,Schizoid Personality Disorder
+3510,Schizophrenia
+3511,"Schizophrenia, Catatonic"
+3512,"Schizophrenia, Childhood"
+3513,"Schizophrenia, Disorganized"
+3514,"Schizophrenia, Paranoid"
+3515,Schizotypal Personality Disorder
+3516,Schnitzler Syndrome
+3517,Sciatic Neuropathy
+3518,Sciatica
+3519,Scimitar Syndrome
+3520,Scleral Diseases
+3521,Scleredema Adultorum
+3522,Sclerema Neonatorum
+3523,Scleritis
+3524,"Scleroderma, Diffuse"
+3525,"Scleroderma, Limited"
+3526,"Scleroderma, Localized"
+3527,"Scleroderma, Systemic"
+3528,Scleromyxedema
+3529,Sclerosis
+3530,Scoliosis
+3531,Scotoma
+3532,Scrapie
+3533,Scrub Typhus
+3534,Scurvy
+3535,Sea-Blue Histiocyte Syndrome
+3536,Seasonal Affective Disorder
+3537,Sebaceous Gland Neoplasms
+3538,Seizures
+3539,"Seizures, Febrile"
+3540,Self Mutilation
+3541,Seminoma
+3542,Sensation Disorders
+3543,Sepsis
+3544,Septo-Optic Dysplasia
+3545,Seroma
+3546,Serositis
+3547,Serotonin Syndrome
+3548,Serratia Infections
+3549,Sertoli Cell Tumor
+3550,Sertoli Cell-Only Syndrome
+3551,Sertoli-Leydig Cell Tumor
+3552,Serum Sickness
+3553,Severe Acute Respiratory Syndrome
+3554,Severe Combined Immunodeficiency
+3555,Sex Chromosome Aberrations
+3556,Sex Chromosome Disorders
+3557,Sex Cord-Gonadal Stromal Tumors
+3558,Sexual And Gender Disorders
+3559,"Sexual Dysfunction, Physiological"
+3560,"Sexual Dysfunctions, Psychological"
+3561,Sexual Infantilism
+3562,Sexually Transmitted Diseases
+3563,"Sexually Transmitted Diseases, Bacterial"
+3564,"Sexually Transmitted Diseases, Viral"
+3565,Sezary Syndrome
+3566,Shaken Baby Syndrome
+3567,Shared Paranoid Disorder
+3568,Shellfish Poisoning
+3569,Shock
+3570,"Shock, Cardiogenic"
+3571,"Shock, Hemorrhagic"
+3572,"Shock, Septic"
+3573,"Shock, Surgical"
+3574,"Shock, Traumatic"
+3575,Short Bowel Syndrome
+3576,Short Rib-Polydactyly Syndrome
+3577,Shoulder Dislocation
+3578,Shoulder Fractures
+3579,Shoulder Impingement Syndrome
+3580,Shoulder Pain
+3581,Shwartzman Phenomenon
+3582,Shy-Drager Syndrome
+3583,Sialadenitis
+3584,Sialic Acid Storage Disease
+3585,"Sialometaplasia, Necrotizing"
+3586,Sialorrhea
+3587,Sick Building Syndrome
+3588,Sick Sinus Syndrome
+3589,Sickle Cell Trait
+3590,Siderosis
+3591,Sigmoid Diseases
+3592,Sigmoid Neoplasms
+3593,Silicosis
+3594,Silicotuberculosis
+3595,Silo Filler'S Disease
+3596,Silver-Russell Syndrome
+3597,Simian Acquired Immunodeficiency Syndrome
+3598,Single Umbilical Artery
+3599,Sinoatrial Block
+3600,"Sinus Arrest, Cardiac"
+3601,Sinus Pericranii
+3602,"Sinus Thrombosis, Intracranial"
+3603,Sinusitis
+3604,Situs Inversus
+3605,Sjogren'S Syndrome
+3606,Sjogren-Larsson Syndrome
+3607,Skin Abnormalities
+3608,Skin Diseases
+3609,"Skin Diseases, Bacterial"
+3610,"Skin Diseases, Eczematous"
+3611,"Skin Diseases, Genetic"
+3612,"Skin Diseases, Infectious"
+3613,"Skin Diseases, Metabolic"
+3614,"Skin Diseases, Papulosquamous"
+3615,"Skin Diseases, Parasitic"
+3616,"Skin Diseases, Vascular"
+3617,"Skin Diseases, Vesiculobullous"
+3618,"Skin Diseases, Viral"
+3619,Skin Neoplasms
+3620,Skin Ulcer
+3621,Skull Base Neoplasms
+3622,"Skull Fracture, Basilar"
+3623,"Skull Fracture, Depressed"
+3624,Skull Fractures
+3625,Skull Neoplasms
+3626,Sleep Apnea Syndromes
+3627,"Sleep Apnea, Central"
+3628,"Sleep Apnea, Obstructive"
+3629,Sleep Arousal Disorders
+3630,Sleep Bruxism
+3631,Sleep Deprivation
+3632,Sleep Disorders
+3633,"Sleep Disorders, Circadian Rhythm"
+3634,"Sleep Disorders, Intrinsic"
+3635,Sleep Initiation And Maintenance Disorders
+3636,Sleep Paralysis
+3637,Sleep-Wake Transition Disorders
+3638,Slit Ventricle Syndrome
+3639,Slow Virus Diseases
+3640,Small Cell Lung Carcinoma
+3641,Smallpox
+3642,Smith-Lemli-Opitz Syndrome
+3643,Smith-Magenis Syndrome
+3644,Smoke Inhalation Injury
+3645,Smooth Muscle Tumor
+3646,Snake Bites
+3647,Sneddon Syndrome
+3648,Soft Tissue Infections
+3649,Soft Tissue Injuries
+3650,Soft Tissue Neoplasms
+3651,"Solitary Fibrous Tumor, Pleural"
+3652,Solitary Fibrous Tumors
+3653,Solitary Pulmonary Nodule
+3654,Somatoform Disorders
+3655,Somatosensory Disorders
+3656,Somatostatinoma
+3657,Somnambulism
+3658,Sparganosis
+3659,Spasm
+3660,"Spasms, Infantile"
+3661,"Spastic Paraplegia, Hereditary"
+3662,Speech Disorders
+3663,Spermatic Cord Torsion
+3664,Spermatocele
+3665,Sphenoid Sinusitis
+3666,"Spherocytosis, Hereditary"
+3667,Sphincter Of Oddi Dysfunction
+3668,Sphingolipidoses
+3669,Spina Bifida Cystica
+3670,Spina Bifida Occulta
+3671,Spinal Cord Compression
+3672,Spinal Cord Diseases
+3673,Spinal Cord Injuries
+3674,Spinal Cord Ischemia
+3675,Spinal Cord Neoplasms
+3676,Spinal Cord Vascular Diseases
+3677,Spinal Curvatures
+3678,Spinal Diseases
+3679,Spinal Dysraphism
+3680,Spinal Fractures
+3681,Spinal Injuries
+3682,Spinal Muscular Atrophies Of Childhood
+3683,Spinal Neoplasms
+3684,Spinal Osteochondrosis
+3685,Spinal Osteophytosis
+3686,Spinal Stenosis
+3687,Spinocerebellar Ataxias
+3688,Spinocerebellar Degenerations
+3689,Spirochaetales Infections
+3690,Spirurida Infections
+3691,Splenic Diseases
+3692,Splenic Infarction
+3693,Splenic Neoplasms
+3694,Splenic Rupture
+3695,Splenomegaly
+3696,Splenosis
+3697,Spondylarthritis
+3698,Spondylarthropathies
+3699,Spondylitis
+3700,"Spondylitis, Ankylosing"
+3701,Spondylolisthesis
+3702,Spondylolysis
+3703,Spondylosis
+3704,Sporotrichosis
+3705,Sprains And Strains
+3706,"Sprue, Tropical"
+3707,Staphylococcal Food Poisoning
+3708,Staphylococcal Infections
+3709,Staphylococcal Scalded Skin Syndrome
+3710,Staphylococcal Skin Infections
+3711,Starvation
+3712,Status Asthmaticus
+3713,Status Epilepticus
+3714,Steatitis
+3715,Steatorrhea
+3716,Stereotypic Movement Disorder
+3717,"Steroid Metabolism, Inborn Errors"
+3718,Stevens-Johnson Syndrome
+3719,Stiff-Person Syndrome
+3720,"Still'S Disease, Adult-Onset"
+3721,Stomach Diseases
+3722,Stomach Neoplasms
+3723,Stomach Rupture
+3724,Stomach Ulcer
+3725,Stomach Volvulus
+3726,Stomatitis
+3727,"Stomatitis, Aphthous"
+3728,"Stomatitis, Denture"
+3729,"Stomatitis, Herpetic"
+3730,Strabismus
+3731,Streptococcal Infections
+3732,"Stress Disorders, Post-Traumatic"
+3733,"Stress Disorders, Traumatic"
+3734,"Stress Disorders, Traumatic, Acute"
+3735,Striatonigral Degeneration
+3736,Stroke
+3737,"Strongyle Infections, Equine"
+3738,Strongylida Infections
+3739,Strongyloidiasis
+3740,Struma Ovarii
+3741,Stupor
+3742,Sturge-Weber Syndrome
+3743,Stuttering
+3744,Subacute Combined Degeneration
+3745,Subacute Sclerosing Panencephalitis
+3746,Subarachnoid Hemorrhage
+3747,"Subarachnoid Hemorrhage, Traumatic"
+3748,Subclavian Steal Syndrome
+3749,Subcutaneous Emphysema
+3750,Subdural Effusion
+3751,Sublingual Gland Neoplasms
+3752,Submandibular Gland Diseases
+3753,Submandibular Gland Neoplasms
+3754,Subphrenic Abscess
+3755,"Substance Abuse, Intravenous"
+3756,Substance Withdrawal Syndrome
+3757,Substance-Related Disorders
+3758,Sudden Infant Death
+3759,Sulfhemoglobinemia
+3760,Sunburn
+3761,Sunct Syndrome
+3762,Sunstroke
+3763,Superinfection
+3764,Superior Mesenteric Artery Syndrome
+3765,Superior Vena Cava Syndrome
+3766,Suppuration
+3767,"Supranuclear Palsy, Progressive"
+3768,Supratentorial Neoplasms
+3769,Surgical Wound Dehiscence
+3770,Surgical Wound Infection
+3771,Susac Syndrome
+3772,Swayback
+3773,Sweat Gland Diseases
+3774,Sweat Gland Neoplasms
+3775,"Sweating, Gustatory"
+3776,Sweet Syndrome
+3777,Swine Erysipelas
+3778,Syncope
+3779,"Syncope, Vasovagal"
+3780,Syndactyly
+3781,Syndrome
+3782,Synkinesis
+3783,Synostosis
+3784,Synovial Cyst
+3785,Synovitis
+3786,"Synovitis, Pigmented Villonodular"
+3787,Syphilis
+3788,"Syphilis, Cardiovascular"
+3789,"Syphilis, Congenital"
+3790,"Syphilis, Cutaneous"
+3791,"Syphilis, Latent"
+3792,Syringoma
+3793,Syringomyelia
+3794,Systemic Inflammatory Response Syndrome
+3795,Systemic Vasculitis
+3796,"T-Lymphocytopenia, Idiopathic Cd4-Positive"
+3797,Tabes Dorsalis
+3798,Tachycardia
+3799,"Tachycardia, Atrioventricular Nodal Reentry"
+3800,"Tachycardia, Ectopic Atrial"
+3801,"Tachycardia, Ectopic Junctional"
+3802,"Tachycardia, Paroxysmal"
+3803,"Tachycardia, Reciprocating"
+3804,"Tachycardia, Sinoatrial Nodal Reentry"
+3805,"Tachycardia, Sinus"
+3806,"Tachycardia, Supraventricular"
+3807,"Tachycardia, Ventricular"
+3808,Taeniasis
+3809,Takayasu Arteritis
+3810,Takotsubo Cardiomyopathy
+3811,Tangier Disease
+3812,Tarlov Cysts
+3813,Tarsal Tunnel Syndrome
+3814,Taste Disorders
+3815,Tauopathies
+3816,Tay-Sachs Disease
+3817,Tdp-43 Proteinopathies
+3818,"Telangiectasia, Hereditary Hemorrhagic"
+3819,Telangiectasis
+3820,Temporomandibular Joint Disorders
+3821,Temporomandibular Joint Dysfunction Syndrome
+3822,Tendinopathy
+3823,Tendon Entrapment
+3824,Tendon Injuries
+3825,Tennis Elbow
+3826,Tenosynovitis
+3827,Tension-Type Headache
+3828,Teratocarcinoma
+3829,Teratoma
+3830,Testicular Diseases
+3831,Testicular Hydrocele
+3832,Testicular Neoplasms
+3833,Tetanus
+3834,Tetany
+3835,Tetralogy Of Fallot
+3836,Tetrasomy
+3837,Thalamic Diseases
+3838,Thalassemia
+3839,Thanatophoric Dysplasia
+3840,Thecoma
+3841,Theileriasis
+3842,Thiamine Deficiency
+3843,Thoracic Diseases
+3844,Thoracic Injuries
+3845,Thoracic Neoplasms
+3846,Thoracic Outlet Syndrome
+3847,Thrombasthenia
+3848,Thromboangiitis Obliterans
+3849,"Thrombocythemia, Essential"
+3850,Thrombocytopenia
+3851,"Thrombocytopenia, Neonatal Alloimmune"
+3852,Thrombocytosis
+3853,Thromboembolism
+3854,Thrombophilia
+3855,Thrombophlebitis
+3856,Thrombosis
+3857,Thrombotic Microangiopathies
+3858,Thymoma
+3859,Thymus Hyperplasia
+3860,Thymus Neoplasms
+3861,Thyroglossal Cyst
+3862,Thyroid Crisis
+3863,Thyroid Diseases
+3864,Thyroid Hormone Resistance Syndrome
+3865,Thyroid Neoplasms
+3866,Thyroid Nodule
+3867,Thyroiditis
+3868,"Thyroiditis, Autoimmune"
+3869,"Thyroiditis, Subacute"
+3870,"Thyroiditis, Suppurative"
+3871,Thyrotoxicosis
+3872,Tibial Fractures
+3873,Tibial Neuropathy
+3874,Tic Disorders
+3875,Tick Infestations
+3876,Tick Paralysis
+3877,Tick Toxicoses
+3878,Tick-Borne Diseases
+3879,Tics
+3880,Tietze'S Syndrome
+3881,Tinea
+3882,Tinea Capitis
+3883,Tinea Favosa
+3884,Tinea Pedis
+3885,Tinea Versicolor
+3886,Tinnitus
+3887,Tissue Adhesions
+3888,Tobacco Use Disorder
+3889,Togaviridae Infections
+3890,Tolosa-Hunt Syndrome
+3891,Tongue Diseases
+3892,Tongue Neoplasms
+3893,"Tongue, Fissured"
+3894,"Tongue, Hairy"
+3895,Tonic Pupil
+3896,Tonsillar Neoplasms
+3897,Tonsillitis
+3898,Tooth Abnormalities
+3899,Tooth Abrasion
+3900,Tooth Ankylosis
+3901,Tooth Attrition
+3902,Tooth Avulsion
+3903,Tooth Demineralization
+3904,Tooth Discoloration
+3905,Tooth Diseases
+3906,Tooth Erosion
+3907,"Tooth Eruption, Ectopic"
+3908,Tooth Fractures
+3909,Tooth Injuries
+3910,Tooth Loss
+3911,Tooth Migration
+3912,Tooth Mobility
+3913,Tooth Resorption
+3914,Tooth Wear
+3915,"Tooth, Impacted"
+3916,"Tooth, Nonvital"
+3917,"Tooth, Supernumerary"
+3918,"Tooth, Unerupted"
+3919,Toothache
+3920,Torovirus Infections
+3921,Torsades De Pointes
+3922,Torsion Abnormality
+3923,Torticollis
+3924,Tourette Syndrome
+3925,Toxemia
+3926,Toxocariasis
+3927,Toxoplasmosis
+3928,"Toxoplasmosis, Animal"
+3929,"Toxoplasmosis, Cerebral"
+3930,"Toxoplasmosis, Congenital"
+3931,"Toxoplasmosis, Ocular"
+3932,Tracheal Diseases
+3933,Tracheal Neoplasms
+3934,Tracheal Stenosis
+3935,Tracheitis
+3936,Tracheobronchomalacia
+3937,Tracheobronchomegaly
+3938,Tracheoesophageal Fistula
+3939,Tracheomalacia
+3940,Trachoma
+3941,"Translocation, Genetic"
+3942,Transposition Of Great Vessels
+3943,Transsexualism
+3944,Transvestism
+3945,"Trauma, Nervous System"
+3946,Trematode Infections
+3947,Tremor
+3948,Trench Fever
+3949,Treponemal Infections
+3950,Trichiasis
+3951,Trichinellosis
+3952,Trichomonas Infections
+3953,Trichomonas Vaginitis
+3954,Trichostrongyloidiasis
+3955,Trichostrongylosis
+3956,Trichothiodystrophy Syndromes
+3957,Trichotillomania
+3958,Trichuriasis
+3959,Tricuspid Atresia
+3960,Tricuspid Valve Insufficiency
+3961,Tricuspid Valve Prolapse
+3962,Tricuspid Valve Stenosis
+3963,Trigeminal Autonomic Cephalalgias
+3964,Trigeminal Nerve Diseases
+3965,Trigeminal Neuralgia
+3966,Trigger Finger Disorder
+3967,Trismus
+3968,Trisomy
+3969,Trochlear Nerve Diseases
+3970,Trombiculiasis
+3971,Trophoblastic Neoplasms
+3972,"Truncus Arteriosus, Persistent"
+3973,Trypanosomiasis
+3974,"Trypanosomiasis, African"
+3975,"Trypanosomiasis, Bovine"
+3976,Tuberculoma
+3977,"Tuberculoma, Intracranial"
+3978,Tuberculosis
+3979,"Tuberculosis, Avian"
+3980,"Tuberculosis, Bovine"
+3981,"Tuberculosis, Cardiovascular"
+3982,"Tuberculosis, Central Nervous System"
+3983,"Tuberculosis, Cutaneous"
+3984,"Tuberculosis, Endocrine"
+3985,"Tuberculosis, Female Genital"
+3986,"Tuberculosis, Gastrointestinal"
+3987,"Tuberculosis, Hepatic"
+3988,"Tuberculosis, Laryngeal"
+3989,"Tuberculosis, Lymph Node"
+3990,"Tuberculosis, Male Genital"
+3991,"Tuberculosis, Meningeal"
+3992,"Tuberculosis, Miliary"
+3993,"Tuberculosis, Multidrug-Resistant"
+3994,"Tuberculosis, Ocular"
+3995,"Tuberculosis, Oral"
+3996,"Tuberculosis, Osteoarticular"
+3997,"Tuberculosis, Pleural"
+3998,"Tuberculosis, Pulmonary"
+3999,"Tuberculosis, Renal"
+4000,"Tuberculosis, Spinal"
+4001,"Tuberculosis, Splenic"
+4002,"Tuberculosis, Urogenital"
+4003,Tuberous Sclerosis
+4004,Tularemia
+4005,Tumor Lysis Syndrome
+4006,Tumor Virus Infections
+4007,Turner Syndrome
+4008,"Twins, Conjoined"
+4009,Tympanic Membrane Perforation
+4010,Typhlitis
+4011,Typhoid Fever
+4012,"Typhus, Endemic Flea-Borne"
+4013,"Typhus, Epidemic Louse-Borne"
+4014,Tyrosinemias
+4015,Ulcer
+4016,Ulna Fractures
+4017,Ulnar Nerve Compression Syndromes
+4018,Ulnar Neuropathies
+4019,Unconsciousness
+4020,Uniparental Disomy
+4021,Unverricht-Lundborg Syndrome
+4022,Upper Extremity Deep Vein Thrombosis
+4023,"Upper Extremity Deformities, Congenital"
+4024,Urachal Cyst
+4025,"Urea Cycle Disorders, Inborn"
+4026,Ureaplasma Infections
+4027,Uremia
+4028,Ureteral Calculi
+4029,Ureteral Diseases
+4030,Ureteral Neoplasms
+4031,Ureteral Obstruction
+4032,Ureterocele
+4033,Ureterolithiasis
+4034,Urethral Diseases
+4035,Urethral Neoplasms
+4036,Urethral Obstruction
+4037,Urethral Stricture
+4038,Urethritis
+4039,Urinary Bladder Calculi
+4040,Urinary Bladder Diseases
+4041,Urinary Bladder Fistula
+4042,Urinary Bladder Neck Obstruction
+4043,Urinary Bladder Neoplasms
+4044,"Urinary Bladder, Neurogenic"
+4045,"Urinary Bladder, Overactive"
+4046,Urinary Calculi
+4047,Urinary Fistula
+4048,Urinary Incontinence
+4049,"Urinary Incontinence, Stress"
+4050,"Urinary Incontinence, Urge"
+4051,Urinary Retention
+4052,Urinary Tract Infections
+4053,Urination Disorders
+4054,Urogenital Abnormalities
+4055,Urogenital Neoplasms
+4056,Urolithiasis
+4057,Urologic Diseases
+4058,Urologic Neoplasms
+4059,Urticaria
+4060,Urticaria Pigmentosa
+4061,Usher Syndromes
+4062,Uterine Cervical Diseases
+4063,Uterine Cervical Dysplasia
+4064,Uterine Cervical Erosion
+4065,Uterine Cervical Incompetence
+4066,Uterine Cervical Neoplasms
+4067,Uterine Cervicitis
+4068,Uterine Diseases
+4069,Uterine Hemorrhage
+4070,Uterine Inertia
+4071,Uterine Inversion
+4072,Uterine Neoplasms
+4073,Uterine Perforation
+4074,Uterine Prolapse
+4075,Uterine Rupture
+4076,Uveal Diseases
+4077,Uveal Neoplasms
+4078,Uveitis
+4079,"Uveitis, Anterior"
+4080,"Uveitis, Intermediate"
+4081,"Uveitis, Posterior"
+4082,"Uveitis, Suppurative"
+4083,Uveomeningoencephalitic Syndrome
+4084,Uveoparotid Fever
+4085,Vaccinia
+4086,Vaginal Discharge
+4087,Vaginal Diseases
+4088,Vaginal Fistula
+4089,Vaginal Neoplasms
+4090,Vaginismus
+4091,Vaginitis
+4092,"Vaginosis, Bacterial"
+4093,Vagus Nerve Diseases
+4094,Varicocele
+4095,Varicose Ulcer
+4096,Varicose Veins
+4097,Vascular Diseases
+4098,Vascular Fistula
+4099,Vascular Headaches
+4100,Vascular Malformations
+4101,Vascular Neoplasms
+4102,Vascular System Injuries
+4103,Vasculitis
+4104,"Vasculitis, Central Nervous System"
+4105,"Vasculitis, Leukocytoclastic, Cutaneous"
+4106,"Vasospasm, Intracranial"
+4107,Vein Of Galen Malformations
+4108,Velopharyngeal Insufficiency
+4109,"Venereal Tumors, Veterinary"
+4110,Venous Insufficiency
+4111,Venous Thromboembolism
+4112,Venous Thrombosis
+4113,Ventilator-Induced Lung Injury
+4114,Ventricular Dysfunction
+4115,"Ventricular Dysfunction, Left"
+4116,"Ventricular Dysfunction, Right"
+4117,Ventricular Fibrillation
+4118,Ventricular Flutter
+4119,Ventricular Outflow Obstruction
+4120,Ventricular Premature Complexes
+4121,Ventricular Remodeling
+4122,Ventricular Septal Rupture
+4123,Vertebral Artery Dissection
+4124,Vertebrobasilar Insufficiency
+4125,Vertigo
+4126,Vesico-Ureteral Reflux
+4127,Vesicovaginal Fistula
+4128,Vestibular Diseases
+4129,Vestibular Neuronitis
+4130,Vestibulocochlear Nerve Diseases
+4131,Vibrio Infections
+4132,Vipoma
+4133,Viremia
+4134,Visceral Prolapse
+4135,Vision Disorders
+4136,"Vision, Low"
+4137,Visna
+4138,Vitamin A Deficiency
+4139,Vitamin B 12 Deficiency
+4140,Vitamin B 6 Deficiency
+4141,Vitamin B Deficiency
+4142,Vitamin D Deficiency
+4143,Vitamin E Deficiency
+4144,Vitamin K Deficiency
+4145,Vitamin K Deficiency Bleeding
+4146,Vitelliform Macular Dystrophy
+4147,Vitiligo
+4148,"Vitreoretinopathy, Proliferative"
+4149,Vitreous Detachment
+4150,Vitreous Hemorrhage
+4151,Vocal Cord Paralysis
+4152,Voice Disorders
+4153,Von Hippel-Lindau Disease
+4154,"Von Willebrand Disease, Type 2"
+4155,Von Willebrand Diseases
+4156,Vulvar Diseases
+4157,Vulvar Lichen Sclerosus
+4158,Vulvar Neoplasms
+4159,Vulvar Vestibulitis
+4160,Vulvitis
+4161,Vulvodynia
+4162,Vulvovaginitis
+4163,Waardenburg'S Syndrome
+4164,Wagr Syndrome
+4165,Waldenstrom Macroglobulinemia
+4166,Wallerian Degeneration
+4167,Wandering Spleen
+4168,Warts
+4169,"Wasting Disease, Chronic"
+4170,Wasting Syndrome
+4171,Water Intoxication
+4172,Water-Electrolyte Imbalance
+4173,Waterhouse-Friderichsen Syndrome
+4174,Wegener Granulomatosis
+4175,Weil Disease
+4176,Werner Syndrome
+4177,Wernicke Encephalopathy
+4178,West Nile Fever
+4179,Wet Macular Degeneration
+4180,Wheat Hypersensitivity
+4181,Whiplash Injuries
+4182,Whipple Disease
+4183,Whooping Cough
+4184,Williams Syndrome
+4185,Wilms Tumor
+4186,Wiskott-Aldrich Syndrome
+4187,Wissler'S Syndrome
+4188,Wolf-Hirschhorn Syndrome
+4189,Wolff-Parkinson-White Syndrome
+4190,Wolfram Syndrome
+4191,Wolman Disease
+4192,Wound Infection
+4193,"Wounds, Gunshot"
+4194,"Wounds, Nonpenetrating"
+4195,"Wounds, Penetrating"
+4196,"Wounds, Stab"
+4197,Wrist Injuries
+4198,X-Linked Combined Immunodeficiency Diseases
+4199,"Xanthogranuloma, Juvenile"
+4200,Xanthomatosis
+4201,"Xanthomatosis, Cerebrotendinous"
+4202,Xeroderma Pigmentosum
+4203,Xerophthalmia
+4204,Xerostomia
+4205,Xyy Karyotype
+4206,Yang Deficiency
+4207,Yaws
+4208,Yellow Fever
+4209,Yellow Nail Syndrome
+4210,Yersinia Infections
+4211,Yersinia Pseudotuberculosis Infections
+4212,Yin Deficiency
+4213,Zellweger Syndrome
+4214,Zenker Diverticulum
+4215,Zollinger-Ellison Syndrome
+4216,Zoonoses
+4217,Zoster Sine Herpete
+4218,Zygomatic Fractures
+4219,Zygomycosis

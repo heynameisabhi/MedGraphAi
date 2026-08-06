@@ -1,0 +1,323 @@
+id,name
+1,"Abdomen, Acute"
+2,Abdominal Pain
+3,Acute Coronary Syndrome
+4,Aerophagy
+5,Ageusia
+6,"Aging, Premature"
+7,Agnosia
+8,Agraphia
+9,"Akathisia, Drug-Induced"
+10,Albuminuria
+11,"Alexia, Pure"
+12,Alien Hand Syndrome
+13,Amaurosis Fugax
+14,Amblyopia
+15,Amnesia
+16,"Amnesia, Anterograde"
+17,"Amnesia, Retrograde"
+18,"Amnesia, Transient Global"
+19,Angina Pectoris
+20,"Angina Pectoris, Variant"
+21,"Angina, Unstable"
+22,Anisocoria
+23,Anomia
+24,Anorexia
+25,Anoxia
+26,Aphasia
+27,"Aphasia, Broca"
+28,"Aphasia, Conduction"
+29,"Aphasia, Primary Progressive"
+30,"Aphasia, Wernicke"
+31,Aphonia
+32,Apnea
+33,"Apraxia, Ideomotor"
+34,Apraxias
+35,Arthralgia
+36,Articulation Disorders
+37,Asthenia
+38,Ataxia
+39,Athetosis
+40,Auditory Perceptual Disorders
+41,Back Pain
+42,Birth Weight
+43,Blindness
+44,"Blindness, Cortical"
+45,Body Weight
+46,Body Weight Changes
+47,Brown-Sequard Syndrome
+48,Bulimia
+49,Cachexia
+50,Cafe-Au-Lait Spots
+51,"Cardiac Output, High"
+52,"Cardiac Output, Low"
+53,Catalepsy
+54,Catatonia
+55,Cerebellar Ataxia
+56,Cerebrospinal Fluid Otorrhea
+57,Cerebrospinal Fluid Rhinorrhea
+58,Chest Pain
+59,Cheyne-Stokes Respiration
+60,Chills
+61,Chorea
+62,Colic
+63,Color Vision Defects
+64,Coma
+65,Communication Disorders
+66,Confusion
+67,Consciousness Disorders
+68,Constipation
+69,Coprophagia
+70,Cough
+71,Cyanosis
+72,Deaf-Blind Disorders
+73,Deafness
+74,Decerebrate State
+75,Delirium
+76,Diarrhea
+77,"Diarrhea, Infantile"
+78,Diplopia
+79,Dizziness
+80,Dysarthria
+81,Dysgeusia
+82,Dyskinesias
+83,Dyslexia
+84,"Dyslexia, Acquired"
+85,Dysmenorrhea
+86,Dyspepsia
+87,Dysphonia
+88,Dyspnea
+89,"Dyspnea, Paroxysmal"
+90,Dystonia
+91,Dysuria
+92,Earache
+93,Ecchymosis
+94,Echolalia
+95,Edema
+96,"Edema, Cardiac"
+97,Emaciation
+98,Encopresis
+99,Eructation
+100,Eye Hemorrhage
+101,Eye Manifestations
+102,Eye Pain
+103,Facial Pain
+104,Facial Paralysis
+105,Fasciculation
+106,Fatigue
+107,Feminization
+108,Fetal Distress
+109,Fetal Hypoxia
+110,Fetal Macrosomia
+111,Fetal Weight
+112,Fever
+113,Fever Of Unknown Origin
+114,Flank Pain
+115,Flatulence
+116,Flushing
+117,Gagging
+118,Gait Apraxia
+119,Gait Ataxia
+120,"Gait Disorders, Neurologic"
+121,Gastroparesis
+122,Gerstmann Syndrome
+123,Glossalgia
+124,Halitosis
+125,Hallucinations
+126,Headache
+127,Hearing Disorders
+128,Hearing Loss
+129,"Hearing Loss, Bilateral"
+130,"Hearing Loss, Central"
+131,"Hearing Loss, Conductive"
+132,"Hearing Loss, Functional"
+133,"Hearing Loss, High-Frequency"
+134,"Hearing Loss, Mixed Conductive-Sensorineural"
+135,"Hearing Loss, Noise-Induced"
+136,"Hearing Loss, Sensorineural"
+137,"Hearing Loss, Sudden"
+138,"Hearing Loss, Unilateral"
+139,Heart Murmurs
+140,Heartburn
+141,Hematemesis
+142,Hemianopsia
+143,Hemifacial Spasm
+144,Hemiplegia
+145,Hemoglobinuria
+146,Hemoptysis
+147,Hiccup
+148,Hirsutism
+149,Hoarseness
+150,Horner Syndrome
+151,Hot Flashes
+152,Hydrops Fetalis
+153,Hyperacusis
+154,Hyperalgesia
+155,Hypercalciuria
+156,Hypercapnia
+157,Hyperemesis Gravidarum
+158,Hyperesthesia
+159,Hypergammaglobulinemia
+160,Hyperkinesis
+161,Hyperoxia
+162,Hyperphagia
+163,Hyperventilation
+164,Hypesthesia
+165,Hypocapnia
+166,Hypokinesia
+167,Hypothermia
+168,Hypoventilation
+169,Illusions
+170,Infantile Apparent Life-Threatening Event
+171,Intermittent Claudication
+172,Jaundice
+173,"Jaundice, Obstructive"
+174,Korsakoff Syndrome
+175,Labor Pain
+176,Language Development Disorders
+177,Language Disorders
+178,Learning Disorders
+179,Lethargy
+180,Livedo Reticularis
+181,Low Back Pain
+182,Memory Disorders
+183,Meningism
+184,Mental Fatigue
+185,Mental Retardation
+186,Metatarsalgia
+187,Miosis
+188,Mobility Limitation
+189,Morning Sickness
+190,Motion Sickness
+191,Mouth Breathing
+192,Muscle Cramp
+193,Muscle Hypertonia
+194,Muscle Hypotonia
+195,Muscle Rigidity
+196,Muscle Spasticity
+197,Muscle Weakness
+198,Muscular Atrophy
+199,Mutism
+200,Myoclonus
+201,Myokymia
+202,Myotonia
+203,Nausea
+204,Neck Pain
+205,Necrolytic Migratory Erythema
+206,Neuralgia
+207,"Neuralgia, Postherpetic"
+208,Neurobehavioral Manifestations
+209,Neurologic Manifestations
+210,Nocturia
+211,Obesity
+212,"Obesity, Morbid"
+213,Olfaction Disorders
+214,Oliguria
+215,Ophthalmoplegia
+216,"Ophthalmoplegia, Chronic Progressive External"
+217,Oral Hemorrhage
+218,Oral Manifestations
+219,Orthostatic Intolerance
+220,Overweight
+221,Pain
+222,"Pain, Intractable"
+223,"Pain, Postoperative"
+224,"Pain, Referred"
+225,Pallor
+226,Paralysis
+227,Paraparesis
+228,"Paraparesis, Spastic"
+229,Paraplegia
+230,Paresis
+231,Paresthesia
+232,Pelvic Pain
+233,Perceptual Disorders
+234,Persistent Vegetative State
+235,Phantom Limb
+236,Photophobia
+237,Piriformis Muscle Syndrome
+238,Polyuria
+239,Postoperative Nausea And Vomiting
+240,Presbycusis
+241,Primary Progressive Nonfluent Aphasia
+242,Prosopagnosia
+243,Prostatism
+244,Proteinuria
+245,Pruritus
+246,Pseudobulbar Palsy
+247,Pseudophakia
+248,Psychomotor Agitation
+249,Psychomotor Disorders
+250,Psychophysiologic Disorders
+251,Pupil Disorders
+252,Purpura
+253,Purpura Fulminans
+254,"Purpura, Hyperglobulinemic"
+255,"Purpura, Schoenlein-Henoch"
+256,"Purpura, Thrombocytopenic"
+257,"Purpura, Thrombocytopenic, Idiopathic"
+258,"Purpura, Thrombotic Thrombocytopenic"
+259,Quadriplegia
+260,"Reflex, Abnormal"
+261,"Reflex, Babinski"
+262,Renal Colic
+263,Respiratory Aspiration
+264,Respiratory Paralysis
+265,Respiratory Sounds
+266,Reticulocytosis
+267,Sarcopenia
+268,Sciatica
+269,Scotoma
+270,Seizures
+271,Sensation Disorders
+272,Shoulder Pain
+273,Skin Manifestations
+274,Sleep Deprivation
+275,Sleep Disorders
+276,Slit Ventricle Syndrome
+277,Sneezing
+278,Snoring
+279,Somatosensory Disorders
+280,Space Motion Sickness
+281,Spasm
+282,Speech Disorders
+283,Striae Distensae
+284,Stupor
+285,Stuttering
+286,"Supranuclear Palsy, Progressive"
+287,Susac Syndrome
+288,Sweating Sickness
+289,Syncope
+290,"Syncope, Vasovagal"
+291,Synkinesis
+292,Systolic Murmurs
+293,Taste Disorders
+294,Tetany
+295,Thinness
+296,Tics
+297,Tinea Pedis
+298,Tinnitus
+299,Tonic Pupil
+300,Toothache
+301,Torticollis
+302,Tremor
+303,Trismus
+304,Unconsciousness
+305,"Urinary Bladder, Neurogenic"
+306,"Urinary Bladder, Overactive"
+307,Urinary Incontinence
+308,"Urinary Incontinence, Stress"
+309,"Urinary Incontinence, Urge"
+310,Urinoma
+311,Usher Syndromes
+312,Vertigo
+313,Virilism
+314,Vision Disorders
+315,"Vision, Low"
+316,Vocal Cord Paralysis
+317,Voice Disorders
+318,Vomiting
+319,"Vomiting, Anticipatory"
+320,Waterhouse-Friderichsen Syndrome
+321,Weight Gain
+322,Weight Loss
