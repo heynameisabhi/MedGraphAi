@@ -1,0 +1,20 @@
+# Web Framework & Server
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+
+# Database & Knowledge Graph
+neo4j>=5.18.0
+
+# NLP & Medical Entity Extraction
+spacy>=3.7.0,<3.8.0
+scispacy>=0.5.4
+https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.5.4/en_core_sci_sm-0.5.4.tar.gz
+rapidfuzz>=3.0.0
+
+# Data Processing & Utilities
+pandas>=2.0.0
+numpy>=1.24.0
+requests>=2.31.0
+httpx>=0.27.0
