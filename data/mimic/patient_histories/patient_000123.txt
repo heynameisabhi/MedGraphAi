@@ -1,0 +1,299 @@
+Patient ID: 123
+
+Clinical History & Examination:
+Name:  ___                    Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: MEDICINE
+ 
+Allergies: 
+No Known Allergies / Adverse Drug Reactions
+ 
+Attending: ___.
+ 
+Chief Complaint:
+HMED Admission Note
+___
+
+cc: L hand swelling
+ 
+Major Surgical or Invasive Procedure:
+None
+
+ 
+History of Present Illness:
+___ yo M with mental retardation, group home resident who is 
+non-verbal at baseline who presents with L hand swelling and 
+erythema. Pt noted to have L hand swelling and redness today, 
+streaking along L forearm noted. No fever or chills. Pt did not 
+appear uncomfortable. No known trauma or cuts. 
+
+Pt brought to the ED where vitals were notable for low grade 
+temp to 99.9, no leukoctytosis. Swelling of L hand noted as well 
+as streaking erythema. Ultrasound of L arm did not reveal DVT. 
+Pt given Vancomycin for likely cellulitis and admitted for 
+further care. 
+
+ROS: pt non-verbal and unable to provide
+ 
+Past Medical History:
+BPH
+Mental retardation
+B12 deficiency
+Depression
+Osteoporosis
+Hyperlipidemia
+
+ 
+Social History:
+___
+Family History:
+Unable to provide
+ 
+Physical Exam:
+Vitals: 97.9 148/60 60 18 99%RA
+Gen: NAD
+HEENT: NCAT
+CV: rrr, no r/m/g
+Pulm: clear bl
+Abd: soft, nt/nd, normal bs
+Ext: LUE with swollen hand, streaking to proximal forearm below 
+elbow, mild warmth. 
+Neuro: alert, nonverbal
+.
+On discharge as above except 
+L arm without streaking to proximal forearm. Hematoma at thenar 
+aspect of hand much less red. Erythema receded below the marked 
+boundary. Linear scratch has now closed. No fluid expressed with 
+palpation.  
+ 
+Pertinent Results:
+___ 06:01PM   WBC-5.9 RBC-3.85* HGB-11.6* HCT-35.5* MCV-92 
+MCH-30.1 MCHC-32.7 RDW-14.7
+___ 06:01PM   PLT COUNT-290
+___ 06:01PM   GLUCOSE-111* UREA N-30* CREAT-1.1 SODIUM-142 
+POTASSIUM-4.4 CHLORIDE-105 TOTAL CO2-29 ANION GAP-12
+___ 06:01PM   LD(LDH)-239
+___ 06:01PM   CRP-7.0*
+___ 06:02PM   LACTATE-1.3
+
+XR Hand: 
+Soft tissue swelling without visualized fracture.
+
+U/s vascular LUE: 
+No evidence of deep vein thrombosis in the left upper extremity.
+ 
+Brief Hospital Course:
+___ yo M who is nonverbal at baseline who comes from group home 
+with L hand cellulitis. 
+
+# Cellulitis
+He was started on vancomcyin but contiued to have low grade 
+temps and thus cefazolin was added. An X ray was negative for 
+fracture. US was negative for abscess.He was seen by hand 
+surgery who agreed with the management of hand elevation. He was 
+not given a splint since he appeared comfortable. He was 
+switched to oral abx on ___ and observed for more than 
+24hrs with continued improvement. He was discharged to complete 
+a 10 day course of keflex and bactrim. He can be started on 
+florastor supplementation to prevent cdiff. 
+# Glaucoma
+-His home meds were continued.
+.
+# ASA use:
+Discussed with his PCP and given his many ecchymoses in the L 
+hand surround the cellulitis and his history of easy bleeding 
+(coags normal) his ASA was held. He does not have a history of 
+CAD per PCP. 
+.
+# Osteoporosis
+He was continued on vitamin D and calcium. He received fosamax 
+on ___ prior to admission. 
+.
+# HLD:
+His statin was continued.
+
+FEN - pureed diet, no thin liquids
+PPX - sqh
+Code - FULL code per RN at group home. 
+ 
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Polyethylene Glycol 17 g PO DAILY 
+2. Fluocinonide 0.05% Ointment 1 Appl TP BID 
+3. Multivitamins 1 TAB PO DAILY 
+4. Latanoprost 0.005% Ophth. Soln. 1 DROP LEFT EYE QHS 
+5. Aspirin 81 mg PO DAILY 
+6. Erythromycin 0.5% Ophth Oint 0.5 in LEFT EYE QHS 
+7. Simvastatin 40 mg PO QPM 
+8. Cyanocobalamin 1000 mcg IM/SC Frequency is Unknown 
+9. Fleet Enema ___AILY:PRN constipation 
+10. Combigan (brimonidine-timolol) 0.2-0.5 % ophthalmic BID 
+11. Alendronate Sodium 70 mg PO Frequency is Unknown 
+12. Acetaminophen 650 mg PO Q6H:PRN pain 
+13. Vitamin D 1000 UNIT PO DAILY 
+14. Hydrocortisone Cream 2.5% 1 Appl TP BID 
+15. Bisacodyl 10 mg PR QHS:PRN constipation 
+16. Sertraline 100 mg PO DAILY 
+17. zinc oxide 20 % topical DAILY:PRN skin 
+18. Calcium Carbonate 1250 mg PO BID 
+
+ 
+Discharge Medications:
+1. Acetaminophen 650 mg PO Q6H:PRN pain 
+2. Calcium Carbonate 1250 mg PO BID 
+3. Latanoprost 0.005% Ophth. Soln. 1 DROP LEFT EYE QHS 
+4. Multivitamins 1 TAB PO DAILY 
+5. Sertraline 100 mg PO DAILY 
+6. Simvastatin 40 mg PO QPM 
+7. Vitamin D 1000 UNIT PO DAILY 
+8. Alendronate Sodium 70 mg PO QSUN 
+9. Bisacodyl 10 mg PR QHS:PRN constipation 
+10. Combigan (brimonidine-timolol) 0.2-0.5 % ophthalmic BID 
+11. Cyanocobalamin 1000 mcg IM/SC ONCE PER MONTH 
+12. Erythromycin 0.5% Ophth Oint 0.5 in LEFT EYE QHS 
+13. Fleet Enema ___AILY:PRN constipation 
+14. Fluocinonide 0.05% Ointment 1 Appl TP BID 
+15. Polyethylene Glycol 17 g PO DAILY 
+16. zinc oxide 20 % topical DAILY:PRN skin 
+17. Cephalexin 500 mg PO Q8H Duration: 7 Days 
+RX *cephalexin 500 mg 1 capsule(s) by mouth three times a day 
+Disp #*18 Capsule Refills:*0
+18. Sulfameth/Trimethoprim DS 1 TAB PO BID Duration: 7 Days 
+RX *sulfamethoxazole-trimethoprim [Bactrim DS] 800 mg-160 mg 1 
+tablet(s) by mouth twice a day Disp #*12 Tablet Refills:*0
+19. Hydrocortisone Cream 2.5% 1 Appl TP BID 
+20. Durable goods
+Kerlix Bandage Roll 4.5 inch x ___ yard. One roll per day. 
+Please apply to L hand wound. Dispense 30. Zero refills. 
+21. Durable Goods
+Xeroform Occlusive Gauze Strip 5 inches x 9 inches. Please apply 
+to L hand wound daily. Please dispense 30 strips. No refills. 
+22. Durable goods
+4 x 4 gauze sponges. Apply one gauze sponge to L wound daily. 
+Please dispense 30 sponges. No refills. 
+
+ 
+Discharge Disposition:
+Home With Service
+ 
+Facility:
+___
+ 
+Discharge Diagnosis:
+Primary
+1. Left hand cellulitis
+Secondary
+BPH
+Mental retardation
+B12 deficiency
+Depression
+Osteoporosis
+Hyperlipidemia
+
+ 
+Discharge Condition:
+Mental Status: Able to sing 'Take me out to the ballgame' but 
+otherwise non verbal.
+Level of Consciousness: Alert and interactive.
+Activity Status: Out of Bed with assistance to chair or 
+wheelchair.
+
+ 
+Discharge Instructions:
+It was a pleasure to care for you. You were admitted with hand 
+cellulitis. You were treated with IV antibiotics (vancomycin and 
+cefazolin) with great improvement. This was then switched to po 
+antibiotics, keflex and bactrim to complete a 10 day course. I 
+wish you the very best!
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** M
+- **Service:** Medicine
+- **Attending:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Left hand swelling
+
+**History of Present Illness:**
+- [Redacted] year-old male with mental retardation, non-verbal, from a group home, presented with left hand swelling and erythema. No fever or chills. No known trauma or cuts. Initial vitals showed a low-grade fever (99.9°F). Ultrasound ruled out DVT. Treated with Vancomycin for likely cellulitis.
+
+**Past Medical History:**
+- BPH
+- Mental retardation
+- B12 deficiency
+- Depression
+- Osteoporosis
+- Hyperlipidemia
+
+**Physical Exam on Admission:**
+- Vitals: 97.9°F, BP 148/60, HR 60, RR 18, SpO2 99% RA
+- General: NAD
+- HEENT: NCAT
+- CV: RRR, no murmurs/rubs/gallops
+- Pulm: Clear bilaterally
+- Abd: Soft, non-tender, non-distended, normal bowel sounds
+- Ext: Left upper extremity with swollen hand, streaking to proximal forearm, mild warmth
+- Neuro: Alert, non-verbal
+
+**Pertinent Results:**
+- WBC: 5.9, HGB: 11.6, HCT: 35.5, PLT: 290
+- Glucose: 111, Urea N: 30, Creatinine: 1.1, Sodium: 142, Potassium: 4.4, Chloride: 105, Total CO2: 29, Anion Gap: 12
+- LDH: 239, CRP: 7.0, Lactate: 1.3
+- XR Hand: Soft tissue swelling, no fracture
+- U/S Vascular LUE: No DVT
+
+**Hospital Course:**
+- **Cellulitis:** Treated with Vancomycin and later Cefazolin. No abscess on US. Managed with hand elevation. Switched to oral antibiotics (Keflex and Bactrim) with continued improvement.
+- **Glaucoma:** Continued home medications.
+- **ASA Use:** Held due to ecchymoses and easy bleeding history.
+- **Osteoporosis:** Continued on Vitamin D and calcium. Received Fosamax prior to admission.
+- **Hyperlipidemia:** Continued on statin.
+
+**Discharge Medications:**
+1. Acetaminophen 650 mg PO Q6H PRN pain
+2. Calcium Carbonate 1250 mg PO BID
+3. Latanoprost 0.005% Ophth. Soln. 1 DROP LEFT EYE QHS
+4. Multivitamins 1 TAB PO DAILY
+5. Sertraline 100 mg PO DAILY
+6. Simvastatin 40 mg PO QPM
+7. Vitamin D 1000 UNIT PO DAILY
+8. Alendronate Sodium 70 mg PO QSUN
+9. Bisacodyl 10 mg PR QHS PRN constipation
+10. Combigan (brimonidine-timolol) 0.2-0.5 % ophthalmic BID
+11. Cyanocobalamin 1000 mcg IM/SC ONCE PER MONTH
+12. Erythromycin 0.5% Ophth Oint 0.5 in LEFT EYE QHS
+13. Fleet Enema PRN constipation
+14. Fluocinonide 0.05% Ointment 1 Appl TP BID
+15. Polyethylene Glycol 17 g PO DAILY
+16. Zinc oxide 20 % topical DAILY PRN skin
+17. Cephalexin 500 mg PO Q8H for 7 days
+18. Sulfameth/Trimethoprim DS 1 TAB PO BID for 7 days
+19. Hydrocortisone Cream 2.5% 1 Appl TP BID
+20. Kerlix Bandage Roll, Xeroform Occlusive Gauze Strip, 4x4 gauze sponges for L hand wound care
+
+**Discharge Disposition:**
+- Home with service
+
+**Discharge Diagnosis:**
+- Primary: Left hand cellulitis
+- Secondary: BPH, Mental retardation, B12 deficiency, Depression, Osteoporosis, Hyperlipidemia
+
+**Discharge Condition:**
+- Mental Status: Able to sing 'Take me out to the ballgame' but otherwise non-verbal
+- Level of Consciousness: Alert and interactive
+- Activity Status: Out of bed with assistance

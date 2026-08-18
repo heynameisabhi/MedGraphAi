@@ -1,0 +1,480 @@
+Patient ID: 181
+
+Clinical History & Examination:
+Name:  ___                   Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: MEDICINE
+ 
+Allergies: 
+Patient recorded as having No Known Allergies to Drugs
+ 
+Attending: ___.
+ 
+Chief Complaint:
+Traumatic Left frontal SAH, s/p mechanical fall on warfarin
+ 
+Major Surgical or Invasive Procedure:
+None
+
+ 
+History of Present Illness:
+___ year old right-handed male with past medical history 
+significant for dementia, prior SDH operated about ___ years 
+prior, HTN who present s/p fall at home with a sub-arachnoid 
+bleed.  The patient was walking up the stairs to
+his home.  Per his wife he was on the first stair up when she 
+heard him fall.  He fell back on the concrete ground.  The wife 
+believes he seemed out of it for about 30 seconds, but soon 
+recovered and was able to answer questions appropriately.  He 
+was complaining of a severe headache and he was sent to his 
+local hospital ___ ___ where a CT scan was performed.  He was 
+noted to have an SAH and was sent to ___.  He has remained 
+conscious since the fall and has been answers questions 
+appropriately since arrival.
+
+ 
+Past Medical History:
+Of note the patient has had multiple falls and walks with
+a cane.  He had a fall ___ years prior resulting ___ an SDH that
+was treated surgically at ___.  He also has had difficult moving
+his left shoulder and it was discovered recently he has a torn
+rotator cuff on the left side.
+-Gout
+-HTN
+-b/l cataracts
+- blindness ___ left eye ?ischemic event ___ years prior
+- CAD, h/o stent ___ years prior
+
+ 
+Social History:
+___
+Family History:
+Non-contributory
+ 
+Physical Exam:
+On Admission:
+T:96.1 BP:130/58  HR:50-60    R:18       98%O2Sats
+Gen: Elderly thin man, ___ cervical collar, seems upset
+Neck: ___ cervical collar
+Lungs: CTA bilaterally.
+Cardiac: RRR. S1/S2.
+Abd: Soft, NT, BS+
+Extrem: Warm and well-perfused.
+
+Neuro:
+Mental status: Awake and alert, cooperative with exam, normal
+affect.
+Orientation: Oriented to person, knows place ___ ___, and did
+not know the date (apparently at baseline)
+Recall: ___ objects at 5 minutes.
+Language: Speech fluent with good comprehension and repetition.
+Naming intact. No dysarthria or paraphasic errors.
+
+Cranial Nerves:
+I: Not tested
+II: Pupils small 2mm and reactive, L pupil surgical. Visual
+fields are full to confrontation on R, on L has no visual 
+acuity.
+III, IV, VI: Extraocular movements intact bilaterally without
+nystagmus.
+V, VII: Facial strength and sensation intact and symmetric.
+VIII: Hearing intact to voice.
+IX, X: Palatal elevation symmetrical.
+XI: Sternocleidomastoid and trapezius normal bilaterally.
+XII: Tongue midline without fasciculations.
+
+Motor: Patient with decreased bulk throughout, normal tone.  No
+noted pronator drift bilaterally. 
+No adventitious movements, such as tremor, noted. No asterixis
+noted. 
+Muscle ___ UE ___ with some decreased strength ___ left UE ___ to
+pain and weakness from rotator cuff repair.  Per family this is
+at baseline
+___ ___ all muscle groups tested ___ 
+
+-Sensory: No deficits to light touch, pinprick, cold sensation. 
+
+-DTRs: 
+  Bi Tri ___ Pat Ach 
+L  2  2    2    2   1 
+R  2  2    2    2   1 
+ 
+Pertinent Results:
+Labs on Admission:
+___ 07:15PM BLOOD WBC-25.2* RBC-3.45* Hgb-10.0* Hct-32.2* 
+MCV-93 MCH-28.9 MCHC-30.9* RDW-17.4* Plt Ct-66*
+___ 07:15PM BLOOD Neuts-84.1* Lymphs-10.9* Monos-4.4 Eos-0 
+Baso-0.6
+___ 07:15PM BLOOD ___ PTT-21.8* ___
+___ 07:15PM BLOOD Glucose-114* UreaN-39* Creat-1.1 Na-145 
+K-4.3 Cl-109* HCO3-27 AnGap-13
+___ 03:08AM BLOOD ALT-30 AST-16 AlkPhos-61 TotBili-0.6
+___ 03:08AM BLOOD Albumin-3.4 Calcium-8.1* Phos-4.0 Mg-2.2
+___ 05:57PM BLOOD Phenyto-14.8
+
+Labs on Discharge:
+     7.9
+5.9 >-----< 249
+      24.0
+
+138  105   9
+------------------< 87
+3.9   24   0.7
+
+MICRO:
+___ 3:05 pm SPUTUM      Source: Expectorated. 
+
+   GRAM STAIN (Final ___: 
+      >25 PMNs and <10 epithelial cells/100X field. 
+      1+    (<1 per 1000X FIELD):   GRAM POSITIVE COCCI. 
+                                    ___ PAIRS. 
+      1+    (<1 per 1000X FIELD):   YEAST(S). 
+
+   RESPIRATORY CULTURE (Preliminary):    RESULTS PENDING. 
+
+___ 11:34 am MRSA SCREEN      Source: Nasal swab. 
+
+                            **FINAL REPORT ___
+
+   MRSA SCREEN (Final ___: 
+      POSITIVE FOR METHICILLIN RESISTANT STAPH AUREUS. 
+
+___ 8:39 am STOOL     CONSISTENCY: FORMED
+
+                            **FINAL REPORT ___
+
+   CLOSTRIDIUM DIFFICILE TOXIN A & B TEST (Final ___: 
+      REPORTED BY PHONE TO ___, R.N. ON ___ AT 0415. 
+      CLOSTRIDIUM DIFFICILE. 
+         FECES POSITIVE FOR C. DIFFICILE TOXIN BY EIA. 
+           (Reference Range-Negative). 
+         A positive result ___ a recently treated patient is of 
+uncertain
+         significance unless the patient is currently 
+symptomatic
+         (relapse).
+
+IMAGING:
+Head CT ___ HEAD CT: There is right 
+parietooccipital scalp hematoma, without underlying acute 
+fracture seen. Two prior burr holes are noted ___ the right 
+parietal skull. Diffuse subarachnoid hemorrhage ___ the right 
+cerebral hemisphere and also foci ___ the left frontal lobe 
+appear similar to that seen on outside hospital CT performed six 
+hours prior. Several foci of subarachnoid hemorrhage along the 
+left superior convexity are newly apparent. There are also 
+bilateral small predominantly frontal subdural hematomas, which 
+measures up to 4 mm on the left, which appear unchanged. Small 
+focus of hemorrhagic contusion along the inferior right frontal 
+lobe is unchanged. There is new intraventricular extension of 
+hemorrhage layering bilaterally ___ the occipital horns. 
+High-density is also noted within the interpeduncular fossa. 
+Size of the ventricles is unchanged, without evidence of 
+hydrocephalus. No shift of normally midline structures or 
+effacement of the basal cisterns is seen. No evidence for large 
+vascular territorial infarction is seen. The ventricles and 
+sulci appear normal ___ size and configuration for the patient's 
+age. Vascular calcifications are noted along the carotid siphons 
+and vertebral 
+arteries. The patient has had prior bilateral lens replacement. 
+Mild mucosal thickening is noted within anterior ethmoid air 
+cells and the left maxillary sinus, with small mucus retention 
+cysts along the floor of the left maxillary sinus. The mastoid 
+air cells are normally aerated. 
+IMPRESSION: Acute subarachnoid, subdural, and intraparenchymal 
+hemorrhages as described above. Compared to six hours prior, 
+couple of new foci of 
+subarachnoid hemorrhage along the left superior complexity are 
+newly apparent, as well as intraventricular extension of 
+hemorrhage. No shift of normally midline structures, effacement 
+of the basal cisterns, or hydrocephalus. 
+
+Head CT ___:
+FINDINGS: No significant interval change. There is a 
+subarachnoid hemorrhage located ___ the right cerebral hemisphere 
+and left frontal lobe. Overall, the appearance is similar to 
+prior study. There is a tiny amount of blood layering along the 
+falx and tentorium as well as dependently within the bilateral 
+lateral ventricles, also subtle. There is a right frontal 
+subdural hematoma, which appears similar compared to prior 
+study. Previously noted left frontal subdural hematoma is 
+slightly less prominent. There is an area of contusion ___ the 
+right inferior frontal lobe with similar appearance compared to 
+prior study, with unchanged surrounding edema. There is no 
+evidence of new hemorrhage. There is no significant shift of 
+midline structures. The ventricles and sulci are prominent, 
+which could be due to age-related atrophy and appears similar 
+compared to prior study. There are bilateral carotids siphons 
+and vertebral artery calcifications. The patient is status post 
+two burr holes on the right calvarium. Visualized portion of 
+paranasal sinuses and mastoid air cells are within normal 
+limits. 
+IMPRESSION: Overall unchanged appearance of subarachnoid, 
+intraparenchymal, and intraventricular hemorrhage allowing for 
+some redistribution. No shift of midline structures. 
+
+CT CHEST W/O CONTRAST Study Date of ___  
+IMPRESSION: 
+1. Bilateral consolidative changes of the lung bases most likely 
+suggestive of aspiration, pneumonia is another likely 
+possibility. Atelectasis is less likely as there is no 
+associated volume loss. 
+2. Small bilateral pleural effusions. Loculated effusion is 
+noted adjacent 
+to the aorta on the left side. 
+3. Calcified cyst of the upper pole of the left kidney which 
+does not meet 
+the criteria for a simple cyst. For further evaluation, MR of 
+the abdomen can be obtained. 
+4. Wedge compression deformity of T4 and T7. 
+
+ 
+Brief Hospital Course:
+The patient was admitted to the neurosurgery service after 
+falling backwards from a standing position and had a small SAH 
+found on head CT. The patient had several stable CT scans and 
+did not require surgery. He was transferred to the neurosurgical 
+floor on ___. He had fevers, elevated WBC, and his stool was 
+positive for c. difficile. He was started on flagyl. The patient 
+also had presumed aspiration pneumonia after several episodes of 
+vomiting. His first CXR did not show signs of pneumonia so 
+antibiotics were not started for that. However there was 
+evidence of a mediastinal mass and LUQ masses. He will need CT 
+of the chest and abdomen to evaluate those further.
+.
+The patient also had delirium and geriatrics was consulted. They 
+recommended stopping namenda, aricept, and dilantin. His mental 
+status improved. However he had a temperature of 101 again on 
+___. Since the patient had multiple medical issues and did not 
+require neurosurgery, he was transferred to the geriatrics 
+service on ___. 
+.
+On the geriatrics service, the following issues were address:
+.
+# SAH:  As above.  Patient will need to follow up with 
+Neurosurgery as an outpatient.  During this appointment, 
+Neurosurgery will address restarting aspirin 81 mg. 
+.  
+# C. diff colitis:  Pt should continue for ___ Flagyl until ___. 
+
+.  
+# Aspiration pneumonia:  Pt denies any dyspnea and he sats 
+mid-90s on RA.  He was treated with 10 day course of ceftriaxone 
+and vancomycin, to be completed ___.  Speech and swallow made 
+the following recommendations: 
+1.) Diet: nectar thick liquids and pureed solids.
+2.) Meds: crushed ___ puree
+3.) TID oral care
+4.) 1:1 supervision with meals to maintain aspiration 
+precautions
+.  
+# Delirium on dementia:  His namenda and aricept were held, and 
+he was started on Ritalin titrated up to 5 mg ___ and Celexa 5 
+mg.
+.  
+# CAD, s/p stent ___ years ago:  He was continued on his 
+metoprolol.  His aspirin was held.  Reinitiation should be 
+discussed with ___ but is generally after 1 month 
+pending stable CT scan.  
+.  
+# HTN:  This was controlled on his metoprolol.
+.  
+# MDS with refractory anemia:  His HCT remained at baseline of 
+~23.  He was started on iron supplements.  
+.  
+# Gout:  He was continued on allopurinol.
+.
+# Code:  Currently FULL, ___ discussion with son (HCP)
+
+ 
+___ on Admission:
+ASA 81mg',MVI,FeSO4 325mg',Aricept 10mg',Prilosec 
+20mg',Allopurinol ___ 10mg",Calcium 125mg",Colchicine 
+6mg",Metoprolol 12.5"',Cerefolin-NAS QOD
+ 
+Discharge Medications:
+1. Multivitamin     Tablet Sig: One (1) Tablet ___. 
+ 
+2. Docusate Sodium 100 mg Capsule Sig: One (1) Capsule ___ BID (2 
+times a day) as needed for constipation.  
+3. Senna 8.6 mg Tablet Sig: One (1) Tablet ___ BID (2 times a 
+day) as needed for constipation.  
+4. Allopurinol ___ mg Tablet Sig: One (1) Tablet ___ 
+(___).  
+5. Acetaminophen 325 mg Tablet Sig: Two (2) Tablet ___ every six 
+(6) hours.  
+6. Calcium Carbonate 500 mg Tablet, Chewable Sig: Two (2) 
+Tablet, Chewable ___ BID (2 times a day).  
+7. Cholecalciferol (Vitamin D3) 400 unit Tablet Sig: Two (2) 
+Tablet ___.  
+8. Citalopram 20 mg Tablet Sig: 0.25 Tablet ___.  
+9. Methylphenidate 5 mg Tablet Sig: One (1) Tablet ___ QAM (once 
+a day ___ the morning)).  
+10. Ferrous Sulfate 325 mg (65 mg Iron) Tablet Sig: One (1) 
+Tablet ___.  
+11. Metoprolol Tartrate 25 mg Tablet Sig: ___ Tablet ___ three 
+times a day.  
+12. Lansoprazole 30 mg Tablet,Rapid Dissolve, ___ Sig: One (1) 
+Tablet,Rapid Dissolve, ___ ___: ___ be dissolved ___ 
+nectar thick liquids.  
+13. Ceftriaxone ___ Dextrose,Iso-os 1 gram/50 mL Piggyback Sig: 
+One (1) gram Intravenous Q24H (every 24 hours) for 5 days.  
+14. Vancomycin 1,000 mg Recon Soln Sig: 1,000 mg Intravenous 
+once a day for 5 days: PLs start at 8PM.  
+15. Metronidazole 500 mg Tablet Sig: One (1) Tablet ___ Q6H 
+(every 6 hours) for 12 days.  
+16. Ciprofloxacin 0.3 % Drops Sig: ___ Drops Ophthalmic Q4H 
+(every 4 hours) for 7 days.  
+17. Heparin (Porcine) 5,000 unit/mL Solution Sig: 5,000 units 
+Injection BID (2 times a day).  
+
+ 
+Discharge Disposition:
+Extended Care
+ 
+Facility:
+___
+ 
+Discharge Diagnosis:
+Primary:
+Left frontal subarachnoid hemorrhage
+.
+Secondary:
+C. difficle colitis
+Aspiration pneumonia
+Delirium
+Coronary artery disease
+Hypertension
+Myelodysplastic Syndrome
+Gout
+
+ 
+Discharge Condition:
+Neurologically Stable, afebrile
+
+ 
+Discharge Instructions:
+You were admitted to the hospital for a bleed ___ your brain.  
+This is now stable on CT scans of the head.
+
+During your hospital course, you develop an infection of the 
+colon called C. difficle colitis.  You need to finish your 
+course of antibiotics.  ___ addition, you also develop a 
+pneumonia and have two intravenous antibiotics.
+
+You are being discharged to a extended care facility.
+
+The following are recommendations from Neurosurgery:
+Exercise should be limited to walking; no lifting, straining, 
+or excessive bending.
+Unless directed by your doctor, do not take any 
+anti-inflammatory medicines such as Motrin, Aspirin, Advil, or 
+Ibuprofen etc.  You must discuss with your Neurosurgeon before 
+starting aspirin. 
+
+CALL YOUR SURGEON IMMEDIATELY IF YOU EXPERIENCE ANY OF THE 
+FOLLOWING
+
+New onset of tremors or seizures.
+Any confusion, lethargy or change ___ mental status. 
+Any numbness, tingling, weakness ___ your extremities.
+Pain or headache that is continually increasing, or not 
+relieved by pain medication.
+New onset of the loss of function, or decrease of function on 
+one whole side of your body.
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+- **Date of Birth:** [Redacted]
+- **Sex:** M
+- **Service:** Medicine
+- **Attending:** [Redacted]
+
+**Allergies:**
+- No Known Allergies to Drugs
+
+**Chief Complaint:**
+- Traumatic Left Frontal Subarachnoid Hemorrhage (SAH), status post mechanical fall on warfarin
+
+**Major Surgical or Invasive Procedures:**
+- None
+
+**History of Present Illness:**
+- Elderly male with dementia, prior subdural hematoma (SDH) surgery, and hypertension (HTN) presented after a fall with a subarachnoid bleed. He remained conscious and appropriately responsive post-fall.
+
+**Past Medical History:**
+- Dementia, multiple falls, prior SDH surgery, HTN, gout, bilateral cataracts, blindness in the left eye, coronary artery disease (CAD) with stent placement.
+
+**Social History:**
+- [Redacted]
+
+**Family History:**
+- Non-contributory
+
+**Physical Exam on Admission:**
+- Vitals: T: 96.1, BP: 130/58, HR: 50-60, R: 18, O2 Sats: 98%
+- General: Elderly, thin, upset, wearing cervical collar
+- Lungs: Clear to auscultation bilaterally
+- Cardiac: Regular rate and rhythm
+- Abdomen: Soft, non-tender, bowel sounds present
+- Extremities: Warm, well-perfused
+- Neurological: Awake, alert, oriented to person and place, normal affect, fluent speech, intact cranial nerves, decreased muscle bulk, normal tone, no sensory deficits, DTRs normal
+
+**Pertinent Results:**
+- Labs on Admission: Elevated WBC, low RBC, Hgb, Hct, and platelets, elevated glucose, urea nitrogen, and chloride
+- Imaging: Head CT showed subarachnoid, subdural, and intraparenchymal hemorrhages, no significant interval change, bilateral consolidative lung changes suggestive of aspiration or pneumonia, small bilateral pleural effusions, calcified cyst in the left kidney, wedge compression deformity of T4 and T7
+
+**Brief Hospital Course:**
+- Admitted to neurosurgery for SAH, stable CT scans, no surgery required. Developed fever, elevated WBC, and C. difficile colitis treated with Flagyl. Presumed aspiration pneumonia treated with ceftriaxone and vancomycin. Delirium managed by stopping namenda, aricept, and dilantin, and starting Ritalin and Celexa. Transferred to geriatrics service for further management.
+
+**Discharge Medications:**
+1. Multivitamin
+2. Docusate Sodium 100 mg BID as needed
+3. Senna 8.6 mg BID as needed
+4. Allopurinol
+5. Acetaminophen 325 mg every 6 hours
+6. Calcium Carbonate 500 mg BID
+7. Cholecalciferol (Vitamin D3) 400 units
+8. Citalopram 20 mg
+9. Methylphenidate 5 mg QAM
+10. Ferrous Sulfate 325 mg
+11. Metoprolol Tartrate 25 mg TID
+12. Lansoprazole 30 mg
+13. Ceftriaxone 1 gram IV Q24H for 5 days
+14. Vancomycin 1,000 mg IV once a day for 5 days
+15. Metronidazole 500 mg Q6H for 12 days
+16. Ciprofloxacin 0.3% drops Q4H for 7 days
+17. Heparin 5,000 units injection BID
+
+**Discharge Disposition:**
+- Extended Care Facility
+
+**Discharge Diagnosis:**
+- Primary: Left frontal subarachnoid hemorrhage
+- Secondary: C. difficile colitis, aspiration pneumonia, delirium, coronary artery disease, hypertension, myelodysplastic syndrome, gout
+
+**Discharge Condition:**
+- Neurologically stable, afebrile
+
+**Discharge Instructions:**
+- Follow up with Neurosurgery for SAH and discuss restarting aspirin.
+- Complete the course of antibiotics for C. difficile colitis and pneumonia.
+- Exercise limited to walking; avoid lifting, straining, or excessive bending.
+- Avoid anti-inflammatory medications unless directed by a doctor.
+- Call the surgeon immediately if experiencing new tremors, seizures, confusion, numbness, weakness, or severe headache.
+
+**Follow-up Instructions:**
+- [Redacted]

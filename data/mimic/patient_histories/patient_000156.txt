@@ -1,0 +1,441 @@
+Patient ID: 156
+
+Clinical History & Examination:
+Name:  ___                Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: MEDICINE
+ 
+Allergies: 
+No Known Allergies / Adverse Drug Reactions
+ 
+Attending: ___
+ 
+Chief Complaint:
+Chest pain
+ 
+Major Surgical or Invasive Procedure:
+TEE/DCCV (___)
+Left knee athrocentesis (___)
+
+ 
+History of Present Illness:
+Mr. ___ is an ___ y/o ___ man with history of CAD 
+s/p MI s/p POBA ___ ___, NSTEMI s/p PCI to LCx (___), UA 
+s/p DES to LAD (___), and UA with unsuccessful attempt at POBA 
+of D2 (___), HTN, HLD who presents with chest pressure and 
+shortness of breath.
+
+The patient reports that he noticed the symptoms (chest pressure 
+and sob) when taking out the trash approx. 1 week ago. Patient 
+notes that he has had episodes of chest pressure and sob with 
+walking. Patient has to walk 15 steps up the stairs to his home 
+and last night, while walking these steps, patient felt chest 
+pressure and sob. Denies any heart palpitations. Does not sleep 
+with any pillows propping him up. No previous history of Afib.
+
+In the ED, he was triggered for HR 140 on arrival, noted to be 
+in afib. No known history of afib. No current CP, only with 
+exertion, also DOE. 
+
+In the ED initial vitals were: ___ HR140 bp132/93 RR20 96%O2sat 
+RA  
+EKG: RAD, atrial fibrillation at 153 bpm, Q waves in V4
+Labs/studies notable for: 
+- BMP ___
+- CBC 9.7/12.0/36.7/282; INR 1.2; trop-T <0.01.
+- CXR: Moderate pulmonary edema with small bilateral pleural 
+effusions and bibasilar atelectasis.
+Patient was given:
+___ 10:36 PO Aspirin 243 mg 
+___ 10:36 IV BOLUS Diltiazem 10 mg 
+___ 10:57 IV BOLUS Diltiazem 10 mg  
+___ 12:44 IV DRIP Diltiazem ___ mg/hr ordered) 
+___ 13:29 IV Heparin 3700 UNIT 
+___ 13:29 IV Heparin
+  
+Vitals on transfer: HR125 bp132/94 RR16 96% O2sat on 3L O2 NC 
+ 
+On the floor, HR ranged from 112-130s on telemetry in Afib, bp 
+133/67, RR 22, 98% O2sat on 2L O2 NC
+Weight= 62.9 kg (Per the family, usual weight is 54.4-56.7kg)
+
+Patient denied any chest pressure currently (last chest pressure 
+and sob was this morning with walking). 
+
+REVIEW OF SYSTEMS: 10-point ROS otherwise negative.  
+ 
+Past Medical History:
+- Hypertension
+- Dyslipidemia
+- CAD s/p MI s/p POBA ___ ___
+- NSTEMI s/p PCI to LCx (___)
+- UA s/p DES to LAD (___)
+- UA with unsuccessful attempt at POBA of D2 (___)
+- Osteoporosis
+- Arthritis
+- Vitamin B 12 deficiency
+- Left hip fracture requiring surgery
+ 
+Social History:
+___
+Family History:
+No family cardiac history.
+ 
+Physical Exam:
+======================
+ADMISSION EXAM
+======================
+VS: HR ranged from 112-130s on telemetry in Afib, bp 133/67, RR 
+22, 98% O2sat on 2L O2 NC
+Weight= 62.9 kg (Per the family, usual weight is 54.4-56.7kg)
+
+GENERAL: Awake, alert, in no acute distress, resting comfortably 
+in bed
+HEENT: NC/AT, PERRLA, clear conjunctiva b/l, MMM
+NECK: Supple with JVP of approx. 12 cm.
+CARDIAC: Tachycardia, regular rhythm, S1, S2, no murmurs
+LUNGS: Bibasilar crackles with dullness on percussion at 
+bilateral bases, good aeration throughout  
+ABDOMEN: Soft, obese, non-distended, +BS, non-tender to 
+palpation in all four quadrants 
+EXTREMITIES: Warm, 2+ peripheral pulses, no edema 
+SKIN: No lesions or rashes 
+PULSES: Distal pulses palpable and symmetric  
+
+======================
+DISCHARGE EXAM
+======================
+VS: ___, bp 136/69 (100-164/59-72), HR58-71, RR18-20, 
+O2sast 91-95% on RA
+Wt: 58kg (58.7kg on ___
+I/O: ___, 958/905+(24h)
+Telemetry: NSR with few single PACs
+
+GENERAL: Awake, alert, in no acute distress, resting comfortably 
+in bed
+HEENT: NC/AT, PERRLA, clear conjunctiva b/l, MMM
+NECK: Supple with JVP of approx. 10 cm.
+CARDIAC: RRR, S1, S2, no murmurs
+LUNGS: Faint bibasilar crackles, good aeration throughout  
+ABDOMEN: Soft, obese, non-distended, +BS, non-tender to 
+palpation in all four quadrants 
+ 
+Pertinent Results:
+=================
+ADMISSION LABS
+=================
+___ 10:29AM BLOOD WBC-9.7 RBC-3.75* Hgb-12.0* Hct-36.7* 
+MCV-98 MCH-32.0 MCHC-32.7 RDW-13.2 RDWSD-47.0* Plt ___
+___ 10:29AM BLOOD Neuts-74.2* Lymphs-14.6* Monos-10.1 
+Eos-0.5* Baso-0.2 Im ___ AbsNeut-7.18* AbsLymp-1.41 
+AbsMono-0.98* AbsEos-0.05 AbsBaso-0.02
+___ 10:29AM BLOOD ___ PTT-28.0 ___
+___ 10:29AM BLOOD Glucose-115* UreaN-24* Creat-1.3* Na-141 
+K-4.6 Cl-103 HCO3-21* AnGap-22*
+___ 10:20PM BLOOD ALT-25 AST-26 LD(LDH)-175 AlkPhos-149* 
+TotBili-0.6
+___ 06:58PM BLOOD CK-MB-4 cTropnT-<0.01
+___ 10:29AM BLOOD cTropnT-<0.01
+___ 10:20PM BLOOD Calcium-8.4 Phos-3.9 Mg-2.3
+
+===================
+PERTINENT RESULTS
+===================
+EKG (___): RAD, atrial fibrillation at 153 bpm, Q waves in 
+V4
+
+=======
+LABS
+=======
+___ 03:45PM JOINT FLUID ___ RBC-129* Polys-91* 
+___ ___ 03:45PM JOINT FLUID Crystal-NONE
+___ 03:45PM JOINT FLUID TotProt-3.9
+___ 07:35AM BLOOD UricAcd-9.8*
+
+================
+MICROBIOLOGY
+================
+___ 3:42 pm JOINT FLUID      Source: Knee. 
+
+   GRAM STAIN (Final ___: 
+      2+   ___ per 1000X FIELD):   POLYMORPHONUCLEAR 
+LEUKOCYTES. 
+      NO MICROORGANISMS SEEN. 
+
+   FLUID CULTURE (Preliminary):    NO GROWTH. 
+
+===============
+IMAGING
+===============
+CXR (___): Moderate pulmonary edema with small bilateral  
+pleural effusions and bibasilar atelectasis.
+
+___
+Left knee, 2 view limited Xray
+ EXAMINATION:  KNEE (2 VIEWS) LEFT
+ 
+INDICATION:  ___ year old man with new onset left knee 
+tenderness, concern for
+inflammatory process. Consulting service Rheumatology requested 
+L knee XRay. 
+// Concern for any contributing factors for inflammatory process
+ 
+TECHNIQUE:  Two views.
+COMPARISON:  None.
+
+FINDINGS: 
+There is severe osteoarthritis involving the femorotibial 
+compartments of the
+left knee.  Mild patellofemoral degenerative changes.  Moderate 
+knee joint
+effusion.  No acute fracture is seen.  No concerning bone 
+lesion.  There is
+vascular calcification.  Some degenerative bodies are seen along 
+the medial
+and to a lesser extent lateral femorotibial joint margins.
+ 
+IMPRESSION:
+Severe degenerative change with moderate effusion.  No acute 
+fracture is seen.
+
+====================
+DISCHARGE LABS
+====================
+___ 09:00AM BLOOD WBC-9.9 RBC-4.29* Hgb-13.3* Hct-42.2 
+MCV-98 MCH-31.0 MCHC-31.5* RDW-13.1 RDWSD-46.2 Plt ___
+___ 09:00AM BLOOD Plt ___
+___ 09:00AM BLOOD ___
+___ 09:00AM BLOOD Glucose-270* UreaN-37* Creat-1.5* Na-136 
+K-4.3 Cl-96 HCO3-25 AnGap-19
+___ 09:00AM BLOOD Calcium-9.5 Phos-3.2 Mg-2.6
+ 
+Brief Hospital Course:
+Mr. ___ is an ___ y/o ___ man with history of CAD 
+s/p MI s/p POBA ___ ___, NSTEMI s/p PCI to LCx (___), UA 
+s/p DES to LAD (___), and UA with unsuccessful attempt at POBA 
+of D2 (___), HTN, HLD who presents with exertional chest 
+discomfort, found to have atrial fibrillation with RVR. Now in 
+NSR s/p TEE/DCCV on ___. Patient was started on Amiodarone 400 
+mg BID (___), then Amiodarone 200 mg daily ___- onwards) 
+for maintenance therapy. He was initially started on metoprolol 
+but was briefly bradycardic on day of discharge and this was 
+discontinued.
+
+Of note, patient's Plavix was discontinued as DES was placed 
+more than ___ year ago and patient was started on Warfarin.
+
+Patient also developed acute left knee edema, pain and 
+tenderness. Rheumatology was consulted and synovial fluid was 
+drawn which showed no crystals, ___ wbcs, 91 polys, 129 rbcs, 
+3.9 total protein; gram stain with no organisms; serum Uric acid 
+was elevated to 9.8. Left knee X-ray showed severe degenerative 
+changes with moderate effusion. IV Medrol was injected in the 
+knee joint with resolved symptoms. There remains concern for 
+gout for which he will need outpatient follow-up.
+
+Of note, patients Cr at discharge was 1.5 (baseline 1.2 with 
+peak Cr of 1.9 during this admission). Acute kidney injury most 
+likely secondary to pre-renal etiology with diuresis. Will 
+continue to monitor Cr on discharge as below.
+
+TRANSITIONAL ISSUES:
+- Discharge weight 58.4kg
+- Discharge Cr 1.5
+- NEW/CHANGED MEDICATIONS:
+-- Started amiodarone 400 mg BID (___), then Amiodarone 
+200 mg daily ___- onwards)
+-- Warfarin 2.5 mg daily, with goal INR ___. INR day of 
+discharge 2.8.
+-- Stopped Plavix
+-- Held lisinopril due to ___ please restart when kidney 
+function recovers. Favor lisinopril for blood pressure control 
+over amlodipine given reduced LVEF.
+-- Stopped Metoprolol due to low heart rates.
+---
+- Check INR and Cr level on ___ FAX to ___, 
+MD, fax: ___. Patient will be referred to 
+___ clinic. 
+- Please refer to outpatient Rheumatology for concern for gout 
+in left knee; if patient has recurrence of gout he may benefit 
+from uric acid lowering therapy
+- Discharge weight: 58.4 kg
+- Discharge Creatinine: 1.5
+# CODE: Full Code (confirmed with patient)
+# CONTACT: ___ (son): ___ cell; Son ___ 
+___
+ 
+___ on Admission:
+The Preadmission Medication list is accurate and complete.
+1. amLODIPine 2.5 mg PO DAILY 
+2. Atorvastatin 80 mg PO QPM 
+3. Clopidogrel 75 mg PO DAILY 
+4. Isosorbide Mononitrate (Extended Release) 30 mg PO DAILY 
+5. Lisinopril 5 mg PO DAILY 
+6. Metoprolol Succinate XL 25 mg PO DAILY 
+7. Multivitamins W/minerals 1 TAB PO DAILY 
+8. Ferrous Sulfate 325 mg PO DAILY 
+9. Vitamin D 1000 UNIT PO DAILY 
+10. Cyanocobalamin 250 mcg PO DAILY 
+11. Calcium Carbonate 500 mg PO DAILY 
+12. Alendronate Sodium 70 mg PO QSAT 
+13. Aspirin 81 mg PO DAILY 
+
+ 
+Discharge Medications:
+1.  Amiodarone 400 mg PO BID Duration: 9 Doses 
+Please take Amiodarone 400 mg two times daily, start taking 1 
+tablet ___ and continue until ___. 
+RX *amiodarone 400 mg 1 tablet(s) by mouth twice a day Disp #*9 
+Tablet Refills:*0 
+2.  Amiodarone 200 mg PO DAILY Duration: 30 Days 
+Take Amiodarone 200 mg daily from ___ onwards. 
+RX *amiodarone 200 mg 1 tablet(s) by mouth once a day Disp #*30 
+Tablet Refills:*2 
+3.  Warfarin 2.5 mg PO DAILY 
+RX *warfarin [Coumadin] 2.5 mg 1 tablet(s) by mouth once a day 
+Disp #*30 Tablet Refills:*0 
+4.  Alendronate Sodium 70 mg PO QSAT  
+5.  amLODIPine 2.5 mg PO DAILY  
+6.  Aspirin 81 mg PO DAILY  
+7.  Atorvastatin 80 mg PO QPM  
+8.  Calcium Carbonate 500 mg PO DAILY  
+9.  Cyanocobalamin 250 mcg PO DAILY  
+10.  Ferrous Sulfate 325 mg PO DAILY  
+11.  Isosorbide Mononitrate (Extended Release) 30 mg PO DAILY  
+12.  Multivitamins W/minerals 1 TAB PO DAILY  
+13.  Vitamin D 1000 UNIT PO DAILY  
+14. HELD- Lisinopril 5 mg PO DAILY  This medication was held. Do 
+not restart Lisinopril until you see your PCP (primary care 
+doctor).
+15.Outpatient Lab Work
+427.31, PCP: ___, MD, fax: ___
+INR, Creatinine
+
+ 
+Discharge Disposition:
+Home With Service
+ 
+Facility:
+___
+ 
+Discharge Diagnosis:
+PRIMARY:
+- Atrial fibrillation
+- Acute on chronic systolic heart failure
+
+SECONDARY:
+- Acute kidney injury
+- Gout flare
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+ 
+Discharge Instructions:
+Dear Mr. ___,
+
+It was a pleasure taking care of you. You came to the hospital 
+because you were having shortness of breath. We found that your 
+heart was in an abnormal rhythm called atrial fibrillation. You 
+had a procedure to zap your heart back into a normal rhythm. You 
+did well with the procedure, and it was a success. We started 
+you on some new medicines to help your heart.
+
+We also found that your knee was swollen, likely due to a flare 
+of gout. We put steroids into the knee, and you felt better.
+
+We wish you the best of health.
+
+Sincerely,
+Your ___ Team
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+- **Date of Birth:** [Redacted]
+- **Sex:** M
+- **Service:** Medicine
+- **Attending:** [Redacted]
+- **Allergies:** No Known Allergies
+
+**Chief Complaint:**
+- Chest pain
+
+**Major Procedures:**
+- TEE/DCCV
+- Left knee arthrocentesis
+
+**History of Present Illness:**
+- [Redacted] is an elderly male with a history of CAD, hypertension, and dyslipidemia, presenting with chest pressure and shortness of breath. Symptoms began approximately one week prior to admission. In the ED, he was found to be in atrial fibrillation with a rapid ventricular rate (HR 140).
+
+**Physical Exam:**
+- **Admission:** Tachycardia, bibasilar crackles, JVP 12 cm, no acute distress.
+- **Discharge:** NSR with few PACs, JVP 10 cm, faint bibasilar crackles, no acute distress.
+
+**Pertinent Results:**
+- **EKG:** Atrial fibrillation at 153 bpm, Q waves in V4.
+- **CXR:** Moderate pulmonary edema, small bilateral pleural effusions, bibasilar atelectasis.
+- **Labs:** Elevated creatinine (1.5), elevated uric acid (9.8), moderate knee joint effusion on X-ray.
+
+**Hospital Course:**
+- Treated for atrial fibrillation with TEE/DCCV and started on Amiodarone.
+- Developed acute left knee pain; synovial fluid analysis showed no crystals, moderate effusion. Treated with IV Medrol.
+- Acute kidney injury likely due to pre-renal etiology; creatinine improved from peak of 1.9 to 1.5 at discharge.
+
+**Discharge Medications:**
+1. Amiodarone 400 mg PO BID (9 doses)
+2. Amiodarone 200 mg PO daily
+3. Warfarin 2.5 mg PO daily
+4. Alendronate Sodium 70 mg PO weekly
+5. Amlodipine 2.5 mg PO daily
+6. Aspirin 81 mg PO daily
+7. Atorvastatin 80 mg PO daily
+8. Calcium Carbonate 500 mg PO daily
+9. Cyanocobalamin 250 mcg PO daily
+10. Ferrous Sulfate 325 mg PO daily
+11. Isosorbide Mononitrate 30 mg PO daily
+12. Multivitamins with minerals 1 tab PO daily
+13. Vitamin D 1000 units PO daily
+14. Held: Lisinopril 5 mg PO daily
+
+**Discharge Instructions:**
+- Follow up with primary care physician and rheumatology for gout management.
+- Monitor INR and creatinine levels.
+- Restart Lisinopril once kidney function recovers.
+
+**Discharge Disposition:**
+- Home with services
+
+**Discharge Diagnosis:**
+- **Primary:** Atrial fibrillation, acute on chronic systolic heart failure
+- **Secondary:** Acute kidney injury, gout flare
+
+**Discharge Condition:**
+- Mental Status: Clear and coherent
+- Level of Consciousness: Alert and interactive
+- Activity Status: Ambulatory - Independent
+
+**Follow-up Instructions:**
+- Check INR and creatinine levels as scheduled.
+- Follow up with primary care physician and rheumatology.
+
+**Contact Information:**
+- [Redacted] (son): [Redacted] cell
+
+**Note:**
+- The preadmission medication list is accurate and complete.

@@ -122,8 +122,10 @@ class DiagnosisOrchestrator:
         db_username: Optional[str] = None,
         db_password: Optional[str] = None,
         confidence_threshold: float = CONFIDENCE_THRESHOLD,
+        question_mode: str = "graph",
     ) -> None:
         self._confidence_threshold = confidence_threshold
+        self._question_mode = question_mode
 
         # Infrastructure
         self._db = Neo4jConnection(
@@ -257,7 +259,7 @@ class DiagnosisOrchestrator:
         top_ranked = self._differential.get_top_candidates(
             self._state.ranked_diseases, top_k=QUESTION_ENGINE_TOP_K
         )
-        q = self._question_engine.get_next_question(top_ranked, self._session)
+        q = self._question_engine.get_next_question(top_ranked, self._session, mode=self._question_mode)
 
         if q is None:
             # No more questions can be generated — surface best guess
@@ -287,7 +289,7 @@ class DiagnosisOrchestrator:
     # Public API
     # ─────────────────────────────────────────────────────────────────────
 
-    def start(self, patient_input: str) -> DiagnosisResponse:
+    def start(self, patient_input: str, mode: Optional[str] = None) -> DiagnosisResponse:
         """
         Begin a new consultation from initial free-text patient input.
 
@@ -295,12 +297,17 @@ class DiagnosisOrchestrator:
         ----------
         patient_input : str
             E.g. ``"I have fever and cough."``
+        mode : str, optional
+            Question generation mode ("graph" or "biomistral").
 
         Returns
         -------
         DiagnosisResponse
             Either QUESTION_REQUIRED or DIAGNOSIS_READY.
         """
+        if mode:
+            self._question_mode = mode
+
         # Reset for a fresh consultation
         self._state.reset()
         self._session = PatientSession()
@@ -324,7 +331,7 @@ class DiagnosisOrchestrator:
         # 4. Decide
         return self._decide()
 
-    def answer(self, symptom: str, response: bool) -> DiagnosisResponse:
+    def answer(self, symptom: str, response: bool, mode: Optional[str] = None) -> DiagnosisResponse:
         """
         Record the patient's yes/no answer to a follow-up question and
         continue the diagnostic loop.
@@ -337,12 +344,17 @@ class DiagnosisOrchestrator:
         response : bool
             ``True`` — patient confirms the symptom.
             ``False`` — patient denies the symptom.
+        mode : str, optional
+            Question generation mode ("graph" or "biomistral").
 
         Returns
         -------
         DiagnosisResponse
             Either QUESTION_REQUIRED or DIAGNOSIS_READY.
         """
+        if mode:
+            self._question_mode = mode
+
         self._state.turn_count += 1
         self._state.current_question = None
 

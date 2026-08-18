@@ -23,7 +23,7 @@ class BioMistralClient:
         self,
         endpoint: Optional[str] = None,
         model_name: Optional[str] = None,
-        timeout: int = 120,
+        timeout: int = 5,
     ):
         self.endpoint = endpoint or os.getenv("BIOMISTRAL_ENDPOINT", "http://localhost:11434/api/generate")
         self.model_name = model_name or os.getenv("BIOMISTRAL_MODEL", "hf.co/BioMistral/BioMistral-7B-GGUF")
@@ -78,7 +78,12 @@ class BioMistralClient:
                         if res_text and len(res_text.strip()) > 30:
                             duration = time.time() - start_time
                             return res_text, duration
-            except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError, OSError):
+            except urllib.error.URLError as err:
+                # If connection refused or server not running, don't retry other model names
+                if isinstance(err.reason, (ConnectionRefusedError, OSError)):
+                    break
+                continue
+            except (urllib.error.HTTPError, TimeoutError, OSError):
                 continue
 
         # Fallback generator adhering to anti-hallucination rules

@@ -1,0 +1,359 @@
+Patient ID: 174
+
+Clinical History & Examination:
+Name:  ___                Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: NEUROLOGY
+ 
+Allergies: 
+Patient recorded as having No Known Allergies to Drugs
+ 
+Attending: ___
+ 
+Chief Complaint:
+dizziness and leg weakness
+ 
+Major Surgical or Invasive Procedure:
+None
+ 
+History of Present Illness:
+Ms. ___ is a ___ woman with a history of L frontal 
+AVM, PCom aneurysm s/p clipping, and seizures who presents with 
+dizziness and leg weakness and who was found on head CT to have 
+a possible ICH. She had been complaining of intermittent 
+lightheadedness for the past ___ days, but today she had an 
+acute episode as follows. She was walking in from the living 
+room after speaking with her husband, and when she got into the 
+kitchen, she suddenly began to walk "as if I was drunk." It was 
+"not that the room was spinning, but that I was off." She was 
+suddenly slurring her speech, speaking "like my tongue was fat." 
+Her legs suddenly gave way - she is unsure whether one leg or 
+the other or both - and she slumped (did not fall) to the
+ground, sitting on the floor. She managed to get into a chair 
+with the help of her son, who pushed her into the bathroom. 
+There, she tried to get up, but slipped, falling forwards and 
+hitting the bridge of her nose on a towel rack. She then got 
+onto the toilet and urinated without difficulty. 
+.
+She called Dr. ___ epileptologist, who understood what 
+she was saying despite the dysarthria and who advised she come 
+to the ED. In the ambulance, her speech returned slowly to 
+normal after ___ minutes, and in the ED she has been able to 
+ambulate on her own power. 
+.  
+On neuro ROS, Ms. ___ reports mild headache after hitting 
+the towel rack. She has had mild stable diplopia on right gaze 
+since ___. Other than the above, she denies loss of vision, 
+dysphagia, tinnitus or hearing difficulty. Denies difficulties 
+comprehending speech.  Denies focal numbness, parasthesiae. No 
+bowel or bladder incontinence or retention. 
+.
+On general review of systems, she reports a recent pneumonia, 
+having been treated for a week with ciprofloxacin and then a 
+week of something else she doesn't recall. She denies recent (in 
+the last 10 days) fever or chills.  No night sweats or recent 
+weight loss or gain. Denies cough, shortness of breath.  Denies 
+chest pain or tightness, palpitations.  Denies nausea, vomiting,
+diarrhea, constipation or abdominal pain.  No recent change in 
+bowel or bladder habits.  No dysuria.  Denies arthralgias or 
+myalgias. Denies rash.
+ 
+Past Medical History:
+- Epilepsy, complex-partial; followed by Dr. ___ seizures
+characterized by head turn to the right with impaired ability to
+speak but maintains awareness; this lasts for ___ minutes,
+followed by emotional crying, and then headache and nausea. Last
+seizure was > ___ years ago.
+- AVM, Left frontal, s/p Proton beam radiation at ___ in ___ 
+and
+again ___
+- PCom aneurysm s/p clipping at ___ in ___
+- Hyperchol
+- Lumbar disc herniation, presented with left sciatic pain but
+none recently
+
+ 
+Social History:
+___
+Family History:
+Both parents alive with COPD but no known neurologic disorders.
+
+ 
+Physical Exam:
+Physical Exam: 
+Vitals: T: 97.7 P: 74 R: 16 BP: 150/80 SaO2: 99%RA
+General: Awake, cooperative, NAD. 
+HEENT: NC/AT, no scleral icterus noted, MMM, no lesions noted in 
+oropharynx 
+Neck: Supple, no carotid bruits appreciated. No nuchal rigidity 
+Pulmonary: Lungs CTA bilaterally without R/R/W 
+Cardiac: RRR, nl. S1S2, no M/R/G noted 
+Abdomen: soft, NT/ND, normoactive bowel sounds, no masses or 
+organomegaly noted
+Extremities: No C/C/E bilaterally, 2+ radial, DP pulses 
+bilaterally. 
+Skin: no rashes or lesions noted. 
+.
+Neurologic: 
+-Mental Status: Alert, oriented x 3.  Able to relate history 
+without difficulty.  Attentive, able to name ___ backward 
+without difficulty.  Language is fluent with intact repetition 
+and comprehension.  Normal prosody.  There were no paraphasic 
+errors. Pt. was able to name both high and low frequency 
+objects.  Able to read without difficulty.  Speech was not 
+dysarthric. Able to
+follow both midline and appendicular commands. There was no 
+evidence of apraxia or neglect. 
+.  
+-Cranial Nerves: 
+I: Olfaction not tested.  
+II: PERRL 5 to 2mm and brisk.  VFF to confrontation. Funduscopic 
+exam revealed no papilledema, exudates, or hemorrhages. 
+III, IV, VI: EOMI without nystagmus; she complained of 
+blurriness on right gaze but not true diplopia.  Normal 
+saccades. 
+V: Facial sensation intact to light touch. 
+VII: No facial droop, facial musculature symmetric. 
+VIII: Hearing intact to finger-rub bilaterally.  
+IX, X: Palate elevates symmetrically.  
+XI: ___ strength in trapezii and SCM bilaterally. 
+XII: Tongue protrudes in midline.
+.
+-Motor: Normal bulk, tone throughout. No pronator drift 
+bilaterally. 
+No adventitious movements, such as tremor, noted. No asterixis 
+noted. 
+.
+  Delt Bic Tri WrE FFl FE IO IP Quad Ham TA ___ 
+L  5    ___   ___  5   5    5  5     5     5   5 
+R  5    ___   ___  5   5    5  5     5     5   5 
+Initially poor effort with bilateral IP but improved to full 
+strength with encouragement.
+.
+-Sensory: Diminished vibratory sense at bilateral great toes. 
+Otherwise, no deficits to light touch, pinprick, cold sensation, 
+or proprioception throughout. No extinction to DSS. 
+.
+-DTRs: 
+  Bi Tri ___ Pat Ach 
+L  2  2    2    2   1 
+R  2  2    2    2   1 
+.
+Plantar response was flexor bilaterally. 
+.
+-Coordination: No intention tremor, no dysdiadochokinesia noted. 
+No dysmetria on FNF or HKS bilaterally. 
+.
+-Gait: Good initiation. Slightly wide based with occasional 
+sways that seem exaggerated; she has no actual ataxia and does 
+not appear to be close to losing her balance. Refuses to walk in 
+tandem, saying she hasn't been able to do that since the ___. 
+Sways with Romberg testing. 
+ 
+Pertinent Results:
+Admission Labs:
+.
+___ 09:30PM   PHENOBARB-12.7 PHENYTOIN-20.0
+___ 07:20AM   PHENYTOIN-20.6*
+.
+___ 09:30PM   GLUCOSE-100 UREA N-19 CREAT-0.9 SODIUM-139 
+POTASSIUM-4.5 CHLORIDE-102 TOTAL CO2-29 ANION GAP-13
+___ 09:30PM   CK(CPK)-73 cTropnT-<0.01
+___ 09:30PM   WBC-10.8 RBC-4.60 HGB-14.0 HCT-42.7 MCV-93 
+MCH-30.5 MCHC-32.9 RDW-13.3 PLT COUNT-310
+___ 09:30PM   NEUTS-53.6 ___ MONOS-6.1 EOS-4.7* 
+BASOS-0.8
+.
+MRI/A Head and Neck:
+No evidence for acute ischemia, mass effect, shift of normally 
+midline 
+structures or hydrocephalus. Brain MRA slightly limited due to 
+susceptibility artifacts from PCOM clip. However, no evidence 
+for focal stenosis, aneurysmal dilatation or dissection of the 
+clearly visualized vessels. Normal MRA neck. 
+.
+HEAD CT WITHOUT IV CONTRAST: In the site of prior embolization 
+for 
+arteriovenous malformation in the left frontal lobe, a 2.4 x 2.5 
+cm hemorrhage has occurred, and has an acute appearance (2:18). 
+Superficial to this, the site of left frontal prior craniectomy 
+is identified. There is no significant mass effect or shift of 
+normally midline structures. There is no evidence of herniation. 
+There is no evidence of hydrocephalus. There are coils in the 
+left ICA at the site of previous aneurysm feeding the AVM. The 
+visualized paranasal sinuses demonstrate right maxillary sinus 
+opacification as well as bilateral ethmoid sinus opacification. 
+Soft tissues are unremarkable. 
+.  
+IMPRESSION: Acute hemorrhage involving the left frontal lobe at 
+the site of prior embolization of AVM. Findings posted to the ED 
+dashboard at the time of scan completion and marked urgent. 
+.  
+NOTE ADDED AT ATTENDING REVIEW: The left frontal hyperdensity 
+noted above does not appear to reflect acute hemorrhage. Rather, 
+it appears to be a combination of blood pool in dilated vessels, 
+embolic material, some degree of vascular calcification, and 
+perhaps hemosiderin staining of the brain. 
+ 
+Brief Hospital Course:
+Pt. was admitted to the Stroke service after an episode where 
+she felt dizzy and off-balance and like she had "jello legs."  
+Initial head CT was read as concerning for some areas of 
+hemorrhage around her known L frontotemporal AVM, but on 
+attending review it was felt that this was actually a 
+combination of blood pooling in dilated vessels, embolic 
+material, some degree of vascular calcification, and perhaps 
+hemosiderin staining of the brain (i.e the by-products of the 
+radiation she'd received to the AVM).  An MRI of the head was 
+performed to rule out posterior circulation infarct, and was 
+negative for any evidence of acute ischemia (see report above)
+.
+A random Dilatin trough in the ED was 20, and on further review 
+with her in the morning she reported the symptoms started about 
+90 minutes after taking her 300 mg evening dose of Dilantin.  On 
+exam the next morning she had coarse bilateral end-gaze 
+nystagmus and gait ataxia which were both felt to be c/w 
+Dilantin toxicity.  Dilantin trough the next morning was 20 
+(corrected to 26.4 given Albumin of 3.4)  She reported that in 
+the last 2 weeks she had started a statin, and had taken 2 
+different antibiotics for pneumonia (Cipro and another she 
+couldn't remember).  It was felt that these added medications 
+were changing her Dilantin metabolism.  Her afternoon and 
+evening doses were held, and on HOD #2 her trough was down to 
+15.  Her gait was much improved.  Her case was discussed with 
+Dr. ___ outpatient epileptologist, and her Dilantin 
+dose was decreased to 200 mg BID (from ___  She was 
+asked to have levels checked twice a week and faxed to Dr. 
+___.  She has follow up scheduled with him in 2 months.
+
+ 
+Medications on Admission:
+Dilantin ___
+Lamictal ___
+Keppra 1000 mg po bid
+Phenobarbital 60 mg po bid
+Simvastatin 20 mg po daily
+
+ 
+Discharge Medications:
+1. LaMOTrigine 150 mg Tablet Sig: One (1) Tablet PO BID (2 times 
+a day): in the morning and afternoon.  
+2. Lamotrigine 100 mg Tablet Sig: Three (3) Tablet PO HS (at 
+bedtime).  
+3. Simvastatin 10 mg Tablet Sig: Two (2) Tablet PO DAILY 
+(Daily).  
+4. Phenobarbital 30 mg Tablet Sig: Two (2) Tablet PO BID (2 
+times a day).  
+5. Phenytoin Sodium Extended 100 mg Capsule Sig: Two (2) Capsule 
+PO BID (2 times a day).
+Disp:*120 Capsule(s)* Refills:*2*
+6. Levetiracetam 500 mg Tablet Sig: Two (2) Tablet PO BID (2 
+times a day).  
+7. Outpatient Lab Work
+Please have a Dilantin level drawn twice a week, on ___ and 
+___, between ___ and ___, and have the results 
+faxed to Dr. ___ at ___.
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+Dilantin toxicity
+ 
+Discharge Condition:
+Stable, Dilantin level in a therapeutic range (15) and walking 
+steadily with no assistance
+ 
+Discharge Instructions:
+You were admitted after an episode of dizziness and feeling off 
+balance.  We found that your Dilantin level was high, and we 
+think this was the cause of the symptoms.  You were on a course 
+of antibiotics recently for pneumonia, and these may have 
+interacted with the coumadin and made the levels higher.  You 
+had an MRI of the head which did not show any evidence of 
+stroke.
+
+We spoke to Dr. ___ he recommended decreasing your dose 
+of Dilantin to 200 mg twice a day.  You should have a Dilantin 
+level drawn twice a week for the next few weeks to make sure 
+your levels stabilize.  You should have it drawn just before you 
+take your dose (a trough level)
+
+Please call your doctor or go to the ER if you develop any 
+further dizziness, nausea, vomiting, trouble walking, blurry 
+vision, double vision, or any other symptoms that concern you.
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Female
+- **Service:** Neurology
+- **Attending:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Dizziness and leg weakness
+
+**History of Present Illness:**
+- Patient with a history of left frontal AVM, PCom aneurysm s/p clipping, and seizures presented with dizziness and leg weakness. Initial head CT suggested possible ICH, but further review indicated no acute hemorrhage. Symptoms included slurred speech and leg weakness, resolving en route to the ED.
+
+**Past Medical History:**
+- Epilepsy, complex-partial
+- AVM, left frontal, s/p Proton beam radiation
+- PCom aneurysm s/p clipping
+- Hypercholesterolemia
+- Lumbar disc herniation
+
+**Physical Exam:**
+- Vitals: T: 97.7, P: 74, R: 16, BP: 150/80, SaO2: 99%RA
+- General: Awake, cooperative, NAD
+- HEENT: NC/AT, MMM, no lesions
+- Neck: Supple, no bruits, no rigidity
+- Pulmonary: CTA bilaterally
+- Cardiac: RRR, no M/R/G
+- Abdomen: Soft, NT/ND, normoactive bowel sounds
+- Extremities: No C/C/E, 2+ pulses
+- Neurologic: Alert, oriented x3, fluent language, no dysarthria, intact cranial nerves, normal motor and sensory exams, slight gait ataxia
+
+**Pertinent Results:**
+- **Labs:** Elevated Dilantin levels (20, corrected to 26.4)
+- **Imaging:** MRI negative for acute ischemia; head CT showed no acute hemorrhage but noted changes from prior AVM treatment
+
+**Hospital Course:**
+- Admitted for dizziness and leg weakness. Initial concern for hemorrhage was ruled out. Symptoms attributed to Dilantin toxicity, likely exacerbated by recent antibiotic use. Dilantin dose adjusted, and levels monitored. Symptoms improved with dose adjustment.
+
+**Discharge Medications:**
+1. Lamotrigine 150 mg PO BID
+2. Lamotrigine 100 mg PO HS
+3. Simvastatin 20 mg PO daily
+4. Phenobarbital 60 mg PO BID
+5. Phenytoin Sodium Extended 200 mg PO BID
+6. Levetiracetam 1000 mg PO BID
+
+**Discharge Diagnosis:**
+- Dilantin toxicity
+
+**Discharge Condition:**
+- Stable, Dilantin level therapeutic, walking steadily
+
+**Discharge Instructions:**
+- Monitor Dilantin levels twice a week
+- Report any further dizziness, nausea, vomiting, trouble walking, blurry vision, or other concerning symptoms
+
+**Follow-up:**
+- Scheduled with outpatient epileptologist in 2 months
+
+**Discharge Disposition:**
+- Home

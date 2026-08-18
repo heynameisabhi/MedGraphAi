@@ -1,0 +1,345 @@
+Patient ID: 103
+
+Clinical History & Examination:
+Name:  ___                   Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: UROLOGY
+ 
+Allergies: 
+No Known Allergies / Adverse Drug Reactions
+ 
+Attending: ___.
+ 
+Chief Complaint:
+nephrolithiasis, acute kidney injury
+ 
+Major Surgical or Invasive Procedure:
+Cystoscopy, left ureteral stent placement.
+
+ 
+History of Present Illness:
+___ yo diabetic male, found to have at least 2 separate left 
+ureteral stones, 4 mm at left UVJ and 6 mm at proximal ureter. 
+His UA is unremarkable and he is without fevers. His creatinine 
+is elevated to 1.4 on arrival and 1.5 on recheck after fluids. 
+Discussed this with the patient, and ultimately recommended
+cystoscopy and placement of left ureteral stent for 
+decompression given his elevated creatinine.
+ 
+Past Medical History:
+Problems  (Last Verified - None on file):
+DIABETES TYPE II                                                
+NEPHROLITHIASIS                                                 
+
+Surgical History  (Last Verified - None on file):
+No Surgical History currently on file.   
+ 
+Social History:
+___
+Family History:
+No Family History currently on file.         
+
+ 
+Physical Exam:
+WdWn male, NAD, AVSS
+Interactive, cooperative
+Abdomen soft, Nt/Nd
+Lower extremities w/out edema or pitting and no report of calf 
+pain
+
+ 
+Pertinent Results:
+___ 10:36PM BLOOD WBC-10.1* RBC-5.54 Hgb-14.2 Hct-44.0 
+MCV-79* MCH-25.6* MCHC-32.3 RDW-12.9 RDWSD-36.7 Plt ___
+
+___ 10:36PM BLOOD Neuts-64.3 ___ Monos-6.9 Eos-2.9 
+Baso-0.4 Im ___ AbsNeut-6.50* AbsLymp-2.49 AbsMono-0.70 
+AbsEos-0.29 AbsBaso-0.04
+
+___ 06:28AM BLOOD Glucose-193* UreaN-13 Creat-1.4* Na-143 
+K-4.9 Cl-107 HCO3-24 AnGap-12
+___ 05:39AM BLOOD Glucose-91 UreaN-15 Creat-1.5* Na-139 
+K-4.8 Cl-102 HCO3-24 AnGap-13
+___ 10:36PM BLOOD Glucose-260* UreaN-18 Creat-1.4* Na-135 
+K-4.6 Cl-99 HCO3-18* AnGap-18
+
+___ 10:36PM BLOOD ALT-23 AST-14 AlkPhos-93 TotBili-0.2
+
+___ 06:28AM BLOOD Calcium-8.8 Mg-2.0
+
+___ 10:36PM BLOOD Albumin-4.0
+
+___ 03:16AM BLOOD Lactate-1.6
+
+___ 12:35AM URINE Color-Yellow Appear-Clear Sp ___
+___ 12:35AM URINE Blood-SM* Nitrite-NEG Protein-TR* 
+Glucose-1000* Ketone-NEG Bilirub-NEG Urobiln-NEG pH-6.0 
+Leuks-NEG
+___ 12:35AM URINE RBC-14* WBC-3 Bacteri-FEW* Yeast-NONE 
+Epi-<1
+___ 12:35AM URINE Mucous-RARE*
+
+___ 01:05PM OTHER BODY FLUID STONE ANALYSIS-PND
+
+___ 12:35 am URINE
+
+                            **FINAL REPORT ___
+
+   URINE CULTURE (Final ___: 
+      ESCHERICHIA COLI.    10,000-100,000 CFU/mL. 
+         PRESUMPTIVE IDENTIFICATION. 
+         Cefazolin interpretative criteria are based on a dosage 
+regimen of
+         2g every 8h. 
+
+                              SENSITIVITIES: MIC expressed in 
+MCG/ML
+                      
+_________________________________________________________
+                             ESCHERICHIA COLI
+                             |   
+AMPICILLIN------------     4 S
+AMPICILLIN/SULBACTAM--   <=2 S
+CEFAZOLIN-------------   <=4 S
+CEFEPIME--------------   <=1 S
+CEFTAZIDIME-----------   <=1 S
+CEFTRIAXONE-----------   <=1 S
+CIPROFLOXACIN---------<=0.25 S
+GENTAMICIN------------   <=1 S
+MEROPENEM-------------<=0.25 S
+NITROFURANTOIN--------  <=16 S
+PIPERACILLIN/TAZO-----   <=4 S
+TOBRAMYCIN------------   <=1 S
+TRIMETHOPRIM/SULFA----   <=1 S
+
+ 
+Brief Hospital Course:
+Mr. ___ is known to Dr. ___ previous treatment of 
+uric acid renal stones. He has had ___ days of vomiting and left 
+flank pain and came to the emergency room last night.  CT scan 
+revealed proximal and distal left ureteral stones.  His 
+creatinine was elevated from baseline of ___.  Based on his 
+constellation of
+symptoms and the acute kidney injury, we decided to bring him to 
+the operating room today for left ureteral stent placement.  He 
+was taken urgently for obstructing left ureteral stones with 
+acute kidney injury and underwent cystoscopy, left ureteral 
+stent placement. He tolerated the procedure well and recovered 
+in the PACU before transfer to the general surgical floor. See 
+the dictated operative note for full details. Overnight, the 
+patient was hydrated with intravenous fluids and received 
+appropriate perioperative prophylactic antibiotics.  Intravenous 
+fluids and Flomax were given to help facilitate passage of 
+stones but toradol was held given his acute kidney injury. On 
+POD1 his creatinine bumped to 1.6 from 1.4. At discharge on 
+POD1, patients pain was controlled with oral pain medications, 
+tolerating regular diet, ambulating without assistance, and 
+voiding without difficulty.  He was explicitly advised to follow 
+up for future procedures to include ureteral stent 
+removal/exchange, definitive stone management.  He was 
+discharged with antibiotics and sodium bicarb tablets and 
+advised to have a recheck of his lab work in ___ days after 
+discharge. 
+ 
+Medications on Admission:
+The Preadmission Medication list may be inaccurate and requires 
+futher investigation.
+1. MetFORMIN (Glucophage) 1000 mg PO BID 
+2. GlipiZIDE 20 mg PO DAILY 
+3. Januvia (SITagliptin) 100 mg oral DAILY 
+
+ 
+Discharge Medications:
+1.  Acetaminophen 650 mg PO Q6H:PRN Pain - Mild  
+2.  Cephalexin 250 mg PO Q6H Duration: 7 Days 
+RX *cephalexin 250 mg ONE tablet(s) by mouth Q6hrs Disp #*28 
+Tablet Refills:*0 
+3.  Docusate Sodium 100 mg PO BID 
+RX *docusate sodium 100 mg ONE capsule(s) by mouth twice a day 
+Disp #*60 Capsule Refills:*0 
+4.  OxyCODONE (Immediate Release) 5 mg PO Q4H:PRN Pain - 
+Moderate 
+RX *oxycodone 5 mg ONE tablet(s) by mouth Q4hrs Disp #*10 Tablet 
+Refills:*0 
+5.  Pravastatin 80 mg PO DAILY  
+6.  Sodium Bicarbonate 650 mg PO TID 
+RX *sodium bicarbonate 650 mg ONE tablet(s) by mouth three times 
+a day Disp #*28 Tablet Refills:*0 
+7.  Tamsulosin 0.4 mg PO QHS 
+RX *tamsulosin 0.4 mg ONE capsule(s) by mouth DAILY Disp #*30 
+Capsule Refills:*0 
+8.  amLODIPine 10 mg PO DAILY  
+9.  Aspirin 81 mg PO DAILY  
+10.  GlipiZIDE 20 mg PO DAILY  
+11.  Januvia (SITagliptin) 100 mg oral DAILY  
+12.  MetFORMIN (Glucophage) 1000 mg PO BID  
+13.Outpatient Lab Work
+Please have repeat lab work (Chem 7) through your PCP ___ ___ 
+days after discharge (to check your kidney function). Call to 
+arrange when you get home today. 
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+nephrolithiasis; Obstructing left ureteral stones
+acute kidney injury
+urinary tract infection (E.Coli)
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+ 
+Discharge Instructions:
+-You can expect to see occasional blood in your urine and to 
+possibly experience some urgency and frequency over the next 
+month;  this may be related to the passage of stone fragments or 
+the indwelling ureteral stent.
+
+-The kidney stone may or may not have been removed AND/or there 
+may fragments/others still in the process of passing.
+
+-You may experience some pain associated with spasm of your 
+ureter.; This is normal. Take the narcotic pain medication as 
+prescribed if additional pain relief is needed.
+
+-Ureteral stents MUST be removed or exchanged and therefore it 
+is IMPERATIVE that you follow-up as directed. 
+
+-Do not lift anything heavier than a phone book (10 pounds) 
+
+-You may continue to periodically see small amounts of blood in 
+your urine--this is normal and will gradually improve
+
+-Resume your pre-admission/home medications EXCEPT as noted. You 
+should ALWAYS call to inform, review and discuss any medication 
+changes and your post-operative course with your primary care 
+doctor. 
+
+-For pain control, try TYLENOL FIRST, then ibuprofen, and then 
+take the narcotic pain medication as prescribed if additional 
+pain relief is needed.
+
+-You may be given prescriptions for a stool softener and/or a 
+gentle laxative. These are  over-the-counter medications that 
+may be health care spending account reimbursable. 
+
+-Colace (docusate sodium) may have been prescribed to avoid 
+post-surgical constipation or constipation related to use of 
+narcotic pain medications. Discontinue if loose stool or 
+diarrhea develops. Colace is a stool-softener, NOT a laxative.
+
+-Senokot (or any gentle laxative) may have been prescribed to 
+further minimize your risk of constipation. 
+
+-Do not eat constipating foods for ___ weeks, drink plenty of 
+fluids to keep hydrated
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Male
+- **Service:** Urology
+- **Attending:** [Redacted]
+
+**Admission and Discharge:**
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Nephrolithiasis
+- Acute kidney injury
+
+**Major Procedure:**
+- Cystoscopy and left ureteral stent placement
+
+**History of Present Illness:**
+- Diabetic male with two left ureteral stones (4 mm at UVJ, 6 mm at proximal ureter)
+- Elevated creatinine (1.4 on arrival, 1.5 after fluids)
+- Underwent cystoscopy and stent placement for decompression
+
+**Past Medical History:**
+- Diabetes Type II
+- Nephrolithiasis
+
+**Physical Exam:**
+- Well-developed, well-nourished male, no acute distress
+- Abdomen soft, non-tender
+- No edema or calf pain in lower extremities
+
+**Pertinent Results:**
+- Elevated creatinine (1.4-1.5)
+- Blood glucose levels varied (91-260)
+- Urine culture positive for E. coli, sensitive to multiple antibiotics
+
+**Brief Hospital Course:**
+- Presented with vomiting and left flank pain
+- CT scan showed left ureteral stones
+- Elevated creatinine from baseline
+- Underwent urgent cystoscopy and stent placement
+- Post-op: Hydrated with IV fluids, given antibiotics, and Flomax
+- Creatinine increased to 1.6 on POD1
+- Discharged with controlled pain, tolerating diet, ambulating, and voiding well
+
+**Medications on Admission:**
+- Metformin 1000 mg PO BID
+- Glipizide 20 mg PO Daily
+- Januvia 100 mg PO Daily
+
+**Discharge Medications:**
+1. Acetaminophen 650 mg PO Q6H PRN
+2. Cephalexin 250 mg PO Q6H for 7 days
+3. Docusate Sodium 100 mg PO BID
+4. Oxycodone 5 mg PO Q4H PRN
+5. Pravastatin 80 mg PO Daily
+6. Sodium Bicarbonate 650 mg PO TID
+7. Tamsulosin 0.4 mg PO QHS
+8. Amlodipine 10 mg PO Daily
+9. Aspirin 81 mg PO Daily
+10. Glipizide 20 mg PO Daily
+11. Januvia 100 mg PO Daily
+12. Metformin 1000 mg PO BID
+
+**Discharge Disposition:**
+- Home
+
+**Discharge Diagnosis:**
+- Nephrolithiasis
+- Obstructing left ureteral stones
+- Acute kidney injury
+- Urinary tract infection (E. coli)
+
+**Discharge Condition:**
+- Mental Status: Clear and coherent
+- Level of Consciousness: Alert and interactive
+- Activity Status: Ambulatory, independent
+
+**Discharge Instructions:**
+- Expect occasional blood in urine, urgency, and frequency
+- Pain from ureteral spasm is normal; use prescribed pain medication
+- Follow up for ureteral stent removal/exchange
+- Avoid lifting heavy objects
+- Resume pre-admission medications except as noted
+- For pain, use Tylenol first, then ibuprofen, then narcotic if needed
+- Use stool softeners or laxatives as prescribed to prevent constipation
+- Drink plenty of fluids and avoid constipating foods
+
+**Follow-up Instructions:**
+- Repeat lab work (Chem 7) through PCP in [Redacted] days after discharge
+
+**Note:** The patient was advised to follow up for future procedures and to recheck lab work post-discharge.

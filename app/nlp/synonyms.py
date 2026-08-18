@@ -1,6 +1,7 @@
 SYMPTOM_SYNONYMS = {
 
     # ── Temperature / Fever ───────────────────────────────────────────────
+    "fever":                    "Fever",
     "temperature":              "Fever",
     "high temperature":         "Fever",
     "running a fever":          "Fever",
@@ -18,6 +19,7 @@ SYMPTOM_SYNONYMS = {
     "excessive sweating":       "Hyperhidrosis",
 
     # ── Respiratory ───────────────────────────────────────────────────────
+    "cough":                    "Cough",
     "difficulty breathing":     "Dyspnea",
     "breathlessness":           "Dyspnea",
     "shortness of breath":      "Dyspnea",
@@ -48,6 +50,7 @@ SYMPTOM_SYNONYMS = {
     "sneezy":                   "Sneezing",
 
     # ── Neurological ─────────────────────────────────────────────────────
+    "headache":                 "Headache",
     "migraine":                 "Headache",
     "severe headache":          "Headache",
     "pounding headache":        "Headache",
@@ -101,6 +104,8 @@ SYMPTOM_SYNONYMS = {
     "stutter":                  "Stuttering",
 
     # ── Cardiac ───────────────────────────────────────────────────────────
+    "chest pain":               "Chest Pain",
+    "chestpain":                "Chest Pain",
     "chest tightness":          "Chest Pain",
     "chest pressure":           "Chest Pain",
     "heart pain":               "Angina Pectoris",
@@ -114,6 +119,8 @@ SYMPTOM_SYNONYMS = {
     "skipping heartbeat":       "Arrhythmias",
 
     # ── Gastrointestinal ─────────────────────────────────────────────────
+    "stomachache":              "Abdominal Pain",
+    "bellyache":                "Abdominal Pain",
     "stomach ache":             "Abdominal Pain",
     "belly pain":               "Abdominal Pain",
     "stomach pain":             "Abdominal Pain",

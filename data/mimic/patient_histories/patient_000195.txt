@@ -1,0 +1,652 @@
+Patient ID: 195
+
+Clinical History & Examination:
+Name:  ___                 Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: MEDICINE
+ 
+Allergies: 
+Percocet / Morphine / Codeine / Demerol / Iodine-Iodine 
+Containing
+ 
+Attending: ___.
+ 
+Chief Complaint:
+dyspnea
+ 
+Major Surgical or Invasive Procedure:
+R thoracentesis
+Right heart cath x2
+Swan placement and removal x2
+PICC line placement and removal
+ 
+History of Present Illness:
+___ w/ PMH significant for CHF (LVEF 30% in ___, ESRD s/p 
+renal transplant in ___, type 1 diabetes, CAD, hld, and recent 
+admission at ___ for CHF and possible RLL pneumonia, d/c on 
+___, recent admission to ___ for CHF exacerbation, now 
+representing with dyspnea, hypoxia, concern for CHF 
+exacerbation.
+ 
+A summary of recent medical history is as follow: on ___ she 
+presented to ___ in ___ for CHF 
+exacerbation (BNP of 8265). Diuresis was limited due to change 
+in cr from 1.4 to 2.0 after several days of diuretics. OSH 
+report Pt was 100.7 kg on admission on ___ kg on 
+discharge on ___. She was discharged on torsemide 40mg po bid 
+(was on furosemide 120mg po qam and 80mg po qpm) and 
+spironolactone 25mg po bid (new). At home she has had worsening 
+dyspnea despite taking medications as prescribed. She reports 
+increasing edema, dyspnea, orthopnea. Pt denies fevers, chest 
+pain, cough, any myalgias. On admission ___ pt found to have 
+BNP 10902, CXR suggestive of volume overload w/ R pleural 
+effusion. She was diuresed with lasix 80mg IV for a few doses 
+and then discharged on PO torsemide 60mg qam and 40mg qpm with 
+plans to follow-up ___ outpt cardiologist for TTE showing 
+worsening EF (30->25%).
+ 
+Pt now complaining that ___ night she started having SOB, 
+wheezing, and suprapubic pressure. She used nebs which helped 
+but did not completely resolve the pain. ___ came yesterday and 
+wanted to send the pt to her PCP, however she became very 
+dyspneic and fatigued, couldn't move her arms. The husband 
+called ___ and she was taken to ___ where the pt 
+had a u/a which was clean, BNP 12449. Unclear from paperwork 
+what was done for her there. She was transferred to ___ ED.
+ 
+The pt was transferred to ___ and initial vitals in the ED 
+were 98.0 80 127/85 20 98% 2L. Labs revealed a K of 5.7, BUN/Cr 
+44/1.4, trop 0.02 and a BNP 11008. Her CXR prelim read was 
+significant for large right sided pleural effusion. She was 
+given furosemide 80 mg IV x1 but urine output was not recorded 
+due to difficulties measuring urine.
+On the floor: 97.5 152/90 88 20 98%RA. The pt states she is 
+improved but not back to baseline. Pt denies medication 
+non-adherence, inc fluid intake or dietary indiscretion.
+REVIEW OF SYSTEMS:
+(+) per HPI
+(-) fever, chills, night sweats, headache, vision changes, 
+rhinorrhea, congestion, sore throat, nausea, vomiting, 
+constipation, BRBPR, melena, hematochezia, dysuria, hematuria. 
+ 
+Past Medical History:
+-CAD s/p CABG ___, s/p coronary angiography in ___ showing
+native 3VD but patent vv grafts (2) and patent LIMA-LAD. T
+-systolic CHF w/ EF 35-45% in ___
+-pacemaker implanted, unclear type
+-chronic kidney disease s/p transplant ___
+-HTN
+-hyperlipidemia
+-PVD s/p b/l BKAs
+-type 1 diabetes
+-osteoporosis
+-Peripheral neuropathy 
+ 
+Social History:
+___
+Family History:
+-DM on mother's side.
+ 
+Physical Exam:
+On Admission:
+VS: 97.5 152/90 88 20 98%RA
+GENERAL: Hypervolemic, somewhat flat affect, setting in chair
+HEENT: NC/AT, PERRLA, EOMI, sclerae anicteric, MMM
+NECK: supple, obese
+LUNGS: R sided decreased breathsounds, no wheezes
+HEART: RRR, no MRG, nl S1-S2
+ABDOMEN: firm, nontender, mildly distended, edematous
+EXTREMITIES: bilateral BKA
+NEURO: awake, A&Ox3, CNs II-XII grossly intact, moving all 
+extremities
+
+On Discharge:
+VS: Temp: 98.4/97.6 HR: 74-84, RR: 20, BP: 118-145/63-73, O2 
+sat: 100% RA 
+I/O:  
+24h: 1140/2150
+8h: 300/100, BM x2
+Wt: 83.9 
+Tele: a paced
+___: ___
+Gen: A&Ox3, pleasant, in NAD
+HEENT: MM dry. OP clear. EOMI 
+NECK: Supple, No LAD. JVP difficult to assess
+CV: RRR, no murmurs 
+LUNGS: air exchange symmetric, CTAB
+ABD: NABS. Soft, NT, ND.    
+EXT: B/l BKA, trace thigh edema, trace left hand edema
+ 
+Pertinent Results:
+Admission labs:
+___ 12:30AM BLOOD WBC-8.6 RBC-5.16 Hgb-13.2 Hct-44.7 MCV-87 
+MCH-25.5* MCHC-29.4* RDW-15.9* Plt ___
+___ 12:30AM BLOOD Glucose-278* UreaN-44* Creat-1.4* Na-141 
+K-5.7* Cl-98 HCO3-28 AnGap-21*
+___ 12:40AM BLOOD CK(CPK)-29
+___ 12:30AM BLOOD ___
+___ 07:45AM BLOOD Calcium-9.4 Phos-4.9* Mg-2.2
+___ 05:55AM BLOOD tacroFK-2.8*
+
+Other Relevant Labs:
+___ 12:30AM BLOOD ___
+___ 12:30AM BLOOD cTropnT-0.02*
+___ 07:45AM BLOOD CK-MB-5 cTropnT-0.01
+___ 05:55AM BLOOD ___
+___ 12:40AM BLOOD CK-MB-2 cTropnT-0.08*
+___ 05:00AM BLOOD CK-MB-2 cTropnT-0.06*
+___ 02:27PM BLOOD CK-MB-6 cTropnT-0.29*
+___ 11:47PM BLOOD CK-MB-12* cTropnT-0.56*
+___ 05:47AM BLOOD CK-MB-13* MB Indx-15.3* cTropnT-0.72*
+___ 01:00PM BLOOD CK-MB-10 MB Indx-16.4* cTropnT-0.73*
+___ 12:12AM BLOOD CK-MB-6 cTropnT-0.72*
+___ 02:27PM BLOOD TSH-2.8
+___ 05:55AM BLOOD Anti-Tg-LESS THAN  Thyrogl-21
+___ 03:30AM BLOOD ___
+___ 05:45PM BLOOD RheuFac-11
+___ 06:00AM BLOOD Digoxin-0.6*
+
+Discharge Labs:
+___ 06:20AM BLOOD WBC-6.1 RBC-4.16* Hgb-10.8* Hct-34.1* 
+MCV-82 MCH-25.9* MCHC-31.6 RDW-17.2* Plt ___
+___ 06:20AM BLOOD Glucose-332* UreaN-102* Creat-2.2* Na-133 
+K-3.6 Cl-92* HCO3-25 AnGap-20
+___ 06:20AM BLOOD Calcium-9.6 Phos-4.6* Mg-2.1
+
+>> Imaging:
+___ CXR:
+IMPRESSION:  Enlarging right pleural effusion without pulmonary 
+edema.  Recommend obtaining PA and lateral chest radiograph. 
+
+___ Pleural fluid cytology:
+NEGATIVE FOR MALIGNANT CELLS.
+
+___ Renal Transplant Ultrasound:
+IMPRESSION: 
+Again the RIs are elevated compared to the previous examination 
+with diminshed diastolic flow. As well, there is increased peak 
+systolic velocity within the main renal artery.  
+
+CXR ___ IMPRESSION: 
+1.  A left-sided pacemaker remains in place.  A right subclavian 
+PICC line is unchanged.  The right internal jugular Swan-___ 
+catheter continues to be in the right pulmonary artery with the 
+tip somewhat distal and a pullback of 3-4 cm has been previously 
+conveyed to the house staff on ___ by Dr. ___, 
+but the position remains unchanged. The heart remains stably 
+enlarged. There has been some interval improvement in but there 
+is persistent mild pulmonary edema.  No pneumothorax is seen.  
+No focal airspace consolidation is seen to suggest pneumonia.  
+There is likely a layering right effusion with patchy streaky 
+right basilar opacities likely reflectiing compressive 
+atelectasis. 
+
+___:
+CARDIAC CATHETERIZATION:
+COMMENTS:     
+1. Resting hemodynamics revealed elevated left and right-sided 
+filling
+pressures. The RA pressure was elevated at a mean of 30 mmHg. 
+The mean
+PA pressure was elevated at 46 mmHg. The wedge pressure was 30 
+mmHg.
+2. The pulmonary artery oxygen saturation was low at 26%.
+3.  Cardiac index was 1.27 L/min/m2
+FINAL DIAGNOSIS:    
+1. Severe pulmonary hypertension.
+2. Marked elevation of the RA and PCW pressures.
+3. Markedly reduced cardiac index.
+4. Elevated PVR.
+
+___:
+ABD US: No ascites.
+
+___:
+RENAL TRANSPLANT US:
+1. Elevated intrarenal artery resistive indices, unchanged from 
+___, with diminished or no diastolic flow.  Increased peak 
+systolic velocity in the main renal artery, also unchanged.
+2. Tiny right perinephric fluid is new from ___.
+
+___ ___ BILATERAL: No evidence of bilateral lower extremity 
+DVT.  
+
+___: 
+CARDIAC CATHETERIZATION
+COMMENTS:      
+1. Selective resting hemodynamics revealed markedly elevated 
+left sided 
+filling pressure with mean PCWP 32mmHg.  Severe pulmonary 
+hypertension 
+with mean PA 55mmHg and PASP 85mmHg.  Cardiac output was low 
+normal 
+while on milrinone and dopamine infusions with arterial 
+oxygenation 
+obtained from pulse oximeter and assumped oxygen consumption. 
+FINAL DIAGNOSIS:     
+1. Markedly elevated left sided filling pressures. 
+2. Severe pulmonary hypertension (predominantly secondary to 
+left sided 
+pressures). 
+3. Low normal cardiac output while on milrinone and dobutamine 
+infusions. 
+
+>> Micro:
+BCX ___: neg
+
+___ 3:58 pm URINE      Source: Catheter. 
+URINE CULTURE (Final ___: 
+GRAM POSITIVE COCCUS(COCCI).    ~5000/ML. 
+
+___ 1:33 pm PLEURAL FLUID      PRO BNP. 
+GRAM STAIN (Final ___: 
+2+   ___ per 1000X FIELD):   POLYMORPHONUCLEAR LEUKOCYTES. 
+NO MICROORGANISMS SEEN. 
+FLUID CULTURE (Final ___:    NO GROWTH. 
+ANAEROBIC CULTURE (Final ___:    NO GROWTH. 
+
+___ 5:54 pm URINE      Source: ___. 
+URINE CULTURE (Final ___: 
+ENTEROCOCCUS SP..    10,000-100,000 ORGANISMS/ML.. 
+SENSITIVITIES: MIC expressed in MCG/ML
+_________________________________________________________
+                             ENTEROCOCCUS SP.
+                             |   
+AMPICILLIN------------   <=2 S
+NITROFURANTOIN--------  <=16 S
+TETRACYCLINE----------  =>16 R
+VANCOMYCIN------------     1 S
+.
+___ 5:20 pm URINE      Source: ___. 
+URINE CULTURE (Final ___: 
+ENTEROCOCCUS SP..    10,000-100,000 ORGANISMS/ML.. 
+IDENTIFICATION AND SENSITIVITIES PERFORMED ON CULTURE # 
+___
+(___). 
+.
+___ 9:45 pm Rapid Respiratory Viral Screen & Culture
+      Source: Nasopharyngeal swab. 
+Respiratory Viral Culture (Final ___: 
+No respiratory viruses isolated. Culture screened for 
+Adenovirus, Influenza A & B, Parainfluenza type 1,2 & 3, and 
+Respiratory Syncytial Virus..Detection of viruses other than 
+those listed above will only be performed on specific request. 
+Please call Virology at ___     within 1 week if 
+additional testing is needed. 
+
+Respiratory Viral Antigen Screen (Final ___: Negative for 
+Respiratory Viral Antigen. Specimen screened for: Adeno, 
+Parainfluenza 1, 2, 3, Influenza A, B, and RSV by 
+immunofluorescence. Refer to respiratory viral culture for 
+further information. 
+
+___ 11:32 pm URINE      Source: ___. 
+URINE CULTURE (Final ___: 
+KLEBSIELLA PNEUMONIAE.    >100,000 ORGANISMS/ML.. 
+Cefazolin interpretative criteria are based on a dosage regimen 
+of 2g every 8h. 
+SENSITIVITIES: MIC expressed in MCG/ML
+_________________________________________________________
+                             KLEBSIELLA PNEUMONIAE
+                             |   
+AMPICILLIN/SULBACTAM--     4 S
+CEFAZOLIN-------------   <=4 S
+CEFEPIME--------------   <=1 S
+CEFTAZIDIME-----------   <=1 S
+CEFTRIAXONE-----------   <=1 S
+CIPROFLOXACIN---------<=0.25 S
+GENTAMICIN------------   <=1 S
+MEROPENEM-------------<=0.25 S
+NITROFURANTOIN--------    32 S
+PIPERACILLIN/TAZO-----   <=4 S
+TOBRAMYCIN------------   <=1 S
+
+UCX ___: negative
+
+___ 6:00 pm CATHETER TIP-IV      Source: right PICC . 
+WOUND CULTURE (Preliminary):    No significant growth. 
+
+ 
+Brief Hospital Course:
+___ woman w/ PMH significant for CHF (LVEF 30% in ___, ESRD s/p 
+renal transplant in ___, type 1 diabetes, CAD, hld, and recent 
+admission at OSH for CHF and possible RLL pneumonia, d/c on 
+___, recent admission ___ for the CHF exacerbation, and 
+presenting to ___ with worsening SOB and hypervolemia.
+
+# Acute on chronic systolic CHF: Pt presented with dyspnea 
+likely flash pulmonary edema with unclear precipitant. Dyspnea 
+exacerbated by R pleural effusion. Symptoms improved with 
+diuresis, and with R thoracentesis with 1150cc fluid removed 
+___ have potential component of undiagnosed OSA she had 
+worsening hypoxia at night.  Patient was initially aggressively 
+diuresed with IV lasix.  However, patient developed fever and 
+hypotension on ___, so diuresis was discontinued (both lasix 
+and spironolactone).  Patient remained very volume overloaded on 
+physical exam, and her creatinine worsened.  The heart failure 
+service was consulted, she received right heart catheterization 
+___, which showed depressed cardiac index (1.2-1.9) and 
+elevated biventricular pressures as well as elevated PA 
+pressure, and she and was transferred to the CCU further 
+management with a swan in place. In the CCU, she was started on 
+milrinone and dopamine for inotropic support, and lasix drip for 
+diuresis. Her CI improved to > 2, however on ___ she was 
+found unresponsive in PEA after returning from the commode. She 
+has ROSC after 1 min of CPR, and then had evidence off unstable 
+A.fib/SVT. Dopamine and lasix were held temporarily, and were 
+restarted once she spontaneously converted to sinus rhythm. The 
+episode was attributed to vasovagal response and amiodarone was 
+subsequently discontinued without recurrence of atrial 
+fibrillation. She also received Metolazone 5mg BID to augment 
+diuresis; also acetazolamide. Her beta blocker, ACE-I, and 
+spironolactone were held in the setting of hypotension. 
+Pulmonary was consulted for evaluation of lung disease and 
+pulmonary hypertension and recommended above treatment and 
+outpatient PFTs. Dopamine weaned ___, lasix gtt weaned and 
+transitioned to PO torsemide ___, milrinone also weaned. Called 
+out ___. Coreg had been restarted. Digoxin started ___ for 
+inotropy. Her last CVP prior to removal of central line was 10. 
+Her creatinine subsequently rose to >3 on the floor on PO 
+torsemide so RHC repeated ___ which demonstrated markedly 
+elevated left sided filling pressures, severe pulmonary 
+hypertension, and low normal cardiac output while on milrinone 
+and dopamine infusions. She was transferred back the CCU where 
+she was continued on dopamine, milrinone and lasix drips with 
+___ again in place. Coreg discontinued and not restarted. Pt 
+diuresed for multiple days on this regimen and then milrinone 
+gtt was weaned. Swan was again discontinued and lasix gtt 
+stopped and transionted to PO torsemide. Pt called out to the 
+floor and dopamine subsequently weaned and discontinued. Pt's 
+creatinine remained stable off inotropic support. I/Os remained 
+even. When milrinone weaned off, hydralazine was uptitrated for 
+afterload reduction. Imdur continued at 60. As dopamine weaned, 
+hydral uptitrated further and Imdur subsequently uptitrated as 
+well. Spironolactone subsequently restarted. Prior to ___ CCU 
+transfer, Palliative care was consulted due to difficulty 
+managing pt's heart failure as it seemed pt may be inotrope 
+dependent in order to support renal functinon. Pt had multiple 
+meetings with the palliative care team to discuss such topics 
+and plan for future as prognosis relatively poor.
+
+# Acute on chronic renal failure: Patient is s/p renal 
+transplant. Cr baseline 1.3-1.5. Pt with fluctuating renal 
+function during long hospital course. Initial ___ prior to ___ 
+CCU transfer (Cr up to 3.4) thought ___ cardiogenic 
+hypoperfusion vs. infection/poor PO intake vs ATN in setting of 
+hypotension. Transplant US (___) showed increased resistive 
+index in the renal artery. FEUrea 18.3%, suggesting etiology was 
+pre-renal. She was treated with milrinone, dopamine, furosemide, 
+and Metolazone to augment urine output. Her ACE-I was held in 
+the setting of ___. She was continued on mycophenolate mofetil 
+and her tacrolimus was continued at goal trough of ___ 
+initially. Pt's renal function improved on inotropic support and 
+with lasix gtt. Cr improved to 1.8-2. Cr again rose to 3.2 on PO 
+torsemide and pt subsequently returned on CCU on inotropic 
+support. Cr improved to 2 range and was maintained as this level 
+after wean of inotropes. At the time of discharge, her Cr was 
+2.2. Tacro levels were monitored through the admission at the 
+direction of Transplant Nephrology.  Prior to discharge 
+Transplant Nephrology recommended increasing the dose of 
+tacrolimus. The patient will have tacro levels drawn by ___ 
+after discharge. 
+
+# UTIs: Pt with fever and hypotension on ___, started on 
+vanc/cefepime. Found to have ucx +enterococcus (___). CXR 
+unchanged from prior. Bcx without growth. No diarrhea to raise 
+concern for cdiff. +Myalgias concerning for flu, but DFA was 
+negative for influenza. Pt initially started on vanc/cefepime, 
+but when urine culture came back she was started on ampicillin 
+for 7 day course for complicated UTI until ___. The patient 
+developed an additional pansensitive Klebsiella UTI during this 
+hospitalization. She was initially treated with ceftriaxone and 
+later switched to cefpodixime (___).
+
+# Hyponatremia, resolved: Pt with intermitent hyponatremia, 
+hypervolemic in nature from CHF. Pt s/p tolvaptan ___. On day of 
+discharge Na was 133.
+
+# New AFib, resolved prior to discharge: She was found to have 
+afib with RVR after her brief PEA on ___, and converted 
+spontaneously to sinus rhythm. She was treated with amiodarone 
+(loading IV, converted to PO load), which was subsequently 
+discontinued after no recurrent episodes of afib. She was also 
+started on a heparin bridge to coumadin, which also discontinued 
+after no recurrent episodes of afib. 
+
+# Hypertension: During this hospital stay lisinopril was held 
+due to ___. Carvedilol was held in the setting of hypotension 
+and inotrope use. Imdur and Hydralazine were used for afterload 
+reduction and the patient was normotensive on these medications. 
+
+
+# Type 1 Diabetes: Highly variable insulin regimen. Pt uses 
+___ levemir qhs plus tid sliding scale. Was getting 70 U 
+levemir at OSH but pt states this was causing severe 
+hypoglycemia. Due to persistent poor glycemic control per 
+patient's dictated regimen, ___ was consulted, and 
+recommended BID Lantus and humalog insulin sliding scale. Pt's 
+insulin regimen generally changed on a daily basis per ___ 
+recommendations. Although there were attempts to control FSG 
+with BID lantus dosing the patient was eventually transition to 
+levemir (her home medication) along with ISS prior to discharge.
+
+# Pulmonary Hypertension: Pulmonary consulted during CCU stay 
+and have no further recs. Recommend PFT's as outpatient.
+
+# CAD s/p CABG: Continued home pravastatin, aspirin 81 daily.
+
+# Back pain, chronic: Continued home tramadol. Added lidoderm 
+patch for better control of pain.
+
+# GERD: Continued home pantoprazole.
+
+# Neuropathy: Home dose of gabapentin was uptitrated during this 
+admission.
+
+TRANSITIONAL ISSUES:
+# CODE: Full, confirmed  
+# CONTACT: husband ___ ___. 
+# Dry Weight 73kg
+- Please perform follow-up PFTs as outpatient to further 
+evaluated pulmonary HTN
+- Please consider sleep study given evidence of night-time 
+hypoxia
+ 
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Aspirin 81 mg PO DAILY 
+2. Carvedilol 12.5 mg PO BID 
+hold for sbp < 90 or HR < 60 
+3. Isosorbide Mononitrate (Extended Release) 30 mg PO DAILY 
+hold for sbp < 90 
+4. Mycophenolate Mofetil 500 mg PO QAM 
+5. Mycophenolate Mofetil 1000 mg PO QPM 
+6. Pantoprazole 40 mg PO Q12H 
+7. Pravastatin 80 mg PO DAILY 
+8. Spironolactone 25 mg PO BID 
+hold for sbp < 90 
+9. Tacrolimus 0.5 mg PO Q12H 
+10. TraMADOL (Ultram) 50 mg PO QHS: PRN back pain 
+11. Fluticasone-Salmeterol Diskus (250/50)  1 INH IH BID 
+12. Gabapentin 1200 mg PO HS 
+13. Albuterol 0.083% Neb Soln 1 NEB IH Q4H:PRN sob/wheeze 
+14. calcium carbonate-vitamin D3 *NF* 500 mg(1,250mg) -400 unit 
+Oral daily 
+15. Vitamin D 50,000 UNIT PO MONTHLY 
+
+ 
+Discharge Medications:
+1. Albuterol 0.083% Neb Soln 1 NEB IH Q4H:PRN sob/wheeze 
+2. Aspirin 81 mg PO DAILY 
+3. Fluticasone-Salmeterol Diskus (250/50)  1 INH IH BID 
+4. Isosorbide Mononitrate (Extended Release) 90 mg PO DAILY 
+RX *isosorbide mononitrate 30 mg three tablet(s) by mouth daily 
+Disp #*90 Tablet Refills:*2
+5. Mycophenolate Mofetil 500 mg PO QAM 
+6. Mycophenolate Mofetil 1000 mg PO QPM 
+7. Pantoprazole 40 mg PO Q12H 
+8. Pravastatin 80 mg PO DAILY 
+9. Spironolactone 25 mg PO DAILY 
+10. TraMADOL (Ultram) 50 mg PO QHS: PRN back pain 
+11. Acetaminophen 1000 mg PO TID 
+12. Digoxin 0.0625 mg PO DAILY 
+RX *digoxin 125 mcg 0.5 (One half) tablet(s) by mouth daily Disp 
+#*15 Tablet Refills:*2
+13. HydrALAzine 50 mg PO Q8H 
+RX *hydralazine 50 mg one tablet(s) by mouth three times a day 
+Disp #*90 Tablet Refills:*2
+14. Metolazone 5 mg PO BID 
+RX *metolazone 5 mg one tablet(s) by mouth twice a day Disp #*60 
+Tablet Refills:*2
+15. Torsemide 60 mg PO BID 
+RX *torsemide [Demadex] 20 mg three tablet(s) by mouth twice a 
+day Disp #*180 Tablet Refills:*2
+16. calcium carbonate-vitamin D3 *NF* 500 mg(1,250mg) -400 unit 
+Oral daily 
+17. Vitamin D 50,000 UNIT PO MONTHLY 
+18. Gabapentin 300 mg PO HS 
+RX *gabapentin 300 mg one capsule(s) by mouth hs Disp #*30 
+Capsule Refills:*2
+19. Tacrolimus 2 mg PO Q12H 
+RX *tacrolimus 1 mg two capsule(s) by mouth twice a day Disp 
+#*60 Capsule Refills:*2
+20. Levemir 60 Units Bedtime
+Insulin SC Sliding Scale using HUM Insulin
+21. Potassium Chloride 20 mEq PO DAILY 
+RX *potassium chloride 20 mEq one tablet by mouth daily Disp 
+#*30 Tablet Refills:*2
+22. Outpatient Lab Work
+Please check chem-7 and tacrolimus level twice weekly with 
+results to Dr. ___ at Phone: ___ and Fax: 
+___ and Dr. ___ at ___ fax and ___ 
+fax. 
+ICD 9: 585.6 
+
+ 
+Discharge Disposition:
+Home With Service
+ 
+Facility:
+___
+ 
+Discharge Diagnosis:
+Acute on chronic systolic heart failure
+Acute on Chronic kidney injury
+Diabetes Mellitus type 1
+End Stage renal disease s/p transplant
+Hypertension
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+ 
+Discharge Instructions:
+It was a pleasure taking care of ___ at ___. 
+___ had an acute exacerbation of your heart failure and needed 
+dopamine, milrinone and lasix intravenously to remove the extra 
+fluid. Your weight at discharge is 170 pounds. Weigh yourself 
+every morning, call Dr. ___ weight goes up more than 3 lbs 
+in 1 day or 5 pounds in 3 days. 
+___ heart stopped beating and ___ were transferred back to the 
+ICU, there was evidence of a heart rhythm called atrial 
+fibrillation and a medicine called amiodarone was started but 
+then stopped. ___ have not had further episodes of atrial 
+fibrillation. 
+Your kidney function worsened because of your heart but is now 
+improving. ___ will need to have your tacromilus level checked 
+twice a week with results to Dr. ___ at ___. 
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Female
+- **Service:** Medicine
+- **Attending:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Allergies:**
+- Percocet, Morphine, Codeine, Demerol, Iodine-containing substances
+
+**Chief Complaint:**
+- Dyspnea
+
+**Major Procedures:**
+- Right thoracentesis
+- Right heart catheterization x2
+- Swan-Ganz catheter placement and removal x2
+- PICC line placement and removal
+
+**History of Present Illness:**
+- Patient with a history of CHF (LVEF 30%), ESRD post-renal transplant, type 1 diabetes, CAD, hyperlipidemia, and recent CHF exacerbations presented with worsening dyspnea and hypoxia. Initial BNP was 10902, and CXR showed volume overload with right pleural effusion.
+
+**Hospital Course:**
+1. **Acute on Chronic Systolic CHF:**
+   - Presented with dyspnea and R pleural effusion.
+   - Managed with diuresis, thoracentesis, and inotropic support (milrinone, dopamine).
+   - Experienced PEA, treated with CPR, and managed for atrial fibrillation.
+   - Discharged on PO torsemide, digoxin, and other supportive medications.
+
+2. **Acute on Chronic Renal Failure:**
+   - Baseline Cr 1.3-1.5, fluctuated during admission.
+   - Managed with inotropic support and diuretics.
+   - Discharged with Cr 2.2, tacrolimus dose adjusted.
+
+3. **UTIs:**
+   - Treated for Enterococcus and Klebsiella UTIs with appropriate antibiotics.
+
+4. **Hyponatremia:**
+   - Managed with tolvaptan, resolved by discharge.
+
+5. **New Atrial Fibrillation:**
+   - Managed with amiodarone and heparin bridge, resolved before discharge.
+
+6. **Hypertension:**
+   - Managed with Imdur and Hydralazine.
+
+7. **Type 1 Diabetes:**
+   - Insulin regimen adjusted, discharged on Levemir and sliding scale insulin.
+
+8. **Pulmonary Hypertension:**
+   - Outpatient PFTs recommended.
+
+9. **CAD s/p CABG:**
+   - Continued on home medications.
+
+10. **Chronic Back Pain:**
+    - Managed with tramadol and lidoderm patch.
+
+11. **GERD:**
+    - Continued on pantoprazole.
+
+12. **Neuropathy:**
+    - Gabapentin dose adjusted.
+
+**Discharge Medications:**
+- Albuterol, Aspirin, Fluticasone-Salmeterol, Isosorbide Mononitrate, Mycophenolate Mofetil, Pantoprazole, Pravastatin, Spironolactone, Tramadol, Acetaminophen, Digoxin, Hydralazine, Metolazone, Torsemide, Calcium carbonate-vitamin D3, Vitamin D, Gabapentin, Tacrolimus, Levemir, Potassium Chloride.
+
+**Discharge Condition:**
+- Mental Status: Clear and coherent.
+- Level of Consciousness: Alert and interactive.
+- Activity Status: Ambulatory - Independent.
+
+**Discharge Instructions:**
+- Monitor weight daily, contact Dr. [Redacted] if weight increases by more than 3 lbs in 1 day or 5 lbs in 3 days.
+- Follow up with Dr. [Redacted] for tacrolimus level checks twice a week.
+- Outpatient PFTs and consider sleep study for nighttime hypoxia.
+
+**Follow-up:**
+- [Redacted]

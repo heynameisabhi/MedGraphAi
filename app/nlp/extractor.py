@@ -37,13 +37,29 @@ class SymptomExtractor:
 
     def extract(self, text):
         """Extract biomedical entities from free text."""
+        # Preprocess text to split common unspaced compound terms
         text_lower = text.lower()
+        replacements = {
+            "chestpain": "chest pain",
+            "backpain": "back pain",
+            "stomachache": "stomach ache",
+            "bellyache": "belly ache",
+            "bodypain": "body pain",
+            "jointpain": "joint pain",
+            "musclepain": "muscle pain",
+            "shortnessofbreath": "shortness of breath",
+            "sorethroat": "sore throat",
+            "runnynose": "runny nose",
+        }
+        for k, v in replacements.items():
+            text_lower = text_lower.replace(k, v)
+
         entities = []
         seen_texts: set = set()
 
         # ── Pass 1: spaCy NER (if available) ─────────────────────────────
         if self.nlp is not None:
-            doc = self.nlp(text)
+            doc = self.nlp(text_lower)
             for ent in doc.ents:
                 token = ent.text.strip()
                 if len(token) < 3 or token.lower() in _STOPWORD_BLOCKLIST:

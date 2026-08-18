@@ -22,5 +22,11 @@ class Settings(BaseModel):
     BIOMISTRAL_ENDPOINT: str = os.getenv("BIOMISTRAL_ENDPOINT", "http://localhost:11434/api/generate")
     BIOMISTRAL_MODEL: str = os.getenv("BIOMISTRAL_MODEL", "hf.co/BioMistral/BioMistral-7B-GGUF")
 
+    # Naive RAG configuration
+    EMBEDDING_MODEL: str = os.getenv("EMBEDDING_MODEL", "all-MiniLM-L6-v2")
+    TOP_K: int = int(os.getenv("TOP_K", "5"))
+    VECTOR_INDEX_PATH: str = os.getenv("VECTOR_INDEX_PATH", "vector_store/patient_history.index")
+    METADATA_PATH: str = os.getenv("METADATA_PATH", "vector_store/metadata.pkl")
+
 
 settings = Settings()

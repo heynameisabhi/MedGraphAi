@@ -1,0 +1,356 @@
+Patient ID: 62
+
+Clinical History & Examination:
+Name:  ___              Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: MEDICINE
+ 
+Allergies: 
+Penicillins / Erythromycin Base / Streptomycin / Citric Acid / 
+Atenolol
+ 
+Attending: ___.
+ 
+Chief Complaint:
+___
+ 
+Major Surgical or Invasive Procedure:
+Esophagogastroduodenoscopy
+
+ 
+History of Present Illness:
+This is an ___ year old man with past medical history significant 
+for CAD s/p bare metal stents x2 in ___, systolic dysfunction 
+(EF 35%), chronic atrial fibrillation on warfarin, VF arrest 
+status pos pacemaker and ICD placement, and rectal cancer s/p 
+resection who presented with melena.  Ten days prior to 
+presentation, he began to notice that the stools in his ostomy 
+bag were dark. The color was not frankly black, but darker than 
+usual. He denied nausea, vomiting, hematemesis, pain after 
+meals, epigastric pain, abdominal pain, constipation, or 
+diarrhea.  He did aknowledge chronic dysphagia that had been 
+persistent for many years.  He also denied syncope, 
+lightheadedness, shortness of breath, and chest pain.  On the 
+day of admission, he presented to his PCP's office with the 
+complaint of black stools, and those stools were found to be 
+grossly guaiac positive. Hence, he was admitted for further 
+work-up.  Of note, the patient had a colonoscopy approximately 
+eight days prior to presentation for follow-up of his colon 
+cancer.  This study was essentially normal.  
+  
+On the presentation to the ED the patient continued to deny 
+complaints and was hemodynamically stable. He received 
+pantoprazole 40 mg IV and had IV access established with two 
+large bore IV's.  He was then admitted to the floor.   
+  
+<b><u>Review of Systems:</b></U>
+He claims a ___ weight loss over the last week, but denies 
+watery stools or increased urine output.  He has mild dyspnea on 
+exertion that has increased over the last month. He denies chest 
+pain, SOB, diaphresis, night sweats, fevers, chills. 
+
+ 
+Past Medical History:
+-CAD s/p bare metal stent x2 in ___  
+-Hypertension  
+-Systolic dysfunction (EF 35%)  
+-Dual chamber pacemaker 
+-h/o VF s/p ICD for secondary prevention  
+-Chronic atrial fibrillation  
+-Rectal cancer s/p neoadjuvant chemotherapy, resection and 
+adjuvant chemotherapy for positive LNs found at surgery  
+-BPH  
+-h/o stroke in ___ with residual R hand dysthesia  
+-Cervical spondylosis  
+-Sleep apnea on CPAP  
+
+ 
+Social History:
+___
+Family History:
+Father died of an MI in his ___, Mother died of a PE in her ___, 
+twin sister died of colitis age ___, no family h/o colon, 
+breast, uterine, or ovarian CA  
+
+ 
+Physical Exam:
+On presentation:
+VS: Tc:97.3 Tm:98.8 BP:122-138/64-72 ___ RR:20 95%RA  
+Gen: NAD
+HEENT: PERRL, EOMI, OP clear, dry mucous membranes, no apparent 
+JVD  
+Cor: distant heart sounds, RRR, nl S1S2, no murmurs, rubs, 
+gallops  
+Pulm: CTAB anteriorly and posteriorly
+Abd: well-healed abdominal scars, no erythema or irritation by 
+ostomy site, no ostomy output, normoactive BS, NT, ND, No HSM
+Ext: chronic venous stasis changes, no edema, warm 
+
+On discharge vital signs were T 99.4, BP 120/70, HR 69, RR 20, 
+96% on RA.  Exam not notably changed from presentation and was 
+basically benign.
+ 
+Pertinent Results:
+<b><u>LABORATORY RESULTS</B></U>
+On Presentation:
+WBC-4.3 RBC-2.94*# Hgb-8.4*# Hct-26.1*# MCV-89 Plt ___
+----Neuts-68.1 Lymphs-16.9* Monos-12.9* Eos-1.6 Baso-0.3
+___ PTT-31.0 ___
+Glucose-161* UreaN-26* Creat-1.4* Na-138 K-4.0 Cl-101 HCO3-27 
+
+On discharge:
+WBC-3.0* RBC-2.83* Hgb-8.1* Hct-25.2* MCV-89 Plt ___ PTT-31.0 ___
+Glucose-103 UreaN-13 Creat-1.0 Na-137 K-4.3 Cl-108 HCO3-21* 
+AnGap-12
+
+Other Results:
+Hct Trend:
+26.1-23.3-23.5-25.7-25.5-25.5-28.9-25.2
+
+<B><U>OTHER STUDIES</B></U>
+EGD ___:
+Impression: Erythema and erosion in the stomach body compatible 
+with erosive gastritis
+Erythema in the first part of the duodenum compatible with mild 
+duodenitis
+Polyp in the fundus
+Otherwise normal EGD to third part of the duodenum
+ 
+Brief Hospital Course:
+___ yo man with chronic atrial fibrillation on coumadin, CAD s/p 
+stents on plavix and aspirin, and history of rectal cancer s/p 
+resection and ostomy reconstruction, presents with anemia and 
+dark stools.  
+ 
+1) Anemia/GI bleed: On presentation the patient was anemic with 
+melena, but he was hemodynamically stable and relatively 
+asymptomatic.  Hematocrit on presentation was 26.1 so he was not 
+immediately transfused, but he did have large bore IV's inserted 
+and received fluid boluses.  He was also started on BID PPI 
+therapy and his anticoagulants (aspirin, clopidogrel, and 
+warfarin) were held.  His second hematocrit had dropped to 23.3, 
+but as there was not a great deal of stool or blood in his 
+ostomy bag this was presumed to be more consistent with dilution 
+than continued brisk bleeding.  Still, at that time transfusion 
+was offered, but the patient was quite reluctant and as he 
+continued to be hemodynamically stable and asymptomatic 
+transfusion was held.  As the day progressed hematocrit rose 
+back to 25 and remained stable throughout the rest of his 
+hospitalization.  Gastroenterology was consulted on the day 
+after presentation and planned to take the patient for EGD after 
+allowing the INR to fall for a day.  Unfortunately, the INR 
+remained elevated, but at that point gastroenterology elected to 
+proceed with EGD with a plan not to do any interventions unless 
+their was overt, active bleeding.  On EGD the patient had 
+gastritis and duodenitis but no ulcers or obvious other sources 
+of bleeding.  ___, no intervention was performed and the patient 
+was discharged on BID PPI and with a reduced anticoagulant 
+regimen to follow up in GI clinic.  Stools at discharge were 
+non-melenic.  Hematocrit was greater than 25.    
+
+2) CAD s/p BMS ___: The patient has history of coronary artery 
+disease and had bare metal stents placed in ___.  
+Nevertheless, he never had chest pain or other signs of active 
+ischemia.  His aspirin and clopidogrel were held on presentation 
+due to concern for active bleeding.  At discharge he was 
+restarted on warfarin and aspirin but as it was greater than one 
+year out from his stent placement it was considered safe to hold 
+clopidogrel at discharge in order to decrease the number of 
+anticoagulants the patient was taking.  The patient's 
+cardiologist, Dr ___, was made aware of this decision and 
+thought it was reasonable.  
+
+3)Systolic Heart Failure: The patient has an EF of 35% by 
+previous echocardiograms but never showed signs of acute volume 
+overload or evidenced dyspnea in the hospital.  Initially, his 
+aspirin, beta blocker, ACE inhibitor, and diuretic were held in 
+the context of potentially active bleeding and concern about 
+hemodynamic stability.  These were all restarted prior to 
+discharge.  
+
+4)HTN: The patient has a history of hypertension but was never 
+frankly hypertensive in the hospital.  His anti-hypertensives 
+were initially held in the hospital and then restarted as 
+described in the previous problem point.  
+
+5)Chronic atrial fibrillation: The patient is on metoprolol for 
+rate control and warfarin for stroke prevention.  His rate 
+remained relatively well controlled even when metoprolol was 
+being held. His warfarin was held on presentation but restarted 
+after his procedure.  His INR never became subtherapeutic.  He 
+will follow up with his PCP for further INR monitoring. 
+
+As the patient was systemically anticoagulated no further DVT 
+prophylaxis was given.  He was on BID PPI for GI bleed.  He 
+tolerated a full diet prior to discharge.  He was full code. 
+
+ 
+Medications on Admission:
+Clopidogrel 75 daily  
+Aspirin 325 daily  
+Warfarin (goal INR ___  
+Furosemide 40 daily  
+Lisinopril 5 daily  
+Metoprolol succinate 25 daily  
+Amitryptiline  
+
+ 
+Discharge Medications:
+1. Lisinopril 5 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).  
+
+2. Metoprolol Succinate 25 mg Tablet Sustained Release 24 hr 
+Sig: One (1) Tablet Sustained Release 24 hr PO DAILY (Daily).  
+3. Furosemide 20 mg Tablet Sig: One (1) Tablet PO QPM.  
+4. Pantoprazole 40 mg Tablet, Delayed Release (E.C.) Sig: One 
+(1) Tablet, Delayed Release (E.C.) PO twice a day for 4 weeks: 
+Please take until you see Dr. ___.
+Disp:*60 Tablet, Delayed Release (E.C.)(s)* Refills:*0*
+5. Amitriptyline 25 mg Tablet Sig: Two (2) Tablet PO HS (at 
+bedtime).  
+6. Aspirin 81 mg Tablet, Delayed Release (E.C.) Sig: One (1) 
+Tablet, Delayed Release (E.C.) PO once a day.  
+7. Warfarin 2 mg Tablet Sig: One (1) Tablet PO twice a week 
+___ and ___: Please restart warfarin on previous dosage 
+schedule.  .  
+8. Outpatient Lab Work
+INR check on ___.  
+9. Warfarin 2 mg Tablet Sig: Two (2) Tablet PO 5X/week 
+(TWThSaSu): Resume warfarin on preivous schedule.  
+10. Furosemide 40 mg Tablet Sig: One (1) Tablet PO QAM.  
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+Primary Diagnosis:
+--------------------
+Acute blood loss anemia
+Gastritis with bleeding in setting of multiple anti-coagulants
+.
+Secondary Diagnoses:
+--------------------
+Coronary Artery Disease
+Chronic Systolic Heart Failure
+Hypertension
+
+ 
+Discharge Condition:
+Good, tolerating PO's, with asymptomatic anemia and Hct stable 
+>24 hours.  
+
+ 
+Discharge Instructions:
+You were admitted to the hospital because you were bleeding into 
+your gastrointestinal tract so that blood was showing up in your 
+colostomy bag.  The GI specialists passed a camera into your 
+stomach (endoscopy) and saw some irritation of the lining of 
+your stomach called gastritis.  We will medically manage this by 
+giving you the acid blocking medicine (proton pump inhibitor) 
+and by decreasing the number of medications you are on that 
+encourage bleeding.  You will follow up in the GI clinic as 
+well.  As your blood counts were stable we are now discharging 
+you to complete your recovery at home.  
+
+Your medications have been changed.  Your CLOPIDOGREL (PLAVIX) 
+has been stopped; this was discussed with your cardiologist who 
+agreed;  as you are now far enough out from your stent placement 
+that this medication is not necessary.  
+You have also been started on the proton pump inhibitor for 
+blocking stomach acid.  This medication is called PANTOPRAZOLE 
+(PROTONIX).  Please continue to take all other medications as 
+prescribed.  We recommend you avoid alcohol for the next few 
+weeks as your stomach lining heals.  
+
+Please keep all scheduled follow-up appointments as these are 
+important to help manage your health.  You will also need to 
+have your INR rechecked next week as you were off this 
+medication in the hospital and your dose will need to be 
+re-titrated.  
+
+Please call your doctor or go to the Emergency Room if you have 
+fever>101, chest pain, shortness of breath, further black or red 
+material in your ostomy bag, intractable nausea/vomiting, 
+lightheadedness, fainting, or other concerning changes to your 
+health.
+
+Regarding your heart failure, you should weigh yourself every 
+morning and contact your doctor if your weight changes > 3 lbs 
+over the course of 24 hours.  Please limit your salt intake to 2 
+gms/day.  
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** M
+- **Service:** Medicine
+- **Attending:** [Redacted]
+
+**Admission and Discharge:**
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Allergies:**
+- Penicillins, Erythromycin Base, Streptomycin, Citric Acid, Atenolol
+
+**Chief Complaint:**
+- Melena
+
+**Major Procedure:**
+- Esophagogastroduodenoscopy (EGD)
+
+**History of Present Illness:**
+- An elderly male with a history of CAD (s/p bare metal stents), systolic dysfunction (EF 35%), chronic atrial fibrillation on warfarin, VF arrest (s/p pacemaker and ICD placement), and rectal cancer (s/p resection) presented with melena. He noticed darker stools in his ostomy bag 10 days prior to admission. He denied other symptoms like nausea, vomiting, or abdominal pain. He was found to have grossly guaiac positive stools and was admitted for further evaluation.
+
+**Physical Exam:**
+- On presentation: Stable vitals, NAD, distant heart sounds, clear lungs, well-healed abdominal scars, no ostomy output, chronic venous stasis changes.
+- On discharge: Stable vitals, no significant changes from presentation.
+
+**Pertinent Results:**
+- **Labs on Presentation:** Hgb 8.4, Hct 26.1, WBC 4.3, Creat 1.4, Glucose 161
+- **Labs on Discharge:** Hgb 8.1, Hct 25.2, WBC 3.0, Creat 1.0, Glucose 103
+- **EGD Findings:** Erosive gastritis, mild duodenitis, polyp in the fundus
+
+**Hospital Course:**
+1. **Anemia/GI Bleed:** Managed with fluid boluses, BID PPI therapy, and holding anticoagulants. Hematocrit stabilized >25. EGD showed gastritis and duodenitis without active bleeding. Discharged on BID PPI and reduced anticoagulant regimen.
+2. **CAD:** Held clopidogrel due to bleeding risk, restarted warfarin and aspirin. Cardiologist agreed with the plan.
+3. **Systolic Heart Failure:** No signs of acute volume overload. Medications held initially but restarted before discharge.
+4. **Hypertension:** Managed similarly to heart failure medications.
+5. **Chronic Atrial Fibrillation:** Rate controlled with metoprolol, warfarin held initially but restarted. INR remained therapeutic.
+
+**Medications on Discharge:**
+1. Lisinopril 5 mg daily
+2. Metoprolol Succinate 25 mg daily
+3. Furosemide 20 mg QPM
+4. Pantoprazole 40 mg BID for 4 weeks
+5. Amitriptyline 25 mg HS
+6. Aspirin 81 mg daily
+7. Warfarin 2 mg twice a week and 2 mg 5X/week
+8. Furosemide 40 mg QAM
+
+**Discharge Disposition:**
+- Home
+
+**Discharge Diagnosis:**
+- **Primary:** Acute blood loss anemia, Gastritis with bleeding
+- **Secondary:** Coronary Artery Disease, Chronic Systolic Heart Failure, Hypertension
+
+**Discharge Condition:**
+- Good, tolerating PO, stable Hct >24 hours
+
+**Discharge Instructions:**
+- Continue medications as prescribed, avoid alcohol, follow up in GI clinic, recheck INR next week. Monitor for symptoms like fever, chest pain, further black/red material in ostomy bag, and significant weight changes.
+
+**Follow-up:**
+- [Redacted]

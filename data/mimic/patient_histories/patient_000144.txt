@@ -1,0 +1,538 @@
+Patient ID: 144
+
+Clinical History & Examination:
+Name:  ___                 Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: MEDICINE
+ 
+Allergies: 
+No Known Allergies / Adverse Drug Reactions
+ 
+Attending: ___
+ 
+Chief Complaint:
+Weakness
+ 
+Major Surgical or Invasive Procedure:
+None
+ 
+History of Present Illness:
+Mr ___ is a ___ gentleman with no significant past
+medical history who presents with weakness and found to have
+findings concerning for acute leukemia. 
+
+The patient reports he has been having increasing weakness over
+the past 3 weeks, which is what prompted him to the ED today. He
+notes increased dyspnea on exertion, chest pain, associated with
+fatigue. He denies any hematuria, dysuria, blood in the stool, 
+or
+diarrhea. No fevers, no chills, no cough.
+
+He initially presented to ___. He was found to have
+elevated WBC with increased Blasts and was transferred to ___ for
+further evaluation by Heme/Onc. ECG with no ischemic changes. CT
+abdomen and CXR were done at OSH. Prior to arrival he received 1
+unit of PRBC. 
+
+In the ED, initial VS were pain 0, T 97.9, HR 70, BP 124/67, RR
+18, O2 97%RA. Na 135, K 4.0, HCO3 24, Cr 0.7, WBC 8.6 (ANC 690,
+70% Other), HCT 24.6, PLT 29, Urate 6.1, LDH 392, lactate ___
+Fibrinogen 466, INR 1.2, nlf LFT's, trop <0.01. CXR and CT a/p
+from OSH were uploaded to LifeImage. Bone marrow bx was 
+performed
+and patient was given 2g IV cefepime. 
+  
+On arrival to the floor, patient has no complaints. He is chest
+pain free and breathing comfortably. 
+
+ 
+Past Medical History:
+He is in excellent health and has had no past problems.
+
+ 
+Social History:
+___
+Family History:
+Both mother and father died of old age.  He denies any family
+history of malignancy or blood disorders.
+ 
+Physical Exam:
+ON ADMISSION
+===============
+VS: 98.1 112/60 69 18 97 RA 
+___: Pleasant, lying in bed comfortably
+HEAD: NCAT
+Eyes: sclera anicteric
+ENT: MMM, no oral lesions
+NECK: supple, no cervical lymphadenopathy 
+CARDIAC: Regular rate and rhythm, no murmurs, rubs, or gallops
+LUNG: Appears in no respiratory distress, clear to auscultation
+bilaterally, no crackles, wheezes, or rhonchi
+ABD: Normal bowel sounds, soft, nontender, nondistended
+EXT: Warm, well perfused, no lower extremity edema
+NEURO: Alert, oriented, CN II-XII intact, motor and sensory
+function grossly intact
+SKIN: No significant rashes
+
+ON DISCHARGE
+===================
+VITAL SIGNS: 97.8 (97.4-98.3) 113/76 (104-120/60-72) 66 (65-79) 
+20 95-100% RA
+24hr I/O: 950/233
+___: Pleasant male well appearing in NAD
+HEENT:  MMM, mucositis over anterior hard palate. no cervical or 
+supraclavicular LAD
+CV: RRR. Normal S1, S2. No murmurs, or gallops. 
+PULM: CTA b/l. No increase work of breathing. 
+ABD:  +BS. soft, nondistended, nontender. No organomegaly 
+appreciated
+EXTREMITIES:  WWP. No ___ edema. 2+ Dp pulses. 
+SKIN: brown/black verrucuous papules/plaques over anterior LLE 
+stable. 
+NEURO: CN II-XII grossly intact. ___ strength throughout. Steady 
+gait
+LINE: Right CVL. Erythema around insertion site stable. No 
+tenderness, swelling, or fluctuance
+ 
+Pertinent Results:
+ON ADMISSION
+===================
+___ 06:00PM   ___
+___ 06:00PM   ___ PTT-26.9 ___
+___ 06:00PM   WBC-8.9 RBC-2.46* HGB-8.1* HCT-24.2* MCV-98 
+MCH-32.9* MCHC-33.5 RDW-17.7* RDWSD-62.5*
+___ 06:00PM   LACTATE-0.9
+___ 06:00PM   ALBUMIN-4.0 URIC ACID-6.1
+___ 06:00PM   cTropnT-<0.01
+___ 06:00PM   LIPASE-27
+___ 06:00PM   ALT(SGPT)-14 AST(SGOT)-17 ALK PHOS-58 TOT 
+BILI-0.4
+___ 06:00PM   GLUCOSE-104* UREA N-12 CREAT-0.7 SODIUM-135 
+POTASSIUM-4.0 CHLORIDE-102 TOTAL CO2-23 ANION GAP-14
+___ 09:25PM URINE  RBC-1 WBC-<1 BACTERIA-NONE YEAST-NONE 
+EPI-0 TRANS EPI-<1
+___ 09:25PM URINE  BLOOD-NEG NITRITE-NEG PROTEIN-TR 
+GLUCOSE-NEG KETONE-NEG BILIRUBIN-NEG UROBILNGN-NEG PH-7.0 
+LEUK-NEG
+
+MICROBIOLOGY
+===================
+Blood Culture, Routine (Final ___:    NO GROWTH. 
+URINE CULTURE (Final ___:    NO GROWTH. 
+
+Skin tissue bx (___):
+GRAM STAIN (Final ___: NO POLYMORPHONUCLEAR LEUKOCYTES 
+SEEN. NO MICROORGANISMS SEEN. 
+TISSUE (Final ___:    NO GROWTH. 
+ANAEROBIC CULTURE (Final ___:    NO GROWTH. 
+POTASSIUM HYDROXIDE PREPARATION (Final ___: NO FUNGAL 
+ELEMENTS SEEN. 
+FUNGAL CULTURE (Final ___:    NO FUNGUS ISOLATED. 
+ACID FAST SMEAR (Final ___: NO ACID FAST BACILLI SEEN ON 
+DIRECT SMEAR. 
+ACID FAST CULTURE (Preliminary):    NO MYCOBACTERIA ISOLATED. 
+
+Blood Culture, Routine (Final ___:    NO GROWTH.
+Blood Culture, Routine (Final ___:    NO GROWTH. 
+URINE CULTURE (Final ___:    < 10,000 CFU/mL.
+Blood Culture, Routine (Final ___:    NO GROWTH. 
+Blood Culture, Routine (Final ___:    NO GROWTH.
+URINE CULTURE (Final ___:    NO GROWTH. 
+
+C. difficile DNA amplification assay (Final ___: Negative 
+for toxigenic C. difficile by the Illumigene DNA amplification 
+assay. 
+
+Blood Culture, Routine (Final ___:    NO GROWTH. 
+Blood Culture, Routine (Final ___:    NO GROWTH. 
+
+URINE CULTURE (Final ___:    NO GROWTH.
+
+Blood Culture, Routine (___): Pending 
+Blood Culture, Routine (___): Pending 
+
+URINE CULTURE (Final ___:    NO GROWTH.         
+
+IMAGING
+===================
+CT pelvis w/contrast (___):
+IMPRESSION: 
+1. No evidence of acute process in the pelvis.  Specifically, no 
+evidence of infection or hematoma. 
+2. Mildly enlarged prostate. 
+
+CARDIAC STUDIES
+===================
+TTE (___): 
+FINDINGS: 
+The left atrium is elongated. No atrial septal defect is seen by 
+2D or color Doppler. The estimated right atrial pressure is ___ 
+mmHg. Left ventricular wall thickness, cavity size and 
+regional/global systolic function are normal (LVEF >55%). Right 
+ventricular chamber size and free wall motion are normal. The 
+diameters of aorta at the sinus, ascending and arch levels are 
+normal. The aortic valve leaflets (3) appear structurally normal 
+with good leaflet excursion and no aortic stenosis or aortic 
+regurgitation. The mitral valve appears structurally normal with 
+trivial mitral regurgitation. The estimated pulmonary artery 
+systolic pressure is normal. There is no pericardial effusion. 
+IMPRESSION: Preserved biventricular systolic function. No 
+clinically significant valvular disease. Normal pulmonary artery 
+systolic pressure.  
+
+PATHOLOGY
+===================
+Skin bx, left lower leg (1A) (___):
+- Mild papillary epidermal hyperplasia, compact hyperkeratosis, 
+papillary dermal hyalinized deposits, and superficial and 
+mid-dermal perivascular and periappendageal lymphocytic 
+inflammation with numerous dermal melanophages, see note.
+- Focal follicular hyperkeratosis with perifollicular fibrosis 
+and chronic inflammation.
+
+Note: The findings are consistent with a late stage of a 
+lichenoid dermatitis such as lichen planus. There are clusters 
+of colloid bodies and hyalinized papillary dermal deposits 
+suggestive of lichen amyloidosis. The deposits stain with CK5/6 
+and focally with PAS. Due to the finding of ___ 
+inflammation, the histopathologic differential diagnosis 
+includes a late stage of lichen striatus, but this is considered 
+less likely. GMS and PAS stains are negative for fungi. The 
+findings are not suggestive of infection. Initial and level 
+sections are examined.
+
+BM Bx (___):
+DIAGNOSIS: HYPOCELLULAR BONE MARROW WITH LYMPHOCYTES, PLASMA 
+CELLS, STROMAL CELLS AND INTERSTITIAL EOSINOPHILIC DEBRIS 
+CONSISTENT WITH CHEMOTHERAPY INDUCED MARROW ABLATION. SEE NOTE.
+NOTE: Correlation with clinical flow cytometry, and cytogenetics 
+is recommended.
+MICROSCOPIC DESCRIPTION
+Peripheral blood smear:
+The smear is adequate for evaluation. Erythrocytes are markedly 
+decreased, normochromic and normocytic and have marked 
+anisopoikilocytosis including frequent echinocytes and 
+occasional dacryocytes. The white blood cell count is markedly 
+decreased. Platelet count appears markedly
+decreased. Rare large and giant platelets are seen. A 100 cell 
+differential shows 1% neutrophils, 97% lymphocytes, 2% 
+monocytes, 0% eosinophils, 0% basophils.
+Bone marrow aspirate: The aspirate material is inadequate for 
+evaluation due to lack of spicules and hemodilution.
+Clot section and biopsy slides:
+The core biopsy material is adequate for evaluation. It consists 
+of a 1.1 cm long core biopsy of trabecular marrow and periosteum 
+with a cellularity of ___. The interstitium consists of plasma 
+cells, lymphocytes and stromal cells with eosinophilic debris 
+consistent with chemotherapy induced
+bone marrow ablation.
+
+FLOW CYTOMETRY REPORT 
+FLOW CYTOMETRY IMMUNOPHENOTYPING 
+The following tests (antibodies) were performed: 
+___, cCD3, cCD22, and CD antigens 11b, 16, 
+19,33,34,45,64, and 117. 
+RESULTS:
+10-color analysis with linear side scatter vs. CD45 gating is 
+used to evaluate lymphocytes and blasts.
+A subset of the acquired events are in the low light scatter 
+cell debris/lysed cell region with non-debris cells comprising 
+53% of total acquired events.
+The viability of the analyzed non-debris events, done by 7-AAD 
+is 95.8%. 
+CD45-bright, low side-scatter gated lymphocytes comprise 75.2% % 
+of total analyzed events. 
+
+Cell marker analysis demonstrates that a small subset of the 
+cells isolated from this bone marrow are in the CD45-dim/low 
+side-scatter "blast" region. They express immature antigens 
+CD34, ___, and myelomonocytic associated antigens CD117, 
+CD33, CD13 (dim), CD14, CD64, CD11b. They lack B (cCD22, cCD79) 
+and T cell (cCD3) associated antigens and are negative for nTdT, 
+cMPO. 
+
+Blast cells comprise 3.5% of total analyzed events. 
+INTERPRETATION
+Immunophenotypic findings show the presence of a small 
+population of myeloblasts (~3.5%). Correlation with clinical 
+findings and morphology (see separate pathology report 
+___ and other ancillary findings is recommended. Flow 
+cytometry immunophenotyping may not detect all abnormal 
+populations due to topography, sampling or artifacts of sample 
+preparation. 
+
+SPECIMEN: BONE MARROW
+CLINICAL HISTORY: t(8;21) positive acute myeloid leukemia, s/p 
+7+3, day 14 bone marrow
+CYTOGENETICS PROCEDURE: Unstimulated culture for Giemsa-banded 
+chromosome analysis.
+FINDINGS: An abnormal 45,X,-Y,t(8;21)(q22;q22) chromosome 
+complement with the Y chromosome missing and a translocation 
+involving the long arms of a chromosome 8 and a chromosome 21 
+was observed in 8 cells. 12 cells had an apparently normal 46,XY 
+male chromosome complement. A total of 20 mitotic cells were 
+examined in detail. Chromosome band resolution was 400-425. A
+karyogram was prepared on 4 cells.
+CYTOGENETIC DIAGNOSIS: 45,X,-Y,t(8;21)(q22;q22)[8]/
+46,XY[12]
+INTERPRETATION/COMMENT: 40% of the metaphase cells examined had 
+the previously observed (___) abnormal karyotype with the Y 
+chromosome missing and a translocation involving the long
+arms of chromosomes 8 and 21. FISH has demonstrated that the 
+RUNX1/RUNX1T1 gene rearrangement brought about by this 
+translocation is in 16% of the cells in this bone marrow 
+aspirate
+sample (see below).
+FISH: POSITIVE for RUNX1/RUNX1T1. 16% of the interphase bone 
+marrow cells examined had a probe signal pattern consistent with 
+the previously observed (___) RUNX1/RUNX1T1 gene 
+rearrangement brought about by the t(8;21)(q22;q22) 
+translocation associated with acute myeloid
+leukemia with neutrophilic maturation.
+Uncultured cells for fluorescence in situ hybridization (FISH) 
+analysis with the ___ Molecular RUNX1/RUNX1T1 dual color dual 
+fusion translocation probe set: SpectrumOrange directly labeled 
+probe for the RUNX1T1 (ETO) gene on ___ and SpectrumGreen 
+directly labeled probe for the RUNX1 (AML1) gene on ___. This 
+probe combination detects the
+RUNX1/RUNX1T1 gene rearrangement brought about by the 
+t(8;21)(q22;q22) translocation associated with acute myeloid 
+leukemia with neutrophilic maturation.
+FINDINGS: A total of 200 interphase nuclei were examined with 
+the RUNX1T1 and RUNX1dual color dual fusion probe set and 
+fluorescence microscopy. 168 cells (84%) had 2 red signals and 2 
+green signals. 32 cells (16%) had ___ yellow (red-green fusion) 
+signals, 1 red signal and 1 green signal. Normal cut-off values 
+for this probe set include: 91% for a normal 2 red and 2 green 
+probe signal pattern and 1% for a ___ yellow (red-green fusion), 1 
+red and 1 green signal pattern. nuc ish(RUNX1T1,RUNX)x3,(RUNX1 
+con RUNX1T1x2)[32/200].
+
+BM Bx (___): pending
+
+DISCHARGE AND PERTINENT LABS 
+======================
+___ 12:11AM BLOOD WBC-7.7# RBC-2.63* Hgb-8.1* Hct-24.3* 
+MCV-92 MCH-30.8 MCHC-33.3 RDW-15.0 RDWSD-49.1* Plt ___
+___ 12:11AM BLOOD Neuts-56 Bands-5 Lymphs-7* Monos-21* 
+Eos-0 Baso-0 ___ Metas-11* Myelos-0 NRBC-1* AbsNeut-4.70 
+AbsLymp-0.54* AbsMono-1.62* AbsEos-0.00* AbsBaso-0.00*
+___ 12:11AM BLOOD Hypochr-NORMAL Anisocy-1+ Poiklo-NORMAL 
+Macrocy-1+ Microcy-NORMAL Polychr-OCCASIONAL
+___ 12:11AM BLOOD Plt Smr-HIGH Plt ___
+
+___ 12:00AM BLOOD ___
+
+___ 12:11AM BLOOD Glucose-95 UreaN-7 Creat-0.8 Na-136 K-4.5 
+Cl-99 HCO3-25 AnGap-17
+
+___ 12:11AM BLOOD ALT-35 AST-23 LD(LDH)-243 AlkPhos-62 
+TotBili-0.2
+___ 12:00AM BLOOD Lipase-18
+___ 12:11AM BLOOD Albumin-3.5 Calcium-8.8 Phos-4.3 Mg-2.3
+
+___ 06:25AM BLOOD HBsAg-Negative HBsAb-Negative 
+HBcAb-Negative
+___ 06:25AM BLOOD HIV Ab-Negative
+___ 06:25AM BLOOD HCV Ab-Negative
+___ 12:00AM BLOOD PML/RARA T(15:17), QUANTITATIVE PCR-Test  
+    
+___ 11:15AM BLOOD HLA TYPING SENT TO ARC-TEST      
+___ 01:47PM BLOOD QUANTIFERON-TB GOLD-Test      
+
+___ 12:00PM BLOOD C-KIT D816, MUTATION ANALYSIS 
+(MASTOCYTOSIS)-Test
+      
+___ 01:00AM BLOOD ASPERGILLUS GALACTOMANNAN ANTIGEN-Test    
+  
+___ 01:00AM BLOOD B-GLUCAN-Test      
+
+___ 04:15PM URINE Color-Yellow Appear-Clear Sp ___
+___ 04:15PM URINE Blood-TR Nitrite-NEG Protein-30 
+Glucose-NEG Ketone-TR Bilirub-NEG Urobiln-NEG pH-6.0 Leuks-NEG
+___ 04:15PM URINE RBC-1 WBC-<1 Bacteri-NONE Yeast-NONE 
+Epi-___ without significant PMHx admitted found to have newly 
+diagnosed AML(8:21 translocation), and underwent induction with 
+7+3. 
+
+#Acute myelongenous leukemia:
+Patient presenting with increasing fatigue, dyspnea over the 
+past 3 weeks with smear and bone marrow biopsy consistent with 
+AML 8:21 translocation. RUNX1/RUNX1T1 rearrangement; C-Kit 
+negative. Rapid Heme panel negative. Patient underwent induction 
+with 7+3. Tolerated well without significant complications. He 
+was started on acyclovir, fluconazole, and cipro for 
+prophylaxis. D14 BMBx w/ aplasia, but still w/ t(8;21) in 40% by 
+karyotype and 16% RUNX1 rearrangement by FISH. Discussed at 
+___ conference and decided not to re-induce. Pt recovered 
+his counts, w/ANC 1540 and plt 444 on ___ and was able to d/c 
+acyclovir and fluconazole on ___. BmBx also performed on ___ 
+given recovery of counts, which on preliminary analysis revealed 
+no morphologic or cytogenetic evidence of residual disease. Will 
+plan for HDAC consolidation therapy for ___ wks post-discharge. 
+Patient will also need port placed at time of next admission.  
+
+#Rigors/fever
+Rigors on ___. Was afebrile and VSS. Blood/Ucx negative without 
+localizing symptoms. He was started on empiric cefepime. Did 
+well until he had fever on ___ with associated chills. Again no 
+localizing symptoms, but suspect likely in the setting of marrow 
+recovery. ___ 1540 on ___ from 780 on ___. ___ 4700 on ___. 
+Given recovery of counts, d/c'ed cefepime on ___. 
+
+#Pleuritic chest pain
+Pt complaining of chest pressure with deep breaths. No 
+pericardial fluid seen on echo. ?rub on exam vs coarse crackles 
+anteriorly. ___ be mild pericarditis or pleuritis. Symptoms 
+gradually improved throughout admission.  
+
+#Chronic LLE skin lesion
+Verrucous papules/plaques on anterior LLE that were ongoing for 
+past ___ years and asymptomatic. Skin biopsy was consistent with 
+lichen amyloidosis that did not require any intervention. 
+
+#Dizziness
+Reports lightheaded upon getting up, relieved when laying down 
+concerning for orthostatic hypotension. Although orthostatics 
+negative. This was stable throughout admission.
+
+TRANSITIONAL ISSUES:
+====================
+- Patient has appointment with his primary oncologist, Dr. 
+___ on ___, ___. Patient should call 
+___ if he has not heard from the office within three 
+days of discharge. 
+- Patient had bone marrow biopsy on ___, with final results 
+pending at time of discharge. 
+- Patient will need to be readmitted for HiDAC consolidation 
+therapy ___ weeks following discharge, likely in the week of 
+___. He will also need port placed during next admission. 
+- Patient may f/u with ___ clinic (___) 
+regarding lichen amyloidosis.
+
+ 
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. This patient is not taking any preadmission medications
+
+ 
+Discharge Medications:
+None. 
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+PRIMARY: 
+Acute Myeloid Leukemia
+Lichen Amyloidosis
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+ 
+Discharge Instructions:
+Dear Mr. ___,
+
+It was a pleasure taking care of you.
+
+Why you were admitted
+- You were found to have leukemia, a cancer in your blood. 
+
+What we did for you
+- We started treatment of your leukemia with chemotherapy. Your 
+counts went down and then recovered. Bone marrow biopsy after 
+your first cycle of chemotherapy showed you had no more cancer 
+cells in your bone marrow. 
+
+What you should do when you go home:
+- Pleas attend your follow-up appointment with your primary 
+oncologist, Dr. ___ on ___, ___. The 
+office will call you to schedule the exact time. If you have not 
+heard from the office within three days of discharge, please 
+call the office at ___. 
+
+We wish you the best,
+Your ___ team
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Male
+- **Service:** Medicine
+- **Attending:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Weakness
+
+**History of Present Illness:**
+- Presented with 3 weeks of increasing weakness, dyspnea on exertion, and chest pain.
+- Diagnosed with acute myeloid leukemia (AML) with t(8;21) translocation.
+- Underwent induction chemotherapy with 7+3 regimen.
+
+**Major Procedures:**
+- Bone marrow biopsy
+
+**Physical Exam on Admission:**
+- Vital signs stable, no significant findings except for weakness.
+
+**Physical Exam on Discharge:**
+- Vital signs stable, no significant complaints, well-appearing.
+
+**Pertinent Results:**
+- Elevated WBC with increased blasts.
+- Bone marrow biopsy: Hypocellular marrow with residual disease.
+- Cytogenetics: t(8;21) translocation, RUNX1/RUNX1T1 rearrangement in 16% of cells.
+- Imaging: No acute process in pelvis, normal cardiac function.
+- Microbiology: No growth in blood and urine cultures.
+
+**Discharge Diagnosis:**
+- Primary: Acute Myeloid Leukemia
+- Secondary: Lichen Amyloidosis
+
+**Hospital Course:**
+- Treated with induction chemotherapy (7+3).
+- Developed rigors and fever, treated with cefepime.
+- Experienced pleuritic chest pain, improved without intervention.
+- Chronic LLE skin lesion diagnosed as lichen amyloidosis.
+- Dizziness likely due to orthostatic hypotension, stable throughout admission.
+
+**Discharge Condition:**
+- Mental Status: Clear and coherent.
+- Level of Consciousness: Alert and interactive.
+- Activity Status: Ambulatory - Independent.
+
+**Discharge Medications:**
+- None
+
+**Discharge Instructions:**
+- Follow-up with primary oncologist, Dr. [Redacted], on [Redacted].
+- Await final bone marrow biopsy results.
+- Plan for HiDAC consolidation therapy in [Redacted] weeks post-discharge.
+- Follow-up with dermatology for lichen amyloidosis if needed.
+
+**Discharge Disposition:**
+- Home
+
+**Follow-up Instructions:**
+- Attend scheduled follow-up appointments.
+- Contact the oncologist's office if not contacted within three days of discharge.
+
+**Summary:**
+- Patient admitted for weakness, diagnosed with AML, treated with chemotherapy, and discharged in stable condition. Follow-up care and further treatment planned.

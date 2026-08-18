@@ -1,0 +1,222 @@
+Patient ID: 149
+
+Clinical History & Examination:
+Name:  ___                    Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: PLASTIC
+ 
+Allergies: 
+Iodine; Iodine Containing / Latex
+ 
+Attending: ___.
+ 
+Chief Complaint:
+Acquired absence of the right breast, status post nipple sparing 
+mastectomy for breast cancer
+ 
+Major Surgical or Invasive Procedure:
+Immediate reconstruction of nipple-sparing mastectomy with deep 
+inferior epigastric perforator flap from the contralateral side, 
+harvest of pedicle of the flap, and anastomosis of the 
+thoracodorsal artery and vein (___)
+
+ 
+History of Present Illness:
+Patient is a ___ female with a history of having a 
+mammogram finding of newly diagnosed ductal carcinoma on the 
+right breast with a focus of suspicious
+microinvasion.  She has a history of microinvasive carcinoma of 
+the right breast diagnosed first in ___ of which she 
+was found to have been diagnosed with invasive ductal carcinoma 
+with ER negativity and HER-2/neu positivity.  She has also been 
+treated with breast conservation surgery as well as 
+postoperative radiotherapy. She is now here for planned 
+mastectomy for breast cancer to be followed by desired immediate 
+breast reconstruction.
+ 
+Past Medical History:
+PMH: Polio, breast disease, radiation therapy, left knee Bakers 
+cyst
+PSH: Lumpectomy ___, cholecystectomy ___, tubal ligation ___
+
+ 
+Social History:
+Smokes 1.5 ppd for 30+ years, trying to quit; denies alcohol 
+yes; last used IV drugs ___ years ago
+ 
+Physical Exam:
+VS: Afebrile, VSS
+Gen: NAD
+CV: RRR, no murmurs
+Resp: CTAB, no crackles or wheezes
+Breasts: R breast flap viable and intact, incision c/d/i without 
+hematoma, Dopplerable pulse. JP with serosanguinous fluid.
+Abd: Soft, mildly TTP, +BS. Incision c/d/i without hematoma.
+Ext: Warm, distal pulses palpable
+ 
+Pertinent Results:
+___ 04:14AM BLOOD WBC-12.0*# RBC-3.55* Hgb-11.1* Hct-32.6* 
+MCV-92 MCH-31.2 MCHC-34.0 RDW-13.4 Plt ___
+ 
+Brief Hospital Course:
+The patient was admitted to the plastic surgery service on 
+___ and had an immediate reconstruction of nipple-sparing 
+mastectomy with deep inferior epigastric perforator flap from 
+the contralateral side, harvest of pedicle of the flap, and 
+anastomosis of the thoracodorsal artery and vein. She tolerated 
+the procedure well.
+
+Neuro: The patient received morphine PCA with good effect and 
+adequate pain control. When tolerating oral intake, the patient 
+was transitioned to oral pain medications.  
+
+CV: The patient was stable from a cardiovascular standpoint; 
+vital signs were routinely monitored. 
+
+Pulmonary: The patient was stable from a pulmonary standpoint; 
+vital signs were routinely monitored. 
+
+GI/GU: Post-operatively, the patient was given IV fluids until 
+tolerating oral intake. Her diet was advanced when appropriate, 
+which was tolerated well. She was also started on a bowel 
+regimen to encourage bowel movement. Foley was removed on POD#2. 
+Intake and output were closely monitored. 
+
+ID: Post-operatively, the patient was started on IV cefazolin. 
+The patient's temperature was closely watched for signs of 
+infection. 
+
+Prophylaxis: The patient received subcutaneous heparin during 
+this stay, and was encouraged to get up and ambulate as early as 
+possible.  
+
+At the time of discharge, the patient was doing well, afebrile 
+with stable vital signs, tolerating a regular diet, ambulating, 
+voiding without assistance, and pain was well controlled.
+
+ 
+Medications on Admission:
+Depakote, fluoxetine, quetiapine, trazodone
+ 
+Discharge Disposition:
+Home With Service
+ 
+Facility:
+___
+ 
+Discharge Diagnosis:
+Acquired absence of the right breast, status post nipple sparing 
+mastectomy for breast cancer.
+
+ 
+Discharge Condition:
+Good
+
+ 
+Discharge Instructions:
+Return to the ER if: 
+* If you are vomiting and cannot keep in fluids or your 
+medications. 
+* If you have shaking chills, fever greater than 101.5 (F) 
+degrees or 38 (C) degrees, increased redness, swelling or 
+discharge from incision, chest pain, shortness of breath, or 
+anything else that is troubling you.
+* Any serious change in your symptoms, or any new symptoms that 
+concern you.
+* Please resume all regular home medications and take any new 
+meds as ordered. 
+* Do not drive or operate heavy machinery while taking any 
+narcotic pain medication. You may have constipation when taking 
+narcotic pain medications (oxycodone, percocet, vicodin, 
+hydrocodone, dilaudid, etc.); you should continue drinking 
+fluids, you may take stool softeners, and should eat foods that 
+are high in fiber.
+* ___ nursing services will help you with JP drain care. Empty 
+JP drains daily and record daily output.
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Female
+- **Service:** Plastic Surgery
+- **Attending:** [Redacted]
+
+**Admission and Discharge:**
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Allergies:**
+- Iodine
+- Latex
+
+**Chief Complaint:**
+- Acquired absence of the right breast, status post nipple-sparing mastectomy for breast cancer.
+
+**Major Surgical Procedure:**
+- Immediate reconstruction of nipple-sparing mastectomy with deep inferior epigastric perforator flap from the contralateral side, including harvest of pedicle of the flap and anastomosis of the thoracodorsal artery and vein.
+
+**History of Present Illness:**
+- Female with a history of ductal carcinoma in the right breast, previously treated with breast conservation surgery and radiotherapy. Present for planned mastectomy and immediate breast reconstruction.
+
+**Past Medical History:**
+- Polio, breast disease, radiation therapy, left knee Baker's cyst.
+- Surgeries: Lumpectomy, cholecystectomy, tubal ligation.
+
+**Social History:**
+- Smokes 1.5 packs per day for 30+ years, trying to quit.
+- Denies alcohol use.
+- Last used IV drugs [Redacted] years ago.
+
+**Physical Exam:**
+- Vital Signs: Afebrile, stable.
+- General: No acute distress.
+- Cardiovascular: Regular rate and rhythm, no murmurs.
+- Respiratory: Clear to auscultation bilaterally.
+- Breasts: Right breast flap viable, incision clean, dry, intact, Dopplerable pulse, JP drain with serosanguinous fluid.
+- Abdomen: Soft, mildly tender, positive bowel sounds, incision clean, dry, intact.
+- Extremities: Warm, distal pulses palpable.
+
+**Pertinent Results:**
+- Blood work: Elevated WBC, low RBC, Hgb, Hct.
+
+**Hospital Course:**
+- Admitted for immediate reconstruction post-mastectomy.
+- Tolerated surgery well.
+- Pain managed with morphine PCA, transitioned to oral pain meds.
+- Cardiovascular and pulmonary status stable.
+- Advanced diet as tolerated, started on bowel regimen, Foley removed on POD#2.
+- Started on IV cefazolin post-operatively.
+- Received subcutaneous heparin and encouraged early ambulation.
+
+**Discharge Condition:**
+- Good, afebrile, stable vital signs, tolerating regular diet, ambulating, voiding without assistance, pain well controlled.
+
+**Medications on Admission:**
+- Depakote, fluoxetine, quetiapine, trazodone.
+
+**Discharge Disposition:**
+- Home with nursing services.
+
+**Discharge Diagnosis:**
+- Acquired absence of the right breast, status post nipple-sparing mastectomy for breast cancer.
+
+**Discharge Instructions:**
+- Return to ER if experiencing vomiting, fever, increased redness/swelling/discharge from incision, chest pain, shortness of breath, or any concerning symptoms.
+- Resume regular home medications and take new medications as ordered.
+- Avoid driving or operating heavy machinery while on narcotic pain medications.
+- Manage constipation with fluids, stool softeners, and high-fiber foods.
+- Nursing services will assist with JP drain care; empty and record daily output.
+
+**Follow-up Instructions:**
+- [Redacted]

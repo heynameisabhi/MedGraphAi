@@ -1,0 +1,285 @@
+Patient ID: 179
+
+Clinical History & Examination:
+Name:  ___                 Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: ORTHOPAEDICS
+ 
+Allergies: 
+Simvastatin
+ 
+Attending: ___
+ 
+Chief Complaint:
+L hip OA
+ 
+Major Surgical or Invasive Procedure:
+L THR
+
+ 
+History of Present Illness:
+___ with L hip OA
+ 
+Past Medical History:
+HTN
+ 
+Social History:
+___
+Family History:
+NC
+ 
+Physical Exam:
+At the time of discharge:
+AVSS
+NAD
+wound c/d/i without erythema
+___ intact
+SILT distally
+ 
+Pertinent Results:
+___ 07:10AM BLOOD WBC-9.0 RBC-4.09* Hgb-11.9* Hct-34.7* 
+MCV-85 MCH-29.0 MCHC-34.2 RDW-13.0 Plt ___
+___ 07:25AM BLOOD WBC-11.3*# RBC-4.34* Hgb-13.0*# 
+Hct-36.3*# MCV-84 MCH-29.9 MCHC-35.7* RDW-12.9 Plt ___
+___ 07:25AM BLOOD Glucose-119* UreaN-12 Creat-0.9 Na-138 
+K-3.5 Cl-103 HCO3-30 AnGap-9
+___ 07:25AM BLOOD Calcium-8.3* Phos-2.7 Mg-1.8
+ 
+Brief Hospital Course:
+The patient was admitted on ___ and, later that day, was 
+taken to the operating room by Dr. ___ L THR without 
+complication.  Please see operative report for details. 
+Postoperatively the patient did well.  The patient was initially 
+treated with a PCA followed by PO pain medications on POD#1.  
+The patient received IV antibiotics for 24 hours 
+postoperatively, as well as lovenox for DVT prophylaxis starting 
+on the morning of POD#1.  The drain was removed without 
+incident. The Foley catheter was removed without incident. The 
+surgical dressing was removed on POD#2 and the surgical incision 
+was found to be clean, dry, and intact without erythema or 
+purulent drainage. While in the hospital, the patient was seen 
+daily by physical therapy. Labs were checked throughout the 
+hospital course and repleted accordingly. At the time of 
+discharge the patient was tolerating a regular diet and feeling 
+well.  The patient was afebrile with stable vital signs. The 
+patient's hematocrit was stable, and the patient's pain was 
+adequately controlled on a PO regimen. The operative extremity 
+was neurovascularly intact and the wound was benign. The patient 
+was discharged to home with services in a stable condition.  The 
+patient's weight-bearing status was WBAT.
+ 
+Medications on Admission:
+atenolol, hctz
+ 
+Discharge Medications:
+1. Ferrous Sulfate 325 mg (65 mg Iron) Tablet Sig: One (1) 
+Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*2*
+2. Docusate Sodium 100 mg Capsule Sig: One (1) Capsule PO BID (2 
+times a day).
+Disp:*60 Capsule(s)* Refills:*2*
+3. Enoxaparin 40 mg/0.4 mL Syringe Sig: One (1) syringe 
+Subcutaneous DAILY (Daily) for 3 weeks: To be followed by 
+aspirin 325mg bid for 3 weeks.
+Disp:*21 syringe* Refills:*0*
+4. Acetaminophen 325 mg Tablet Sig: Two (2) Tablet PO Q4H (every 
+4 hours).  
+5. Oxycodone 5 mg Tablet Sig: ___ Tablets PO Q3H (every 3 hours) 
+as needed: Do not drink, drive or operate heavy machinery while 
+taking this medication.
+Disp:*80 Tablet(s)* Refills:*0*
+6. Atenolol 25 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).  
+7. Hydrochlorothiazide 12.5 mg Capsule Sig: One (1) Capsule PO 
+DAILY (Daily).  
+8. Menthol-Cetylpyridinium 3 mg Lozenge Sig: One (1) Lozenge 
+Mucous membrane PRN (as needed).  
+
+ 
+Discharge Disposition:
+Home With Service
+ 
+Facility:
+___
+ 
+___:
+L hip OA
+
+ 
+Discharge Condition:
+Stable
+
+ 
+Discharge Instructions:
+1. Please return to the emergency department or notify MD if you 
+experience severe pain not relieved by medication, increased 
+swelling, decreased sensation, difficulty with movement, fevers 
+>101.5, shaking chills, redness or drainage from the incision 
+site, chest pain, shortness of breath or any other concerns.
+
+2. Please follow up with your PCP regarding this admission and 
+any new medications and refills.
+ 
+3. Resume your home medications unless otherwise instructed.
+ 
+4. You have been given medications for pain control. Please do 
+not operate heavy machinery or drink alcohol when taking these 
+medications. As your pain improves, please decrease the amount 
+of pain medication. This medication can cause constipation, so 
+you should drink plenty of water daily and take a stool softener 
+(e.g., colace) as needed to prevent this side effect.
+
+5. You may not drive a car until cleared to do so by your 
+surgeon or your primary physician.
+
+6. Please keep your wounds clean. You may get the wound wet or 
+take a shower starting 5 days after surgery, but no baths or 
+swimming for at least 4 weeks. No dressing is needed if wound 
+continues to be non-draining. Any stitches or staples that need 
+to be removed will be taken out by a visiting nurse at 2 weeks 
+after your surgery.
+
+7. Please call your surgeon's office to schedule or confirm your 
+follow-up appointment at 4 weeks.
+
+8. Please DO NOT take any NSAIDs (i.e. celebrex, ibuprofen, 
+advil, motrin, etc).
+ 
+9. ANTICOAGULATION: Please continue your lovenox for 3 weeks to 
+prevent deep vein thrombosis (blood clots).  After completing 
+the lovenox, please take Aspirin 325mg twice daily for an 
+additional three weeks.
+ 
+10. WOUND CARE: Please keep your incision clean and dry. It is 
+okay to shower after POD#5 but do not take a tub-bath or 
+submerge your incision until 4 weeks after surgery. Please place 
+a dry sterile dressing on the wound each day if there is 
+drainage, otherwise leave it open to air. Check wound regularly 
+for signs of infection such as redness or thick yellow drainage. 
+Staples will be removed by ___ in 2 weeks. If you are going to 
+rehab, the rehab facility can remove the staples at 2 weeks.
+ 
+11. ___ (once at home): Home ___, dressing changes as 
+instructed, wound checks, and staple removal at 2 weeks after 
+surgery.
+ 
+12. ACTIVITY: Weight bearing as tolerated on the operative leg. 
+No strenuous exercise or heavy lifting until follow up 
+appointment.
+Physical Therapy:
+WBAT
+Treatments Frequency:
+Physical therapy -- WBAT.  Lovenox injections. Wound checks. ___ 
+to remove staples at 2 weeks.
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Male
+- **Service:** Orthopaedics
+- **Attending:** [Redacted]
+
+**Admission and Discharge:**
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Left hip osteoarthritis (L hip OA)
+
+**Major Procedure:**
+- Left Total Hip Replacement (L THR)
+
+**History of Present Illness:**
+- Patient with left hip osteoarthritis
+
+**Past Medical History:**
+- Hypertension (HTN)
+
+**Allergies:**
+- Simvastatin
+
+**Physical Exam at Discharge:**
+- Vital signs stable (AVSS)
+- No acute distress (NAD)
+- Wound clean, dry, intact (c/d/i) without erythema
+- Neurovascular status intact
+- Sensation intact to light touch (SILT) distally
+
+**Pertinent Lab Results:**
+- WBC: 9.0-11.3
+- RBC: 4.09-4.34
+- Hgb: 11.9-13.0
+- Hct: 34.7-36.3
+- Glucose: 119
+- UreaN: 12
+- Creatinine: 0.9
+- Na: 138
+- K: 3.5
+- Cl: 103
+- HCO3: 30
+- AnGap: 9
+- Calcium: 8.3
+- Phosphorus: 2.7
+- Magnesium: 1.8
+
+**Hospital Course:**
+- Admitted and underwent L THR without complications.
+- Postoperative care included PCA, PO pain medications, IV antibiotics for 24 hours, and Lovenox for DVT prophylaxis.
+- Drain and Foley catheter removed without incident.
+- Surgical dressing removed on POD#2; incision clean, dry, and intact.
+- Daily physical therapy.
+- Stable hematocrit and well-controlled pain at discharge.
+- Discharged home with services, weight-bearing as tolerated (WBAT).
+
+**Medications on Admission:**
+- Atenolol
+- Hydrochlorothiazide (HCTZ)
+
+**Discharge Medications:**
+1. Ferrous Sulfate 325 mg daily
+2. Docusate Sodium 100 mg twice daily
+3. Enoxaparin 40 mg subcutaneous daily for 3 weeks, followed by Aspirin 325 mg twice daily for 3 weeks
+4. Acetaminophen 325 mg every 4 hours
+5. Oxycodone 5 mg every 3 hours as needed
+6. Atenolol 25 mg daily
+7. Hydrochlorothiazide 12.5 mg daily
+8. Menthol-Cetylpyridinium 3 mg lozenge as needed
+
+**Discharge Disposition:**
+- Home with services
+
+**Discharge Condition:**
+- Stable
+
+**Discharge Instructions:**
+1. Return to ED or notify MD for severe pain, increased swelling, decreased sensation, movement difficulty, fever >101.5, chills, redness or drainage from incision, chest pain, or shortness of breath.
+2. Follow up with PCP for admission review and medication refills.
+3. Resume home medications unless instructed otherwise.
+4. Use pain medications as prescribed; avoid heavy machinery and alcohol. Drink water and use stool softeners to prevent constipation.
+5. No driving until cleared by surgeon or primary physician.
+6. Keep wounds clean; shower after 5 days, no baths or swimming for 4 weeks. No dressing needed if wound is non-draining.
+7. Schedule follow-up appointment with surgeon at 4 weeks.
+8. Avoid NSAIDs.
+9. Continue Lovenox for 3 weeks, then Aspirin 325 mg twice daily for 3 weeks.
+10. Keep incision clean and dry; shower after POD#5, no submersion for 4 weeks. Use dry sterile dressing if draining. Check for infection signs. Staples to be removed at 2 weeks.
+11. Home care for dressing changes, wound checks, and staple removal at 2 weeks.
+12. Weight bearing as tolerated; no strenuous exercise or heavy lifting until follow-up.
+
+**Follow-up:**
+- Physical therapy as WBAT
+- Lovenox injections
+- Wound checks
+- Staple removal at 2 weeks
+
+**Facility:**
+- [Redacted]

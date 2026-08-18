@@ -1,0 +1,295 @@
+Patient ID: 92
+
+Clinical History & Examination:
+Name:  ___                 Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: SURGERY
+ 
+Allergies: 
+amoxicillin
+ 
+Attending: ___.
+ 
+Chief Complaint:
+___ Syndrome
+ 
+Major Surgical or Invasive Procedure:
+___ Thrombolysis, mechanical thrombectomy
+___ IVC filter placement
+Repeat mechanical thrombectomy, angiojet
+Common iliac wall stent x2
+
+ 
+History of Present Illness:
+Ms. ___ is a ___ with hx of hypothyroidism presenting with 
+left
+leg swelling and pain. She was in her usual state of health 
+until
+last night when she noted progressive left leg swelling and 
+pain.
+Over the night she developed worsening pain in her left groin
+pain radiating down her leg which prompted her to present to
+___ for further evaluation in the morning. On
+venous duplex, she was found to extensive left leg DVT. She was
+started on a heparin gtt with a loading bolus and transferred to
+___ for further management. She denies recent long periods of
+immobility, travel history, or history of DVT. No recent surgery
+or leg trauma. Denies shortness or breath or leg weakness,
+parasthesias or loss of sensation. No known hypercoaguability
+disorder. Her mother notes a possible GSV aneurysm which was
+resected after a pregnancy many years ago. Her father had a DVT
+after a prolonged ICU course. Vascular surgery was consulted for
+further management. 
+ 
+Past Medical History:
+Hypothyroidism, depression
+ 
+Social History:
+___
+Family History:
+No family history of hypercoagulability disorders. Father had
+history of DVT while hospitalized in the ICU. 
+
+ 
+Physical Exam:
+Physical Exam on Discharge:
+Vitals: 99  100  122/74 24 100%RA
+GEN: AOx3, NAD
+HEENT: No scleral icterus, mucus membranes moist
+CV: RRR, No M/G/R
+PULM: Clear to auscultation b/l, No W/R/R
+ABD: Soft, nondistended, nontender, no rebound or guarding,
+normoactive bowel sounds, no palpable masses
+Ext: LLE mildly swollen, wrapped with ace wrap, no RLE swelling, 
+no evidence of phlegmasia, strength and sensation equal
+Pulses: R: p/p/p/p  L: p/p/p/p
+ 
+Pertinent Results:
+___ 07:14AM BLOOD WBC-13.1* RBC-2.88* Hgb-8.5* Hct-26.6* 
+MCV-92 MCH-29.5 MCHC-32.0 RDW-13.5 RDWSD-45.2 Plt ___
+___ 07:14AM BLOOD Plt ___
+___ 07:14AM BLOOD ___ PTT-84.5* ___
+___ 07:14AM BLOOD Glucose-92 UreaN-6 Creat-0.6 Na-140 K-3.3 
+Cl-104 HCO3-25 AnGap-14
+___ 07:14AM BLOOD Calcium-8.2* Phos-2.6* Mg-1.9
+___ 07:14AM BLOOD
+ 
+Brief Hospital Course:
+The patient was admitted on ___ for left lower extremity 
+swelling. CTA demonstrated right iliac artery compression of the 
+left iliac vein, and the patient was started on heparin. The 
+patient was brought to the operating room on ___ and underwent 
+IVC filter placement and catheter-directed thrombolysis, which 
+was the patient had no evidence of hematoma and was transferred 
+to the PACU for recovery, where she remained hemodynamically 
+stable. Hematocrit q6hrs remained stable, and the patient 
+complained of mild back pain, which improved with pain 
+management.
+  
+The patient was closely monitored in the ICU and remained 
+stable. She was brought back to the OR on ___ for mechanical 
+thrombectomy and placement of left CIV wall stent. The procedure 
+was without complications. The patient did well intraoperatively 
+and was transferred back to the ICU, where she continued to 
+recover. On ___, her diet was advanced and foley was 
+d/c'ed. She was discharged to home on POD#2 in stable condition 
+with rivaroxaban 15mg BID for first 3 weeks, followed by 20mg 
+daily. Follow-up has been arranged with Dr. ___ in clinic 
+with surveillance with LLE duplex in 3 wks.
+
+At the time of discharge the patient's pain was well controlled 
+with oral medications, thrombectomy incisions were 
+clean/dry/intact, and the patient was voiding/moving bowels 
+spontaneously. The patient will follow up with a LLE duplex and 
+Dr. ___ in three weeks. She will be discharged on xarelto. A 
+thorough discussion was had with the patient regarding the 
+diagnosis and expected post-discharge course including reasons 
+to call the office or return to the hospital, 
+and all questions were answered. The patient was also given 
+written instructions concerning precautionary instructions and 
+the appropriate follow-up care. The patient expressed readiness 
+for discharge.
+ 
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. DULoxetine 120 mg PO DAILY 
+2. Levothyroxine Sodium 75 mcg PO DAILY 
+3. ClonazePAM 0.5 mg PO BID 
+
+ 
+Discharge Medications:
+1.  Docusate Sodium 100 mg PO BID  
+2.  OxyCODONE (Immediate Release) ___ mg PO Q4H:PRN Pain - 
+Moderate 
+RX *oxycodone 5 mg 1 tablet(s) by mouth every four hours Disp 
+#*30 Tablet Refills:*0 
+3.  Rivaroxaban 15 mg PO BID 
+for first three weeks only 
+RX *rivaroxaban [___] 15 mg 1 tablet(s) by mouth twice a day 
+Disp #*42 Tablet Refills:*0 
+4.  Rivaroxaban 20 mg PO DAILY 
+after first 3 weeks 
+RX *rivaroxaban [___] 20 mg 1 tablet(s) by mouth daily Disp 
+#*30 Tablet Refills:*2 
+5.  ClonazePAM 0.5 mg PO BID  
+6.  DULoxetine 120 mg PO DAILY  
+7.  Levothyroxine Sodium 75 mcg PO DAILY  
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+___ syndrome - DVT in LLE
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+ 
+Discharge Instructions:
+Lower Extremity Angioplasty/Stent Discharge Instructions
+
+MEDICATION:
+ Take Aspirin 325mg (enteric coated) once daily 
+ If instructed, take Plavix (Clopidogrel) 75mg once daily
+ Continue all other medications you were taking before surgery, 
+unless otherwise directed
+ You make take Tylenol or prescribed pain medications for any 
+post procedure pain or discomfort
+WHAT TO EXPECT:
+It is normal to have slight swelling of the legs:
+ Elevate your leg above the level of your heart with pillows 
+every ___ hours throughout the day and night
+ Avoid prolonged periods of standing or sitting without your 
+legs elevated
+ It is normal to feel tired and have a decreased appetite, your 
+appetite will return with time 
+ Drink plenty of fluids and eat small frequent meals
+ It is important to eat nutritious food options (high fiber, 
+lean meats, vegetables/fruits, low fat, low cholesterol) to 
+maintain your strength and assist in wound healing
+ To avoid constipation: eat a high fiber diet and use stool 
+softener while taking pain medication
+
+ACTIVITIES:
+ When you go home, you may walk and use stairs
+ You may shower (let the soapy water run over groin incision, 
+rinse and pat dry)
+ Your incision may be left uncovered, unless you have small 
+amounts of drainage from the wound, then place a dry dressing or 
+band aid over the area 
+ No heavy lifting, pushing or pulling (greater than 5 lbs) for 
+1 week (to allow groin puncture to heal)
+ After 1 week, you may resume sexual activity
+ After 1 week, gradually increase your activities and distance 
+walked as you can tolerate
+ No driving until you are no longer taking pain medications
+
+CALL THE OFFICE FOR: ___
+ Numbness, coldness or pain in lower extremities 
+ Temperature greater than 101.5F for 24 hours
+ New or increased drainage from incision or white, yellow or 
+green drainage from incisions
+ Bleeding from groin puncture site
+
+SUDDEN, SEVERE BLEEDING OR SWELLING (Groin puncture site)
+ Lie down, keep leg straight and have someone apply firm 
+pressure to area for 10 minutes. If bleeding stops, call 
+vascular office ___. If bleeding does not stop, call 
+___ for transfer to closest Emergency Room. 
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Female
+- **Service:** Surgery
+- **Attending:** [Redacted]
+
+**Admission and Discharge:**
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- [Redacted] Syndrome
+
+**Major Procedures:**
+- Thrombolysis, mechanical thrombectomy
+- IVC filter placement
+- Repeat mechanical thrombectomy, angiojet
+- Common iliac wall stent x2
+
+**History of Present Illness:**
+- Patient with hypothyroidism presented with left leg swelling and pain, diagnosed with extensive left leg DVT. No recent immobility, travel, surgery, or trauma. Family history includes father with DVT.
+
+**Past Medical History:**
+- Hypothyroidism
+- Depression
+
+**Social History:**
+- [Redacted]
+
+**Family History:**
+- No hypercoagulability disorders. Father had DVT post-ICU.
+
+**Physical Exam on Discharge:**
+- Vitals: Stable
+- General: Alert, oriented, no distress
+- HEENT: Normal
+- CV: Regular rhythm, no murmurs
+- Pulm: Clear
+- Abd: Soft, non-tender
+- Ext: Mild LLE swelling, no RLE swelling, pulses present
+
+**Pertinent Results:**
+- Elevated WBC, low RBC, Hgb, Hct, and calcium. Normal glucose, urea, creatinine, electrolytes.
+
+**Brief Hospital Course:**
+- Admitted for left leg swelling. Diagnosed with iliac vein compression. Underwent IVC filter placement, thrombolysis, and mechanical thrombectomy with stent placement. Recovered well post-operatively, stable in ICU. Discharged on rivaroxaban with follow-up arranged.
+
+**Medications on Admission:**
+1. Duloxetine 120 mg daily
+2. Levothyroxine 75 mcg daily
+3. Clonazepam 0.5 mg BID
+
+**Discharge Medications:**
+1. Docusate Sodium 100 mg BID
+2. Oxycodone [Redacted] mg Q4H PRN
+3. Rivaroxaban 15 mg BID (first 3 weeks)
+4. Rivaroxaban 20 mg daily (after 3 weeks)
+5. Clonazepam 0.5 mg BID
+6. Duloxetine 120 mg daily
+7. Levothyroxine 75 mcg daily
+
+**Discharge Disposition:**
+- Home
+
+**Discharge Diagnosis:**
+- [Redacted] syndrome - DVT in LLE
+
+**Discharge Condition:**
+- Mental Status: Clear, coherent
+- Level of Consciousness: Alert, interactive
+- Activity Status: Ambulatory, independent
+
+**Discharge Instructions:**
+- **Medications:** Continue pre-admission medications, take aspirin 325 mg daily, and Plavix if instructed. Use Tylenol or prescribed pain medications as needed.
+- **Activities:** Walk, use stairs, shower, avoid heavy lifting for 1 week, resume sexual activity after 1 week, no driving while on pain medications.
+- **Follow-up:** LLE duplex and clinic visit in 3 weeks.
+- **When to Call:** Numbness, coldness, pain in extremities, fever >101.5°F, increased drainage, or severe bleeding.
+
+**Follow-up Instructions:**
+- [Redacted]

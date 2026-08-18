@@ -1,0 +1,482 @@
+Patient ID: 112
+
+Clinical History & Examination:
+Name:  ___               Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: MEDICINE
+ 
+Allergies: 
+Penicillins / Sulfa (Sulfonamide Antibiotics) / vancomycin / 
+levofloxacin / acyclovir / Lipitor / lisinopril / amlodipine
+ 
+Attending: ___.
+ 
+Chief Complaint:
+abdominal pain and diarrhea
+ 
+Major Surgical or Invasive Procedure:
+none
+ 
+History of Present Illness:
+Mr. ___ is a ___ year old man with history of DVT and PE on 
+coumadin, T2DM, HTN, large smoking history, Crohn's, multiple 
+SBOs and abdominal surgeries who presents with right side 
+abdominal pain and diarrhea. 2 weeks prior to admission Mr. 
+___ was in his usual state of health when he began 
+experiencing watery diarrhea ___ times per day which consisted 
+mostly of water with small pieces of stool as well as what he 
+describes as "rectal pain" and diffuse pain across his entire 
+abdomen. His watery diarrhea continued when 4 days prior to 
+admission he began noticing bright red blood on the toilet 
+tissue and occasional blood mixed in with his stool. 2 days 
+prior to admission, Mr. ___ developed sharp episodic 
+non-radiating right side abdominal pain which came every ___ 
+minutes then gradually dissipated. Of note, he admits to 
+experiencing nightsweats, increased satiety, increased belching 
+and increased flatulence for the past 2 weeks, and 50lb weight 
+loss over the past year. He also notes one episode of hematuria 
+2 weeks ago with the onset of his symptoms, rhinorrhea, and 
+increased urinary frequency of late which is consistent with his 
+past UTIs. He denies any fever, chills, vomiting, sick contacts, 
+recent travel, change in diet, change in his pain with eating, 
+dysuria, shortness of breath, or chest pain. Also of note, Mr. 
+___ had 7 sessile polyps removed during colonoscopy on 
+___, and was found to have multiple colonic diverticula at 
+this time. On ___ multiple biopsies were taken without any 
+evidence of colitis.
+  
+In the ED, initial vitals were: 98.7 74 145/99 18 100%  
+ED Labs: significant for INR 2.6, lipase 108, CRP 2.1, positive 
+UA  
+ED Studies: 
+CT Abdomen and pelvis with contrast - showed no acute 
+intraabdominal process, small bowel containing hernia adjacing 
+to surgical scarring in the RLQ without evidence of obstruction  
+
+UA - Lg leuk, 68 WBC, few bacteria, trace protein
+ED Course: The patient was given morphine 5mg x1 and zofran 4mg 
+x1. He was admitted for further workup of abdmominal pain and 
+bloody diarrhea.
+Vitals prior to transfer were: 98.9 69 125/66 17 100% RA.  
+Upon transfer, Mr. ___ continued to complain of R sided 
+abdominal pain. 
+ 
+Past Medical History:
+-Diabetes mellitus with renal manifestation  
+-Hyperlipidemia  
+-Colon adenomas  
+-Hypertension, essential, benign  
+-PANIC DISORDER W/O AGORAPHOBIA  
+-DEPRESSIVE DISORDER  
+-Pulmonary nodule/lesion, solitary  
+-Crohn's disease  
+-NEUROPATHY, UNSPEC  
+-History of pulmonary embolism  
+-Coronary artery disease  
+-History of obesity  
+-COPD, moderate  
+-___ disease  
+-CKD (chronic kidney disease) stage 1, GFR 90 ml/min or greater  
+
+-PUD c/b perforation, s/p laparotomy, colostomy and reversal 
+ -multiple hernia surgeries
+ -open cholecystectomy 
+ 
+Social History:
+___
+Family History:
+No family GI history
+Father - had emphysema
+Mother - had CAD, PVD, and RA
+Sister - had TTP 
+
+ 
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+Vitals: T 97.8 BP 112/58 HR 58 RR 18 Sat 96%RA Wt 74.7kg  
+General: Alert, oriented, no acute distress  
+HEENT: Sclera anicteric, PERRL, MMM, oropharynx clear of 
+erythema and exudate  
+Neck: supple, no LAD or masses.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, 
+rhonchi  
+CV: Regular rate and rhythm, normal S1 + S2, no murmurs, rubs, 
+gallops  
+Abdomen: soft, non-distended, Moderately tender at border 
+between RUQ and RLQ. Bowel sounds present in all quadrants, no 
+rebound tenderness or guarding. Multiple large ~1cm external 
+hemorrhoids and erythema on rectal exam.   
+Ext: Warm, well perfused, 2+ pulses, no clubbing, cyanosis or 
+edema  
+Skin: Dry. Normal texure and temperature. Few echymmoses on 
+right wrist. 
+Neuro: CN II-XII intact. Full ___ strength in UE and ___ 
+bilaterally. Sensation to light touch grossly intact in face, 
+UE, and ___ bilaterally.
+  
+DISCHARGE PHYSICAL EXAM:
+Vitals: Tm 98.5 Tc 98.3 BP 127/60 (106-130/45-60) HR 68 (55-68) 
+RR 20 Sat 98%RA 
+General: Alert, oriented, no acute distress  
+HEENT: Sclera anicteric, PERRL, MMM, oropharynx clear of 
+erythema and exudate  
+Neck: supple, no LAD or masses.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, 
+rhonchi  
+CV: Regular rate and rhythm, normal S1 + S2, no murmurs, rubs, 
+gallops  
+Abdomen: soft, non-distended, Moderately tender at border 
+between RUQ and RLQ. Bowel sounds present in all quadrants, no 
+rebound tenderness or guarding. Multiple large ~1cm external 
+hemorrhoids and erythema on rectal exam.   
+Ext: Warm, well perfused, 2+ pulses, no clubbing, cyanosis or 
+edema  
+Skin: Dry. Normal texure and temperature. Few echymmoses on 
+right wrist. 
+Neuro: CN II-XII intact. Full ___ strength in UE and ___ 
+bilaterally. Sensation to light touch grossly intact in face, 
+UE, and ___ bilaterally.
+ 
+Pertinent Results:
+ADMISSION LABS
+___ 04:20PM   GLUCOSE-91 UREA N-13 CREAT-0.9 SODIUM-142 
+POTASSIUM-4.4 CHLORIDE-104 TOTAL CO2-26 ANION GAP-16
+___ 04:20PM   WBC-9.8 RBC-5.31 HGB-11.2* HCT-37.9* MCV-71* 
+MCH-21.1* MCHC-29.6* RDW-18.4* RDWSD-44.9
+___ 04:20PM   PLT COUNT-231
+___ 04:20PM URINE  COLOR-Yellow APPEAR-Clear SP ___
+___ 04:20PM URINE  BLOOD-NEG NITRITE-NEG PROTEIN-TR 
+GLUCOSE-NEG KETONE-NEG BILIRUBIN-NEG UROBILNGN-NEG PH-6.0 
+LEUK-LG
+___ 04:20PM URINE  RBC-0 WBC-68* BACTERIA-FEW YEAST-NONE 
+EPI-1
+
+MICROBIOLOGY
+___ Blood cx pending
+
+Urine culture
+___ 4:39 pm URINE     Site: NOT SPECIFIED
+      ADDED TO CHEM ___. 
+                            **FINAL REPORT ___
+
+   URINE CULTURE (Final ___: 
+      ESCHERICHIA COLI.    10,000-100,000 ORGANISMS/ML.. 
+         PRESUMPTIVE IDENTIFICATION. 
+         Cefazolin interpretative criteria are based on a dosage 
+regimen of
+         2g every 8h. 
+                              SENSITIVITIES: MIC expressed in 
+MCG/ML
+                      
+_________________________________________________________
+                             ESCHERICHIA COLI
+                             |   
+AMPICILLIN------------   <=2 S
+AMPICILLIN/SULBACTAM--   <=2 S
+CEFAZOLIN-------------   <=4 S
+CEFEPIME--------------   <=1 S
+CEFTAZIDIME-----------   <=1 S
+CEFTRIAXONE-----------   <=1 S
+CIPROFLOXACIN---------<=0.25 S
+GENTAMICIN------------   <=1 S
+MEROPENEM-------------<=0.25 S
+NITROFURANTOIN--------  <=16 S
+PIPERACILLIN/TAZO-----   <=4 S
+TOBRAMYCIN------------   <=1 S
+TRIMETHOPRIM/SULFA----   <=1 S
+
+DISCHARGE LABS
+___ 05:43AM BLOOD WBC-6.5 RBC-4.80 Hgb-10.1* Hct-34.2* 
+MCV-71* MCH-21.0* MCHC-29.5* RDW-18.0* RDWSD-44.7 Plt ___
+___ 05:43AM BLOOD ___ PTT-38.6* ___
+___ 05:43AM BLOOD Glucose-112* UreaN-9 Creat-0.9 Na-142 
+K-4.0 Cl-106 HCO3-27 AnGap-13
+___ 05:43AM BLOOD Calcium-8.8 Phos-3.4 Mg-1.8
+ 
+Brief Hospital Course:
+Mr. ___ is a ___ year old man with history of DVT and PE on 
+coumadin, T2DM, HTN, large smoking history, Crohn's, multiple 
+SBOs and abdominal surgeries who presented with right side 
+abdominal pain and diarrhea.
+
+#Abdominal pain and diarrhea/brbpr: Likely secondary to external 
+hemorrhoids and infectious enteritis. Mr. ___ reported 
+sharp episodic non-radiating right side abdominal pain which 
+came every ___ minutes then gradually dissipated before 
+returning again. He had one loose, non-bloody bowel movement 
+while in the ED but had no diarrhea during his hospitalization 
+despite reporting a two week history of watery, non-bloody bowel 
+movements ___ times per day which became tinged with blood 4 
+days prior to admission. CRP was wnl, CT A/P showed a hernia 
+containing bowel but was negative for fat stranding, mesenteric 
+lymphadenopathy, and bowel obstruction. Rectal exam revealed 
+multiple large external hemorrhoids. He was given Tylenol for 
+pain and tolerated a clear liquids diet. He was started on a 
+topical hydrocortisone BID for external hemorrhoids.  He was 
+evaluated by the surgical team given his hx of multiple 
+abdominal surgeries and hernia, however no surgical intervention 
+was advised.
+ 
+#Complicated Urinary Tract Infection: On admission Mr. ___ 
+reported increased urinary frequency consistent with past UTIs. 
+UA done in the ED was positive, so he was started on a 7 day 
+course of Ceftriaxone 1g IV in the ED, and completed ___ days of 
+the course during his hospital stay. Urine culture grew 
+pan-sensitive E. coli. He was switched to PO Cefpodoxime for 
+continuation of the remaining 5 days of this antibiotic course 
+upon discharge. Given his history of multiple UTIs, Mr. 
+___ complicated UTI was believed to be secondary to 
+urinary tract structural abnormality vs. prostatic enlargement.
+  
+#Microcytic Anemia: Mr. ___ had low H/H with low MCV in 
+the ED that persisted throughout his hospital stay. Iron studies 
+showed iron deficiency anemia. He was started on Ferrous 
+gluconate 324mg daily. His microcytic anemia was believed to be 
+secondary to chronic bleeding from hemorrhoids vs. nutritional 
+deficiency. Slow bleeding from occult GI malignancy is also 
+possible. 
+
+#Hypomagnesemia: On admission Mr. ___ was found to have 
+low magnesium. He was given Magnesium Oxide, after which his 
+magnesium level normalized. This hypomagnesemia was believed to 
+be secondary to diarrhea in the setting of infectious enteritis 
+vs. colitis.  
+
+#Weight loss/Fe deficiency anemia: Mr. ___ reported 
+unintentional 50lb weight loss over the past year. PSA sent on 
+admission was within normal limits. Serum TSH level was sent as 
+further workup of his weight loss, and will be followed up after 
+discharge. Further workup for malignancy should be considered in 
+the outpatient setting.
+
+#T2DM: Mr. ___ was started on Humalog sliding scale upon 
+admission. His blood glucose remained stable throughout the 
+admission. He will be restarted on his diabetes regimen of 
+Glipizide and Metformin upon discharge.
+ 
+#History of PE and DVT: Mr. ___ was continued on his home 
+dose of warfarin during his hospitalization and his INR remained 
+therapeutic. He should continue this warfarin dosage after 
+discharge, with periodic f/u by PCP to test INR.
+
+#Coronary artery disease: Mr. ___ was continued on his 
+home dosages of ASA and
+Rosuvastatin during this hospitalization given his history of 
+coronary artery disease.
+
+#Peptic Ulcer Disease: Continued on his home dosage of 
+Omeprazole during this hospitalization given his history of 
+peptic ulcer disease.
+
+#HTN: Continued on his home dosage of Metoprolol tartrate for 
+HTN during this hospitalization with good blood pressure 
+control.
+
+#HLD: Continued on his home dosage of Rosuvastatin during this 
+hospitalization.
+
+#Insomnia: Continued on his home dosage of Trazodone for 
+insomnia during this hospitalization.
+
+#Panic Disorder with Agoraphobia: Continued on his home dosage 
+of Lorazepam PRN for panic disorder during this hospitalization. 
+He did not require any administrations of the Lorazepam during 
+his stay.
+
+====================
+TRANSITIONAL ISSUES:
+====================
+-Continue topical hydrocortisone 0.2% ointment for one week only 
+given risk for thinning of skin with prolonged steroid use. 
+-Continue Cefpodoxime 400mg PO BID to be started on ___ and 
+continue until ___ (Day ___.
+-Follow-up urine culture sensitivities
+-Continue Ferrous gluconate 324mg PO q24h for iron deficiency 
+anemia and consider further w/u for etiology. Consider w/u of 
+malignancy in the setting of iron deficiency anemia, night 
+sweats, and weight loss. 
+-Followup TSH after discharge and notify PCP for further workup 
+if necessary.
+
+#CODE STATUS: Full code.
+#CONTACT: ___ (niece) ___ 
+ 
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Omeprazole 20 mg PO BID 
+2. MetFORMIN (Glucophage) 1000 mg PO BID 
+3. GlipiZIDE 10 mg PO DAILY 
+4. Losartan Potassium 50 mg PO DAILY 
+5. Metoprolol Tartrate 25 mg PO DAILY 
+6. Aspirin 81 mg PO DAILY 
+7. Warfarin 3 mg PO DAILY16 
+8. Rosuvastatin Calcium 20 mg PO QPM 
+9. TraZODone 100 mg PO DAILY 
+10. Lorazepam 1 mg PO Q6H:PRN anxiety 
+
+ 
+Discharge Medications:
+1. Aspirin 81 mg PO DAILY 
+2. Lorazepam 1 mg PO Q6H:PRN anxiety 
+3. Losartan Potassium 50 mg PO DAILY 
+4. Metoprolol Tartrate 25 mg PO DAILY 
+5. Omeprazole 20 mg PO BID 
+6. Rosuvastatin Calcium 20 mg PO QPM 
+7. Warfarin 3 mg PO DAILY16 
+8. Acetaminophen 1000 mg PO Q8H:PRN abdominal pain  
+RX *acetaminophen [Pain Reliever] 500 mg 2 capsule(s) by mouth 
+every 8 hours Disp #*30 Capsule Refills:*0
+9. Cefpodoxime Proxetil 400 mg PO Q12H 
+Last dose should be administered ___ 
+RX *cefpodoxime 200 mg 2 tablet(s) by mouth twice daily Disp 
+#*20 Tablet Refills:*0
+10. GlipiZIDE 10 mg PO DAILY 
+11. MetFORMIN (Glucophage) 1000 mg PO BID 
+12. TraZODone 100 mg PO DAILY 
+13. Ferrous GLUCONATE 324 mg PO DAILY 
+RX *ferrous gluconate 324 mg (37.5 mg iron) 1 tablet(s) by mouth 
+daily Disp #*30 Tablet Refills:*0
+14. Outpatient Lab Work
+ICD9: V12.51 
+Please check INR ___. 
+Please fax results to:  
+___, RN - ___
+Please fax results to ___
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+Diarrhea
+Bleeding Hemorrhoids
+ 
+Discharge Condition:
+Stable
+ 
+Discharge Instructions:
+Dear Mr. ___, 
+
+You were admitted to ___ because you had a 2 week course of 
+diarrhea, abdominal pain and nausea. A CT Scan of your abdomen 
+showed a hernia but showed no signs of a small bowel 
+obstruction. We performed a rectal exam and identified multiple 
+external hemorrhoids which likely caused the bleeding you 
+noticed recently with your diarrhea. You were also found to have 
+a urinary tract infection for which we gave you antibiotics that 
+you will continue to take (by mouth) for another 4 days through 
+___. You were also found to have iron deficiency, 
+for which you will take an iron supplement daily. You should 
+continue to take the Tylenol that we prescribed for your 
+abdominal pain until it resolves, and should apply the 
+hydrocortisone cream for one week we prescribed for your 
+hemorrhoids as needed. Lastly, we recommend that you eat a diet 
+high in fiber to prevent future development or worsening of your 
+hemorrhoids.  
+
+It is very important that you follow up with your primary care 
+physician and take your medications as prescribed. Please have 
+your INR checked on ___.
+
+We wish you the best!
+
+Sincerely,
+Your ___ medical team
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** M
+- **Service:** Medicine
+- **Attending:** [Redacted]
+
+**Admission and Discharge:**
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Abdominal pain and diarrhea
+
+**History of Present Illness:**
+- A [Redacted]-year-old male with a history of DVT, PE, T2DM, HTN, Crohn's disease, and multiple abdominal surgeries presented with right-sided abdominal pain and diarrhea. Symptoms included watery diarrhea, rectal pain, bright red blood in stool, night sweats, increased satiety, belching, flatulence, and a 50lb weight loss over the past year.
+
+**Physical Exam:**
+- **Admission:** Vitals stable, moderate tenderness in RUQ and RLQ, external hemorrhoids noted.
+- **Discharge:** Vitals stable, similar findings as admission.
+
+**Pertinent Results:**
+- **Labs:** Elevated INR, low H/H, iron deficiency anemia, hypomagnesemia.
+- **Imaging:** CT abdomen/pelvis showed hernia without obstruction.
+- **Microbiology:** Urine culture grew pan-sensitive E. coli.
+
+**Hospital Course:**
+1. **Abdominal Pain and Diarrhea:** Likely due to external hemorrhoids and infectious enteritis. Managed with Tylenol, clear liquids diet, and topical hydrocortisone.
+2. **Complicated UTI:** Treated with Ceftriaxone IV, switched to PO Cefpodoxime upon discharge.
+3. **Microcytic Anemia:** Treated with Ferrous gluconate.
+4. **Hypomagnesemia:** Treated with Magnesium Oxide.
+5. **Weight Loss:** Further outpatient workup recommended.
+6. **T2DM:** Managed with Humalog sliding scale, resumed home medications.
+7. **History of PE and DVT:** Continued on warfarin.
+8. **Coronary Artery Disease:** Continued on ASA and Rosuvastatin.
+9. **Peptic Ulcer Disease:** Continued on Omeprazole.
+10. **HTN:** Continued on Metoprolol.
+11. **HLD:** Continued on Rosuvastatin.
+12. **Insomnia:** Continued on Trazodone.
+13. **Panic Disorder:** Continued on Lorazepam PRN.
+
+**Discharge Medications:**
+1. Aspirin 81 mg PO DAILY
+2. Lorazepam 1 mg PO Q6H PRN
+3. Losartan Potassium 50 mg PO DAILY
+4. Metoprolol Tartrate 25 mg PO DAILY
+5. Omeprazole 20 mg PO BID
+6. Rosuvastatin Calcium 20 mg PO QPM
+7. Warfarin 3 mg PO DAILY
+8. Acetaminophen 1000 mg PO Q8H PRN
+9. Cefpodoxime Proxetil 400 mg PO Q12H
+10. GlipiZIDE 10 mg PO DAILY
+11. MetFORMIN 1000 mg PO BID
+12. TraZODone 100 mg PO DAILY
+13. Ferrous GLUCONATE 324 mg PO DAILY
+
+**Discharge Instructions:**
+- Continue prescribed medications.
+- Apply hydrocortisone cream for one week.
+- Follow a high-fiber diet.
+- Follow up with primary care physician and have INR checked on [Date].
+
+**Discharge Disposition:**
+- Home
+
+**Discharge Diagnosis:**
+- Diarrhea
+- Bleeding Hemorrhoids
+
+**Discharge Condition:**
+- Stable
+
+**Follow-up Instructions:**
+- [Redacted]
+
+**Contact:**
+- [Redacted] (niece)
+
+**Code Status:**
+- Full code
+
+**Medications on Admission:**
+- Accurate and complete as listed.
+
+**Medications on Discharge:**
+- As listed above.

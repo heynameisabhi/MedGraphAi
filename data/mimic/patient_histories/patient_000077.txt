@@ -1,0 +1,419 @@
+Patient ID: 77
+
+Clinical History & Examination:
+Name:  ___                   Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: MEDICINE
+ 
+Allergies: 
+No Known Allergies / Adverse Drug Reactions
+ 
+Attending: ___.
+ 
+Chief Complaint:
+Abdominal pain
+ 
+Major Surgical or Invasive Procedure:
+-Flexible sigmoidoscopy ___
+-Colonic stent placement ___
+ 
+History of Present Illness:
+Mr. ___ is a ___ with history of HCV, etOH use, and 
+hypertension who presents upon transfer from ___ 
+with abdominal pain and found to have likely metastatic colon 
+cancer on CT imaging. The patient reports that he has had dark, 
+liquid bowel movements for the past several weeks. He also 
+reports crampy lower abdominal pain for the past several days 
+which has been worsening. His symptoms have been associated with 
+weight loss; the patient reports 40-lbs over just a few weeks. 
+Lately, the patient has also noticed some lightheadedness with 
+rising with unsteadiness while walking. At ___, 
+the patient was noted to have a hematocrit of 34% and sodium of 
+118. A CT abdomen showed a rectosigmoid mass with likely 
+metastases to the liver and lungs. Given concern for a RLL 
+infiltrate, he was given antibiotics for a community-acquired 
+pneumonia. Upon transfer to ___ ED, he was found to have a 
+further reduced hematocrit after IV fluids.
+ 
+Past Medical History:
+Hypertension
+Alcohol dependence
+Hepatitis C infection
+ 
+Social History:
+___
+Family History:
+Mother without significant illnesses. Father with heart 
+condition.
+ 
+Physical Exam:
+ADMISSION:
+Vitals: 97.4 134/95 104 22 71.2kg  
+General: Disheveled appearing, drowsy. No acute distress.  
+HEENT: Sclera anicteric. Pale conjunctiva. Pupils equal and 
+reactive to light. Poor dentition. Oropharynx clear. Dry mucous 
+membranes.  
+NECK: Supple.  
+Heart: Tachycardic. Regular rate and rhythm. Normal S1, S2. No 
+murmurs.  
+Lungs: Decreased breath sounds at the bases bilaterally. No 
+wheezes, crackles, or rhonchi.  
+Abdomen: +BS, soft, nondistended. Tender to palpation diffusely. 
++Hepatomegaly.  
+Genitourinary: No foley.  
+Extremities: Warm and well perfused. Pulses 2+. No peripheral 
+edema.  
+
+DISCHARGE:
+Vitals: none
+GENERAL: Pale appearing not moving. Not arousable to sternal rub
+HEENT: No pupilary or corneal reflex. Pale conjunctiva
+CARDIAC: no heart sounds
+PULMONARY: No breath sounds
+EXTREMITIES: Cool, no pulses. 
+NEURO: no corneal, pupilary, gag reflexes. No withdrawal to 
+painful stimulus. 
+ 
+Pertinent Results:
+ADMISSION LABS:
+==============
+___ 01:30AM BLOOD WBC-8.0 RBC-3.83* Hgb-10.8* Hct-31.0* 
+MCV-81* MCH-28.1 MCHC-34.7 RDW-15.3 Plt ___
+___ 06:19AM BLOOD ___ PTT-30.5 ___
+___ 01:30AM BLOOD Glucose-93 UreaN-7 Creat-0.4* Na-123* 
+K-3.5 Cl-90* HCO3-19* AnGap-18
+___ 01:30AM BLOOD ALT-30 AST-64* AlkPhos-364* TotBili-0.7
+___ 01:30AM BLOOD Albumin-3.1* Calcium-8.2* Phos-2.6* 
+Mg-1.9
+
+IMAGING:
+========
+CT ABD PLV w/oral Contrast  (___)
+
+IMPRESSION: 
+1.  Interval (since ___ placement of a colonic stent,
+2.  Circumscribed 10.4 x 7.4mm anterior pelvic fluid collection 
+containing small locules of gas, likely an abscess from sigmoid 
+tumor perforation. This is amenable to drainage.
+2a.  Moderate/large amount of free air, and small amount of free 
+fluid within the peritoneum.
+3. Extensive lymphadenopathy in the retroperitoneum and porta 
+hepatis, which results in narrowing of the origin of the left 
+renal vein. Encasement of the splenic vein-SMV confluence and 
+bilateral renal arteries is also demonstrated, without 
+significant intraluminal narrowing in these vessels.  Normally 
+enhancing kidneys on today's study.
+4. Innumerable hepatic metastases.
+5. Innumerable pulmonary metastases, lungs only partially 
+imaged.
+6. Moderately-sized bilateral non-hemorrhagic pleural effusions.
+
+___ Flexible sigmoidoscopy
+A circumferential mass was encountered at the rectosigmoid 
+junction around 15 cm from the anal verge highly suspcious for 
+primary colorectal cancer. The colonoscope was unable to 
+traverse the stricture which was estimated at around 9mm in 
+diameter.The mass was very friable. (biopsy)
+Otherwise normal sigmoidoscopy to distal sigmoid colon.
+
+Sigmoidoscopy ___:
+Contents: Solid green stool was found in the rectum. No fresh or 
+old blood was noted.  A metal stent was found in the rectum. 
+There is mild tumor ingrowth into the mid-portion of the stent. 
+This area is friable with some bleeding from passage of the 
+endoscope - likely source of bleeding.   
+Impression: Stent in the rectum
+Stool in the rectum
+Otherwise normal sigmoidoscopy to splenic flexure 
+Recommendations: Stool softners and laxatives as d/w inpatient 
+team. 
+Oral iron 
+
+CXR ___:
+IMPRESSION:    
+There is no clear radiographic change over the past 11 days.  
+Bilateral 
+pleural effusions moderate on the right small on the left and 
+callus pulmonary nodules are unchanged. Extent of central 
+adenopathy is better revealed by the chest CT scan. 
+  
+Confluent opacification at the base of the right lung is 
+probably atelectasis, pleural mild pneumonia is difficult to 
+exclude.  In all other locations there no findings that would 
+raise the possibility of pneumonia. 
+
+___ ___:
+FINDINGS:  
+There is normal compressibility, flow and augmentation of the 
+bilateral common femoral, proximal, mid, distal femoral, and 
+popliteal veins. Normal color flow and compressibility are 
+demonstrated in the posterior tibial and peroneal veins. There 
+is normal respiratory variation in the common femoral veins 
+bilaterally. No evidence of medial popliteal fossa (___) cyst. 
+
+  
+IMPRESSION:  
+No evidence of deep venous thrombosis in the bilaterallower 
+extremity veins. 
+
+EKG ___: 
+Narrow complex tachycardia. Probably sinus tachycardia. Compared 
+to the 
+previous tracing of ___ the rate has increased. 
+
+CXR ___:
+FINDINGS:  
+Numerous nodular opacities compatible the patient's metastatic 
+disease are again appreciated. In addition, there is worsening 
+pulmonary edema as well as a worsening right lower lobe 
+infiltrate which could represent pneumonia in the correct 
+clinical setting. A right pleural effusion is also increased in 
+size. 
+  
+IMPRESSION:    
+Worsening combination of pleural effusion, pulmonary edema and 
+possibly 
+pneumonia particularly in the right lower lobe. 
+
+CTA CHEST W/ CONTRAST ___:
+IMPRESSION:  
+1. Partially limited evaluation of the subsegmental pulmonary 
+arteries, 
+however no evidence of central, lobar, or segmental pulmonary 
+embolism. 
+2. Since ___, increase in size and number of 
+innumerable pulmonary metastases, as well as enlargement of 
+bilateral pleural effusions, large on the right and moderate on 
+the left. 
+3. Partially imaged upper abdomen demonstrates diffuse 
+intrahepatic metastasis and considerable upper abdominal 
+lymphadenopathy. 
+
+KUB ___:
+IMPRESSION:    
+1.  Rectal stent overlying the sacrum. 
+2. No bowel obstruction. 
+3. Likely interval decrease of small right pleural effusion. 
+
+CT ABDOMEN PELVIS W/ CONTRAST ___:
+IMPRESSION:  
+1.  Interval (since ___ placement of a colonic stent, 
+2.  Circumscribed 10.4 x 7.4mm anterior pelvic fluid collection 
+containing small locules of gas, likely an abscess from sigmoid 
+tumor perforation.   This is amenable to drainage. 
+2a.  Moderate/large amount of free air, and small amount of free 
+fluid within the peritoneum. 
+3. Extensive lymphadenopathy in the retroperitoneum and porta 
+hepatis, which results in narrowing of the origin of the left 
+renal vein. Encasement of the splenic vein-SMV confluence and 
+bilateral renal arteries is also demonstrated, without 
+significant intraluminal narrowing in these vessels.  Normally 
+enhancing kidneys on today's study. 
+4. Innumerable hepatic metastases. 
+5. Innumerable pulmonary metastases, lungs only partially 
+imaged. 
+6. Moderately-sized bilateral non-hemorrhagic pleural effusions 
+
+PATHOLOGY:
+==========
+___ GI mucosa
+PATHOLOGIC DIAGNOSIS:
+Sigmoid mass biopsy: Adenocarcinoma, low grade
+
+ 
+Brief Hospital Course:
+Mr. ___ was a ___ with history of HCV and EtOH abuse who 
+presented with abdominal pain and melena with imaging concerning 
+for metastatic colon cancer.  
+
+ACUTE ISSUES:
+=============
+# Metastatic colon cancer: Patient presented with weight loss 
+for several months with anemia and abdominal pain. Patient 
+without prior preventative health care. Imaging from outside 
+hospital demonstrated rectosigmoid mass with metastases to the 
+liver and lungs. Patient underwent flexible sigmoidoscopy with 
+biopsy demonstrating adenocarcinoma. Given near complete 
+obstruction Advanced Endoscopy placed a palliative stent. He 
+developed diffuse abdominal pain on ___ CT abd showed 
+colonic stent perforation. He was not deemed a surgical 
+candidate due to his widely metastatic disease. He wished to 
+become CMO/DNR/DNI, and expired peacefully on ___. Family 
+was notified and declined autopsy. 
+
+# Abdominal Stent Perforation: Experienced diffuse abdominal 
+pain on ___, CT abdomen showed perforation ___ stent.  He was 
+not felt to be a good surgical candidate due to metastatic 
+cancer and poor functional status. He wished to become CMO. 
+Vancomycin, Ceftriaxone, and Metronidazole were prescribed to 
+improve his abdominal pain and discomfort. 
+
+# Hyponatremia, chronic: Patient presented with sodium of 118 at 
+outside hospital The patient was given IV fluids until stable 
+sodium level reached at 127. SIADH was thought to be a 
+significant component of his hyponatremia, given his extensive 
+metastatic disease to his lungs.
+
+# Septicemia: Met sepsis criteria on ___. Thought to be due to 
+either hospital-associated pneumonia or GI translocation in the 
+setting of stent perforation. He was treated with antibiotics 
+until his family was able to visit, then discontinued.
+
+# Hospital-Associated Pneumonia: He developed increased sputum 
+production and shortness of breath, and a chest x-ray was 
+suggestive of right lower lobe pneumonia. He was treated with 
+vancomycin and ceftriaxone.
+
+CHRONIC ISSUES:
+===============
+
+# Microcytic anemia: Patient found to have anemia with MCV 79. 
+Iron studies demonstrated anemia of chronic disease and also 
+likely iron deficient in setting of chronic bleeding from GI 
+malignancy. He was started on iron supplementation.
+
+# Transaminitis: Likely secondary to metastatic liver 
+involvement vs. EtOH use given elevated AST:ALT ratio.
+
+# Alcohol abuse: Patient reports chronic use of alcohol, 
+multiple beers and at least two shots of brandy daily. Has 
+continued to drink despite lack of appetite prior to 
+hospitalization. During his admission, he had no evidence of 
+withdrawal.
+
+# Melena: Patient had melena after stent placement. 
+Sigmoidoscopy on ___ showed tumor infiltration into the stent 
+with friable, bleeding tissue, which was the likely source of 
+his bleeding.
+
+# Hypertension: Held home lisinopril in the setting of low blood 
+pressures.
+
+# Hepatitis C: untreated.
+ 
+Medications on Admission:
+none
+ 
+Discharge Medications:
+none
+ 
+Discharge Disposition:
+Expired
+ 
+Discharge Diagnosis:
+Primary:
+=======
+Metastatic colon (adenocarcinoma) cancer
+Colonic perforation
+Hospital associated pneumonia
+Septicemia
+
+Secondary:
+==========
+Anemia
+Hypertension
+Hyponatremia
+Hepatitis C
+
+ 
+Discharge Condition:
+expired
+
+ 
+Discharge Instructions:
+Dear loved ones of Mr. ___,
+
+It was as pleasure taking part in his care during your 
+hospitalization at ___. He wastransferred from ___ 
+___ after a CT scan was concerning for colon cancer. A 
+biopsy revealed colon cancer with metastases to his liver and 
+his lung. He had a stent placed in his colon to relieve his 
+abdominal pain. He wasseen by the Oncologists who felt he was 
+not a candidate for chemotherapy given his weakness/poor 
+functional status. Over his hospitalization  he had pneumonia, 
+which was treated with antibiotics. He developed worsening 
+abdominal pain and was found to have a perforated colon from the 
+stent that was placed. It was a pleasure taking part in his 
+care!
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+- **Date of Birth:** [Redacted]
+- **Sex:** Male
+- **Service:** Medicine
+- **Attending:** [Redacted]
+- **Allergies:** No Known Allergies / Adverse Drug Reactions
+
+**Chief Complaint:**
+- Abdominal pain
+
+**Major Procedures:**
+- Flexible sigmoidoscopy
+- Colonic stent placement
+
+**History of Present Illness:**
+- Patient with history of HCV, alcohol use, and hypertension presented with abdominal pain, dark liquid bowel movements, weight loss (40 lbs), and lightheadedness. CT imaging suggested metastatic colon cancer with liver and lung involvement. Hematocrit was 34%, sodium 118. Treated for community-acquired pneumonia.
+
+**Past Medical History:**
+- Hypertension
+- Alcohol dependence
+- Hepatitis C infection
+
+**Physical Exam:**
+- **Admission:** Disheveled, drowsy, tachycardic, decreased breath sounds, diffuse abdominal tenderness, hepatomegaly.
+- **Discharge:** Unresponsive, no heart or breath sounds, no reflexes, cool extremities.
+
+**Pertinent Results:**
+- **Labs:** Anemia, hyponatremia, elevated liver enzymes, hypoalbuminemia.
+- **Imaging:** CT showed rectosigmoid mass, liver and lung metastases, pleural effusions, and abscess from stent perforation.
+- **Pathology:** Sigmoid mass biopsy confirmed adenocarcinoma.
+
+**Brief Hospital Course:**
+- **Metastatic Colon Cancer:** Diagnosed with adenocarcinoma, underwent palliative stent placement. Developed colonic stent perforation, not a surgical candidate, transitioned to comfort measures only (CMO), and expired.
+- **Abdominal Stent Perforation:** Managed with antibiotics (Vancomycin, Ceftriaxone, Metronidazole) for pain and discomfort.
+- **Hyponatremia:** Managed with IV fluids, likely due to SIADH from metastatic disease.
+- **Septicemia:** Treated with antibiotics, likely from pneumonia or GI translocation.
+- **Hospital-Associated Pneumonia:** Treated with Vancomycin and Ceftriaxone.
+
+**Chronic Issues:**
+- **Microcytic Anemia:** Managed with iron supplementation.
+- **Transaminitis:** Likely due to metastatic liver involvement and alcohol use.
+- **Alcohol Abuse:** Chronic use, no withdrawal during admission.
+- **Melena:** Likely from tumor infiltration into the stent.
+- **Hypertension:** Lisinopril held due to low blood pressures.
+- **Hepatitis C:** Untreated.
+
+**Medications on Admission:**
+- None
+
+**Discharge Medications:**
+- None
+
+**Discharge Disposition:**
+- Expired
+
+**Discharge Diagnosis:**
+- **Primary:** Metastatic colon adenocarcinoma, colonic perforation, hospital-associated pneumonia, septicemia.
+- **Secondary:** Anemia, hypertension, hyponatremia, hepatitis C.
+
+**Discharge Condition:**
+- Expired
+
+**Discharge Instructions:**
+- Dear loved ones of Mr. [Redacted], it was a pleasure taking part in his care. He was transferred with a diagnosis of metastatic colon cancer. Despite treatment efforts, including stent placement and antibiotics for pneumonia, he developed a perforated colon and was not a candidate for further surgical intervention. He transitioned to comfort measures and passed away peacefully. 
+
+**Follow-up Instructions:**
+- [Redacted]

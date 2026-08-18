@@ -1,0 +1,381 @@
+Patient ID: 114
+
+Clinical History & Examination:
+Name:  ___                 Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: MEDICINE
+ 
+Allergies: 
+No Known Allergies / Adverse Drug Reactions
+ 
+Attending: ___.
+ 
+Chief Complaint:
+diabetic foot ulcer
+ 
+Major Surgical or Invasive Procedure:
+debridement of diabetic foot ulcer
+distal phalengectomy
+
+ 
+History of Present Illness:
+___ male with pmhx of DM presenting for evaluation of 
+right toe pain and redness. The patient noticed 2 days ago 
+increased blistering of his toe, he attempted to ___ this 
+himself, and has subsequently developed pain, drainage, and 
+redness ___ the foot. He initially presented to the ER ___ the 
+early AM and left AMA with augmentin although he was recommended 
+for admission with IV antibiotics. The patient denies injury to 
+the toe. He was seen by podiatry ___ the ER who felt that the 
+streaking redness up the dorsum of the foot was consistent with 
+lymphangitis and they were unable to probe to bone. They felt 
+that the xray changes were not definitively osteomyelitis. They 
+recommended R heel ___ sx shoe, IV antibiotics. The patient 
+denied chest pain or difficulty breathing. 
+
+On arrival to the ED, initial vitals were: 98.0 110 108/70 18 
+99% RA. On transfer, vitals were 99.9 106 127/90 16 99% RA. He 
+was ordered Vanc and Zosyn. Lactate was 1.0. Chemistry was 
+normal except Na of 131; CBC was normal except Hct of 38.8. 
+Cultures of the foot wound were obtained by podiatry, who 
+evaluated him ___ the ER and recommended admission for IV 
+antibiotics.
+  
+Currrently, the patient is resting comfortably and requests pain 
+medications. He endorses prior chills and subjective fever. He 
+says he left the ER earlier because he had to go to church. He 
+is a very poor historian, for example stating that he "goes to 
+the ___ near the ___." He endorses recent 
+depression, thirst, anxiety. He states that he only gets 
+depressed when he has to wait.
+ 
+ROS: per HPI, denies night sweats, headache, vision changes, 
+rhinorrhea, congestion, sore throat, cough, shortness of breath, 
+chest pain, abdominal pain, nausea, vomiting, diarrhea, 
+constipation, BRBPR, melena, hematochezia, dysuria, hematuria.
+ 
+Past Medical History:
+diabetes mellitus ___ 12.7%
+hld
+htn
+osteoporosis
+arthritis
+depression
+
+ 
+Social History:
+___
+Family History:
+sister with DM. No CAD. States the remainder of his family 
+members are healthy. 
+
+ 
+Physical Exam:
+ADMISSION EXAM
+VS - Temp 99.2F, BP 142/62, HR 95, R 16, O2-sat 100% RA BG 312 
+General: NAD
+HEENT: no scleral icterus, OP clear. 
+Neck: supple, no cervical ___. No carotid bruits.
+CV:  RRR, nl S1 S2, no r/m/g appreciated.
+Lungs: CTAB
+Abdomen: soft, NT/ND. No organomegaly. +BS.
+GU: no Foley.
+Ext: WWP, +2 pulses. No pedal edema. The fourth right toe has a 
+debrided area with purulent discharge. There is lymphangitis 
+spreading to the ankle which is outlined. Left foot wnl. 
+Extremely thick and long toenails.
+Neuro: A+Ox3, attentive. Memory intact. CN II-XII intact. Motor 
+and sensory function grossly intact.
+Skin: no rashes.
+
+ 
+Pertinent Results:
+ADMISSION LABS
+
+___ 05:20AM BLOOD WBC-9.1 RBC-4.50* Hgb-13.6* Hct-38.8* 
+MCV-86 MCH-30.3 MCHC-35.1* RDW-12.0 Plt ___
+___ 05:20AM BLOOD Neuts-69.1 ___ Monos-9.0 Eos-1.1 
+Baso-1.0
+___ 05:20AM BLOOD Glucose-345* UreaN-17 Creat-1.1 Na-131* 
+K-4.5 Cl-94* HCO3-31 AnGap-11
+___ 06:40AM BLOOD Calcium-9.5 Phos-4.8* Mg-2.0
+
+PERTINENT LABS AND STUDIES
+___ 05:32AM BLOOD Lactate-1.0
+___ 05:20AM BLOOD CRP-54.3*
+___ 08:00AM BLOOD ESR-65*
+
+RADIOLOGY 
+RIGHT FOOT XRAY ___ No radiographic evidence of 
+osteomyelitis.
+
+MRI FOOT ___
+1.  Soft tissue ulceration along the distal aspect of the fourth 
+toe with T1 hypointense signal and STIR hyperintense signal 
+within the distal phalanx of the fourth toe; finding suspicious 
+for osteomyelitis. 
+  
+2.  Fluid surrounding all of the five digit extensor tendons, 
+consistent with mild tenosynovitis. 
+
+TOE XRAY ___
+There are no signs for acute fractures or dislocations.  There 
+has been 
+resection of the fourth distal phalanx.  Soft tissue swelling 
+and gas is seen consistent with the recent surgery.  A prominent 
+toenail seen of the second toe.  There are no bony erosions. 
+
+MICRO
+__________________________________________________________
+___ 2:19 pm TISSUE      DISTAL PLALANX ___ TOE. 
+
+   GRAM STAIN (Final ___: 
+      1+    (<1 per 1000X FIELD):   POLYMORPHONUCLEAR 
+LEUKOCYTES. 
+      NO MICROORGANISMS SEEN. 
+
+   TISSUE (Preliminary):    NO GROWTH. 
+
+   ANAEROBIC CULTURE (Preliminary): 
+__________________________________________________________
+___ 7:05 pm BLOOD CULTURE      #1. 
+
+   Blood Culture, Routine (Pending): 
+__________________________________________________________
+___ 7:05 pm BLOOD CULTURE      #2. 
+
+   Blood Culture, Routine (Pending): 
+__________________________________________________________
+___ 4:56 pm SWAB      +. 
+
+                            **FINAL REPORT ___
+
+   GRAM STAIN (Final ___: 
+      NO POLYMORPHONUCLEAR LEUKOCYTES SEEN. 
+      1+    (<1 per 1000X FIELD):   GRAM POSITIVE COCCI. 
+                                    ___ PAIRS AND CLUSTERS. 
+
+   WOUND CULTURE (Final ___: 
+      This culture contains mixed bacterial types (>=3) so an 
+abbreviated
+      workup is performed. Any growth of P.aeruginosa, S.aureus 
+and beta
+      hemolytic streptococci will be reported. IF THESE BACTERIA 
+ARE NOT
+      REPORTED BELOW, THEY ARE NOT PRESENT ___ this culture.. 
+      BETA STREPTOCOCCUS GROUP B.    SPARSE GROWTH. 
+
+   ANAEROBIC CULTURE (Final ___:    NO ANAEROBES ISOLATED. 
+
+__________________________________________________________
+___ 5:45 am BLOOD CULTURE
+
+                            **FINAL REPORT ___
+
+   Blood Culture, Routine (Final ___: 
+      CANCELLED.    Culture negative as of: ___ 0923. 
+         Test canceled/culture discontinued per: ___ 
+___
+         0627.  PATIENT CREDITED. 
+__________________________________________________________
+___ 5:20 am BLOOD CULTURE
+
+                            **FINAL REPORT ___
+
+   Blood Culture, Routine (Final ___: 
+      CANCELLED.    Culture negative as of: ___ 0923. 
+         Test canceled/culture discontinued per: ___ 
+___
+         0627.  PATIENT CREDITED. 
+
+DISCHARGE LABS
+___ 06:38AM BLOOD WBC-6.0 RBC-4.10* Hgb-12.4* Hct-36.2* 
+MCV-88 MCH-30.4 MCHC-34.4 RDW-11.4 Plt ___
+___ 06:38AM BLOOD Glucose-204* UreaN-18 Creat-1.1 Na-138 
+K-4.2 Cl-100 HCO3-30 AnGap-12
+___ 06:38AM BLOOD Calcium-9.0 Phos-3.4 Mg-1.___ male with pmhx of DM presenting with diabetic foot 
+infection found to have osteomyelitis s/p distal phalengectomy. 
+ 
+# Diabetic Foot Osteomyelitis: purulence and erythema on right 
+foot on presentation with elevated ESR and CRP. No signs on 
+plain films of osteomyelitis but MRI raised concern for 
+osteomyelitis. Podiatry followed the patient while he was ___ 
+house and the patient had distal phalengectomy for bone culture 
+and debridement on ___. He was initially empirically started 
+on vancomycin and zosyn. He was then narrowed to PO levaquin and 
+Flagyl on the day of discharge, (___) per ID recommendations 
+until his appointment with podiatry. His operative gram stain 
+from ___ revealed no bacteria; cultures were pending at time 
+of discharge.
+At follow up, if he has bacteria ___ his bone culture, please 
+provide prescriptions for further antibiotics and refer him to 
+ID. The fellow he was seeing was ___.
+  
+# Diabetes: most recent HgA1c ___ was 12.5% indicating very 
+poor control. Likely should be on home insulin but is only on 
+home januvia, he was discharged with this medication but please 
+consider insulin or more oral anti-hyperglycemics.
+
+# HTN: Cont home lisinopril 10mg daily
+  
+TRANSITIONS ___ CARE
+#CODE STATUS: Confirmed Full  
+#CONTACT:  brother, ___ ___
+#PENDING STUDIES: BLOOD CULTURES, BONE CULTURE
+#ISSUES TO DISCUSS AT FOLLOW UP:
+- consideration of insulin vs further oral diabetes medications
+- At follow up, if the bone culture is growing bacteria, please 
+provide further antibiotic course (if the culture is sensitive 
+to levofloxacin and metronidazole, then would be reasonable to 
+continue this. If not, an alternative option and discussion with 
+ID would be reasonable). If the culture is positive, please 
+refer to ID fellow Dr ___. If the culture 
+did not grow bacteria, podiatry may determine the appropriate 
+duration of abx.
+ 
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Aspirin 81 mg PO DAILY 
+2. Lisinopril 10 mg PO DAILY 
+3. Januvia (sitaGLIPtin) 100 mg oral daily 
+4. Calcium 600 + D(3) (calcium carbonate-vitamin D3) 600 
+mg(1,500mg) -400 unit oral daily 
+
+ 
+Discharge Medications:
+1. Aspirin 81 mg PO DAILY 
+2. Lisinopril 10 mg PO DAILY 
+3. Calcium 600 + D(3) (calcium carbonate-vitamin D3) 600 
+mg(1,500mg) -400 unit oral daily 
+4. Januvia (sitaGLIPtin) 100 mg oral daily 
+5. Acetaminophen 325-650 mg PO Q6H:PRN pain/fever 
+6. Levofloxacin 500 mg PO Q24H 
+RX *levofloxacin 500 mg 1 tablet(s) by mouth daily Disp #*12 
+Tablet Refills:*0
+7. MetRONIDAZOLE (FLagyl) 500 mg PO Q8H 
+RX *metronidazole 500 mg 1 tablet(s) by mouth every 8 hours Disp 
+#*36 Tablet Refills:*0
+
+ 
+Discharge Disposition:
+Home With Service
+ 
+Facility:
+___
+ 
+Discharge Diagnosis:
+primary diagnosis:
+diabetic foot infection
+uncontrolled diabetes mellitus without complications not on 
+insulin
+
+secondary diagnoses:
+hypertension
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+ 
+Discharge Instructions:
+Dear Mr ___,
+You were admitted for diabetic bone infection. You were treated 
+with antibiotics. You required surgery. You need to take 
+antibiotics until you see the podiatrist, and then you can 
+discuss stopping at that point but do not stop without 
+discussing it with them.
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Male
+- **Service:** Medicine
+- **Attending:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Diabetic foot ulcer
+
+**Major Procedures:**
+- Debridement of diabetic foot ulcer
+- Distal phalengectomy
+
+**History of Present Illness:**
+- Male with a history of diabetes mellitus presented with right toe pain, redness, and blistering. Initially left AMA from ER with Augmentin but returned due to worsening symptoms. Podiatry recommended IV antibiotics and surgery.
+
+**Physical Exam:**
+- Vitals: Temp 99.2F, BP 142/62, HR 95, R 16, O2-sat 100% RA, BG 312
+- General: NAD
+- HEENT: No scleral icterus, OP clear
+- CV: RRR, no murmurs
+- Lungs: CTAB
+- Abdomen: Soft, NT/ND, +BS
+- Ext: WWP, +2 pulses, debrided right fourth toe with purulent discharge, lymphangitis to ankle
+- Neuro: A+Ox3, intact CN II-XII, grossly intact motor and sensory function
+- Skin: No rashes
+
+**Pertinent Results:**
+- Labs: Elevated glucose (345), Na 131, CRP 54.3, ESR 65
+- Imaging: MRI suspicious for osteomyelitis, no radiographic evidence on X-ray
+- Cultures: Mixed bacterial types, sparse growth of Beta Streptococcus Group B
+
+**Discharge Diagnosis:**
+- Primary: Diabetic foot infection, uncontrolled diabetes mellitus
+- Secondary: Hypertension
+
+**Medications on Admission:**
+1. Aspirin 81 mg PO daily
+2. Lisinopril 10 mg PO daily
+3. Januvia 100 mg PO daily
+4. Calcium 600 + D3 PO daily
+
+**Discharge Medications:**
+1. Aspirin 81 mg PO daily
+2. Lisinopril 10 mg PO daily
+3. Calcium 600 + D3 PO daily
+4. Januvia 100 mg PO daily
+5. Acetaminophen 325-650 mg PO Q6H PRN pain/fever
+6. Levofloxacin 500 mg PO daily
+7. Metronidazole 500 mg PO Q8H
+
+**Discharge Disposition:**
+- Home with service
+
+**Discharge Condition:**
+- Mental Status: Clear and coherent
+- Level of Consciousness: Alert and interactive
+- Activity Status: Ambulatory - Independent
+
+**Discharge Instructions:**
+- Continue antibiotics until follow-up with podiatry. Do not stop antibiotics without consulting the podiatrist.
+
+**Follow-up Instructions:**
+- Discuss potential insulin therapy or additional oral diabetes medications
+- Review pending blood and bone cultures with podiatry and ID if necessary
+
+**Contact:**
+- Brother: [Redacted]
+
+**Pending Studies:**
+- Blood cultures, bone culture
+
+**Issues to Discuss at Follow-up:**
+- Insulin vs. oral diabetes medications
+- Further antibiotic course based on culture results
+
+**Code Status:**
+- Full

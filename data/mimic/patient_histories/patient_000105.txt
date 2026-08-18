@@ -1,0 +1,365 @@
+Patient ID: 105
+
+Clinical History & Examination:
+Name:  ___                Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: MEDICINE
+ 
+Allergies: 
+Bactrim / adhesive tape / chlorhexidine / lactose / seasonal
+ 
+Attending: ___.
+ 
+Chief Complaint:
+Post-procedure monitoring
+ 
+Major Surgical or Invasive Procedure:
+Right hepatic artery embolization (___)
+
+ 
+History of Present Illness:
+Ms. ___ is a ___ woman with a past medical
+history of IBS, LPR, eczema, thyroid nodules, severe menstrual
+cramps on OCP since age ___, insulin resistance, fibromyalgia,
+interstitial cystitis, and depression/anxiety, who who was found
+to have large hepatic adenoma now admitted for monitoring after
+embolization.
+
+Patient was found to have a very large 21 cm hepatic adenoma 
+with
+satellite adenomas in the beginning of ___.  She was 
+referred
+to the multidisciplinary liver clinic who recommended that she
+have an embolization by interventional radiology and stop all
+estrogen based therapy.
+
+She underwent the embolization today with interventional
+radiology they did an embolization of the right lobe via the
+right radial access.  After the procedure she was noted to have
+some mild chest tightness that they thought was likely
+diaphragmatic irritation. She was also noted to have a mild rash
+on her upper chest that had not been noted prior to the
+procedure.  She got a dose of IV Benadryl.  Her heart rate at 
+the
+time was 80 and her systolic blood pressure was 147.  She got a
+dose of Toradol a dose of Decadron and was admitted to the floor
+for further monitoring. 
+
+On arrival to the floor:
+Pt reports her rash has resolved. 
+She continues to report ___ CP which radites to epigastrum with
+periodic waves. Not clearly worse by exertion. No associated 
+SOB,
+palpations. She reports stable fibromyalgia pain of multiple
+joints as well. 
+Notably she recently underwent an hysterectomy approx 1 month
+prior and 
+
+14 point review of systems reviewed with patient and negative
+except HPI
+
+ 
+Past Medical History:
+asthma
+obesity
+IBS
+GERD
+interstitial cystitis on yearly bladder infusion therapy
+glucose resistance
+fibromyalgia
+GERD/LPR
+ADHD
+anxiety/depression
+Lactose intolerance
+Thyroid nodules
+eczema/hidradinitis suppuritiva
+migraines
+jaundiced as a baby, went home normally
+ 
+Social History:
+___
+Family History:
+Positive for UC. 
+Maternal great aunt with liver cancer. Second
+cousins with liver cancer. 
+PAternal side without liver disease.
+HTN, DM run in the family. 
+Someone has bladder cancer.
+
+ 
+Physical Exam:
+ADMISSION EXAM:
+VS: ___ 1721 Temp: 97.5 PO BP: 169/98 HR: 82 RR: 18 O2 sat: 
+94%
+O2 delivery: ra 
+General Appearance: pleasant, comfortable, no acute distress
+Eyes: PERLL, EOMI, no conjuctival injection, anicteric
+ENT: no sinus tenderness, MMM, oropharynx without exudate or
+lesions, no supraclavicular or cervical lymphadenopathy, no JVD,
+no carotid bruits, no thyromegaly or palpable thyroid nodules
+Respiratory: CTA b/l with good air movement throughout
+Cardiovascular: RR, S1 and S2 wnl, no murmurs, rubs or gallops.
+Gastrointestinal: Mild epigastric TTP which reproduces pts chest
+pain. 
+Otherwise Nd, +b/s, soft, no masses or HSM.
+3 well-healed port sites from prior/recent hysterectomy
+Extremities: no cyanosis, clubbing or edema
+Skin: warm, no rashes/no jaundice/no skin ulcerations noted
+Neurological: Alert, oriented to self, time, date, reason for
+hospitalization.  Cn II-XII intact.  
+Psychiatric: pleasant, appropriate affect, at times anxious
+appearing
+GU: no catheter in place
+
+DISCHARGE EXAM:
+VS: ___ 0802 Temp: 97.8 PO BP: 150/84 R Lying HR: 85 RR: 22 
+O2 sat: 95% O2 delivery: RA FSBG: 115 
+General Appearance: NAD, appears well
+Eyes: PERRL
+ENT: mmm, OP clear
+Respiratory: CTAB
+Cardiovascular: NR/RR, no m/r/g
+Gastrointestinal: Soft, obese, non-distended, epigastric TTP 
+without guarding or rebound tenderness, normoactive bowel sounds
+Extremities: no cyanosis, clubbing or edema, good peripheral 
+pulses
+Skin: warm, no rashes/no jaundice/no skin ulcerations noted
+Neurological: Alert, oriented, CN grossly intact, grossly 
+nonfocal
+Psychiatric: pleasant, normal affect
+
+ 
+Pertinent Results:
+ADMISSION LABS:
+___ 07:30AM BLOOD WBC-7.7 RBC-4.65 Hgb-13.3 Hct-42.2 MCV-91 
+MCH-28.6 MCHC-31.5* RDW-14.7 RDWSD-48.8* Plt ___
+___ 07:30AM BLOOD ___
+___ 01:10PM BLOOD Glucose-123* UreaN-8 Creat-0.6 Na-140 
+K-4.6 Cl-100 HCO3-22 AnGap-18
+___ 01:10PM BLOOD Calcium-9.9 Phos-3.8 Mg-2.0
+___ 01:10PM BLOOD ALT-194* AST-92* AlkPhos-973* TotBili-0.3
+___ 01:10PM BLOOD cTropnT-<0.01
+
+DISCHARGE LABS:
+___ 10:37AM BLOOD WBC-8.1 RBC-4.59 Hgb-13.2 Hct-40.9 MCV-89 
+MCH-28.8 MCHC-32.3 RDW-14.6 RDWSD-47.3* Plt ___
+___ 10:37AM BLOOD Glucose-121* UreaN-8 Creat-0.6 Na-136 
+K-4.0 Cl-95* HCO3-26 AnGap-15
+___ 06:55AM BLOOD ALT-1429* AST-___* LD(LDH)-2091* 
+AlkPhos-1362* TotBili-0.4
+___ 06:55AM BLOOD Albumin-4.4
+
+STUDIES/REPORTS:
+
+Embolization:
+FINDINGS: 
+1. Conventional hepatic arterial anatomy .
+2. Pre-embolization arteriogram showing an area of blush in the 
+right lobe
+corresponding to the large known right hepatic adenoma.
+3. Cone-beam CT showing supply to the vast majority of the 
+adenoma from the
+branches to segments 5, 7 and 8
+4.  Post-embolization showing stasis in the embolized branches 
+of the right
+hepatic artery.
+IMPRESSION: 
+Successful left trans radial approach trans-arterial bland 
+embolization of the
+large, right lobe hepatic adenoma.
+
+ 
+Brief Hospital Course:
+Ms. ___ is a ___ with a past medical history of IBS, LPR, 
+eczema, thyroid nodules, severe menstrual cramps on OCP since 
+age ___, insulin resistance, fibromyalgia, interstitial cystitis, 
+and depression/anxiety, who who was found to have large hepatic 
+adenoma now admitted for monitoring after embolization.
+
+Acute problems:
+==============
+# Hepatic adenoma status post embolization
+She was monitored overnight after the procedure without 
+significant events. Her pain was treated with oxycodone and IV 
+morphine for breakthrough pain. She was discharged with a few 
+days worth of oxycodone and instructed to taper down as she is 
+able and as the pain improves. She will follow up in ___ clinic 
+in about a week to determine if she needs another procedure. 
+
+# Chest pain 
+EKG without concerning findings and troponin negative. Likely 
+from diaphragmatic irritation from large embolization. 
+
+# DM: 
+Held metformin. Blood glucose controlled on sliding scale 
+insulin.
+
+# Elevated liver labs: 
+AP Elevated to 973 from 647 in ___. GGT at that time 129
+ALT 194 (41) AST 92 (30) also elevated compared to ___.
+LFTs predictably increased further after embolization. Pt has 
+already undergone considerable serologic workup (AMA, 
+Anti-SMooth muscle, ___, AFP) 1 month prior so will hold on 
+further workup for now.
+TRANSITIONAL ISSUE:
+[ ] Consider repeating LFTs at follow up ___ appointment in 1 
+week to ensure they are trending down after embolization. 
+
+Chronic issues:
+==============
+#Fibromylagia: Home duloxetine, gabapntin
+#IBS: Home amitriptyline,
+#Anxiety: Home clonazepam
+#Obesity: Hold Phenteremine
+#GERD: Home ranitidine
+#Insomnia: Home trazodone
+
+>30 minutes spent on discharge
+ 
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Amitriptyline 10 mg PO QHS 
+2. ClonazePAM 1 mg PO BID:PRN Anxiety 
+3. darifenacin 15 mg oral BID 
+4. DULoxetine ___ 30 mg PO DAILY 
+5. Gabapentin 600 mg PO BID 
+6. MetFORMIN (Glucophage) 1000 mg PO BID 
+7. phentermine 37.5 mg oral QAM 
+8. Ranitidine 150 mg PO BID 
+9. TraZODone 50 mg PO QHS:PRN Insomnia 
+10. Cetirizine 10 mg PO DAILY Allergies 
+
+ 
+Discharge Medications:
+1.  Acetaminophen 650 mg PO Q4H:PRN Pain - Mild/Fever  
+2.  OxyCODONE (Immediate Release) ___ mg PO Q6H:PRN Pain - 
+Severe 
+RX *oxycodone 5 mg ___ tablet(s) by mouth every six (6) hours 
+Disp #*16 Tablet Refills:*0 
+3.  Amitriptyline 10 mg PO QHS  
+4.  Cetirizine 10 mg PO DAILY Allergies  
+5.  ClonazePAM 1 mg PO BID:PRN Anxiety  
+6.  darifenacin 15 mg oral BID  
+7.  DULoxetine ___ 30 mg PO DAILY  
+8.  Gabapentin 600 mg PO BID  
+9.  MetFORMIN (Glucophage) 1000 mg PO BID  
+10.  phentermine 37.5 mg oral QAM  
+11.  Ranitidine 150 mg PO BID  
+12.  TraZODone 50 mg PO QHS:PRN Insomnia  
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+Hepatic adenomas s/p right hepatic artery embolization
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+ 
+Discharge Instructions:
+Dear Ms. ___,
+You were admitted to the hospital for monitoring after 
+embolization for hepatic adenomas. You will be discharged with a 
+limited supply of oxycodone but your pain should improve with 
+time. You will follow up with interventional radiology in clinic 
+in about 1 week - they will call you to make an appointment.
+Best wishes for your continued healing.
+Take care,
+Your ___ Care Team
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Female
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+- **Service:** Medicine
+- **Attending:** [Redacted]
+
+**Allergies:**
+- Bactrim
+- Adhesive tape
+- Chlorhexidine
+- Lactose
+- Seasonal
+
+**Chief Complaint:**
+- Post-procedure monitoring
+
+**Major Procedure:**
+- Right hepatic artery embolization
+
+**History of Present Illness:**
+- Patient with a history of IBS, LPR, eczema, thyroid nodules, severe menstrual cramps, insulin resistance, fibromyalgia, interstitial cystitis, and depression/anxiety. Admitted for monitoring after embolization of a large hepatic adenoma.
+
+**Hospital Course:**
+- **Hepatic Adenoma:** Monitored overnight post-embolization. Pain managed with oxycodone and IV morphine. Discharged with oxycodone and instructions to taper as pain improves. Follow-up in one week.
+- **Chest Pain:** EKG and troponin negative. Likely diaphragmatic irritation.
+- **Diabetes Mellitus:** Metformin held, blood glucose managed with sliding scale insulin.
+- **Elevated Liver Labs:** LFTs predictably increased post-embolization. No further immediate workup needed. Repeat LFTs at follow-up.
+
+**Chronic Issues:**
+- Fibromyalgia: Home duloxetine, gabapentin
+- IBS: Home amitriptyline
+- Anxiety: Home clonazepam
+- Obesity: Hold phentermine
+- GERD: Home ranitidine
+- Insomnia: Home trazodone
+
+**Medications on Admission:**
+1. Amitriptyline 10 mg PO QHS
+2. Clonazepam 1 mg PO BID PRN
+3. Darifenacin 15 mg PO BID
+4. Duloxetine 30 mg PO DAILY
+5. Gabapentin 600 mg PO BID
+6. Metformin 1000 mg PO BID
+7. Phentermine 37.5 mg PO QAM
+8. Ranitidine 150 mg PO BID
+9. Trazodone 50 mg PO QHS PRN
+10. Cetirizine 10 mg PO DAILY
+
+**Discharge Medications:**
+1. Acetaminophen 650 mg PO Q4H PRN
+2. Oxycodone [Redacted] mg PO Q6H PRN
+3. Amitriptyline 10 mg PO QHS
+4. Cetirizine 10 mg PO DAILY
+5. Clonazepam 1 mg PO BID PRN
+6. Darifenacin 15 mg PO BID
+7. Duloxetine 30 mg PO DAILY
+8. Gabapentin 600 mg PO BID
+9. Metformin 1000 mg PO BID
+10. Phentermine 37.5 mg PO QAM
+11. Ranitidine 150 mg PO BID
+12. Trazodone 50 mg PO QHS PRN
+
+**Discharge Disposition:**
+- Home
+
+**Discharge Diagnosis:**
+- Hepatic adenomas s/p right hepatic artery embolization
+
+**Discharge Condition:**
+- Mental Status: Clear and coherent
+- Level of Consciousness: Alert and interactive
+- Activity Status: Ambulatory - Independent
+
+**Discharge Instructions:**
+- Follow up with interventional radiology in one week. Pain should improve over time; taper oxycodone as pain decreases.
+
+**Follow-up Instructions:**
+- [Redacted]

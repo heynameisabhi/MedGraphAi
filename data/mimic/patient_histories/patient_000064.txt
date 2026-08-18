@@ -1,0 +1,443 @@
+Patient ID: 64
+
+Clinical History & Examination:
+Name:  ___.             Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: MEDICINE
+ 
+Allergies: 
+Penicillins / Tetracycline Analogues / Amoxicillin / IV Dye, 
+Iodine Containing Contrast Media / Lactose
+ 
+Attending: ___
+ 
+Chief Complaint:
+Abnormal Stress Test, New AI
+ 
+Major Surgical or Invasive Procedure:
+None
+ 
+History of Present Illness:
+Mr. ___ is a ___ with a hx of CAD (s/p DES to LAD in 
+___ 
+who presented today for a routine stress echo (ordered by his 
+PCP) and was found to have evidence of inducible ischemia and 
+severe aortic insuficiency. The patient was in his usual state 
+of health prior to the stress test. He retired from his 
+___ job of ___ years just 3 days ago. While on the 
+treadmill the patient developed left shoulder pain (similar to 
+previous anginal pains) and ST changes on EKG. Echocardiography 
+revealed 4+ aortic regurgitation (patient was noted to be 1+ on 
+last echo in ___. After getting off the treadmill the pain 
+went away and he felt back to baseline. The patient has 
+otherwise been asymptomatic. He exercises 3 times per week and 
+will notice faint chest pain only with maximal exercise. He 
+denies shortness of breath, PND, lower extremity edema and 
+orthopnea. He has not noticed any fevers, chills, night sweats, 
+or weight loss. 
+
+After the stress test the patient was sent straight to the ED. 
+In the ED he had an EKG which reportedly showed no ischemic 
+changes. He had a CTA chest which was negative for aortic 
+dissection. He was then admitted to the cardiology service for 
+further management. 
+
+Currently the patient is asymptomatic although he is 
+considerably distressed by this new diagnosis. 
+ 
+REVIEW OF SYSTEMS  
+On review of systems, he denies any prior history of deep venous 
+thrombosis, pulmonary embolism, bleeding at the time of surgery, 
+ cough, hemoptysis, black stools or red stools. He denies recent 
+fevers, chills or rigors. He denies exertional buttock or calf 
+pain. All of the other review of systems were negative.  
+ 
+Cardiac review of systems is notable for absence of dyspnea on 
+exertion, paroxysmal nocturnal dyspnea, orthopnea, ankle edema, 
+palpitations, syncope or presyncope.  
+
+ 
+Past Medical History:
+CAD (s/p DES to LAD in ___ 
+Prostate cancer s/p prostatectomy ___
+Hodgkin's Lymphoma ___ s/p splenectomy, chemotherapy and
+radiation,
+Gout
+Tonsillectomy
+Spontaneous subarachnoid hemorrhage ___, treated conservatively 
+
+Hemorrhoids
+Herpes zoster and simplex
+Hyperlipidemia
+asthma
+peptic ulcer disease
+
+ 
+Social History:
+___
+Family History:
+Father had an MI at age ___, died at age ___.
+
+ 
+Physical Exam:
+On Admission:
+VS- 97.8 157/64 101 18 98% RA 
+GENERAL- WDWN in NAD. Oriented x3. Mood, affect appropriate.  
+HEENT- NCAT. Sclera anicteric. PERRL, EOMI. Conjunctiva were 
+pink, no pallor or cyanosis of the oral mucosa. 
+NECK- Supple with JVP just above clavicle 
+CARDIAC- ___ Systolic (heard best at RUSB) and ___ Diastolic 
+Murmur (heard best at LLSB).  
+LUNGS- CTAB, no crackles, wheezes or rhonchi.  
+ABDOMEN- Soft, NTND. No HSM or tenderness. Abd aorta not 
+enlarged by palpation. No abdominial bruits.  
+EXTREMITIES- No c/c/e. No femoral bruits.  
+SKIN- No stasis dermatitis or ulcers
+PULSES-  
+Right: Carotid 2+ Femoral 2+ Popliteal 2+ DP 2+ ___ 2+  
+Left: Carotid 2+ Femoral 2+ Popliteal 2+ DP 2+ ___ 2+  
+ 
+Prior to discharge:
+VS- 98.1 142/72 97 18 97% RA
+GENERAL- WDWN in NAD. Oriented x3. Mood, affect appropriate.  
+HEENT- NCAT. Sclera anicteric. PERRL, EOMI. Conjunctiva were 
+pink, no pallor or cyanosis of the oral mucosa. 
+NECK- Supple with JVP just above clavicle 
+CARDIAC- ___ Systolic (heard best at RUSB) and ___ Diastolic 
+Murmur (heard best at ___).  
+LUNGS- CTAB, no crackles, wheezes or rhonchi.  
+ABDOMEN- Soft, NTND. No HSM or tenderness. Abd aorta not 
+enlarged by palpation. No abdominial bruits.  
+EXTREMITIES- No c/c/e. No femoral bruits.  
+SKIN- No stasis dermatitis or ulcers
+PULSES-  
+Right: Carotid 2+ Femoral 2+ Popliteal 2+ DP 2+ ___ 2+  
+Left: Carotid 2+ Femoral 2+ Popliteal 2+ DP 2+ ___ 2+  
+ 
+
+ 
+Pertinent Results:
+Labs:
+============
+___ 12:45PM BLOOD WBC-6.1 RBC-4.23* Hgb-13.2* Hct-41.2 
+MCV-97 MCH-31.2 MCHC-32.1 RDW-13.8 Plt ___
+___ 06:30AM BLOOD WBC-6.5 RBC-4.39* Hgb-13.7* Hct-42.9 
+MCV-98 MCH-31.2 MCHC-32.0 RDW-14.2 Plt ___
+___ 12:45PM BLOOD ___ PTT-30.4 ___
+___ 12:45PM BLOOD Glucose-89 UreaN-23* Creat-0.9 Na-137 
+K-4.5 Cl-103 HCO3-27 AnGap-12
+___ 06:30AM BLOOD Glucose-92 UreaN-16 Creat-1.0 Na-143 
+K-5.1 Cl-105 HCO3-33* AnGap-10
+___ 06:30AM BLOOD Calcium-9.2 Phos-3.1 Mg-2.3 Cholest-241*
+___ 06:30AM BLOOD Triglyc-199* HDL-56 CHOL/HD-4.3 
+LDLcalc-145*
+___ 12:45PM BLOOD CRP-1.7
+___ 04:54PM BLOOD Lactate-1.4
+
+Imaging:
+================
+ 
+CTA chest ___
+1. No dissection, acute aortic injury, or pulmonary embolism.
+2. Dense aortic arch and coronary artery calcifications
+3. 3-mm right lower lobe pulmonary nodule (4:148). If there is 
+high risk of cancer, f/u may be obtained at 12 months; 
+otherwise, no f/u is necessary.
+4. Numerous calcified pleural plaques. 
+   
+ETT (___) with ECHO:  
+Anginal type symptoms with borderline ischemic EKG changes at a 
+high cardiac demand and good functional capacity. Resting 
+systolic hypertension with blunted hemodynamic response to 
+physiologic stress. Echo report sent separately. Patient 
+transferred to ED for further evaluation. Dr. ___. 
+ 
+The patient exercised for 8 minutes 45 seconds according to a 
+___ treadmill protocol ___ METS) reaching a peak heart rate 
+of 129 bpm and a peak blood pressure of 158/56 mmHg. The test 
+was stopped because of anginal pain and ST changes (see exercise 
+report for details). This level of exercise represents an 
+average/good exercise tolerance for age. In response to stress, 
+the ECG showed ischemic ST changes in the setting of abnormal 
+resting ECG (see exercise report for details). Resting systolic 
+hypertension with blunted blood pressure response to stress. 
+There was a blunted heart rate response to stress [beta 
+blockade]. 
+ 
+Resting images were acquired at a heart rate of 105 bpm and a 
+blood pressure of 158/68 mmHg. These demonstrated normal left 
+ventricular cavity size and regional/global systolic function. 
+Right ventricular free wall motion is normal. There is no 
+pericardial effusion. The ascending aorta diameter is normal. No 
+dissection flap is suggested by 2D or color flow Doppler (does 
+not exclude). Doppler demonstrated severe aortic regurgitation 
+and mild mitral regurgitation with no aortic stenosis or 
+significant resting LVOT gradient. 
+Echo images were acquired within 58 seconds after peak stress at 
+heart rates of 125 - 112 bpm. These demonstrated appropriate 
+augmentation of all segments. 
+ 
+IMPRESSION: Good functional exercise capacity. Borderline 
+ischemic ST changes with 2D echocardiographic evidence of severe 
+resting aortic regurgitation and no inducible wall motion 
+abnormalities. Blunted heart rate and blood pressure response to 
+exercise. Severe aortic regurgitation at rest. Mild mitral 
+regurgitation at rest. 
+If clinically indicated, a thoracic CT/MR or TEE is suggested to 
+evaluate for possible aortic dissection. A TEE would be best 
+able to assess the aortic valve for possible vegetations.  
+
+TTE ___:
+The left atrium is normal in size. The left ventricular cavity 
+size is normal. Regional left ventricular wall motion is normal. 
+Overall left ventricular systolic function is normal (LVEF>55%). 
+Right ventricular chamber size and free wall motion are normal. 
+The aortic valve leaflets are moderately thickened. There is 
+mild aortic valve stenosis (valve area 1.2-1.9cm2). Moderate to 
+severe (3+) aortic regurgitation is seen. The mitral valve 
+leaflets are moderately thickened. Mild (1+) mitral 
+regurgitation is seen. There is no pericardial effusion. 
+
+Compared with the prior study (images reviewed) of ___, 
+findings are similar.  
+ 
+Brief Hospital Course:
+PRIMARY REASON FOR HOSPITALIZATION:
+========================================
+Mr. ___ is a ___ with a hx of CAD (s/p DES to LAD in 
+___ who presented for a routine stress echo and was found to 
+have evidence of inducible ischemia and aortic insuficiency. 
+  
+ACTIVE ISSUES:
+=======================
+#) Aortic Insufficiency: Unclear etiology. Dissection was ruled 
+out by CTA. There was no root dilation seen on TTE so more 
+likely it is valvular in origin. Patient had no clinical signs 
+of endocarditis and blood cultures had no growth to date. Most 
+likely this is not acute AI given absence of symptoms other than 
+during stress test. It is unclear how long it has been 
+progressing for however. As for chronic etiologies, patient does 
+not have a marfanoid habitus. He did however have a spontaneous 
+subarachnoid hemorrhage which may or may not be related. RPR was 
+negative. He did have mantle field radiation for Hodgkins in the 
+1970s that could theoretically have contributed. On repeat 
+echocardiogram patient did not have LV dilatation and EF was 
+>60%. Clinically he did not have any signs of heart failure. 
+- Since the patient is asymptomatic and appears to be 
+compensated there was no urgent need for surgical evaluation. 
+The patient was therefore scheduled to follow-up with his 
+cardiologist, Dr. ___ to pursue further workup as an 
+outpatient. 
+- He was started on lisinopril for afterload reduction and 
+diltiazem was stopped
+  
+#) Positive Stress Test/Hx of CAD: Patient had reversible EKG 
+changes and anginal symptoms while on treadmill. He is known to 
+have coronary artery disease which may have progressed. However 
+it may be that he had demand ischemia from his aortic 
+insufficiency that was further compounding the problem. There 
+were no inducible wall motion abnormalities to suggest a 
+significant functional problem. Since the stress test was 
+performed for stable angina there is no evidence that PCI would 
+have any benefit over medical therapy. Therefore he was 
+discharged to follow-up with his cardiologist Dr. ___ 
+further evaluation.  
+- Could consider left heart cath as outpatient if patient has 
+ischemic symptoms or is being evaluated for AVR
+- Patient had difficulty tolerating statins because of myalgias 
+therefore he will continue Niacin and Omega 3 fatty acids. LDL 
+was 145 which is significantly above goal of 70. More aggressive 
+LDL control should be discussed at outpatient follow-up with his 
+cardiologist. 
+- Patient reports that he is not on beta blocker because of 
+fatigue
+- Continued ASA/Plavix 
+  
+CHRONIC ISSUES:
+===================
+#) Asthma: well controlled
+- Continued budenoside    
+ 
+TRANSITIONAL ISSUES:
+========================
+# Patient will follow-up with his cardiologist Dr. ___ 
+further workup of his new Aortic Insufficiency, to discuss his 
+stress test, and to discuss more aggressive LDL lowering
+# CODE STATUS- DNR, Okay to intubate for procedures but would 
+not want prolonged intubation.   
+# EMERGENCY CONTACT- Ex wife (HCP) ___ ___
+ 
+Medications on Admission:
+Preadmission medications listed are correct and complete.  
+Information was obtained from PatientwebOMR.
+1. testosterone *NF* 1 %(50 mg/5 gram) Transdermal daily 
+2. omega-3 fatty acids-vitamin E *NF* 1,000 mg Oral daily 
+3. arginine (L-arginine) *NF* 1000 mg Oral BID 
+4. lysine *NF* ___ mg Oral TID 
+5. Magnesium Citrate 800 mg PO QHS 
+6. Guaifenesin 600 mg PO DAILY 
+7. Glutamine ___ mg PO BID 
+8. Pravastatin 5 mg PO DAILY 
+9. phosphatidylcholine (bulk) *NF* 97 % Miscellaneous daily 
+10. Nitroglycerin SL 0.3 mg SL PRN chest pain 
+11. budesonide *NF* 180 mcg/actuation Inhalation Daily 
+12. Glucosamine-Chondroitin Complx *NF* 
+___ sod-vit 
+C-Mn;<br>glucosamine-chondroit-vit C-Mn) 500-400 mg Oral daily 
+13. methylsulfonylmethane *NF* 1,000 mg Oral daily 
+14. Clopidogrel 75 mg PO DAILY 
+15. selenium *NF* 100 mcg Oral daily 
+16. Aspirin 325 mg PO DAILY 
+17. Cyanocobalamin 1500 mcg PO DAILY 
+18. FoLIC Acid 1.6 mg PO DAILY 
+19. Vitamin D 2500 UNIT PO DAILY 
+20. Vitamin E 1200 UNIT PO DAILY 
+21. Diltiazem Extended-Release 120 mg PO DAILY 
+hold for SBP < 100 
+22. Niacin SR 500 mg PO BID 
+
+ 
+Discharge Medications:
+1. Aspirin 325 mg PO DAILY 
+2. Clopidogrel 75 mg PO DAILY 
+3. Niacin SR 500 mg PO BID 
+4. Pravastatin 5 mg PO DAILY 
+5. Lisinopril 5 mg PO DAILY 
+RX *lisinopril 5 mg 1 Tablet(s) by mouth daily Disp #*30 Tablet 
+Refills:*2
+6. arginine (L-arginine) *NF* 1000 mg Oral BID 
+7. Budesonide *NF* 180 mcg/actuation INHALATION DAILY 
+8. Cyanocobalamin 1500 mcg PO DAILY 
+9. FoLIC Acid 1.6 mg PO DAILY 
+10. Glucosamine-Chondroitin Complx *NF* 
+___ sod-vit 
+C-Mn;<br>glucosamine-chondroit-vit C-Mn) 500-400 mg Oral daily 
+11. Glutamine ___ mg PO BID 
+12. Guaifenesin 600 mg PO DAILY 
+13. lysine *NF* ___ mg Oral TID 
+14. Magnesium Citrate 800 mg PO QHS 
+15. methylsulfonylmethane *NF* 1,000 mg Oral daily 
+16. Nitroglycerin SL 0.3 mg SL PRN chest pain 
+17. omega-3 fatty acids-vitamin E *NF* 1,000 mg Oral daily 
+18. phosphatidylcholine (bulk) *NF* 97 % Miscellaneous daily 
+19. selenium *NF* 100 mcg Oral daily 
+20. testosterone *NF* 1 %(50 mg/5 gram) Transdermal daily 
+21. Vitamin D 2500 UNIT PO DAILY 
+22. Vitamin E 1200 UNIT PO DAILY 
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+Primary:
+- Aortic Regurgitation
+- Aortic Stenosis
+- Coronary Artery Disease
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+ 
+Discharge Instructions:
+Mr. ___, it was a pleasure taking care of you here at 
+___. You were admitted to the hospital after you had a stress 
+test. Your stress test showed that you had aortic regurgitation. 
+You had a CT scan which did not show any urgent problems like 
+aortic dissection. At this time we are not entirely certain what 
+caused your aortic valve function to worsen. It is important you 
+follow-up with your cardiologist Dr. ___ further 
+evaluation. 
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** ___
+- **Unit No:** ___
+- **DOB:** ___
+- **Sex:** M
+- **Service:** Medicine
+- **Attending:** ___
+
+**Admission and Discharge:**
+- **Admission Date:** ___
+- **Discharge Date:** ___
+
+**Allergies:**
+- Penicillins, Tetracycline Analogues, Amoxicillin, IV Dye, Iodine Containing Contrast Media, Lactose
+
+**Chief Complaint:**
+- Abnormal Stress Test, New Aortic Insufficiency (AI)
+
+**History of Present Illness:**
+- Patient with CAD (s/p DES to LAD) presented for routine stress echo, found to have inducible ischemia and severe aortic insufficiency. Developed left shoulder pain and ST changes on EKG during treadmill test. Echocardiography showed 4+ aortic regurgitation. Asymptomatic otherwise, exercises regularly, no significant symptoms.
+
+**Review of Systems:**
+- Denies DVT, PE, bleeding, cough, hemoptysis, black/red stools, fevers, chills, rigors, exertional pain, dyspnea, PND, orthopnea, edema, palpitations, syncope.
+
+**Past Medical History:**
+- CAD (s/p DES to LAD)
+- Prostate cancer (s/p prostatectomy)
+- Hodgkin's Lymphoma (s/p splenectomy, chemotherapy, radiation)
+- Gout, Tonsillectomy, Spontaneous subarachnoid hemorrhage, Hemorrhoids, Herpes zoster/simplex, Hyperlipidemia, Asthma, Peptic ulcer disease
+
+**Social History:**
+- ___
+
+**Family History:**
+- Father had MI at age ___, died at age ___.
+
+**Physical Exam:**
+- **On Admission:** Stable vitals, oriented, appropriate mood/affect, no significant findings in HEENT, neck, cardiac, lungs, abdomen, extremities, skin, pulses.
+- **Prior to Discharge:** Similar findings as on admission.
+
+**Pertinent Results:**
+- **Labs:** Mildly elevated LDL, normal WBC, RBC, Hgb, Hct, electrolytes, and other parameters.
+- **Imaging:** CTA chest negative for dissection, dense aortic arch and coronary artery calcifications, 3-mm pulmonary nodule, calcified pleural plaques.
+- **ETT with ECHO:** Anginal symptoms, ischemic EKG changes, severe aortic regurgitation, mild mitral regurgitation, good functional capacity.
+- **TTE:** Normal left atrium and ventricular size, normal systolic function, moderate aortic valve thickening, mild aortic stenosis, moderate to severe aortic regurgitation, mild mitral regurgitation.
+
+**Brief Hospital Course:**
+- **Primary Reason for Hospitalization:** Inducible ischemia and aortic insufficiency.
+- **Active Issues:**
+  - **Aortic Insufficiency:** Likely valvular origin, no urgent need for surgery, follow-up with cardiologist.
+  - **Positive Stress Test/Hx of CAD:** No significant functional problem, follow-up with cardiologist, consider left heart cath if symptomatic.
+- **Chronic Issues:** Well-controlled asthma.
+
+**Transitional Issues:**
+- Follow-up with cardiologist for further workup of aortic insufficiency, stress test results, and LDL management.
+- **Code Status:** DNR, okay to intubate for procedures but no prolonged intubation.
+- **Emergency Contact:** Ex-wife (HCP) ___
+
+**Medications on Admission:**
+- Various including testosterone, omega-3, arginine, magnesium citrate, guaifenesin, pravastatin, nitroglycerin, budesonide, clopidogrel, aspirin, diltiazem, niacin.
+
+**Discharge Medications:**
+- Aspirin, Clopidogrel, Niacin, Pravastatin, Lisinopril, Arginine, Budesonide, Cyanocobalamin, Folic Acid, Glucosamine-Chondroitin, Glutamine, Guaifenesin, Lysine, Magnesium Citrate, Methylsulfonylmethane, Nitroglycerin, Omega-3, Phosphatidylcholine, Selenium, Testosterone, Vitamin D, Vitamin E.
+
+**Discharge Disposition:**
+- Home
+
+**Discharge Diagnosis:**
+- Aortic Regurgitation
+- Aortic Stenosis
+- Coronary Artery Disease
+
+**Discharge Condition:**
+- Clear mental status, alert, ambulatory.
+
+**Discharge Instructions:**
+- Follow-up with cardiologist Dr. ___ for further evaluation of aortic regurgitation and stress test results.
+
+**Follow-up Instructions:**
+- ___

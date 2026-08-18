@@ -1,0 +1,445 @@
+Patient ID: 101
+
+Clinical History & Examination:
+Name:  ___                  Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: MEDICINE
+ 
+Allergies: 
+latex
+ 
+Attending: ___
+ 
+Chief Complaint:
+Painless jaundice, nausea
+ 
+Major Surgical or Invasive Procedure:
+EUS
+
+ 
+History of Present Illness:
+Ms. ___ is a ___ PMHx HTN and congenital deafness who was 
+initially admitted to ___ on ___ for 
+painless
+jaundice/biliary obstruction associated with n/v, post-prandial 
+abdominal pain and unintentional weight loss over the past 
+month.  
+
+History is obtained with assistance of her son who is fluent in 
+___ sign language.  She had an MRCP as an outpatient which 
+showed concern for possible lesion at uncinated process.  She 
+was then sent to ___ on ___ for ERCP evaluation; ERCP 
+showed stricture with post-obstructive dilation with severely 
+dilated proximal CBD.  These findings were compatible with 
+extrinsic compression of malignant pancreatic lesion at the 
+head/uncinate process of the pancreas.  She underwent 
+sphincterotomy with stent placement; brushings showed atypical 
+cells on cytology.  She was transferred back to ___ 
+___.  Post-ERCP, the patient has had ongoing obstructive 
+symptoms of n/v, abdominal pain and very limited PO tolerance 
+(barely tolerating a liquid diet).  EUS was performed on ___ 
+which was
+wnl, but her CA ___ level was elevated to 180.  She has been 
+afebrile, and labs have shown improvement of her LFTs with 
+AST46, ALT 86, alkphos 376 at admission to 303 today.  Tbili 18 
+at admission to 10.1 today.  WBC nml.  Transfer is requested for 
+repeat ERCP evaluation and further work-up for malignancy.
+
+Upon arrival to the floor, the patient feels overall well and 
+endorses just some mild epigastric and RUQ abdominal soreness.  
+She has been only on liquids for the past 2 weeks without any 
+significant PO intake.
+ 
+ROS:  
+(+) Per HPI  
+(-) Denies fever, chills, night sweats. Denies headache, sinus 
+tenderness, rhinorrhea or congestion. Denies cough, shortness of 
+breath. Denies chest pain or tightness, palpitations. No recent 
+change in bowel or bladder habits. No dysuria. Denies 
+arthralgias or myalgias.  
+
+ 
+Past Medical History:
+HTN 
+congenital deafness
+GERD
+Goiter
+ 
+Social History:
+___
+Family History:
+Father passed away from complications of gangrenous colitis.
+Mother with T2DM.
+Sister with colon CA.
+Sister deceased, ___.
+ 
+Physical Exam:
+Vital Signs: 98.3, 158/92, 71, 18, 99% on RA 
+___: Well-appearing elderly jaundiced female, oriented, no 
+acute distress  
+HEENT: Sclera icteric, MMM, oropharynx clear, EOMI, PERRL, neck 
+supple, JVP not elevated, no LAD  
+CV: Regular rate and rhythm, normal S1 + S2, no murmurs, rubs, 
+gallops  
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, 
+rhonchi  
+Abdomen: Soft, obese, nondistended, mild TTP of epigastrium and 
+RUQ, normal bowel sounds
+GU: No foley  
+Ext: Warm, well perfused, 2+ pulses, trace pitting edema of BLE 
+Neuro: AOX3, moving all extremities spontaneously, nml gait.  
+Can read lips, responding to all commands  
+
+On discharge:
+GEN: Lying in bed, in NAD, jaundiced
+HEENT: EOMI, sclerae anicteric, MMM, OP clear 
+NECK: No LAD, no JVD
+CARDIAC: RRR, no M/R/G
+PULM: normal effort, no accessory muscle use, LCAB
+GI: soft, NT, ND, NABS
+MSK: No visible joint effusions or deformities.
+DERM: No visible rash. No jaundice.
+NEURO: AAOx3. No facial droop, moving all extremities.
+PSYCH: Full range of affect
+EXTREMITIES: WWP, trace edema
+ 
+Pertinent Results:
+___ OSH labs
+WBC 7.6
+Hgb 11.1 (down from 14.8 at admission on ___
+Plt 260
+MCV 77
+Na 142
+K 4.1
+Cl 107
+CO2 28
+Cr 0.672
+Tbili 10.1
+AST 46
+ALT 86
+AP 303
+CEA 112
+CA ___ 180.6 
+
+On Admission:
+
+___ 06:50AM BLOOD WBC-8.2 RBC-3.78* Hgb-10.2* Hct-29.4* 
+MCV-78* MCH-27.0 MCHC-34.7 RDW-18.1* RDWSD-48.0* Plt ___
+___ 06:50AM BLOOD ___ PTT-26.9 ___
+___ 06:50AM BLOOD Glucose-110* UreaN-6 Creat-0.7 Na-142 
+K-4.1 Cl-106 HCO3-31 AnGap-9
+___ 06:50AM BLOOD ALT-69* AST-56* AlkPhos-277* TotBili-8.8*
+___ 06:50AM BLOOD calTIBC-177* Ferritn-755* TRF-136*
+
+On Discharge:
+
+___ 06:44AM BLOOD WBC-9.1 RBC-3.81* Hgb-10.1* Hct-30.4* 
+MCV-80* MCH-26.5 MCHC-33.2 RDW-18.6* RDWSD-50.7* Plt ___
+___ 06:44AM BLOOD Glucose-144* UreaN-6 Creat-0.5 Na-141 
+K-3.3 Cl-104 HCO3-29 AnGap-11
+___ 06:44AM BLOOD ALT-61* AST-51* AlkPhos-257* TotBili-6.1*
+___ 06:44AM BLOOD Calcium-9.1 Phos-2.6* Mg-1.9
+___ 06:15AM BLOOD IGG SUBCLASSES 1,2,3,4-Test  
+
+IMAGING & STUDIES
+=================  
+___ ERCP
+Findings: 
+Esophagus: Limited exam of the esophagus was normal 
+ 
+Stomach: Limited exam of the stomach was normal 
+ 
+Duodenum: Limited exam of the duodenum was normal 
+ 
+Major Papilla: Normal major papilla was noted.  
+
+Cannulation:  Cannulation of the biliary duct was successful and 
+deep with a sphincterotome using a free-hand technique. Contrast 
+medium was injected resulting in complete opacification. The 
+procedure was not difficult.  
+ 
+Biliary Tree/Fluoroscopy Interpretation: The scout film was 
+normal. A single 1.5 cm stricture was seen at the lower third of 
+the common bile duct. There was post-obstructive dilation with 
+severely dilated proximal CBD. with both CBD. These findings are 
+compatible with extrinsic compression of malignant pancreatic 
+lesion at the head/uncinate process of pancreas. A 
+sphincterotomy was performed in the 12 o'clock position using a 
+sphincterotome over an existing guidewire. No evidence of post 
+sphincterotomy bleeding was noted. Cytology samples were 
+obtained for histology using a brush in the lower third of the 
+common bile duct for final diagnosis. Due to obstructive pattern 
+a ___ biliary plastic stent was placed into the distal 
+common bile duct. Post stent deployment a good contrast and bile 
+drainage was noted both endoscopically and fluoroscopically. I 
+supervised the acquisition and interpretation of the fluoroscopy 
+images. The quality of the images was good.   
+
+Impression: The scout film was normal. 
+Normal major papilla was noted.
+Cannulation of the biliary duct was successful and deep with a 
+sphincterotome using a free-hand technique. 
+Contrast medium was injected resulting in complete 
+opacification. 
+A single 1.5 cm stricture was seen at the lower third of the 
+common bile duct. 
+There was post-obstructive dilation with severely dilated 
+proximal CBD. 
+These findings are compatible with extrinsic compression of 
+malignant pancreatic lesion at the head/uncinate process of 
+pancreas. 
+A sphincterotomy was performed in the 12 o'clock position using 
+a sphincterotome over an existing guidewire. 
+No evidence of post sphincterotomy bleeding was noted. 
+Cytology samples were obtained for histology using a brush in 
+the lower third of the common bile duct for final diagnosis. 
+Due to obstructive pattern a ___ biliary plastic stent was 
+placed into the distal common bile duct. 
+Post stent deployment a good contrast and bile drainage was 
+noted both endoscopically and fluoroscopically.
+Otherwise normal ercp to third part of the duodenum
+
+___: Tissue biopsy pancreas: Adenocarcinoma
+
+___ CT Chest
+IMPRESSION:  
+  
+No evidence of metastasis. 
+  
+Large goiter, substantially narrows the trachea at the thoracic 
+inlet and 
+could contribute to malacia, though not assessed by this study.  
+Ultrasound recommended to exclude concurrent thyroid nodules. 
+  
+Small bilateral pleural effusions.  Severe bibasilar relaxation 
+atelectasis. 
+
+___ CT A/P Pancreas Protocol
+1. Patient is now status post biliary stenting, with the stent 
+extending from the common hepatic duct to the duodenum.  There 
+is associated pneumobilia, the but interval reduction in the 
+intra and extrahepatic biliary dilatation. 
+2. A approximately 1.6 cm x 1.4 cm x 1.4 cm poorly-defined 
+hypoenhancing 
+lesion is seen at the head of the pancreas. 
+3. Peripancreatic fluid and fat stranding, particularly 
+surrounding the head of the pancreas, SMA and SMV. This may 
+represent pancreatitis in the 
+appropriate clinical setting. 
+4. Subcentimeter hypodensity in segment 4B of the liver likely 
+represents a biliary hamartoma versus simple cyst. 
+5. Multiple bilateral subcentimeter renal hypodensities are too 
+small to 
+characterize but likely represent simple renal cysts. 
+6. 1.7 cm homogeneously enhancing lesion in the uterus, likely a 
+fibroid. 
+7. Please see separate report of CT chest performed on the same 
+date. 
+
+___ Thyroid US
+Multinodular goiter.  Dominant solid nodules arising from the 
+isthmus and 
+right lower pole measuring 3.2 cm and at least 4.9 cm, 
+respectively, are 
+recommended for biopsy. 
+  
+RECOMMENDATION(S):  Thyroid biopsy of the dominant isthmic and 
+right lower 
+pole nodules, as above. 
+
+    
+ 
+Brief Hospital Course:
+Ms. ___ is a ___ PMHx HTN and congenital deafness who was 
+initially admitted to ___ on ___ for 
+painless jaundice/biliary obstruction associated with n/v, 
+post-prandial abdominal pain and unintentional weight loss s/p 
+ERCP with sphincterotomy and stent placement for CBD dilation, 
+transferred for repeat ERCP evaluation for likely ongoing 
+obstruction.
+
+# Pancreatic adenocarcinoma: Resulting in painless jaundice and 
+nausea. She underwent ERCP with sphincterotomy on ___ with 
+plastic stent placement to relieve the obstruction. Her LFTs 
+subsequently downtrended and her nausea improved. CT pancreas 
+notable for 1.6 cm x 1.4 cm x 1.4 cm poorly-defined 
+hypoenhancing lesion is seen at the head of the pancreas. 
+Staging CT of the chest was negative for metastases. She was 
+seen by the surgery team and is scheduled for follow up in the 
+surgery clinic on ___ to discuss the next steps in surgical 
+management. 
+
+# Goiter: Patient has known goiter and reportedly has an 
+outpatient endocrinologist. Staging CT of the chest noted this 
+large goiter and advised for further evaluation with ultrasound. 
+Ultrasound revealed multinodular goiter. Dominant solid nodules 
+arising from the isthmus and right lower pole measuring 3.2 cm 
+and at least 4.9 cm, respectively, are recommended for biopsy. 
+On discussion of these findings with the patient she revealed 
+that she has in fact recently undergone biopsy of her thyroid 
+and has follow up with her endocrinologist in the near future.
+
+# Pruritis: Likely secondary to elevated bilirubin. She found 
+most symptomatic relief with sarna lotion (rather than 
+cholestyramine) and was discharged with a prescription.   
+ 
+# HTN: Continued home lisinopril
+
+ 
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Lisinopril 20 mg PO DAILY 
+2. Omeprazole 40 mg PO DAILY 
+3. Aspirin 81 mg PO DAILY 
+
+ 
+Discharge Medications:
+1.  Docusate Sodium 100 mg PO BID 
+RX *docusate sodium 100 mg 1 capsule(s) by mouth twice a day 
+Disp #*30 Capsule Refills:*0 
+2.  Polyethylene Glycol 17 g PO DAILY 
+Do not take if you are having loose stools 
+RX *polyethylene glycol 3350 [Miralax] 17 gram 1 powder(s) by 
+mouth daily Disp #*15 Packet Refills:*0 
+3.  Sarna Lotion 1 Appl TP QID:PRN pruritus 
+RX *camphor-menthol [Sarna Anti-Itch] 0.5 %-0.5 % Apply to 
+affected area Four times daily Refills:*0 
+4.  Senna 8.6 mg PO BID 
+Please do not take this if you are having loose stools 
+RX *sennosides [senna] 8.6 mg 1 tablet by mouth twice daily Disp 
+#*30 Tablet Refills:*0 
+5.  Aspirin 81 mg PO DAILY  
+6.  Cholestyramine 4 gm PO DAILY  
+7.  Lisinopril 20 mg PO DAILY  
+8.  Omeprazole 40 mg PO DAILY  
+9.  Ondansetron 4 mg PO Q4H:PRN nausea  
+10.  zaleplon 5 mg oral QHS:PRN  
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+Primary:
+Pancreatic adenocarcinoma
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+ 
+Discharge Instructions:
+Dear Ms. ___,
+
+You were admitted to the hospital because of an inability to 
+tolerate food. This is likely from compression of part of your 
+GI tract by a mass. Fortunately, your symptoms improved during 
+your hospitalization. You underwent imaging to help further 
+characterize what may be going on in your GI tract to cause 
+these symptoms. You are scheduled for follow up with the surgery 
+team to discuss the next steps in your diagnosis and treatment 
+plan.
+
+Of note, your CT scan revealed a large goiter. The 
+recommendation was to obtain an ultrasound to determine the 
+presence of nodules. The ultrasound did reveal some nodules that 
+were recommended for biopsy. However, it appears that you have 
+recently undergone a thyroid nodule biopsy. Please continue to 
+follow up with your thyroid specialist as previously scheduled. 
+
+Please follow up with your primary care doctor as previously 
+scheduled. 
+
+It was a pleasure to be a part of your care!
+Your ___ treatment team
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Female
+- **Service:** Medicine
+- **Attending:** [Redacted]
+- **Allergies:** Latex
+
+**Admission Details:**
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Painless jaundice, nausea
+
+**Major Procedures:**
+- Endoscopic Ultrasound (EUS)
+- Endoscopic Retrograde Cholangiopancreatography (ERCP) with sphincterotomy and stent placement
+
+**History of Present Illness:**
+- Admitted for painless jaundice and biliary obstruction with associated nausea, vomiting, post-prandial abdominal pain, and unintentional weight loss. Initial MRCP suggested a lesion at the uncinated process of the pancreas. ERCP confirmed a malignant pancreatic lesion with a stricture and post-obstructive dilation. Cytology showed atypical cells. Transferred for further evaluation and repeat ERCP.
+
+**Past Medical History:**
+- Hypertension (HTN)
+- Congenital deafness
+- Gastroesophageal reflux disease (GERD)
+- Goiter
+
+**Family History:**
+- Father: Deceased (gangrenous colitis)
+- Mother: Type 2 Diabetes Mellitus (T2DM)
+- Sister: Colon cancer
+- Another sister: Deceased
+
+**Physical Exam on Admission:**
+- Jaundiced, mild epigastric and RUQ tenderness, otherwise normal findings.
+
+**Pertinent Results:**
+- Elevated CA 19-9 level (180.6)
+- Improved liver function tests (LFTs) from admission to discharge
+- Imaging: CT and ERCP findings consistent with pancreatic adenocarcinoma, no metastasis, large goiter, and other incidental findings.
+
+**Brief Hospital Course:**
+- **Pancreatic Adenocarcinoma:** Underwent ERCP with sphincterotomy and stent placement. LFTs improved, and nausea subsided. Scheduled for surgical follow-up.
+- **Goiter:** Known condition, further evaluated with ultrasound revealing multinodular goiter. Recent biopsy noted, follow-up with endocrinologist planned.
+- **Pruritis:** Managed with Sarna lotion.
+- **HTN:** Continued on home medication (lisinopril).
+
+**Medications on Discharge:**
+1. Docusate Sodium 100 mg PO BID
+2. Polyethylene Glycol 17 g PO DAILY
+3. Sarna Lotion for pruritus
+4. Senna 8.6 mg PO BID
+5. Aspirin 81 mg PO DAILY
+6. Cholestyramine 4 gm PO DAILY
+7. Lisinopril 20 mg PO DAILY
+8. Omeprazole 40 mg PO DAILY
+9. Ondansetron 4 mg PO Q4H PRN nausea
+10. Zaleplon 5 mg PO QHS PRN
+
+**Discharge Disposition:**
+- Home
+
+**Discharge Diagnosis:**
+- Primary: Pancreatic adenocarcinoma
+
+**Discharge Condition:**
+- Mental Status: Clear and coherent
+- Level of Consciousness: Alert and interactive
+- Activity Status: Ambulatory - Independent
+
+**Discharge Instructions:**
+- Follow up with the surgery team for further management of pancreatic adenocarcinoma.
+- Continue follow-up with the endocrinologist for goiter management.
+- Follow up with the primary care physician as scheduled.
+
+**Follow-up Instructions:**
+- [Redacted]

@@ -1,0 +1,329 @@
+Patient ID: 128
+
+Clinical History & Examination:
+Name:  ___                Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: SURGERY
+ 
+Allergies: 
+Penicillinase
+ 
+Attending: ___.
+ 
+Chief Complaint:
+abdominal pain and bulge
+ 
+Major Surgical or Invasive Procedure:
+Ventral hernia repair
+
+ 
+History of Present Illness:
+___ year old female presenting with longstanding history of 
+having a reducible hernia (at least ___ years). It caused no pain 
+and she was always able to manually reduce it. Last month, she 
+presented to the ED  with abdominal
+discomfort and inability to reduce the hernia. She denies any 
+severe pain at the time, nausea, vomiting, skin changes, 
+obstipation. She did note a decreased in frequency of her bowel 
+movements to every other day. 
+
+A CT scan demonstrated incarcerated transverse colon within the
+ventral hernia, with no evidence of obstruction or bowel
+compromise. She opted for outpatient referral for surgical
+repair. She has continued to have only mild abdominal discomfort
+and is unable to reduce the hernia. She is tolerating PO intake,
+having bowel movements, and otherwise feels well
+ 
+Past Medical History:
+HTN, ovarian dermoid cyst, fibroids
+ 
+Social History:
+___
+Family History:
+Father has CAD s/p heart transplant, multiple myeloma, and 
+kidney cancer
+
+ 
+Physical Exam:
+VS:  T: 97.3  HR: 77 BP: 123/69  RR: 18  O2Sat: 95%RA
+ GEN: AA&O x 3, NAD, calm, cooperative.  
+ HEENT: (-)LAD, mucous membranes moist, trachea midline, EOMI  
+ CHEST: Clear to auscultation bilaterally, (-) cyanosis.  
+ ABDOMEN: soft, diffuse tenderness, incision sites are c/d/i 
+covered with steri-strips. JP drain in place with scant 
+serosanguineous drainage
+ EXTREMITIES: Warm, well perfused, no edema  
+ 
+Pertinent Results:
+___ 02:44PM BLOOD Hct-41.8
+___ 05:45AM BLOOD Hct-41.0
+
+ 
+Brief Hospital Course:
+The patient presented to pre-op on ___. Pt was evaluated by 
+anaesthesia and was taken to the operating room for open ventral 
+hernia repair with mesh. There were no adverse events in the 
+operating room; please see the operative note for details.  Pt 
+was extubated, taken to the PACU until stable, then transferred 
+to the ward for observation. 
+Neuro: The patient was alert and oriented throughout 
+hospitalization; pain was initially managed with a morphine PCA 
+and IV dilaudid and then transitioned to oral Tylenol and ultram 
+once tolerating a diet. 
+CV: The patient remained stable from a cardiovascular 
+standpoint; vital signs were routinely monitored.
+Pulmonary: The patient remained stable from a pulmonary 
+standpoint; vital signs were routinely monitored. Good pulmonary 
+toilet, early ambulation and incentive spirometry were 
+encouraged throughout hospitalization. 
+GI/GU/FEN: The patient was initially kept NPO. On ___ the diet 
+was advanced sequentially to a Regular diet, which was well 
+tolerated. Patient's intake and output were closely monitored
+ID: The patient's fever curves were closely watched for signs of 
+infection, of which there were none.
+HEME: The patient's blood counts were closely watched for signs 
+of bleeding, of which there were none.
+Prophylaxis: The patient received subcutaneous heparin and ___ 
+dyne boots were used during this stay and was encouraged to get 
+up and ambulate as early as possible.
+At the time of discharge, the patient was doing well, afebrile 
+and hemodynamically stable.  The patient was tolerating a diet, 
+ambulating, voiding without assistance, and pain was well 
+controlled.  The patient received discharge teaching and 
+follow-up instructions with understanding verbalized and 
+agreement with the discharge plan.
+
+ 
+Medications on Admission:
+Lisinopril 10 mg tablet
+ 
+Discharge Medications:
+1.  Acetaminophen 650 mg PO Q6H  
+2.  Cyclobenzaprine 10 mg PO TID:PRN pain 
+RX *cyclobenzaprine 10 mg 1 tablet(s) by mouth three times a day 
+Disp #*30 Tablet Refills:*0 
+3.  Docusate Sodium 100 mg PO BID 
+RX *docusate sodium 100 mg 1 capsule(s) by mouth twice a day 
+Disp #*20 Capsule Refills:*0 
+4.  OxyCODONE (Immediate Release) 5 mg PO Q6H:PRN Pain - 
+Moderate 
+RX *oxycodone 5 mg 1 tablet(s) by mouth every six (6) hours Disp 
+#*10 Tablet Refills:*0 
+5.  Lisinopril 20 mg PO DAILY  
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+s/p ventral hernia repair
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+ 
+Discharge Instructions:
+It was a pleasure taking care of you here at the ___ 
+___. You were admitted to our hospital for 
+your abdominal pain. You had a ventral hernia repair on ___. 
+You tolerated the procedure well and have recovered well from 
+some mild 
+post-operative issues, that resolved prior to your discharge. 
+You are now ambulating, stooling, tolerating a regular diet, and 
+
+your pain is controlled by pain medications by mouth. You are 
+now ready to be discharged to home. Please follow the 
+recommendations below to ensure a speedy and uneventful 
+recovery. 
+
+ACTIVITY:
+- Do not drive until you have stopped taking pain medicine and 
+feel you could respond in an emergency.
+- You may climb stairs. You should continue to walk several 
+times a day. 
+- You may go outside, but avoid traveling long distances until 
+you see your surgeon at your next visit. 
+- You may start some light exercise when you feel comfortable. 
+Slowly increase your activity back to your baseline as 
+tolerated.
+- Heavy exercise may be started after 6 weeks, but use common 
+sense and go slowly at first. 
+- No heavy lifting (10 pounds or more) until cleared by your 
+surgeon, usually about 6 weeks. 
+- You may resume sexual activity unless your doctor has told you 
+
+otherwise.
+
+HOW YOU MAY FEEL: 
+- You may feel weak or "washed out" for 6 weeks. You might want 
+to nap often. Simple tasks may exhaust you.
+- You may have a sore throat because of a tube that was in your 
+throat during the surgery.
+
+YOUR BOWELS:
+- If needed, you may take a stool softener(such as Colace, one 
+capsule) or gentle laxative (such as milk of magnesia, 1 tbs) 
+twice a day. You can get both of these medicines without a 
+prescription.
+- If you go 48 hours without a bowel movement, or have pain 
+moving the bowels, call your surgeon.
+- After some operations, diarrhea can occur. If you get 
+diarrhea, don't take anti-diarrhea medicines. Drink plenty of 
+fluids and see if it goes away. If it does not go away, or is 
+severe and you feel ill, please call your surgeon.
+
+PAIN MANAGEMENT:
+- You are being discharged with a prescription for 
+Cyclobenzaprine
+for pain control. You may take Tylenol as directed, not to 
+exceed 3500mg in 24 hours. Take regularly for a few days after 
+surgery but you may skip a dose or increase time between doses 
+if you are not having pain until you no longer need it. You may 
+take the oxycodone for moderate and severe pain not controlled 
+by the Tylenol. You may take a stool softener while on narcotics 
+
+to help prevent the constipation that they may cause. Slowly 
+wean off these medications as tolerated. 
+- Your pain should get better day by day. If you find the pain 
+is getting worse instead of better, please contact your surgeon.
+
+If you experience any of the following, please contact your 
+surgeon: 
+- sharp pain or any severe pain that lasts several hours
+- chest pain, pressure, squeezing, or tightness
+- cough, shortness of breath, wheezing
+- pain that is getting worse over time or pain with fever
+- shaking chills, fever of more than 101
+- a drastic change in nature or quality of your pain
+- nausea and vomiting, inability to tolerate fluids, food, or 
+your medications
+- if you are getting dehydrated (dry mouth, rapid heart beat, 
+feeling dizzy or faint especially while standing)
+-any change in your symptoms or any symptoms that concern you
+
+Additional: 
+- You are being discharged with a JP drain. Please empty when 
+halfway full and record daily output.
+
+MEDICATIONS:
+- Take all the medicines you were on before the operation just 
+as you did before, unless you have been told differently.
+- If you have any questions about what medicine to take or not 
+to take, please call your surgeon. 
+- You are going home on metoprolol 12.5mg every 12 hours. Please 
+
+continue until follow up in clinic. (1 week following 
+discharge). 
+
+WOUND CARE: 
+-You may shower with any bandage strips that may be covering 
+your wound. Do not scrub and do not soak or swim, and pat the 
+incision dry. If you have steri strips, they will fall off by 
+themselves in ___ weeks. If any are still on in two weeks and 
+the edges are curling up, you may carefully peel them off.  *** 
+Your staples will be removed by your surgeon at your follow up 
+appointment. 
+ Do not take baths, soak, or swim for 6 weeks after surgery 
+unless told otherwise by your surgical team. 
+-Notify your surgeon is you notice abnormal (foul smelling, 
+bloody, pus, etc) or increased drainage from your incision site, 
+
+opening of your incision, or increased pain or bruising. Watch 
+for signs of infection such as redness, streaking of your skin, 
+swelling, increased pain, or increased drainage. 
+
+Please call with any questions or concerns. Thank you for 
+allowing us to participate in your care. We hope you have a 
+quick return to your usual life and activities. 
+
+-- Your ___ Care Team
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Female
+- **Service:** Surgery
+- **Attending:** [Redacted]
+- **Allergies:** Penicillinase
+
+**Admission and Discharge:**
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Abdominal pain and bulge
+
+**Major Procedure:**
+- Ventral hernia repair
+
+**History of Present Illness:**
+- Longstanding reducible hernia, recently irreducible with mild abdominal discomfort. CT showed incarcerated transverse colon without obstruction. Opted for surgical repair.
+
+**Past Medical History:**
+- Hypertension (HTN), ovarian dermoid cyst, fibroids
+
+**Family History:**
+- Father with CAD s/p heart transplant, multiple myeloma, kidney cancer
+
+**Physical Exam:**
+- **VS:** T: 97.3, HR: 77, BP: 123/69, RR: 18, O2Sat: 95%RA
+- **General:** Alert, oriented, no distress
+- **HEENT:** Moist mucous membranes, trachea midline
+- **Chest:** Clear bilaterally
+- **Abdomen:** Soft, tender, incision sites clean, JP drain with scant drainage
+- **Extremities:** Warm, well-perfused, no edema
+
+**Pertinent Results:**
+- Hct: 41.8, 41.0
+
+**Hospital Course:**
+- Underwent open ventral hernia repair with mesh. Post-op recovery was stable. Pain managed initially with PCA and IV dilaudid, then transitioned to oral Tylenol and Ultram. Advanced to regular diet, ambulating, and stable vitals. No signs of infection or bleeding.
+
+**Discharge Condition:**
+- **Mental Status:** Clear and coherent
+- **Level of Consciousness:** Alert and interactive
+- **Activity Status:** Ambulatory, independent
+
+**Discharge Medications:**
+1. Acetaminophen 650 mg PO Q6H
+2. Cyclobenzaprine 10 mg PO TID PRN pain
+3. Docusate Sodium 100 mg PO BID
+4. Oxycodone (Immediate Release) 5 mg PO Q6H PRN pain
+5. Lisinopril 20 mg PO daily
+
+**Discharge Instructions:**
+- **Activity:** No driving on pain meds, walk several times a day, avoid long travel, light exercise as tolerated, no heavy lifting for 6 weeks.
+- **Bowels:** Use stool softeners or laxatives if needed, call surgeon if no bowel movement in 48 hours or severe pain.
+- **Pain Management:** Use prescribed pain meds, wean off as tolerated, contact surgeon if pain worsens.
+- **Wound Care:** Shower with bandages, no soaking/swimming for 6 weeks, monitor for signs of infection.
+- **JP Drain:** Empty when halfway full, record daily output.
+
+**Follow-Up:**
+- Continue pre-op medications unless advised otherwise.
+- Follow up with the surgeon in 1 week.
+
+**Discharge Disposition:**
+- Home
+
+**Discharge Diagnosis:**
+- Status post ventral hernia repair
+
+**Additional Notes:**
+- Contact surgeon for any concerning symptoms or changes in condition.
+
+**Care Team:**
+- [Redacted]

@@ -1,0 +1,324 @@
+Patient ID: 142
+
+Clinical History & Examination:
+Name:  ___                      Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: MEDICINE
+ 
+Allergies: 
+No Known Allergies / Adverse Drug Reactions
+ 
+Attending: ___.
+ 
+Chief Complaint:
+right foot swelling and erythema
+ 
+Major Surgical or Invasive Procedure:
+None
+
+ 
+History of Present Illness:
+___ ___ man with CAD s/p anterior myocardial infarction 
+many years ago, ischemic CMP (EF ___, s/p single-lead AICD 
+in ___, Atrial Fibrillation on Coumadin presents with pain in 
+his right foot. On ___, the patient's nurse from the ___ 
+___ called reporting pt had flu like symptoms. A hospitalist 
+called back, and the patient said that he did not need to be 
+seen, and only had a slight cough. On ___, the nurse called 
+once again, indicating that the patient felt worse, and was 
+having green sputum, fever and taking tyleniol. He was seen in 
+HCA, diagnosed clinically with pneumonia, and told the PCP he 
+had been having a cough for 2 weeks, and a fever to 102. HCA 
+hosptialist prescribed Levaquin 500 mg x 1, and was told to 
+continue for 250 mg daily for 9 more days. However, he was seen 
+again by his PCP today, who referred him to the ED. He has a 
+history of foot infections, and says that there has been no 
+recent trauma to his foot. He says his foot pain has been going 
+on for several days down.
+.
+In the ED, initial vitals 99.8 62 124/64 18 100. Exam notable 
+for irregular irregular. Labs notable for WBC 11.4, Cr 2.1 (at 
+baseline), K 5.2. BCx x2 sent. CXR with subsegmental atelectasis 
+or linear scarring in the right mid lung field. Otherwise, no 
+acute cardiopulmonary abnormality. The pt received doses of 
+Vancomycin, Cefazolin. ED vital signs on transfer 98.7 98/51 60 
+14% RA. Received 1 L NS at 75cc/hr.
+.
+ROS: + as per HPI, in addition to a yellowish productive cough
+Denies fever, chills, night sweats, headache, vision changes, 
+rhinorrhea, congestion, sore throat, shortness of breath, chest 
+pain, abdominal pain, nausea, vomiting, diarrhea, constipation, 
+BRBPR, melena, hematochezia, dysuria, hematuria.
+ 
+Past Medical History:
+# CAD status post silent anterior MI several years ago.
+# Systolic heart failure, probable ischemic cardiomyopathy with
+LVEF of ___.
+# Mild-to-moderate mitral and tricuspid regurgitation
+# Single-lead AICD in ___.
+# Atrial fibrillation, on warfarin.
+# Cataracts.
+# Depression 
+ 
+Social History:
+___
+Family History:
+Unremembered or not known. 
+ 
+Physical Exam:
+VS - Temp 100.1 F, 108/64 BP , HR 54 , R 18 , O2-sat 100% RA
+GENERAL - well-appearing man in NAD, comfortable, appropriate
+HEENT - NC/AT, PERRL, EOMI, sclerae anicteric, MMM, OP clear
+NECK - supple, no thyromegaly, no JVD, no carotid bruits
+LUNGS - CTA bilat, no r/rh/wh, good air movement, resp 
+unlabored, no accessory muscle use
+HEART - irregularly irregular, no MRG, nl S1-S2
+ABDOMEN - NABS, soft/NT/ND, no masses or HSM, no 
+rebound/guarding
+EXTREMITIES - cool left lower extremity, no c/c/e, 2+ peripheral 
+pulses (radials, DPs). + TTP over hallux medial aspect and pain 
+with flexion/extension of toe; erythema extending to distal 
+portion of mid-foot 
+SKIN - right foot from toes ___ and dorsum of foot are 
+erythematous and warm to touch
+NEURO - awake, A&Ox3, CNs II-XII grossly intact, muscle strength 
+___ throughout, sensation grossly intact throughout, gait 
+deferred 
+ 
+Pertinent Results:
+Labs on Admission:
+___ 01:23PM   GLUCOSE-97 UREA N-34* CREAT-2.1* SODIUM-136 
+POTASSIUM-5.2* CHLORIDE-103 TOTAL CO2-22 ANION GAP-16
+___ 01:23PM   estGFR-Using this
+___ 12:50PM   WBC-11.4*# RBC-3.86* HGB-12.0* HCT-35.4* 
+MCV-92 MCH-31.1 MCHC-33.9 RDW-13.2
+___ 12:50PM   NEUTS-85.6* LYMPHS-8.8* MONOS-4.8 EOS-0.4 
+BASOS-0.4
+___ 12:50PM   PLT COUNT-260#
+___ 12:50PM   ___ PTT-38.9* ___
+___ 12:38PM   LACTATE-1.8
+
+Labs on Discharge:
+___ 06:25AM BLOOD WBC-8.9 RBC-3.56* Hgb-11.0* Hct-31.8* 
+MCV-89 MCH-31.0 MCHC-34.6 RDW-12.9 Plt ___
+___ 06:25AM BLOOD Glucose-93 UreaN-34* Creat-2.1* Na-134 
+K-4.8 Cl-103 HCO3-25 AnGap-11
+
+Microbiology:
+___ Blood Culture, Routine-PENDING x2
+
+Imaging:
+- CHEST (PA & LAT)Study Date of ___ 1:06 ___
+IMPRESSION: Subsegmental atelectasis or linear scarring in the 
+right mid lung
+field. Otherwise, no acute cardiopulmonary abnormality.
+ 
+Brief Hospital Course:
+___ with CAD, AF on Coumadin, presenting with RLE pain and 
+erythema .
+
+# Gout: The presumed diagnosis in the emergency department of 
+the patient's RLE erythema and pain was initially cellulitis; he 
+received IV doses of Vancmycin and Cefazolin in the ED, and was 
+continued on IV Vancomycin on the floor. His WBC count was 
+elevated at 11.4, and subsequently trended down with IV fluids 
+in the setting of antibiotics. However, on examination the next 
+morning, the patient was noted to have pain very specifically in 
+the MTP joint of the right foot, with surrounding areas of 
+erythema that were not tender to palpation. On further 
+questioning, the patient indicated that he has pain in his 
+bilateral MTP joints with pain roughly lasting ___ days twice a 
+year, for nearly ___ years. The patient had a uric acid drawn 
+back in ___ which was elevated at 7.5. The patient was treated 
+with a one time dose of colchicine, but was not continued on 
+this given his renal failure. He was discharged with a Medrol 
+dose PAK to help reduce inflammation, with ___ with his 
+PCP. Gout is also presumed to be the most likely diagnosis given 
+that the patient had developed foot pain in the setting of 
+Levoquin antibiotics for a presumed pneumonia. The patient was 
+given very specific instructions to return to the ED if his pain 
+or erythema were to worsen, given that he was being discharged 
+off antibiotics.
+
+# Presumed Pneumonia: The patient's lungs sound CTA, in addition 
+to a CXR which does not show any focal pneumonia. Per report the 
+patient has been febrile at home, but has not been febrile in 
+house. Patient does have a mild leukocytosis that has resolved, 
+but which was presumed secondary to a gout flare. Levofloxacin 
+was DC'ed.
+
+# Coronary Artery Disease: Continued on home regimen of ASA, 
+digoxin, statin, and BB., and lisonpril
+
+# Systolic Congestive Heart Failure: Patient has an EF of 
+___. Continued on home regimen of ASA, digoxin, statin, and 
+BB., and lisonpril
+
+# CKD: Stable with creatinine at 2.1.
+
+# Atrial fibrillation: Patient is rate controlled with digoxin 
+and metoprolol. We continued his warfarin in house.
+
+# Pending Studies
+- ___ Blood Culture, Routine-PENDING x 2
+
+# PCP ___ issues
+- Assess for improvement in RLE, leading to a presumptive 
+diagnosis of gout
+ 
+Medications on Admission:
+WARFARIN - 2mg Po Daily
+ASPIRIN - 81 mg
+DIGOXIN - 250 mcg
+ROSUVASTATIN 20 mg
+METOPROLOL SUCCINATE - 50mg
+LISINOPRIL - 20 mg
+CITALOPRAM - 20 mg
+ipratropium bromide [Atrovent] 21 mcg Spray, Non-Aerosol
+___ sprays(s) each nostril three times a day as needed for runny 
+nose
+LEVOFLOXACIN - 250mg (Started ___ for Levaquin 500
+mg for first day and then 250 mg daily for nine more days. 
+ 
+Discharge Medications:
+1. warfarin 2 mg Tablet Sig: One (1) Tablet PO once a day: 
+Please take as directed by your ___ clinic.  
+2. aspirin 81 mg Tablet Sig: One (1) Tablet PO once a day.  
+3. digoxin 250 mcg Tablet Sig: One (1) Tablet PO once a day.  
+4. rosuvastatin 20 mg Tablet Sig: One (1) Tablet PO once a day.  
+
+5. metoprolol succinate 50 mg Tablet Sustained Release 24 hr 
+Sig: One (1) Tablet Sustained Release 24 hr PO once a day.  
+6. lisinopril 20 mg Tablet Sig: One (1) Tablet PO once a day.  
+7. citalopram 20 mg Tablet Sig: One (1) Tablet PO once a day.  
+8. ipratropium bromide 0.03 % Spray, Non-Aerosol Sig: ___ sprays 
+Nasal three times a day: ___ sprays(s) each nostril three times 
+a day as needed for runny nose
+.  
+9. Medrol (Pak) 4 mg Tablets, Dose Pack Sig: One (1) Tablets, 
+Dose Pack PO once a day for 6 days: Please take as directed per 
+medrol dose PAK instruction.
+Disp:*1 PAK* Refills:*0*
+10. dextromethorphan-guaifenesin ___ mg Capsule Sig: ___ 
+Capsules PO twice a day for 5 days.
+Disp:*20 Capsule(s)* Refills:*0*
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+Primary Diagnosis:
+- Gout
+
+Secondary Diagnosis:
+- Coronary Artery Disease
+- Systolic Heart Failure
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+ 
+Discharge Instructions:
+Mr. ___, it was a pleasure taking care of you.  You were 
+admitted to the hospital because of right foot pain, which you 
+have had in the past, and have had for many years. When you came 
+to the emergency department, we thought that you may have had an 
+infection of your foot, and we started you on antibiotics. After 
+further evaluation, we believe that you have some inflmmation of 
+your toe, by a condition that is called GOUT. Gout causes 
+crystals to form in your joint, making them very painful. We 
+started you on some medication which helps to reduce 
+inflammation, and stopped your antibiotics.
+
+When you leave the hospital:
+- START Medrol Dose PAK as directed
+- STOP LEVOFLOXACIN 250 mg DAILY
+- START dextromethorphan-guaifenesin  ___ mg Capsule: Take 
+___ Capsules twice a day for 5 days as needed for cough
+
+We did not make any other changes to your medications. It is 
+very important that you RETURN TO THE EMERGENCY DEPARTMENT if 
+the pain in your foot starts to get worse, or if you start to 
+have worsening fevers or chills, as we have stopped your 
+antibiotics.
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+- **Date of Birth:** [Redacted]
+- **Sex:** Male
+- **Service:** Medicine
+- **Attending:** [Redacted]
+- **Allergies:** No Known Allergies / Adverse Drug Reactions
+
+**Chief Complaint:**
+- Right foot swelling and erythema
+
+**History of Present Illness:**
+- Male with CAD, ischemic CMP, atrial fibrillation on Coumadin, presented with right foot pain and erythema. Initially treated for presumed pneumonia with Levaquin. Foot pain persisted, leading to ED visit.
+
+**Physical Exam:**
+- Temp: 100.1°F, BP: 108/64, HR: 54, RR: 18, O2-sat: 100% RA
+- Notable for erythema and tenderness in the right foot, particularly the MTP joint.
+
+**Pertinent Results:**
+- **Labs on Admission:** Elevated WBC (11.4), Cr (2.1), K (5.2)
+- **Labs on Discharge:** WBC (8.9), Cr (2.1), K (4.8)
+- **Imaging:** CXR showed subsegmental atelectasis or linear scarring, no acute cardiopulmonary abnormality.
+
+**Hospital Course:**
+- **Gout:** Initially treated for cellulitis with Vancomycin and Cefazolin. Diagnosis revised to gout based on specific joint pain and history. Treated with colchicine and Medrol dose pack.
+- **Presumed Pneumonia:** No evidence of pneumonia on CXR. Levofloxacin discontinued.
+- **Coronary Artery Disease:** Continued on home medications.
+- **Systolic Heart Failure:** Continued on home medications.
+- **CKD:** Stable with creatinine at 2.1.
+- **Atrial Fibrillation:** Rate controlled with digoxin and metoprolol. Continued warfarin.
+
+**Discharge Medications:**
+1. Warfarin 2 mg daily
+2. Aspirin 81 mg daily
+3. Digoxin 250 mcg daily
+4. Rosuvastatin 20 mg daily
+5. Metoprolol succinate 50 mg daily
+6. Lisinopril 20 mg daily
+7. Citalopram 20 mg daily
+8. Ipratropium bromide nasal spray as needed
+9. Medrol dose pack
+10. Dextromethorphan-guaifenesin capsules as needed for cough
+
+**Discharge Disposition:**
+- Home
+
+**Discharge Diagnosis:**
+- **Primary:** Gout
+- **Secondary:** Coronary Artery Disease, Systolic Heart Failure
+
+**Discharge Condition:**
+- Mental Status: Clear and coherent
+- Level of Consciousness: Alert and interactive
+- Activity Status: Ambulatory - Independent
+
+**Discharge Instructions:**
+- Start Medrol Dose PAK as directed
+- Stop Levofloxacin 250 mg daily
+- Start dextromethorphan-guaifenesin capsules as needed for cough
+- Return to ED if foot pain worsens or if experiencing fevers/chills
+
+**Follow-up Instructions:**
+- Follow up with PCP for reassessment of right foot and gout management.

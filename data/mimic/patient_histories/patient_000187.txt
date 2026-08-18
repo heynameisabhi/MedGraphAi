@@ -1,0 +1,434 @@
+Patient ID: 187
+
+Clinical History & Examination:
+Name:  ___                 Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: MEDICINE
+ 
+Allergies: 
+Iodine; Iodine Containing
+ 
+Attending: ___.
+ 
+Chief Complaint:
+elevated blood sugars
+ 
+Major Surgical or Invasive Procedure:
+none
+ 
+History of Present Illness:
+HPI: ___ F w/ TI DM p/w high FSG at home on ___. she woke up 
+and found her FSG to be above the reading scale (750) for her 
+glucometer, she took humalog 15u and checked FSG an hour later 
+but it was still very high. she checked her levels 4 times at 
+home. hence she took lantus 12 u and checked FSG after a couple 
+of hours and found it to be still very high. in the meantime she 
+developed polyuria and thirst, began drinking lots of bottled 
+water. she also had dyspnea and felt her heart was beating fast. 
+she then decided to come to the ED. her only inciting factor 
+appears to be that on ___, she had a fall while crossing the 
+road with subsequent pain below L breast that responds to 
+lidocaine patch and prn tylenol at home.  
+.  
+In the ED VS were 97.5 117 142/69 20 100/RA. bld glucose was 683 
+with DKA and +AG. started insulin 6u/hr. pt given total 8L NS in 
+ED, then received another 5L NS for hypotension. ekg nl. UA 
+didnt show any e/o infx. CXR no infiltrate. also recd dialudid 
+1mg, morphine 4 mg and ativan 2 mg IV.  
+.
+Gap closed and then reopened ___ at 11am with a gap of 16. 
+closed again. giving lantus and humalog q4hr finger sticks.  
+now with metabolic acidosis which is improving. thought to be 
+secondary to all the normal saline. no more fluids given and 
+patient has large UOP and acidosis is improving. pH 7.34 this AM 
+bicarb up to 17.
+.  
+she denied F/C, c/o cough, no N/V/D/abd pain, denies dysuria. 
+.
+ 
+Past Medical History:
+Type 1 diabetes mellitus (HgbA1c 7.9% in ___ at home pt has 
+q4h FSBG, 25H in AM, ___ qhs)  
+Left-sided breast cancer s/p lumpectomy in ___ (last mammogram 
+in ___ was neg.)
+Hypothyroidism  
+Migraine headaches  
+Obstructive sleep apnea (? on home BiPAP)  
+Hyperlipidemia ___: LDL 121, HDL 76, ___ 76)  
+Asthma
+ 
+Social History:
+___
+Family History:
+Her father died of emphysema in ___ her mother died from 
+___ in ___.  No history of diabetes.  All four of her 
+children are healthy.
+ 
+Physical Exam:
+99.7  106/57  90  16  100/RA
+gen: NAD
+heent: PERRL, EOMI, no JVD, MM dry
+neck: supple
+chest: CTABL
+heart: RRR, no M/R/G
+abd: soft, NT, ND, no HSM
+extr: no edema feet
+.
+
+ 
+Pertinent Results:
+EKG: NSR, no ST-T changes
+.
+CXR wnl
+.
+___ 04:09AM BLOOD WBC-7.6 RBC-3.04* Hgb-10.0* Hct-30.0* 
+MCV-99* MCH-32.9* MCHC-33.3 RDW-13.7 Plt ___
+___ 02:32PM BLOOD WBC-10.9 RBC-3.00* Hgb-9.8* Hct-30.1* 
+MCV-101* MCH-32.7* MCHC-32.5 RDW-13.6 Plt ___
+___ 03:06AM BLOOD WBC-12.3* RBC-2.77*# Hgb-9.0*# Hct-27.6*# 
+MCV-100*# MCH-32.5* MCHC-32.7 RDW-13.9 Plt ___
+___ 08:40PM BLOOD WBC-19.4*# RBC-3.86* Hgb-12.8 Hct-41.9 
+MCV-108*# MCH-33.0* MCHC-30.5* RDW-13.0 Plt ___
+___ 08:40PM BLOOD Neuts-89* Bands-2 Lymphs-4* Monos-5 Eos-0 
+Baso-0 ___ Myelos-0
+___ 08:40PM BLOOD Hypochr-OCCASIONAL Anisocy-1+ 
+Poiklo-NORMAL Macrocy-1+ Microcy-NORMAL Polychr-OCCASIONAL
+___ 04:09AM BLOOD Plt ___
+___ 02:32PM BLOOD Plt ___
+___ 03:06AM BLOOD Plt ___
+___ 08:40PM BLOOD Plt ___
+___ 04:09AM BLOOD Glucose-80 UreaN-9 Creat-1.0 Na-141 K-3.7 
+Cl-117* HCO3-17* AnGap-11
+___ 10:30PM BLOOD Glucose-201* UreaN-11 Creat-1.0 Na-140 
+K-3.6 Cl-116* HCO3-14* AnGap-14
+___ 05:48PM BLOOD Glucose-183* UreaN-13 Creat-1.0 Na-139 
+K-4.0 Cl-117* HCO3-11* AnGap-15
+___ 02:32PM BLOOD Glucose-178* UreaN-15 Creat-1.0 Na-139 
+K-4.1 Cl-116* HCO3-12* AnGap-15
+___ 11:00AM BLOOD Glucose-240* UreaN-16 Creat-1.0 Na-139 
+K-4.4 Cl-115* HCO3-8* AnGap-20
+___ 07:15AM BLOOD Glucose-181* UreaN-17 Creat-0.9 Na-138 
+K-4.2 Cl-117* HCO3-10* AnGap-15
+___ 03:06AM BLOOD Glucose-138* UreaN-19 Creat-1.0 Na-139 
+K-3.6 Cl-118* HCO3-13* AnGap-12
+___ 10:35PM BLOOD Glucose-257* UreaN-26* Creat-1.3* Na-140 
+K-4.2 Cl-114* HCO3-6* AnGap-24*
+___ 04:09AM BLOOD Albumin-3.0* Calcium-7.5* Phos-1.9* 
+Mg-2.1
+___ 10:30PM BLOOD Calcium-7.2* Phos-1.6* Mg-1.9
+___ 02:32PM BLOOD Calcium-6.7* Phos-2.2* Mg-1.9
+___ 07:15AM BLOOD Calcium-6.1* Phos-2.8 Mg-1.5*
+___ 11:00AM BLOOD ASA-NEG Ethanol-NEG Acetmnp-NEG 
+Bnzodzp-NEG Barbitr-NEG Tricycl-NEG
+___ 07:15AM BLOOD TSH-1.7
+___ 04:50AM BLOOD ___ Temp-37.2 pH-7.34*
+___ 10:46PM BLOOD ___ Temp-37.2 pH-7.29*
+___ 02:51PM BLOOD ___ pH-7.21*
+___ 08:20AM BLOOD Type-ART pO2-137* pCO2-22* pH-7.18* 
+calTCO2-9* Base XS--18
+___ 03:08AM BLOOD ___ Temp-36.1 O2 Flow-2 pO2-72* 
+pCO2-30* pH-7.25* calTCO2-14* Base XS--12 Intubat-NOT INTUBA
+___ 12:43AM BLOOD ___ Temp-37.2 Rates-/20 pO2-76* 
+pCO2-25* pH-7.27* calTCO2-12* Base XS--13 Intubat-NOT INTUBA
+___ 08:10PM BLOOD ___ pH-6.91*
+___ 08:20AM BLOOD Lactate-0.7
+___ 03:08AM BLOOD Glucose-127* Lactate-1.3 Na-138 K-3.7 
+Cl-118*
+___ 12:43AM BLOOD Glucose-154* Lactate-2.6* Na-138 K-4.2 
+Cl-116*
+___ 08:10PM BLOOD Glucose-GREATER TH Lactate-2.5* Na-134* 
+K-10.4* Cl-105 calHCO3-5*
+___ 12:43AM BLOOD Hgb-10.8* calcHCT-32
+___ 04:50AM BLOOD freeCa-1.08*
+___ 10:46PM BLOOD freeCa-1.06*
+___ 11:18AM BLOOD freeCa-1.01*
+___ 08:10PM BLOOD freeCa-1.13
+
+___ 08:03AM      Yellow Clear 1.013 
+Source: ___ 
+___ 08:10PM      Straw Clear 1.021 
+  DIPSTICK URINALYSIS Blood Nitrite Protein Glucose Ketone 
+Bilirub Urobiln pH Leuks 
+___ 08:03AM    TR NEG NEG 250 50 NEG NEG 5.0 NEG 
+Source: ___ 
+___ 08:10PM    NEG NEG NEG 1000 150 NEG NEG 5.0 NEG 
+MICROSCOPIC URINE EXAMINATION RBC WBC Bacteri Yeast Epi TransE 
+RenalEp 
+___ 08:03AM    0 0 OCC NONE ___     
+Source: ___ 
+.   
+___ 08:03AM    
+Source: ___ 
+___ 08:10PM    
+.
+Chemistry 
+  URINE CHEMISTRY Hours Creat Na K Cl 
+___ 09:33AM    RANDOM         
+___ 08:38AM    RANDOM 61 72 61 152 
+Source: ___ 
+OTHER URINE CHEMISTRY Osmolal 
+___ 08:38AM    546 
+Source: ___ 
+LAB USE ONLY, URINE Gr Hold 
+___ 09:33AM    HOLD 
+. 
+___ 3:02 am BLOOD CULTURE, Source: Line-ext jugular. Blood 
+Culture, Routine (Pending): 
+.
+CXR - RIB film - wet read, no offical read - question of L rib 
+fracture
+ 
+Brief Hospital Course:
+___ year old female with type I diabetes, presented with diabetic 
+ketoacidosis, transferred to MICU with aggressive IVF and 
+insulin, now discharged with stable glucoses and electrolytes.  
+
+1.  Type 1 Diabetes with Diabetic Ketoacidosis - cause not 
+elucidated, no evidence of infection and patient reported 
+compliance with insulin treatment at home.  Intake sheet present 
+at ___, patient has not been officially seen.  Initial anion 
+gap metabolic acidosis with elevated glucoses >500, with 
+transient hypotension, started on ___ NS at 500/hr, and 
+received ~ 13 L of fluid during her stay with stabilization of 
+blood pressures.  Insulin drip started, then transitioned to 
+sliding scale insuling q4H w/ Glargine 20 Units QACHS when her 
+anion gap stabilized, with close of anion gap.  Electrolytes 
+remained stable.  
+
+   Her cultures were negative and tox screen for other metabolic 
+causes of anion gap metabolic acidosis were ruled out.  She also 
+had a non-anion gap acidosis post IVF administration, which will 
+need to be rechecked as outpatient.  Patient needs follow up at 
+___ to check electrolytes on ___, 
+at 10AM with ___.  Patient was continued on her 
+at-home regimen of lantus 24 units and insulin sliding scale.  
+Can consider ___ DM consult as outpatient. 
+
+2.  Rib Fracture - patient s/p fall, w/ MSK pain in the L lower 
+___ intercostal area.  Pain controlled by lidocaine patch 
+over lower L ribs to prevent splinting.  PA and lateral CXR on 
+___ was unremarkable; however, a dedicated left rib xray study 
+demonstrated a slightly displaced 8th rib on prelim read (final 
+read pending). Given the patient is status-post lumpectomy in 
+___, further imaging as an outpatient is recommended, 
+specifically a bone scan and/or CT scan. In addition, the 
+patient reports generalized left breast pain, which may or may 
+not be from the rib fracture. Per the patient, her last 
+mammogram was ___, and was negative. An outpatient mammogram 
+is recommended for followup if clinical suspicion remains. 
+
+3.  Benign Hypertension - patient's home lisinopril 10mg daily 
+was resumed on her last hospital day before discharge.   Patient 
+does not recall ever taking this medication, although it is on 
+her med record.  Patient needs some medication education and 
+will need creatinine and potassium check on ___.  
+
+4.  Hypothyroidism - continued on levothyroxine
+
+5.  Migraine - continued on topamax
+.
+6.  Breast cancer - continued on tamoxifen
+.
+7.  Asthma - continued on singulair and albuterol prn, but had 
+stable respiratory status on room air while on the floor prior 
+to discharge.
+.
+8.  fEN - patient tolerating diabetic diet without issue at time 
+of discharge.
+ 
+Medications on Admission:
+MEDS at home
+1. Topiramate 200 mg Tablet Sig: One (1) Tablet PO twice a day.  
+
+2. Aspirin 81 mg Tablet, Chewable Sig: One (1) Tablet, Chewable 
+PO DAILY (Daily).  
+3. Montelukast 10 mg Tablet Sig: One (1) Tablet PO DAILY 
+(Daily).  
+4. Levothyroxine 100 mcg Tablet Sig: One (1) Tablet PO DAILY 
+(Daily).  
+5. Venlafaxine 150 mg Capsule, Sust. Release 24 hr Sig: One (1) 
+Capsule, Sust. Release 24 hr PO once a day.  
+6. Tamoxifen 20 mg Tablet Sig: One (1) Tablet PO once a day.  
+7. Lisinopril 10 mg Tablet Sig: One (1) Tablet PO once a day.  
+8. Lipitor 80 mg Tablet Sig: One (1) Tablet PO once a day.  
+9. Nexium  Oral
+10. Albuterol 90 mcg/Actuation Aerosol Sig: ___ Puffs Inhalation 
+
+Q6H (every 6 hours) as needed.  
+11. Lantus 100 unit/mL Solution Sig: ___ (24) units 
+Subcutaneous once a day: Please take at lunchtime ___.  
+
+On ___, take lantus in the evening and continue to take 
+
+every day in the evening thereafter.  
+12. Humalog 100 unit/mL Solution Sig: number units Subcutaneous 
+as directed: According to your home sliding scale.  
+ 
+Discharge Medications:
+1. Topiramate 100 mg Tablet Sig: Two (2) Tablet PO BID (2 times 
+a day).  
+2. Aspirin 81 mg Tablet, Chewable Sig: One (1) Tablet, Chewable 
+PO DAILY (Daily).  
+3. Montelukast 10 mg Tablet Sig: One (1) Tablet PO DAILY 
+(Daily).  
+4. Albuterol 90 mcg/Actuation Aerosol Sig: Two (2) Puff 
+Inhalation Q6H (every 6 hours) as needed for SOB.  
+5. Levothyroxine 100 mcg Tablet Sig: One (1) Tablet PO DAILY 
+(Daily).  
+6. Venlafaxine 75 mg Capsule, Sust. Release 24 hr Sig: Two (2) 
+Capsule, Sust. Release 24 hr PO DAILY (Daily).  
+7. Atorvastatin 40 mg Tablet Sig: Two (2) Tablet PO DAILY 
+(Daily).  
+8. Tamoxifen 10 mg Tablet Sig: Two (2) Tablet PO DAILY (Daily).  
+
+9. Lisinopril 10 mg Tablet Sig: One (1) Tablet PO once a day.  
+10. Insulin Glargine 100 unit/mL Cartridge Sig: One (1) 24 units 
+Subcutaneous once a day: resume your usual regimen.  
+11. Humalog 100 unit/mL Cartridge Sig: iss  Subcutaneous every 
+___ hours: Please resume your insulin sliding scale as your 
+previous routine - please check your blood glucoses q4-6 hours.  
+If elevated persistently >250, please call your PCP.  
+12. Lidocaine 5 %(700 mg/patch) Adhesive Patch, Medicated Sig: 
+One (1) Adhesive Patch, Medicated Topical DAILY (Daily) for 5 
+days.
+Disp:*5 Adhesive Patch, Medicated(s)* Refills:*0*
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+Primary:
+1.  Type 1 Diabetes with Diabetic Ketoacidosis
+2.  Displaced Left 8th Rib Fracture
+3.  Benign Hypertension
+.
+Secondary:
+Type 1 diabetes mellitus (HgbA1c 7.9% in ___ at home pt has 
+q4h FSBG, 25H in AM, ___ qhs)  
+Left-sided breast cancer s/p lumpectomy in ___ (last mammogram 
+in ___ was neg.)  
+Hypothyroidism  
+Migraine headaches  
+Obstructive sleep apnea (? on home BiPAP)  
+Hyperlipidemia ___: LDL 121, HDL 76, ___ 76)  
+Asthma  
+
+ 
+Discharge Condition:
+Good, tolerating POs, passing stools, ambulating on her own.
+
+ 
+Discharge Instructions:
+You were admitted with Diabetic Ketoacidosis, and it is very 
+important to continue to take your insulin.
+
+You have a rib fracture on your left 8th rib. It is important 
+that you do not refracture the rib by protecting it from trauma.
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Female
+- **Service:** Medicine
+- **Attending:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Allergies:**
+- Iodine; Iodine Containing
+
+**Chief Complaint:**
+- Elevated blood sugars
+
+**History of Present Illness:**
+- Female with Type 1 Diabetes Mellitus presented with high fasting blood glucose (FSG) levels at home, unresponsive to insulin. Developed polyuria, thirst, dyspnea, and tachycardia. Admitted to ED with blood glucose of 683 and diabetic ketoacidosis (DKA). Treated with insulin and fluids, resulting in stabilization.
+
+**Past Medical History:**
+- Type 1 Diabetes Mellitus
+- Left-sided breast cancer (s/p lumpectomy)
+- Hypothyroidism
+- Migraine headaches
+- Obstructive sleep apnea
+- Hyperlipidemia
+- Asthma
+
+**Social History:**
+- [Redacted]
+
+**Family History:**
+- Father died of emphysema
+- Mother died from [Redacted]
+- No history of diabetes in family
+- Four healthy children
+
+**Physical Exam:**
+- Vitals: 99.7°F, BP 106/57, HR 90, RR 16, SpO2 100% on RA
+- General: NAD
+- HEENT: PERRL, EOMI, no JVD, dry mucous membranes
+- Neck: Supple
+- Chest: CTABL
+- Heart: RRR, no murmurs/rubs/gallops
+- Abdomen: Soft, non-tender, non-distended, no HSM
+- Extremities: No edema
+
+**Pertinent Results:**
+- EKG: NSR, no ST-T changes
+- CXR: Normal
+- Blood tests showed fluctuating glucose levels, metabolic acidosis, and electrolyte imbalances, all stabilized before discharge.
+
+**Brief Hospital Course:**
+- Admitted with DKA, treated with aggressive IV fluids and insulin. Stabilized with normal glucose and electrolyte levels. No infection or other metabolic causes identified. Managed rib fracture pain with lidocaine patch. Continued home medications for other conditions.
+
+**Discharge Medications:**
+1. Topiramate 100 mg PO BID
+2. Aspirin 81 mg PO Daily
+3. Montelukast 10 mg PO Daily
+4. Albuterol 90 mcg/actuation, 2 puffs Q6H PRN
+5. Levothyroxine 100 mcg PO Daily
+6. Venlafaxine 75 mg PO Daily
+7. Atorvastatin 40 mg PO Daily
+8. Tamoxifen 10 mg PO Daily
+9. Lisinopril 10 mg PO Daily
+10. Insulin Glargine 24 units SubQ Daily
+11. Humalog as per sliding scale
+12. Lidocaine 5% patch daily for 5 days
+
+**Discharge Disposition:**
+- Home
+
+**Discharge Diagnosis:**
+- Primary:
+  1. Type 1 Diabetes with Diabetic Ketoacidosis
+  2. Displaced Left 8th Rib Fracture
+  3. Benign Hypertension
+- Secondary:
+  - Type 1 Diabetes Mellitus
+  - Left-sided breast cancer (s/p lumpectomy)
+  - Hypothyroidism
+  - Migraine headaches
+  - Obstructive sleep apnea
+  - Hyperlipidemia
+  - Asthma
+
+**Discharge Condition:**
+- Good, tolerating POs, passing stools, ambulating independently.
+
+**Discharge Instructions:**
+- Continue insulin regimen as prescribed.
+- Protect left 8th rib from trauma to avoid refracture.
+
+**Follow-up Instructions:**
+- Follow up with [Redacted] to check electrolytes on [Redacted] at 10 AM.
+- Consider outpatient diabetes management consultation.
+- Further imaging for rib fracture and breast pain if needed.

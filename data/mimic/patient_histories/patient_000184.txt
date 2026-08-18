@@ -1,0 +1,572 @@
+Patient ID: 184
+
+Clinical History & Examination:
+Name:  ___                    Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: MEDICINE
+ 
+Allergies: 
+tree nut
+ 
+Attending: ___
+ 
+Chief Complaint:
+back pain
+ 
+Major Surgical or Invasive Procedure:
+___ - pamidronate
+___ - Velcade
+
+ 
+History of Present Illness:
+Mr. ___ is a very pleasant ___ with history of IgG Multiple 
+Myeloma diagnosed last week in the workup of non-traumatic 
+T-spine fracture who presents with acute on chronic back pain 
+and new foot numbness. 
+
+Mr. ___ recent medical history is notable for presenting to 
+his PCP ___ ___ with one month of mid back pain. At that visit 
+he reported that while he has a history of low back pain he had 
+started to have pain in his mid back that was not getting 
+better. On exam he was noted to have point tenderness along his 
+thoracic spine with pain raditating across his rib cage. He 
+reports the pain was better with rest and while supine on a hard 
+surface. Was worse with activity and worse with wearing a 
+backpack. He had a thoracic spine Xray which showed loss of 
+height of T7 vertabrae and was referred to orthopaedics. An MRI 
+T spine was obtained which showed:
+ 
+"1. Multiple compression fractures, the most severe at T7 
+without definite paraspinal or bone marrow edema to suggest 
+acute fractures 
+2. The visualized bone marrow signal intensity is diffusely 
+abnormal with increased in STIR signal which could be related to 
+hematopoietic marrow hyperplasia or an infiltrative process.
+3. Slight retropulsion of fragments at the superior aspect of T7 
+indents the spinal cord minimally. Dorsally the subarachnoid 
+space is widely patent. Rostral to this level there is a ___ 
+hydromyelia likely secondary to the slight mass effect on the 
+spinal cord."
+
+He was then referred to Dr. ___ evaluation. He had a iliac 
+bone marrow biopsy on ___ the results of which are still 
+pending. Blood tests showed an elevated IgG thus the presumed 
+diagnosis of multiple myeloma was made and it was recommended 
+that he start RVD + Zometa on ___. 
+
+He reports that he was doing well up until yesterday when he was 
+bending down to pick something up and had acute worsening of his 
+pain. He reported that he also began to feel numbness over toes 
+bilaterally. He had continued pain overnight and in the morning 
+was unable to get OOB tonight and was unable due to pain.  He 
+called ___ and was taken to ED. 
+
+In the ED, initial VS were: 03:32 3 98.4 92 132/78 18 99% RA 
+Exam notable for: Normal rectal tone, Normal perianal sensation
+Labs were notable for: normal WBC, Na of 126. 
+Imaging included: CT L spine with diffuse bony disease. MRI of 
+C/T/L spine was obtained.
+Consults called: none, though was asked by primary team to get 
+Spine consult in ED.
+Treatments received:
+___ 03:56 IV Morphine Sulfate 5 mg  
+___ 03:56 IV Ondansetron 4 mg 
+___ 05:31 IV Morphine Sulfate 5 mg  
+___ 05:31 IV Diazepam 5 mg 
+Vitals prior to transfer were: Today ___ 136/72 20 99% 
+RA 
+Today ___ 83 109/66 18 97% Nasal Cannula 
+  
+On arrival to the floor, patient stable. Lying flat in bed. Wife 
+at bedside. Pain increasing as last morphine dose about 6 hrs 
+prior.
+
+No urinary incontinence or retention. No saddle anesthesia. No 
+IVDA. Denies any trauma. No fevers or chills.
+
+ 
+Past Medical History:
+PAST ONCOLOGIC HISTORY 
+Multiple Myeloma (Diagnosed ___, initiated RVD) 
+
+PAST MEDICAL HISTORY: 
+De Quervain's tenosynovitis, right 
+Colon polyp 
+Vitamin D deficiency 
+Anemia 
+ 
+ 
+Social History:
+___
+Family History:
+Father  CAD/PVD - Early; Stroke 
+Maternal Grandmother ___  
+Mother  ___ - Unknown Type 
+
+ 
+Physical Exam:
+ADMISSION PHYSICAL EXAM: 
+
+VS:  98.4 118/70 92 18 95RA ___ 
+Gen:  well appearing man in mild distress lying flat in bed. 
+HEENT: OP clear. No scleral icterus. EOMI
+CV: RR, normal S1, S2. No m/r/g
+Pulm:  CTAB
+Abd: Soft, ND, NT, NAB 
+GU:  no foley. 
+GI: Normal anal sphincter tone. 
+Ext:  no evidence of clubbing cyanosis or edema. pulses 2+ 
+radial and dp, warm well perfused
+Skin:  without rashes, wounds or lesions suspicious for 
+malignancy.
+Neuro:  AOx3 CN II-XII in tact
+Extremities: UE b/l normal strength and sensation
+             ___ b/l strength ___ with flexion and extension of 
+hip, knee, ankle, great toe. Normal sensation to light touch and 
+temperature. No level identified. 
+Sphincter tone normal.
+Negative Babinski. No clonus. 
+Reflexes 2+ b/l patellar, achillies. 
+Psych: not currently depressed. good insight. 
+
+Access: #20 RUE
+
+DISCHARGE PHYSICAL EXAM: 
+
+VS:  98.2 ___ 116 94%RA
+
+Gen:  AOx3 non-ill appearing male. Sitting upright without brace 
+in no discomfort.
+HEENT:  EOMI, OP clear w/MMM
+CV: normal S1, S2. No m/r/g
+Pulm: Lungs CTA b/l without w/r/r
+Abd: Active BS. ND, NT.
+GU:  no foley. 
+Ext:  no edema. pulses 2+ radial and dp, warm well perfused
+Skin:  without rashes, wounds or lesions suspicious for 
+malignancy or infection.
+Neuro:  AOx3 CN II-XII intact
+Extremities:              
+No evidence of mm atrophy. 
+ROM deferred ___ pain on prior exams with motion.
+Reflexes: bilateral patellar 2+ Achilles 2+
+Psych: Possible adjustment related depression. 
+Access: #20 RUE
+ 
+Pertinent Results:
+ADMISSION LABORATORY VALUES: 
+
+___ 03:57AM   WBC-3.4* RBC-2.57* HGB-8.2* HCT-25.0* MCV-97 
+MCH-31.9 MCHC-32.8 RDW-15.1 RDWSD-53.3*
+___ 03:57AM   NEUTS-61.6 ___ MONOS-3.8* EOS-0.9* 
+BASOS-0.0 IM ___ AbsNeut-2.08 AbsLymp-1.13* AbsMono-0.13* 
+AbsEos-0.03* AbsBaso-0.00*
+___ 03:57AM   PLT COUNT-195
+___ 03:57AM   OSMOLAL-285
+___ 03:57AM   GLUCOSE-74 UREA N-28* CREAT-1.0 SODIUM-128* 
+POTASSIUM-4.7 CHLORIDE-96 TOTAL CO2-26 ANION GAP-11
+___ 03:57AM   CALCIUM-8.7 PHOSPHATE-5.6* MAGNESIUM-2.0
+___ 03:57AM URINE  BLOOD-NEG NITRITE-NEG PROTEIN-NEG 
+GLUCOSE-NEG KETONE-NEG BILIRUBIN-NEG UROBILNGN-NEG PH-6.0 
+LEUK-NEG
+___ 03:57AM URINE  COLOR-Straw APPEAR-Clear SP ___
+___ 03:57AM URINE  U-PEP-NO PROTEIN OSMOLAL-343
+___ 03:57AM URINE  HOURS-RANDOM UREA N-572 CREAT-46 
+SODIUM-21 POTASSIUM-27 CHLORIDE-35 TOT PROT-<6 PROT/CREA-<0.1
+
+PERTINENT IMAGING: 
+
++ SKELETAL SURVEY: Skull: ___ rounded lucency over the 
+anterior parietal bone is non-specific and could represent a 
+vascular channel.  Otherwise, no suspicious lytic lesions 
+identified. 
+  
+Thoracic spine:  Right convex scoliosis and severe osteopenia, 
+with 
+compression of multiple upper thoracic vertebral bodies, more 
+completely 
+visualized on ___ spine MRI.  Background 
+degenerative changes 
+present. 
+  
+Lumbar spine:  No osteopenia, degenerative change common very 
+mild left convex curvature.  Mild endplate scalloping at L2 and 
+L5.  These abnormalities are better depicted on the L-spine CT 
+and MRI from ___. 
+  
+Pelvis and hips:  The sacrum is considerably obscured by 
+overlying bowel gas.  Allowing for this, there is an equivocal 
+___ rounded lucency at the lateral border of the right a 
+ischial tuberosity, measuring approximately 6 mm.  Otherwise, no 
+suspicious focal lytic lesion is identified.  Mild degenerative 
+spurring of both hips is noted. 
+  
+Right and left femur:  No obvious focal lytic lesions detected. 
+  
+Right and left humerus:  Equivocal tiny (<4 mm) scattered 
+lucencies in the 
+proximal and mid humerus on both sides.  Mild degenerative 
+changes noted in both shoulders. 
+  
+IMPRESSION: 
+1. Diffuse osteopenia. 
+2. No large lytic lesions identified.  Equivocal ___ lucencies 
+in the skull and bilateral humeri.  Note is made that there was 
+diffuse marrow abnormality on the L-spine MRI from ___, raising the question of diffuse marrow infiltration. 
+3. Compression fractures in the thoracic spine and vertebral 
+body endplate 
+scalloping in the lumbar spine, more completely depicted on the 
+recent CT and MRI studies. 
+4. Degenerative changes of the thoracic and lumbar spine noted.  
+Mild 
+degenerative changes of the shoulders and hips are also present. 
+
+  
+DISCHARGE LABORATORY VALUES: 
+
+___ 07:32AM BLOOD WBC-2.3* RBC-2.78* Hgb-8.8* Hct-26.7* 
+MCV-96 MCH-31.7 MCHC-33.0 RDW-16.7* RDWSD-58.5* Plt ___
+___ 07:32AM BLOOD Neuts-43.1 ___ Monos-7.8 Eos-0.9* 
+Baso-0.0 Im ___ AbsNeut-0.99* AbsLymp-1.10* AbsMono-0.18* 
+AbsEos-0.02* AbsBaso-0.00*
+___ 07:32AM BLOOD Plt ___
+___ 07:32AM BLOOD ALT-164* AST-85* AlkPhos-76 TotBili-0.2
+___ 07:32AM BLOOD Albumin-2.3* Calcium-6.8* Phos-2.3* 
+Mg-2.9*
+___ 07:20AM BLOOD HBsAg-NEGATIVE HBsAb-NEGATIVE 
+HBcAb-NEGATIVE HAV Ab-NEGATIVE IgM HBc-NEGATIVE IgM HAV-NEGATIVE
+ 
+Brief Hospital Course:
+   ___ with history of IgG Multiple Myeloma diagnosed week prior 
+to admission during the workup of non-traumatic T-spine fracture 
+who presented with acute on chronic back pain. Spinal MRI on 
+admission showed no evidence of spinal cord compression but with 
+numerous osteolytic lesions of the spine. Long bone survey with 
+minimal osteolytic involvement. He was seen by Orthopaedic who 
+recommended a TLSO brace when OOB for comfort and safety. He was 
+started on Bortezomib (Velcade) and Dexamethasone on ___ and 
+received second dose on ___. He was given pamidronate on ___. 
+During admission he was noted to have low neutrophil count and 
+became neutropenic (ANC 500) and febrile without localizing 
+source. He was started on cefepime and had resolution of fevers 
+and neutropenia and then was transitioned to levofloxacin for 
+seven day antibiotic course for presumed pneumonia. He was 
+followed by physical therapy and cleared to return home with 
+physical therapy and occupational therapy services at home. He 
+will be seen in clinic on ___ to receive third dose of 
+bortezomib. Additionally, at time of d/c started Revlimid and 
+ASA 81mg (___).
+
+#Back Pain
+Patient with known diffuse spinal involvement of MM and known T7 
+compression fracture. Acute worsening concerning for further 
+compression, however MRI C/T/L spine was reassuring for lack of 
+cord impingement. Persistent uncontrolled pain localized to 
+lumbar mid spine. Mr. ___ had been declining PRN pain 
+medication. Discussion with patient to help him better 
+understand current physical state and that it is okay to need 
+pain medications right now. He agreed that would have a better 
+quality of life if we control his pain presently.
+Patient was seen by ortho ___, MD, who 
+recommended use of TLSO brace with activity. This alleviated a 
+degree of his pain. 
+
+Patient course was complicated by constipation most likely 
+secondary to both inability to get to bathroom prn as well as 
+pain when defecating limiting effort. In turn constipation 
+contributed to lower back pain. With PRN use of pain medication 
+and support brace his pain was controlled to degree patient 
+willing to tolerate sedentary side effects of opiates. 
+
+#Febrile Neutropenia: 
+First spiked fevers ___ as high as 102.7. Subsequently 
+developed Neutropenia. Admission ___: 1300; Nadir ANC 510 
+(___). Unclear etiology. Initiation of Velcade and 
+Dexamethasone scheduled for ___ were held at this time. No 
+obvious precipitating factor. Started on Cefepime for febrile 
+neutropenia. 
+
+ Results of recent marrow tap not finalized, however per 
+conversation with primary oncology team some samples showing 
+range of 40-90% plasma cell predominance. Patient w/MM puts at 
+risk for infection given functional hypogammaglobulinemia. Bone 
+marrow crowding is possible, however is now s/p two doses of 
+bortezomib which usually has a more rapid marrow response. 
+Possible other etiologies include viral etiology such as CMV and 
+EBV as patient has concordant transaminitis. No other known 
+recent sick contacts prior to hospitalization. Did not at 
+present have any localizing symptoms. TLS not common in MM. CXR 
+at time of fever w/o evidence of consolidation however cannot 
+rule out pneumonia and not aspiration risk or concern for 
+pneumonitis. No abdominal pain or diarrhea suggestive of noro or 
+c diff. Had one large formed BM yesterday to great relief. No 
+recent proceduralization. 
+
+ Fevers broke ___. All infectious studies and imaging to date 
+of discharge negative. Given transaminitis specific viral 
+etiologies considered EBV, CMV. Also negative. RUQUS revealed no 
+concerning biliary or hepatic pathology. ANC at d/c: ~1000. Plan 
+was to continue empiric course of 7 days levofloxacin until 
+completion.
+
+# Constipation
+Had sparse use of pain medications at home PTA. No use of 
+opioids. Had been having intermittent BM. Since admission and 
+use of opioids has not had significant BM. Abdominal exam is 
+soft, but full. Pain has limited ability to physically make it 
+to toilet initially. Since initation of brace has felt he cannot 
+valsalva well, however pain has limited effort as well. 
+
+Discussed need to continue to use opioids despite their 
+contribution to constipation as they will enable ability to 
+push. Trial with polyethylene glycol did not produce BMs. 
+Responded immediately with sips of ___ Mag Citrate:Ginger Ale. 
+
+# Transaminitis
+Noted elevation of LFTs ___ ALT: 108 AST: 71 now ___: ALT: 362 
+AST: 356. Alk phos and TBili wnl and unchanged during this time 
+period. INR stably 1.2. 
+
+ Likely ___ medication side effect from acetaminophen 
+responsible for uptrending transaminiases. Responded to d/c of 
+acetominophen. No other current medications w/known 
+hepatotoxicity. Bortezomib not typically associated with liver 
+toxicity. No other recent illness or localizing symptoms. 
+Possible viral etiologies include: hepatidities, CMV, EBV, HIV. 
+No hx hiv, no current clinical suspicion for hiv. All other 
+studies negative to date at time of d/c. Recomment vaccination 
+as above. 
+
+# Multiple Myeloma: 
+ IgG Multiple Myeloma diagnosed last week in the workup of 
+non-traumatic T-spine fracture. Symptoms concerning for possible 
+progression of disease involving L-Spine with pathologic 
+fracture sustained when bent over to clean cat litter box. 
+Originally due for initation of RVD treatment this coming ___ 
+___ as outpatient but initiated on ___. 
+ Skeletal survey showing: 
+1. Diffuse osteopenia. 
+2. No large lytic lesions identified. Equivocal ___ lucencies 
+in the skull and bilateral humeri. Note is made that there was 
+diffuse marrow abnormality on the L-spine MRI from ___, raising the question of diffuse marrow infiltration. 
+3. Compression fractures in the thoracic spine and vertebral 
+body endplate scalloping in the lumbar spine, more completely 
+depicted on the recent CT and MRI studies. 
+4. Degenerative changes of the thoracic and lumbar spine noted. 
+Mild 
+degenerative changes of the shoulders and hips are also present. 
+
+
+Patient was intended to begin Velcade and Dexamethasone ___. 
+Held for febrile neutropenia. Fever resolved and chemo started 
+___. First dose Revlimid and ASA 81mg ___.
+
+# Hyponatremia: 
+ Currently ASx and AOx3. Probable contribution of 
+pseudohyponatremia secondary to hyperproteinemia (IgG) as urine 
+osmolarity is inappropriately normal and we would expect 
+increased urine osmolarity. 
+
+*****TRANSITION ISSUES*****
+#CODE STATUS: FULL (CONFIRMED)
+#HCP: WIFE: ___ Spouse ___ 
+1. F/up PCP, primary oncology and ortho spine as outpatient
+2. Patient at higher risk for dvt/pe; would consider outpatient 
+lovenox 
+3. Pain regimen
+4. Bowel Regimen
+5. Depression/Coping follow up
+6. Hepatitidies, viral negative; Recommend Revaccination with 
+Hep A, B 
+7. F/up ANC outpt
+8. Avoid Tylenol prn pain/fevers-hx precipitating transaminitis 
+9. patient discharged on levofloxacin to complete 7 day 
+antibiotic course for neutropenia. Course to end ___.  
+ 
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Ondansetron 8 mg PO Q8H:PRN nausea 
+2. Prochlorperazine 10 mg PO Q6H:PRN nausea 
+3. Omeprazole 20 mg PO DAILY 
+4. Vitamin D ___ UNIT PO 1X/WEEK (___) 
+5. Dexamethasone 20 mg PO ONCE 
+6. Dexamethasone 40 mg PO ONCE 
+7. Acyclovir 400 mg PO Q12H 
+8. Lorazepam 0.5-1 mg PO Q6H:PRN anixety, insomnia 
+9. TraMADOL (Ultram) 50-100 mg PO Q8H:PRN pain 
+
+ 
+Discharge Medications:
+1. Acyclovir 400 mg PO Q12H 
+2. Lorazepam 0.5-1 mg PO Q6H:PRN anixety, insomnia 
+3. Omeprazole 20 mg PO DAILY 
+4. Prochlorperazine 10 mg PO Q6H:PRN nausea 
+5. TraMADOL (Ultram) 50-100 mg PO Q8H:PRN pain 
+RX *tramadol 50 mg 1 tablet(s) by mouth every eight (8) hours 
+Disp #*100 Tablet Refills:*0
+6. Bortezomib 2.3 mg SC Days 1, 4, 8 and 11. ___, 
+___ and ___
+ (1.3 mg/m2 (Weight used: Actual Weight = 65.32 kg  BSA: 1.74 
+m2)) 
+7. Ondansetron 8 mg PO Q8H:PRN nausea 
+8. Vitamin D ___ UNIT PO 1X/WEEK (___) 
+9. Equipment
+Standard Cane
+Length of Need: 13 months
+Prognosis: Good
+ICD10: R26.2
+___: ___
+10. Equipment
+Rolling Walker
+Length of Need: 13 months
+Prognosis: Good
+ICD10: R26.2
+___: ___
+11. Docusate Sodium 100 mg PO BID 
+12. Polyethylene Glycol 17 g PO DAILY:PRN constipation 
+13. Senna 8.6 mg PO BID 
+14. Levofloxacin 500 mg PO DAILY Duration: 3 Doses 
+RX *levofloxacin [Levaquin] 750 mg 1 tablet(s) by mouth daily 
+Disp #*3 Tablet Refills:*0
+15. OxycoDONE (Immediate Release)  5 mg PO Q4H:PRN breakthrough 
+pain 
+RX *oxycodone 5 mg ___ capsule(s) by mouth every six (6) hours 
+Disp #*120 Capsule Refills:*0
+16. Aspirin 81 mg PO DAILY 
+17. Lenalidomide 25 mg PO DAILY 
+For each cycle (3 weeks):
+Take one tablet daily for d1-14 and none day ___. "2 weeks on 
+1 off." 
+18. Dexamethasone 20 mg PO ASDIR 
+
+ 
+Discharge Disposition:
+Home With Service
+ 
+Facility:
+___
+ 
+Discharge Diagnosis:
+PRIMARY: Back pain, Pathologic Fracture of T5 and T7 Vertebral 
+Bodies, Febrile Neutropenia
+SECONDARY: Multiple Myeloma
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Please wear TLSO brace when out of bed.
+
+ 
+Discharge Instructions:
+Dear Mr. ___, 
+
+It was a pleasure meeting you and taking care of you. You were 
+admitted with severe back pain caused by your multiple myeloma. 
+We obtained imaging that showed no compression of your spine 
+cord, which was reassuring. 
+
+You were started on treatment for your multiple myeloma and you 
+we were able to find a balance of pain medication that you felt 
+was appropriate enough to decrease pain without limiting your 
+daily function further.
+
+You were found to possibly have an infection, and will need to 
+finish your course of antibiotics.
+
+Best,
+
+Your ___ Team
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+- **Date of Birth:** [Redacted]
+- **Sex:** M
+- **Service:** Medicine
+- **Attending:** [Redacted]
+- **Allergies:** Tree nut
+
+**Chief Complaint:**
+- Back pain
+
+**Major Procedures:**
+- Pamidronate
+- Velcade
+
+**History of Present Illness:**
+- Patient with a recent diagnosis of IgG Multiple Myeloma presented with acute on chronic back pain and new foot numbness. Initial imaging showed multiple compression fractures and diffuse bone marrow abnormalities. He experienced acute worsening of pain and foot numbness after bending down.
+
+**Hospital Course:**
+- **Back Pain:** Managed with pain medications and a TLSO brace. Pain improved with medication and brace use.
+- **Febrile Neutropenia:** Developed neutropenia and fever, treated with cefepime and later transitioned to levofloxacin. Fever resolved, and ANC improved.
+- **Constipation:** Managed with polyethylene glycol and magnesium citrate.
+- **Transaminitis:** Likely due to acetaminophen, resolved after discontinuation.
+- **Multiple Myeloma:** Initiated on Bortezomib, Dexamethasone, and later Revlimid and ASA 81mg. Imaging showed diffuse osteopenia and compression fractures.
+
+**Discharge Physical Exam:**
+- **VS:** 98.2, HR 116, 94% RA
+- **General:** AOx3, non-ill appearing, no discomfort
+- **HEENT:** EOMI, OP clear
+- **CV:** Normal S1, S2
+- **Pulm:** CTA b/l
+- **Abd:** Active BS, ND, NT
+- **GU:** No foley
+- **Ext:** No edema, pulses 2+, warm, well-perfused
+- **Skin:** No rashes or lesions
+- **Neuro:** AOx3, CN II-XII intact
+- **Extremities:** No mm atrophy, ROM deferred due to pain
+- **Reflexes:** 2+ patellar, Achilles
+- **Psych:** Possible adjustment-related depression
+
+**Discharge Medications:**
+1. Acyclovir 400 mg PO Q12H
+2. Lorazepam 0.5-1 mg PO Q6H PRN
+3. Omeprazole 20 mg PO DAILY
+4. Prochlorperazine 10 mg PO Q6H PRN
+5. Tramadol 50-100 mg PO Q8H PRN
+6. Bortezomib 2.3 mg SC Days 1, 4, 8, 11
+7. Ondansetron 8 mg PO Q8H PRN
+8. Vitamin D [Redacted] UNIT PO 1X/WEEK
+9. Docusate Sodium 100 mg PO BID
+10. Polyethylene Glycol 17 g PO DAILY PRN
+11. Senna 8.6 mg PO BID
+12. Levofloxacin 500 mg PO DAILY (3 doses)
+13. Oxycodone 5 mg PO Q4H PRN
+14. Aspirin 81 mg PO DAILY
+15. Lenalidomide 25 mg PO DAILY (2 weeks on, 1 week off)
+16. Dexamethasone 20 mg PO ASDIR
+
+**Discharge Disposition:**
+- Home with services
+
+**Discharge Diagnosis:**
+- **Primary:** Back pain, Pathologic Fracture of T5 and T7 Vertebral Bodies, Febrile Neutropenia
+- **Secondary:** Multiple Myeloma
+
+**Discharge Condition:**
+- **Mental Status:** Clear and coherent
+- **Level of Consciousness:** Alert and interactive
+- **Activity Status:** Wear TLSO brace when out of bed
+
+**Discharge Instructions:**
+- Continue antibiotics as prescribed.
+- Follow up with PCP, primary oncology, and ortho spine.
+- Maintain pain and bowel regimen.
+- Monitor for signs of infection and avoid Tylenol.
+- Follow up for ANC and consider revaccination for Hep A and B.
+
+**Follow-up:**
+- [Redacted]

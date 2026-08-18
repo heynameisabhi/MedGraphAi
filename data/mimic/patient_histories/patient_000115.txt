@@ -1,0 +1,505 @@
+Patient ID: 115
+
+Clinical History & Examination:
+Name:  ___                       Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: SURGERY
+ 
+Allergies: 
+Cipro / ciprofloxacin / fluconazole
+ 
+Attending: ___.
+ 
+Chief Complaint:
+Acute pancreatitis
+ 
+Major Surgical or Invasive Procedure:
+___: Endoscopic ultrasound guided successful cyst 
+gastrostomy with aspiration of 4 liters of fluid and irrigation 
+of adherent necrotic material attached to the wall of the cyst. 
+4 double-pigtail stents were placed.
+.
+___: Revision of cystogastrostomy.
+.
+___: CT guided ___ F drainage catheter placement into the 
+right flank collection.
+.
+___: CT fluoroscopy-guided upsize and exchange over the 
+wire of a previously placed 14 ___ with a 20 ___ chest 
+tube drainage catheter. 
+
+ 
+History of Present Illness:
+___ yo F with alcoholic hepatitis and pancreatitis in ___ 
+found to have pseudocyst and transferred to ___ for EUS guided 
+drainage.
+
+Pt has recent admission for ETOH pancreatitis, pneumonia, sepsis 
+and respiratory failure, requiring intubation at OSH.  She has 
+been at rehab since discharge for the past month.  At rehab she 
+was on TPN, which was weaned and started on an oral diet.  
+However, she developed abdominal pain and was transferred from 
+rehab to ___ on ___ for this pain.  Labs 
+there notable for WBC 17, lipase 196.  She was treated 
+conservatively with bowel rest, iv dilaudid, and started on TPN. 
+ GI was consulted.  She was found to have multi-loculated panc 
+pseudocyst on CT imaging.  Her lipase and leukocytosis improved. 
+ Per discharge summary she was afebrile though pt tells me she 
+had one temp of 100.7 but has not received abx.  She is 
+transferred to ___ for EUS guided drainage. 
+
+Currently, she c/o LUQ, ___, abdominal pain, worse w/ movement, 
+not associated w/ nausea/emesis, and improved w/ dilaudid. She 
+has had low ostomy output. +Flatus.
+
+ 
+Past Medical History:
+Per ___ and ___ discharge summary ___.
+Hypertension.
+Hypercholesterolemia.
+Diabetes ___ pancreatitis.
+Metabolic toxic encephalopathy
+Depression.
+Diverticulitis s/p sigmoid resection and end colostomy unable to 
+be reversed b/c severe scarring and fibrosis.
+Anemia of chronic disease.
+Breast Ca s/p bl mastectomy and chemotherapy ___ years ago.
+ETOH abuse.
+Bowel obstruction.
+Pancreatic pseudocyst.
+s/p appendectomy for ruptured appendix.
+s/p laparoscopy - pelvic pain r/o endomitriosis
+
+ 
+Social History:
+___
+Family History:
+Cancer
+ 
+Physical Exam:
+On admission:
+T 98.3, BP 130/73, HR 108, RR 18, O2 94% RA
+Gen-NAD
+HEENT- OP clear, sclera anicteric
+CV- Regular rate, no murmurs
+Pulm- CTAB
+Abd- +scar, ostomy in place, min TTP at LUQ, no guarding/rebound
+Ext- wwp, no edema
+Neuro- A&Ox3
+
+Prior discharge:
+VS: 98.8, 89, 106/91, 18, 99% RA
+GEN: Pleasant with NAD, Dobhoff tube in place.
+CV: RRR, no m/r/g
+PULM: CTAB
+ABD: Right flank with ___ F catheter to graviry drainage. Site 
+with dressing and c/d/i. LUQ ostomy patent. 
+EXTR: Warm, no c/c/e  
+ 
+Pertinent Results:
+___ 08:43AM BLOOD WBC-17.1* RBC-2.86* Hgb-7.6* Hct-24.3* 
+MCV-85 MCH-26.5* MCHC-31.2 RDW-15.7* Plt ___
+___ 04:08AM BLOOD Neuts-78* Bands-0 Lymphs-3* Monos-15* 
+Eos-1 Baso-1 ___ Metas-1* Myelos-1*
+___ 06:45AM BLOOD Glucose-170* UreaN-10 Creat-0.7 Na-133 
+K-4.2 Cl-99 HCO3-24 AnGap-14
+___ 07:10AM BLOOD ALT-16 AST-16 AlkPhos-120* TotBili-0.2
+___ 06:45AM BLOOD Calcium-8.1* Phos-3.2 Mg-1.7
+
+___ 2:33 pm ABSCESS      Source: R. flank fluid collection. 
+
+
+   GRAM STAIN (Final ___: 
+      NO POLYMORPHONUCLEAR LEUKOCYTES SEEN. 
+      3+  ___ per 1000X FIELD):   BUDDING YEAST WITH 
+PSEUDOHYPHAE. 
+
+   FLUID CULTURE (Final ___: 
+      ___ ALBICANS, PRESUMPTIVE IDENTIFICATION.    HEAVY 
+GROWTH. 
+
+   ANAEROBIC CULTURE (Final ___:    NO ANAEROBES ISOLATED. 
+
+
+   FUNGAL CULTURE (Preliminary): 
+      ___ ALBICANS, PRESUMPTIVE IDENTIFICATION. 
+         ID PERFORMED ON CORRESPONDING ROUTINE CULTURE. 
+
+___ ABSCESS      PANCREATIC PSEUDO CYST. 
+
+                            **FINAL REPORT ___
+
+   GRAM STAIN (Final ___: 
+      NO POLYMORPHONUCLEAR LEUKOCYTES SEEN. 
+      2+   ___ per 1000X FIELD):   BUDDING YEAST. 
+
+   WOUND CULTURE (Final ___: 
+      ___ ALBICANS, PRESUMPTIVE IDENTIFICATION.    SPARSE 
+GROWTH. 
+
+   ANAEROBIC CULTURE (Final ___:    NO ANAEROBES ISOLATED. 
+
+
+___ MRCP:
+IMPRESSION: 
+1. Multiple large peripancreatic fluid collections, described 
+above. Splenic vein occlusion appears chronic. 
+2. Hepatic steatosis. 
+3. Left pleural effusion and bilateral atelectasis.  
+4. T11 vertebral body compression fracture, likely subacute. 
+
+___ CT ABD:
+IMPRESSION: 
+1.  Multiple rim enhancing peripancreatic fluid collections with 
+___ largest discrete fluid collections as detailed above, 1 of 
+which contains 3 drains extending into the stomach and enteric 
+contrast material.  Smaller rim enhancing fluid collections in 
+the left upper quadrant of the abdomen are too small to drain.  
+Superinfection of these collections is likely the source of the 
+patient's fever.   
+2.  Chronic splenic vein occlusion. 
+3.  Stable small left pleural effusion and bibasilar atelectasis 
+on the left greater than the right.  
+4.  Subacute T11 vertebral body compression fracture. 
+
+___ ECHO:
+IMPRESSION: Normal global and regional left ventricular systolic 
+dysfunction. Borderline right ventricular systolic function. 
+Moderate functional mitral regurgitation. Elevated LV filling 
+pressure and mild pulmonary hypertension.  
+
+___ CT ABD:
+IMPRESSION: 
+1.  Multiple rim enhancing peripancreatic fluid collections with 
+the 2 largest discrete fluid collections as detailed above, 1 of 
+which contains 3 endoscopic drains and a right percutaneous 
+drainage catheter, which is unchanged or slightly increased in 
+size from the prior CT.  
+2.  Smaller rim enhancing fluid collections in the left upper 
+quadrant of the abdomen are decreased in size from the prior CT. 
+ 
+3.  Unchanged small left pleural effusion and bibasilar 
+atelectasis on the left greater than the right.   
+  
+  
+
+  
+
+ 
+Brief Hospital Course:
+___ yo F with alcoholic hepatitis and pancreatitis in ___ 
+found to have pseudocyst and transferred to ___ for EUS guided 
+drainage.
+
+#PANCREATIC PSEUDOCYST: She underwent MRCP and then was taken 
+for endoscopic ultrasound guided cyst gastrostomy on ___ with 
+aspiration of 4 liters of fluid and irrigation of adherent 
+necrotic material attached to the wall of the cyst. 4 
+double-pigtail stents were placed.  However, after the procedure 
+she continued to have abdominal pain and developed a fever.  CT 
+scan showed persistent extensive ___ fluid 
+collections. She underwent repeat EUS guided drainage and 
+removal of stents on ___.  This was followed by CT guided 
+drain placement in the right flank fluid collection by ___ on 
+___. TPN was continued on admission with oral dilaudid and MS 
+___ for pain control. 
+ 
+#PNEUMONIA: The patient developed fever to 102 on ___ following 
+the EUS.  Although concerning for abdominal source CXR with 
+pneumonia (and patient with cough x 3 days).  Vanc/Zosyn started 
+to cover HCAP and abdominal infection to be completed ___, 
+but these were resumed on ___ given ongoing infectious 
+concerns.
+
+#POSSIBLE PSEUDOCYST INFECTION, CANDIDAL INFECTION: Fluid 
+culture from the drain placed in the right fluid collection grew 
+___ albicans. Possible that relatively immune suppressed 
+given history of ETOH use and cancer. She was given one dose of 
+fluconazole but developed respiratory distress and rash 
+concerning for drug reaction. Infectious disease was consulted. 
+We opted for Micafungin IV coverage given the candidal infection 
+of her pseudocyst material. Her case was discussed with 
+___ who felt examination for endophthalmitis was not 
+warranted in the absence of ocular symptoms.
+
+#Depression: continued Cymbalta.  Social work consulted for 
+assistance in coping with prolonged illness. 
+
+#Diabetes, secondary to pancreatitis: Treated with insulin. 
+
+#Breast Ca: Noted to have moderate height loss of T11 and 
+pulmonary nodule on OSH imaging.  She states she has had chronic 
+changes at T11 for a few years, known to her oncologist. No 
+known history of pulmonary nodule.  Her tamoxifen was continued. 
+
+-- NEEDS ONC F/U FOR OSH PULM NODULE
+.
+#Compression fracture: CT noting T11 subacute vertebral body 
+compression fracture. 
+--NEEDS ONC F/U
+
+ 
+
+.......
+
+The patient was transferred to HPB Surgery Service on ___:
+
+SURGERY DISCHARGE SUMMARY (___)
+Ms. ___ was transferred to the ___ Surgical Service for 
+further management. She was made NPO with IV fluids, and 
+continued on IV Vancomycin, Zosyn, and Micafungin. 
+Neuro: The patient received PO dilaudid with good effect and 
+adequate pain control. When tolerating PO patient was 
+transitioned to PO pain medication. Chronic pain service was 
+consulted in order to optimize patient's pain control and their 
+recommendations were followed. 
+CV: The patient remained stable from a cardiovascular 
+standpoint; vital signs were routinely monitored. Cardiac Echo 
+was obtained and demonstrated normal global and regional left 
+ventricular systolic dysfunction, borderline right ventricular 
+systolic function (see report for details). 
+Pulmonary: The patient remained stable from a pulmonary 
+standpoint; vital signs were routinely monitored. Good pulmonary 
+toilet, early ambulation and incentive spirometry were 
+encouraged throughout hospitalization.
+GI/GU/FEN: Initially upon transfer patient was made NPO with IV 
+fluids and TPN. On ___ a Dobhoff nasogastric tube was placed at 
+the bedside, which was then advanced post-pyloric by radiology. 
+Tube feeds were then initiated and titrated up to goal rate, 
+which she tolerated. TPN was discontinued when tube feeds were 
+at goal. She was also advanced to clear liquids which she 
+tolerated. On ___ her 8French drain in the cyst was upsized by 
+interventional radiology to a 20 ___ drain. Drain output was 
+closely monitored. Patient's intake and output were closely 
+monitored, and IV fluid was adjusted when necessary.  
+Electrolytes were routinely followed, and repleted when 
+necessary.
+ID: The patient's white blood count was monitored and continued 
+to trend downward throughout her hospital course. The infectious 
+disease service continued to follow. Vanc and Zosyn were 
+discontinued on ___ per their recommendations after cyst 
+cultures were positive only for budding yeast. On ___ her 
+Micafungin was also discontinued due to the continued decreasing 
+white blood cell count and the fact that her drain was putting 
+out minimal purulent drainage. The patient remained afebrile 
+with mild elevated WBC prior discharge. WBC will be continued to 
+follow as outpatient. ID was contacted prior patient discharge, 
+and ID agreed with the plan to discharge without antibiotics 
+treatment. PICC line was removed prior discharge.
+Endocrine: The patient's blood sugar was monitored throughout 
+his stay; insulin dosing was adjusted accordingly. Patient was 
+discharged on sliding scale insulin.
+Hematology: The patient's complete blood count was examined 
+routinely; no transfusions were required. 
+Prophylaxis: The patient received subcutaneous heparin and 
+venodyne boots were used during this stay; was encouraged to get 
+up and ambulate as early as possible.
+At the time of discharge, the patient was doing well, afebrile 
+with stable vital signs.  The patient was tolerating TF at goal 
+and clears, ambulating, voiding without assistance, and pain was 
+well controlled.  The patient received discharge teaching and 
+follow-up instructions with understanding verbalized and 
+agreement with the discharge plan.
+
+ 
+Medications on Admission:
+Transfer medications:
+1. Duloxetine 60 mg PO DAILY 
+2. Insulin SC 
+      Sliding Scale
+Insulin SC Sliding Scale using REG Insulin
+3. Pantoprazole 40 mg IV Q12H 
+4. Tamoxifen Citrate 20 mg PO DAILY 
+5. Nicotine Patch 14 mg TD DAILY 
+6. Multivitamins 1 TAB PO DAILY 
+7. Gemfibrozil 600 mg PO BID 
+8. Acetaminophen 650 mg PO Q6H:PRN pain 
+9. HYDROmorphone (Dilaudid) 0.5-1 mg IV Q3H:PRN pain 
+10. Heparin 5000 UNIT SC TID 
+
+ 
+Discharge Medications:
+1. Nicotine Patch 14 mg TD DAILY 
+2. Tamoxifen Citrate 20 mg PO DAILY 
+3. Acetaminophen 650 mg PO Q6H:PRN pain 
+4. Duloxetine 60 mg PO DAILY 
+5. Heparin 5000 UNIT SC TID 
+6. Insulin SC 
+      Sliding Scale
+
+Fingerstick QACHS, HS
+Insulin SC Sliding Scale using REG Insulin
+7. Gabapentin 300 mg PO TID 
+8. HYDROmorphone (Dilaudid) ___ mg PO Q3H:PRN pain 
+9. Morphine SR (MS ___ 15 mg PO Q8H 
+10. Pantoprazole 40 mg PO Q12H 
+11. Gemfibrozil 600 mg PO BID 
+12. Multivitamins 1 TAB PO DAILY 
+
+ 
+Discharge Disposition:
+Extended Care
+ 
+Facility:
+___
+ 
+Discharge Diagnosis:
+1. Acute alcoholic necrotizing pancreatitis. 
+2. Infected pancreatic pseudocyst.
+3. Peripancreatic fluid collection
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker 
+or cane).
+
+ 
+Discharge Instructions:
+You were admitted with acute pancreatitis and pain from a large 
+pseudocyst.  You underwent endoscopic ultrasound guided drainage 
+of the pseudocyst x 2 and finished treatment with antibiotics. 
+You have done well and are now safe to return in Nursing Home to 
+complete your recovery with the following instructions:
+.
+Please call Dr. ___ office at ___ if you have 
+questions or concerns.
+.
+Please resume all regular home medications , unless specifically 
+advised not to take a particular medication.  Also, please take 
+any new medications as prescribed.
+Please get plenty of rest, continue to ambulate several times 
+per day, and drink adequate amounts of fluids.  Avoid lifting 
+weights greater than ___ lbs until you follow-up with your 
+surgeon, who will instruct you further regarding activity 
+restrictions.
+Avoid driving or operating heavy machinery while taking pain 
+medications.
+Please follow-up with your surgeon and Primary Care Provider 
+(PCP) as advised.
+.
+___ drain care: 
+*Please look at the site every day for signs of infection 
+(increased redness or pain, swelling, odor, yellow or bloody 
+discharge, warm to touch, fever).
+*If the drain is connected to a collection container, please 
+note color, consistency, and amount of fluid in the drain.  Call 
+the doctor, ___, or ___ nurse if the amount 
+increases significantly or changes in character. Be sure to 
+empty the drain frequently.  Record the output, if instructed to 
+do so.
+*Drain will flushed by RNs daily with 10 cc of sterile NS.
+*Wash the area gently with warm, soapy water or ___ strength 
+hydrogen peroxide followed by saline rinse, pat dry, and place a 
+drain sponge. Change daily and as needed.
+*Keep the insertion site clean and dry otherwise.
+*Avoid swimming, baths, hot tubs; do not submerge yourself in 
+water.
+*Make sure to keep the drain attached securely to your body to 
+prevent pulling or dislocation.
+.
+Ostomy care: Please continue current care.
+ 
+
+ 
+
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Female
+- **Service:** Surgery
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+- **Attending:** [Redacted]
+
+**Chief Complaint:**
+- Acute pancreatitis
+
+**Major Procedures:**
+1. Endoscopic ultrasound-guided cyst gastrostomy with aspiration of 4 liters of fluid and placement of 4 double-pigtail stents.
+2. Revision of cystogastrostomy.
+3. CT-guided drainage catheter placement in the right flank.
+4. CT fluoroscopy-guided upsize and exchange of chest tube drainage catheter.
+
+**History of Present Illness:**
+- Patient with alcoholic hepatitis and pancreatitis, found to have a pseudocyst. Transferred for EUS-guided drainage. Recent history includes ETOH pancreatitis, pneumonia, sepsis, and respiratory failure requiring intubation. Developed abdominal pain at rehab, transferred for further management.
+
+**Past Medical History:**
+- Hypertension, hypercholesterolemia, diabetes, metabolic toxic encephalopathy, depression, diverticulitis, anemia of chronic disease, breast cancer, ETOH abuse, bowel obstruction, pancreatic pseudocyst, appendectomy, laparoscopy.
+
+**Social History:**
+- [Redacted]
+
+**Family History:**
+- Cancer
+
+**Physical Exam on Admission:**
+- T 98.3, BP 130/73, HR 108, RR 18, O2 94% RA
+- General: NAD
+- HEENT: OP clear, sclera anicteric
+- CV: Regular rate, no murmurs
+- Pulm: CTAB
+- Abd: +scar, ostomy in place, min TTP at LUQ, no guarding/rebound
+- Ext: WWP, no edema
+- Neuro: A&Ox3
+
+**Pertinent Results:**
+- Elevated WBC, low Hgb, and Hct. Fluid cultures positive for Candida albicans. Imaging showed multiple peripancreatic fluid collections, splenic vein occlusion, left pleural effusion, and T11 vertebral body compression fracture.
+
+**Brief Hospital Course:**
+- **Pancreatic Pseudocyst:** Underwent EUS-guided cyst gastrostomy and subsequent revisions. Developed fever and persistent fluid collections, managed with additional drainage procedures.
+- **Pneumonia:** Treated with Vancomycin and Zosyn.
+- **Possible Pseudocyst Infection, Candidal Infection:** Treated with Micafungin after fluconazole reaction.
+- **Depression:** Continued Cymbalta, social work consulted.
+- **Diabetes:** Managed with insulin.
+- **Breast Cancer:** Continued tamoxifen, needs follow-up for pulmonary nodule.
+- **Compression Fracture:** Needs oncology follow-up.
+
+**Discharge Medications:**
+1. Nicotine Patch 14 mg TD DAILY
+2. Tamoxifen Citrate 20 mg PO DAILY
+3. Acetaminophen 650 mg PO Q6H PRN pain
+4. Duloxetine 60 mg PO DAILY
+5. Heparin 5000 UNIT SC TID
+6. Insulin SC Sliding Scale
+7. Gabapentin 300 mg PO TID
+8. HYDROmorphone (Dilaudid) [Redacted] mg PO Q3H PRN pain
+9. Morphine SR (MS [Redacted] 15 mg PO Q8H
+10. Pantoprazole 40 mg PO Q12H
+11. Gemfibrozil 600 mg PO BID
+12. Multivitamins 1 TAB PO DAILY
+
+**Discharge Disposition:**
+- Extended Care Facility
+
+**Discharge Diagnosis:**
+1. Acute alcoholic necrotizing pancreatitis
+2. Infected pancreatic pseudocyst
+3. Peripancreatic fluid collection
+
+**Discharge Condition:**
+- Mental Status: Clear and coherent
+- Level of Consciousness: Alert and interactive
+- Activity Status: Ambulatory with assistance
+
+**Discharge Instructions:**
+- Resume regular home medications and new prescriptions.
+- Rest, ambulate several times per day, and stay hydrated.
+- Avoid lifting heavy weights and driving while on pain medications.
+- Follow-up with surgeon and PCP as advised.
+- Specific care instructions for drain and ostomy provided.
+
+**Follow-up Instructions:**
+- [Redacted]

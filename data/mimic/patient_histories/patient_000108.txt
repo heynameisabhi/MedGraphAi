@@ -1,0 +1,345 @@
+Patient ID: 108
+
+Clinical History & Examination:
+Name:  ___                Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: MEDICINE
+ 
+Allergies: 
+No Known Allergies / Adverse Drug Reactions
+ 
+Attending: ___
+ 
+Chief Complaint:
+Left leg swelling
+ 
+Major Surgical or Invasive Procedure:
+IVC filter placement
+
+ 
+History of Present Illness:
+___ year old man with afib and recent GI bleed who presents with 
+a left lower extremity pain. Today the patient was evaluated for 
+a routine appointment with his cardiologist where he endorsed 
+left lower extremity pain and was found to have a DVT by 
+ultrasound. He was diagnosed with atrial fibrillation with 
+symptomatic RVR in ___. He was placed on metoprolol 
+and dabigitran at the time (CHADS 0, he was placed on 
+anticoagulation due to a possible TIA given transient left sided 
+leg weakness). He has not had symptomatic atrial fibrillation 
+since starting metoprolol in ___. He then developed BRBPR 
+along with some black/tarry stool 6 weeks ago. Denied abdominal 
+pain, constipation/straining, or NSAID use prior to the 
+bleeding. He saw his PCP who ___ hemorrhoid treatment, 
+but the bleeding persisted (bloody stools occurred once daily). 
+He was subsequently admitted to ___ for ongoing GI 
+bleeding. During that hospitalization (4 days total), he 
+received 4 units PRBCs, EGD, colonoscopy, and a failed capsule 
+endoscopy (did not make it to small bowel). ___ showed mild 
+distal esophagitis, hiatal hernia, single tiny possible early 
+___ lesion and friability of the duodenal bulb. His 
+dabigitran was stopped 2 weeks ago. He did not receive heparin 
+SQ during his hospitalization that he can remember. He tried to 
+walk frequently during that hospitalization. 6 days ago, he 
+noticed the left lower extremity pain and swelling. He has never 
+had a clot before, and denies a family history of VTE. He has 
+been active since the hospitalization with exercise ___ 
+(cardio/weights). Denies shortness of breath, chest pain, or 
+palpitations. His last bloody bowel movement was 4 days ago.  
+ 
+In the ED, initial VS were: 98.6 57 99/62 16 100%. Rectal exam 
+guaiac negative. Labs notable for HCT 27, INR 1.0, and WBC 4.3 
+with 9% eosinophils. Left ___ showed left gastroc vein DVT. He 
+was started on a heparin drip at 20:40 at 1350 units/hour with 
+no bolus. VS prior to transfer were: 98.1. HR: 61. BP: 97/63 
+(patient reports lower BPs at baseline- active ___. O2: 97% RA. 
+RR: 14.  
+ 
+On arrival to the floor, he is comfortable and relayes his 
+history clearly and consisely. He denies pain or discomfort. No 
+SOB.  
+ 
+
+ 
+Past Medical History:
+- PUD ___ years ago in setting of NSAID use  
+- atrial fibrillation  
+- recent GI bleeding  
+ 
+Social History:
+___
+Family History:
+Lives alone, semi-retired ___. Former smoker. No ETOH 
+or IVDA. Active at baseline.  
+ 
+Physical Exam:
+VITALS: 97.6F 54 sinus 100/56 20 165lb  
+GENERAL: NAD, comfortable  
+HEENT: PERRL, EOMI, MMM  
+NECK: no carotid bruits, no JVD  
+LUNGS: CTAB  
+HEART: RRR, normal S1 S2, no MRG  
+ABDOMEN: Soft, NT, NABS, no organomegaly  
+EXTREMITIES: Subtle left lower extremity non-pitting edema, left 
+varicose veins present, palpable tender cord medial calf just 
+distal to popliteal fossa. Distal pulses intact bilaterally, 
+extremities warm and well perfused. No lower extremity erythema. 
+ 
+NEUROLOGIC: A+OX3, ___ strength all extremities, sensation 
+intact throughout  
+
+ 
+Pertinent Results:
+Admission:
+___ 05:00PM BLOOD Neuts-54.0 ___ Monos-5.5 Eos-9.0* 
+Baso-0.7
+___ 05:00PM BLOOD ___ PTT-30.1 ___
+___ 05:00PM BLOOD Plt ___
+___ 05:00PM BLOOD Glucose-88 UreaN-10 Creat-0.8 Na-141 
+K-4.3 Cl-108 HCO3-25 AnGap-12
+ 
+Discharge: 
+___ 08:50AM BLOOD WBC-4.1 RBC-3.42* Hgb-9.9* Hct-32.3* 
+MCV-94 MCH-29.0 MCHC-30.8* RDW-15.0 Plt ___
+___ 08:50AM BLOOD Plt ___
+___ 08:50AM BLOOD Glucose-93 UreaN-11 Creat-0.8 Na-143 
+K-4.7 Cl-109* HCO3-22 AnGap-17
+___ 08:50AM BLOOD Calcium-9.1 Phos-3.9 Mg-2.1
+ 
+Studies: 
+___   Radiology IVC GRAM/FILTER: pending
+ 
+___   Cardiovascular ECHO: LVEF 55-60%. Normal regional and 
+global biventricular systolic function. Normal diastolic 
+function. No pathologic valvular abnormalities. Mild biatrial 
+enlargement. 
+  
+___   Radiology UNILAT LOWER EXT VEINS: 1. Left 
+gastrocnemius vein deep venous thrombosis. 2. Ruptured ___ 
+cyst. 
+
+ 
+Brief Hospital Course:
+Mr. ___ is a ___ year old man with afib (previously on 
+dabigitran) and recent GI bleed with no source identified on 
+endoscopy or colonoscopy from ___, who presented 
+from clinic with a left lower extremity DVT and is now s/p IVC 
+filter placement.  
+ 
+# Left gastroc DVT: He was evaluated during a routine 
+appointment with his cardiologist where  on review of systems he 
+endorsed left lower extremity pain and was sent to the ED where 
+he was found to have a left gastroc DVT by ultrasound.  It is 
+unclear if unprovoked or provoked. During his recent 
+hospitalization for GI bleed (below) he went without heparin SQ 
+or DVT prophylaxis, but he was ambulating multiple times daily.  
+In the ED was started on heparin drip. Given his recent GI bleed 
+with unclear source, the decision was made to place an IVC 
+filter as anticoagulation would put him at risk of continued 
+bleed. IVC filter was placed on ___, and patient was set up 
+with follow up with Dr. ___ will coordinate the 
+removal of the filter in 3 months.  Because he was over ___ and 
+this was his first clot and he has no FH of clots, a 
+hypercoaguable workup was not done in the hospital. Our concern, 
+however, is that he may have an irreversible etiology for his 
+DVT, such as a malignancy, especially in the setting of this GI 
+bleed. He was given instructions to follow up with his PCP who 
+will provide a referral for hematology follow up with Dr. ___ 
+___ or colleagues to further investigate a possible 
+hypercoagulable state. 
+   
+# Recent GI bleed: Mr. ___ was recently admitted to 
+___ for a GI bleed while on Pradaxa.  During that 
+hospitalization (4 days total), he received 4 units PRBCs, EGD, 
+colonoscopy, and a failed capsule endoscopy (did not make it to 
+small bowel). ___ showed mild distal esophagitis, hiatal 
+hernia, single tiny possible early ___ lesion and friability 
+of the duodenal bulb. There was no obvious source of bleeding 
+found.  His dabigitran was discontinued during that admission 
+(approximately two weeks prior to current admission).  His last 
+bloody bowel movement was 4 days prior to admission and he 
+remained guaiac negative throughout hospitalization. Two large 
+bore peripheral IVs were placed, an active type and screen was 
+maintained and HCT was checked Q12H, which remained stable. He 
+was started on iron at his prior hospitalization and that was 
+continued.   
+  
+# Atrial fibrillation: He is currently in normal sinus rhythm 
+without any perceptible episodes of afib since ___ 
+when he was started on metoprolol. Metoprolow was continued 
+during hospitalization with holding parameters.  His Pradaxa was 
+discontinued on prior hospitalization, but there was ongoing 
+discussion of anticoagulation risks/benefits (CHADS 0 vs 2 with 
+? TIA) given this recent GI bleed.  Likely he should avoid 
+dabigitran, but depending on the opinions of his outpatient 
+gastroenterologist and cardiologist, his case may warrant trial 
+of daily aspirin vs. coumadin in future. 
+ 
+# CODE STATUS: FULL confirmed  
+ 
+# EMERGENCY CONTACT: friend ___ (patient would like 
+her to be his HCP although needs to fill out paperwork)  
+ 
+# Transitional issues: 
+- Patient was scheduled with follow up appointment with PCP to 
+arrange referrals for hematology with Dr. ___ or 
+colleagues for workup of ? unprovoked DVT, cardiology with Dr. 
+___ IVC filter retrieval, and GI for possible 
+re-scoping to find source of bleeding. 
+- Patient will need IVC filter removal in 3 months from 
+discharge (appointment scheduled with Dr. ___ in 1 month. 
+
+- Patient will need cancer screening given possibly unprovoked 
+DVT.
+- Patient will need to discuss with PCP and cardiologist the 
+need for anticoagulation for atrial fibrillation going forward. 
+He was dischared on no form of anticoagulation given recent 
+bleed. 
+ 
+Medications on Admission:
+Preadmission medications listed are correct and complete.  
+Information was obtained from Patient.
+1. Ferrous Sulfate 325 mg PO DAILY 
+2. Metoprolol Succinate XL 25 mg PO DAILY 
+
+ 
+Discharge Medications:
+1. Ferrous Sulfate 325 mg PO DAILY 
+2. Metoprolol Succinate XL 25 mg PO DAILY 
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+Left gastroc DVT
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+ 
+Discharge Instructions:
+Dear Mr. ___,
+
+You were admitted to the hospital because you were found to have 
+a clot in your leg (DVT). Because you had a recent GI bleed when 
+you were on blood thinners (Pradaxa) for your atrial 
+fibrillation, we placed a removable filter (IVC filter) in the 
+vein leading to your heart to protect you from a clot entering 
+the lungs (pulmonary embolus).  This filter is temporary and 
+should be removed in 3 months.  You have expressed interest in 
+transferring your cardiology care to the ___, so we set up a 
+follow up appointment with a cardiologist here (below) who will 
+remove the filter in the future and help decide whether or not 
+you will need blood thinners in the future for your atrial 
+fibrillation.  
+ 
+We also reviewed the records from ___ from the 
+gastroenterologists who performed the colonoscopy, endoscopy, 
+and capsule study.  You should follow up with your PCP to get ___ 
+referral for a GI appointment at the ___ so they can explore 
+the possibility of additional studies to find the source of 
+bleeding.  
+ 
+You also have to get a referral from your PCP to get ___ follow up 
+appointment for a hematologist here (Dr. ___ or 
+colleagues) who will discuss possible blood testing to determine 
+why you formed a clot in your leg. It is unclear why you formed 
+a clot in your leg, this could be due to your recent 
+hospitalization, but it could also be due to low level 
+inflammation which could be from a variety of causes such as 
+infection or a cancer. You could also be at a genetically higher 
+risk of forming clots. 
+ 
+It was a pleasure taking care of you. 
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** M
+- **Service:** Medicine
+- **Attending:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Left leg swelling
+
+**Major Surgical/Invasive Procedure:**
+- IVC filter placement
+
+**History of Present Illness:**
+- [Redacted] year old male with atrial fibrillation (afib) and recent GI bleed presented with left lower extremity pain. Diagnosed with DVT by ultrasound during a routine cardiology appointment. History includes afib treated with metoprolol and dabigatran, recent GI bleeding, and no prior clots or family history of VTE.
+
+**Past Medical History:**
+- Peptic ulcer disease (PUD)
+- Atrial fibrillation
+- Recent GI bleeding
+
+**Social History:**
+- Lives alone, semi-retired, former smoker, no alcohol or IV drug use, active at baseline.
+
+**Physical Exam:**
+- Vitals: 97.6°F, HR 54, BP 100/56, RR 20, Weight 165 lbs
+- General: No acute distress, comfortable
+- HEENT: PERRL, EOMI, MMM
+- Neck: No carotid bruits, no JVD
+- Lungs: Clear to auscultation bilaterally
+- Heart: Regular rate and rhythm, normal S1 S2, no murmurs
+- Abdomen: Soft, non-tender, normal bowel sounds, no organomegaly
+- Extremities: Subtle left lower extremity non-pitting edema, varicose veins, palpable tender cord in medial calf, distal pulses intact
+- Neurologic: Alert and oriented, normal strength and sensation
+
+**Pertinent Results:**
+- Admission Labs: HCT 27, INR 1.0, WBC 4.3 with 9% eosinophils
+- Discharge Labs: Hgb 9.9, Hct 32.3, WBC 4.1, Na 143, K 4.7, Cl 109, HCO3 22
+- Imaging: Left gastrocnemius vein DVT, ruptured cyst
+- ECHO: LVEF 55-60%, normal systolic and diastolic function, mild biatrial enlargement
+
+**Hospital Course:**
+- **Left Gastroc DVT:** Diagnosed during cardiology visit, started on heparin drip in ED. IVC filter placed due to recent GI bleed. Follow-up with hematology and cardiology arranged.
+- **Recent GI Bleed:** No source identified on endoscopy or colonoscopy. Dabigatran discontinued. Stable HCT, continued on iron supplements.
+- **Atrial Fibrillation:** Currently in normal sinus rhythm on metoprolol. Discussion on future anticoagulation pending further evaluation.
+
+**Discharge Plan:**
+- **Medications:**
+  - Ferrous Sulfate 325 mg PO daily
+  - Metoprolol Succinate XL 25 mg PO daily
+
+- **Follow-Up:**
+  - PCP for hematology referral
+  - Cardiologist for IVC filter removal in 3 months
+  - Gastroenterologist for further evaluation of GI bleed
+
+**Discharge Disposition:**
+- Home
+
+**Discharge Diagnosis:**
+- Left gastrocnemius DVT
+
+**Discharge Condition:**
+- Mental Status: Clear and coherent
+- Level of Consciousness: Alert and interactive
+- Activity Status: Ambulatory, independent
+
+**Discharge Instructions:**
+- Follow up with PCP for hematology and GI referrals.
+- Follow up with cardiologist for IVC filter removal and anticoagulation management.
+- Monitor for signs of bleeding or clotting.
+
+**Follow-Up Appointments:**
+- Scheduled with PCP, cardiologist, and gastroenterologist as detailed above.

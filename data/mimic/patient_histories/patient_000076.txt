@@ -1,0 +1,480 @@
+Patient ID: 76
+
+Clinical History & Examination:
+Name:  ___                     Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: MEDICINE
+ 
+Allergies: 
+Patient recorded as having No Known Allergies to Drugs
+ 
+Attending: ___.
+ 
+Chief Complaint:
+Admitted at OSH for SOB
+ 
+Major Surgical or Invasive Procedure:
+None
+ 
+History of Present Illness:
+Mrs. ___ is a very nice and confused ___ year-old woman 
+with CAD, HTN, CHF, dyslipidemia, depression, panic attacks and 
+renal cell carcinoma who is transfered to the ___ from ___ 
+after having a osteolytic lession in T7-T8. Patient presented on 
+___ with SOB and delirium from her nursing home. She was 
+satting 80% on RA in the nursing home and CXR was compatible 
+with CHF and possible PNA (film not available). She received 
+levofloxacin 500 mg PO Daily without improvemt. On ___ a 
+CXR showed bilateral lower lobe infiltrates and she was started 
+on doxycycline without improvement either. Her oxygen 
+saturations dropped and she was tachycardic with what it is 
+reproted as AFib. She was transfered to the ___ for management 
+on ___.
+.
+She was admitted to the ICU and diuresed 5 L for possible CHF. 
+She was weaned of the oxygen and had a respiratory alcalosis 
+with metabolic alkalosis with a small A-a gradient, which was 
+thought to be due to her COPD. Patient was also diagnosed with 
+atrial fibrilation in this last hospitalization. It was made the 
+decision to cotninue ASA & Plavix and not anticoagulate due to 
+prior bad experiences with coumadin (unclear). She was diuresed 
+and betablocked. IT was suggested to stard difoxin 50 mg BID and 
+consider cardizem. BNP 1279.1
+.
+She had a CT scan for evaluation of her RCC? and showed a lytic 
+lesion in T7-T8 and was transfered to the ___ for further 
+care.
+.
+Upon further history from the daughter she states that since she 
+was originally diagnosed with pneumonia she has not been the 
+same. She has been wax and waining. Her anxiety is increased, 
+she has short-term memory problems, is disoriented. Her activity 
+level has also decreased up to the point in which she is almost 
+bed-bound.
+ 
+Past Medical History:
+ONCOLOGIC HISTORY:
+Renal cell CA: Presentation with diverticulitis. Had finding on 
+CT scan of L lower renal pole tumor. Had nephrectomy and path 
+showed conventional type renal cell carcinoma with predominantly 
+granular/eosinophilic cell type, Grade ___, 3.0 cm, with 
+extension into perinephric fat. 1 of 2 LN positive (renal hilum 
+node). Margins uninvolved. Had concomitant segmental resection 
+of the transverse colon due to narrowing on colonoscopy.
+ 
+PAST MEDICAL HISTORY:
+Chronic Obstructive Pulmonary Disease: O2 dependent with Co2 
+retention; baseline Co2 ~60 per OSH records
+Congestive Heart Failure with EF of 49%
+Renal Cell carcinoma as above
+T7-T8 lytic lesion
+Lumonary nodules thought to be metastatic disease
+Delirium
+Hypertension  
+Hypercholesterolemia  
+CRI (baseline 1.3)  
+s/p partial colectomy ___ diverticulitis
+s/p hysterectomy
+s/p rectal dyslpacia
+Transverse cholectomy- for non focal diverticulitis  
+MI s/p stent placement ___ yrs ago to the RCA in a 99% stenotic 
+lesion
+Panic attacks  
+Depression 
+Afib
+ 
+Social History:
+___
+Family History:
+Mother- expired age ___ stomach ca  
+Father- expired age ___ leukemia  
+Brother- ___ old age  
+Son- ___ YO diagnosed with Alzheimers 
+Son age ~___ ___ dementia as well
+ 
+Physical Exam:
+VITAL SIGNS - Temp 98.1 F, BP 126/56 mmHg, HR 85 BPM, RR 18 X', 
+O2-sat 95% 2L NC
+<br>
+GENERAL - well-appearing woman in NAD, comfortable, appropriate
+HEENT - NC/AT, PERRLA, EOMI, sclerae anicteric, MMM, OP clear
+NECK - supple, no thyromegaly, no JVD, no carotid bruits
+LUNGS - CTA bilat, no r/rh/wh, good air movement, resp 
+unlabored, no accessory muscle use
+HEART - PMI non-displaced, RRR, no RG, nl S1-S2, SEM in RUSB ___
+ABDOMEN - NABS, soft/NT/ND, no masses or HSM, no 
+rebound/guarding.
+EXTREMITIES - WWP, no c/c/e, 2+ peripheral pulses (radials, 
+DPs), right knee is with patela towards the inner part with full 
+range of motion
+SKIN - no rashes or lesions other than bruises that match with 
+prior blood draws
+LYMPH - no cervical, axillary, or inguinal LAD
+NEURO - awake, A&Ox1 (persoN), CNs II-XII grossly intact, muscle 
+strength ___ throughout, sensation grossly intact throughout to 
+pain, touch, propioception and temperature, DTRs normal in upper 
+extremities and decreased in lower extremities, cerebellar exam 
+intact, her minimental was terribly failed and did not complete 
+due to lack of completion, but she did not recall any 3 words at 
+5 minutes, was not able to write and only said one of the minus 
+7s.
+ 
+Pertinent Results:
+Labs:
+On Admission:
+___ 08:00PM   GLUCOSE-159* UREA N-20 CREAT-1.3* SODIUM-138 
+POTASSIUM-3.7 CHLORIDE-92* TOTAL CO2-34* ANION GAP-16
+___ 08:00PM   ALT(SGPT)-9 AST(SGOT)-20 LD(LDH)-246 ALK 
+PHOS-104 TOT BILI-0.4
+___ 08:00PM   ALBUMIN-3.6 CALCIUM-8.8 PHOSPHATE-3.9 
+MAGNESIUM-2.0
+___ 08:00PM   VIT B12-666 FOLATE-8.3
+___ 08:00PM   TSH-1.1
+___ 08:00PM   WBC-7.3 RBC-3.83* HGB-12.5 HCT-38.5 MCV-101* 
+MCH-32.6* MCHC-32.4 RDW-15.0
+___ 05:48PM URINE  HOURS-RANDOM UREA N-357 CREAT-40 
+SODIUM-39
+___ 05:48PM URINE  OSMOLAL-239
+___ 05:48PM URINE  COLOR-Yellow APPEAR-Clear SP ___
+___ 05:48PM URINE  BLOOD-MOD NITRITE-NEG PROTEIN-NEG 
+GLUCOSE-NEG KETONE-NEG BILIRUBIN-NEG UROBILNGN-NEG PH-7.0 
+LEUK-TR
+___ 05:48PM URINE  RBC-13* WBC-11* BACTERIA-NONE YEAST-NONE 
+EPI-<1
+___ 05:48PM URINE  HYALINE-1*
+ 
+Interval Labs:
+___ 06:05AM BLOOD CEA-4.4* ___ AFP-1.2 CA125-401*
+___ 06:05AM BLOOD CA ___ -PND
+___ Urine cx negative
+___ Blood cx negative
+___ 07:30PM BLOOD Osmolal-277
+___ 07:13AM URINE Osmolal-467
+___ 07:13AM URINE Hours-RANDOM Creat-37 Na-81
+ 
+Discharge Labs:
+___ 06:25AM BLOOD WBC-11.0 RBC-3.99* Hgb-13.0 Hct-39.9 
+MCV-100* MCH-32.5* MCHC-32.5 RDW-14.9 Plt ___
+___ 06:25AM BLOOD Glucose-116* UreaN-37* Creat-1.2* Na-130* 
+K-5.5* Cl-94* HCO3-27 AnGap-15
+___ 10:40AM BLOOD Na-131* K-4.4 Cl-95*
+ 
+Imaging:
+MRI of spine ___:
+Multilevel cervical spondylotic changes are seen from C3 through 
+C6. No definite metastatic lesion is seen in the cervical spine. 
+Within the thoracic spine, there are metastatic lesions 
+involving the posterior vertebral body and the posterior 
+elements at T7 and T8. There is substantial epidural disease at 
+T7 which encases and displaces the cord anteriorly with mild 
+compression. There is no abnormal cord signal at this time. 
+There is a metastatic lesion involving the T5 vertebral body on 
+the right. Bilateral pleural effusions are seen. Evaluation of 
+the lumbar spine demonstrates multilevel spondylosis. No 
+definite metastatic lesions seen. Left kidney is not visualized 
+and may have been surgically removed. Please clinically 
+correlate.
+IMPRESSION:
+Metastatic disease at T5, T7 and T8. There is epidural tumor at 
+T7 which encases the cord and causes mild cord compression.
+ 
+TTE ___: The left atrium is mildly dilated. No atrial septal 
+defect is seen by 2D or color Doppler. There is mild symmetric 
+left ventricular hypertrophy. There is mild regional left 
+ventricular systolic dysfunction with basal inferior and 
+infero-lateral akinesis (EF 55%). No masses or thrombi are seen 
+in the left ventricle. There is no ventricular septal defect. 
+Right ventricular chamber size and free wall motion are normal. 
+The aortic valve leaflets (3) are mildly thickened but aortic 
+stenosis is not present. Moderate (2+) aortic regurgitation is 
+seen. The mitral valve leaflets are mildly thickened. Moderate 
+to severe (3+) mitral regurgitation is seen. The tricuspid valve 
+leaflets are mildly thickened. There is mild pulmonary artery 
+systolic hypertension. There is a trivial/physiologic 
+pericardial effusion.
+ 
+MRI head/brain ___:  No evidence of metastatic disease in the 
+brain. No acute cranial process is seen.
+ 
+CT abd/pelvis ___ (prelim): No evidence of local disease 
+recurrence or distant metastasis. large stool in the 
+rectosigmoid region.
+ 
+Brief Hospital Course:
+1. AMS: Per discussion with daughter, patient has had 
+progressive dementia for months, although daughter was not 
+present to comment on deviation from baseline. Her superimposed 
+delirium and agitation were likely from benzo withdrawal, as she 
+was not initially continued on her outpatient standing lorazepam 
+(med list wasn't yet available). With addition of this, and 1mg 
+PO haldol at night, she continued to be confused, although was 
+much more calm and had no further agitation. Her delirium was 
+also managed with pain control (she had very little pain during 
+the admission, though) and frequent reorientation and 
+reassurance. Infectious workup was negative. She had a brain MRI 
+to rule out CVA or metastatic disease, and this was negative.
+ 
+2. Lytic spine lesion: Seen in T5, T7, T8. Also seen was a mass 
+surrounding the spinal cord with mild anterior spinal cord 
+compression, although with a normal neuro exam. She underwent 3 
+sessions of XRT during this admission, and will continue XRT on 
+___ and ___ at 2pm to complete a total of 5 sessions. It 
+remains unclear if her lesions are metastatic renal carcinoma or 
+a new primary, as her renal cell cancer was last treated ___ 
+years ago. CT abdomen/pelvis was done to search for a primary, 
+or find a site amenable to biopsy as XRT made vertebral biopsy 
+not possible. Tumor markers were also sent, but not suggestive 
+of a specific diagnosis. After discussion with the patient's 
+daughter ___ (to whom the patient deferred all medical 
+decisions due to her confusion), it was decided that no further 
+workup for a primary site would be performed. Also, it was 
+decided that there would be no further attempts at treating the 
+patient's malignancy at this time. The patient was on 
+dexamethasone, along with insulin sliding scale and bactrim for 
+prophylaxis, during this admission. She was discharged on a 
+dexamethasone taper, and the bactrim and insulin can be stopped 
+once she is off steroids.  Please continue the taper through 
+___ as outlined explicitly in her discharge medication list.  
+Taper may be modified further upon follow up with 
+radiation-oncology.
+ 
+3. Disposition: The patient is to return to her prior skilled 
+nursing facility. Her other multiple chronic medical problems 
+remained stable and her prior medication regimen was continued. 
+Regarding goals of care, the patient's daughter was clear that 
+her mother would not want aggressive cancer treatments. She will 
+complete her current radiation course and there is no plan for 
+further treatment of her malignancy. However, she would be 
+amenable to rehospitalization and reconsideration of treatment 
+options if an acute problem were to develop. Patient's code 
+status is DNR/DNI.
+ 
+Medications on Admission:
+Acetaminophen 650mg q4h PRN  
+Acidophilus 2 caps BID  
+Atrovent inh 2 puffs BID  
+Mucinex ___ BID  
+Prilosec 20mg daily  
+CharcoCaps 260-520mg q4h PRN  
+Lidoderm patch daily  
+Fleet enema daily PRN  
+Milk of magnesia 30ml daily PRN  
+Loperamide 4mg PRN  
+Aspirin 81mg daily  
+Plavix 75mg daily  
+Ativan 1mg BID + TID:PRN  
+Duonebs q4h PRN  
+Vicodin ___ tab q4h PRN  
+Premarin cream daily PRN  
+Lasix 20 mg PO Daily  
+Hyomax-SL 0.125mg q6h PRN  
+Colace 200mg daily  
+Zocor 40mg daily  
+Saliva substitute solution q4h PRN  
+Pulmicort 0.25mg/2ml nebs q6h PRN  
+Compazine 10mg PO q8h PRN  
+Bisacodyl 10mg PR PRN  
+Morphine sulfate ER 15 mg PO daily  
+Lopressor 25mg TID  
+Valtrex ___ daily  
+Cymbalta 60mg daily  
+Belladonna-phenobarbital 1 tab TID + TID:PRN  
+Mirtazapine 15mg QHS  
+Trazodone 25mg HS prn  
+Oxycodone 5mg QAM  
+ 
+Discharge Medications:
+1. Ipratropium Bromide 0.02 % Solution Sig: One (1)  Inhalation 
+Q6H (every 6 hours).  
+2. Aspirin 81 mg Tablet, Chewable Sig: One (1) Tablet, Chewable 
+PO DAILY (Daily).  
+3. Omeprazole 20 mg Capsule, Delayed Release(E.C.) Sig: One (1) 
+Capsule, Delayed Release(E.C.) PO DAILY (Daily).  
+4. Clopidogrel 75 mg Tablet Sig: One (1) Tablet PO DAILY 
+(Daily).  
+5. Lorazepam 1 mg Tablet Sig: One (1) Tablet PO BID (2 times a 
+day).  
+6. Furosemide 40 mg Tablet Sig: One (1) Tablet PO DAILY (Daily). 
+ 
+7. Simvastatin 40 mg Tablet Sig: One (1) Tablet PO DAILY 
+(Daily).  
+8. Metoprolol Tartrate 50 mg Tablet Sig: One (1) Tablet PO BID 
+(2 times a day).  
+9. Duloxetine 60 mg Capsule, Delayed Release(E.C.) Sig: One (1) 
+Capsule, Delayed Release(E.C.) PO once a day.  
+10. Albuterol Sulfate 2.5 mg /3 mL (0.083 %) Solution for 
+Nebulization Sig: One (1)  Inhalation Q6H (every 6 hours) as 
+needed for shortness of breath or wheezing.  
+11. Magnesium Hydroxide 400 mg/5 mL Suspension Sig: Thirty (30) 
+ML PO Q6H (every 6 hours) as needed for constipation.  
+12. Lisinopril 5 mg Tablet Sig: 0.5 Tablet PO DAILY (Daily).  
+13. Insulin Lispro 100 unit/mL Solution Sig: One (1)  
+Subcutaneous ASDIR (AS DIRECTED): see attached sliding scale.  
+14. Heparin (Porcine) 5,000 unit/mL Solution Sig: One (1)  
+Injection TID (3 times a day).  
+15. Morphine 15 mg Tablet Sig: One (1) Tablet PO every six (6) 
+hours as needed for pain.  
+16. Dexamethasone 4 mg Tablet Sig: Two (2) Tablet PO three times 
+a day: 8mg tid through ___.  
+17. Trimethoprim-Sulfamethoxazole 160-800 mg Tablet Sig: One (1) 
+Tablet PO QMOWEFR (___): while on 
+dexamethasone.  
+18. Senna 8.6 mg Tablet Sig: Two (2) Tablet PO BID (2 times a 
+day).  
+19. Bisacodyl 5 mg Tablet, Delayed Release (E.C.) Sig: Two (2) 
+Tablet, Delayed Release (E.C.) PO DAILY (Daily) as needed for 
+constipation.  
+20. Acetaminophen 325 mg Tablet Sig: ___ Tablets PO Q6H (every 6 
+hours) as needed for fever or pain.  
+21. Thiamine HCl 100 mg Tablet Sig: One (1) Tablet PO DAILY 
+(Daily).  
+22. Folic Acid 1 mg Tablet Sig: One (1) Tablet PO DAILY (Daily). 
+ 
+23. Prochlorperazine Maleate 10 mg Tablet Sig: One (1) Tablet PO 
+every eight (8) hours as needed for nausea.  
+24. Haloperidol 1 mg Tablet Sig: One (1) Tablet PO HS (at 
+bedtime).  
+25. Docusate Sodium 100 mg Capsule Sig: Two (2) Capsule PO BID 
+(2 times a day).  
+26. Polyethylene Glycol 3350 100 % Powder Sig: Seventeen (17) g 
+PO DAILY (Daily).  
+27. Dexamethasone 4 mg Tablet Sig: Two (2) Tablet PO twice a 
+day: To start ___ and to be continued through ___.  
+28. Dexamethasone 4 mg Tablet Sig: Two (2) Tablet PO once a day: 
+To begin ___ and continue through ___.  
+29. Dexamethasone 4 mg Tablet Sig: One (1) Tablet PO once a day: 
+To start ___ and continue through ___.  
+30. Dexamethasone 2 mg Tablet Sig: One (1) Tablet PO once a day: 
+To begin ___ and continue through ___ then should be 
+discontinued.  
+ 
+Discharge Disposition:
+Extended Care
+ 
+Facility:
+___
+ 
+Discharge Diagnosis:
+Primary:
+Spinal metastasis with unclear primary tumor
+Altered mental status
+ 
+Secondary:
+History of renal cell carcinoma
+Chronic diastolic heart failure
+Coronary artery disease
+Dementia
+ 
+Discharge Condition:
+Stable
+
+ 
+Discharge Instructions:
+You were admitted to ___ due to a tumor that was found in your 
+spine and near your spinal cord on an MRI. We are not clear if 
+this is from your prior kidney cancer, or is a new cancer. 
+However, after discussion with yourself and your daughter, it 
+was decided to treat this with radiation, but not to pursue 
+aggressive treatment options at this time.
+ 
+Please take all medications as prescribed. We have made many 
+minor changes to your medications, and the major changes are as 
+follows:
+- Changed mirtazipine to haloperidol at night to help 
+relaxation.
+- Started dexamethasone, a steroid to decrease swelling in your 
+spine. You will also take bactrim, an antibiotic, while on this 
+medication to prevent infection.
+- Started lisinopril for blood pressure.
+- Increased lasix to 40mg daily for heart failure.
+- Changed metoprolol to 50mg BID for blood pressure.
+- Stopped your valtrex as it is unclear that this is needed.
+ 
+If you experience fevers, chills, worsening confusion, 
+dizziness, chest pain, trouble breathing, back pain, or any 
+other concerning symptoms, please seek medical attention or 
+return to the hospital immediately.
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Female
+- **Service:** Medicine
+- **Attending:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+- **Allergies:** No Known Allergies to Drugs
+
+**Chief Complaint:**
+- Shortness of Breath (SOB)
+
+**History of Present Illness:**
+- Elderly female with CAD, HTN, CHF, dyslipidemia, depression, panic attacks, and renal cell carcinoma.
+- Transferred from another facility with SOB and delirium.
+- Diagnosed with CHF and possible pneumonia; treated with levofloxacin and doxycycline without improvement.
+- Developed AFib and was transferred for further management.
+- Admitted to ICU, diuresed, and treated for respiratory and metabolic alkalosis.
+- Diagnosed with atrial fibrillation; continued on ASA & Plavix, not anticoagulated due to past issues with coumadin.
+- CT scan revealed a lytic lesion in T7-T8; transferred for further care.
+
+**Past Medical History:**
+- Renal cell carcinoma, COPD, CHF, T7-T8 lytic lesion, delirium, hypertension, hypercholesterolemia, chronic renal insufficiency, history of MI, panic attacks, depression, atrial fibrillation.
+
+**Social History:**
+- [Redacted]
+
+**Family History:**
+- Mother: Stomach cancer
+- Father: Leukemia
+- Brother: Old age
+- Son: Alzheimer's
+- Another son: Dementia
+
+**Physical Exam:**
+- Vitals: Temp 98.1°F, BP 126/56 mmHg, HR 85 BPM, RR 18, O2-sat 95% on 2L NC
+- General: Well-appearing, comfortable
+- HEENT: Normal
+- Neck: Supple, no abnormalities
+- Lungs: Clear to auscultation
+- Heart: Regular rhythm, no murmurs
+- Abdomen: Soft, non-tender
+- Extremities: No edema, good pulses
+- Skin: No rashes, some bruises
+- Neuro: Confused, oriented to person only, failed mini-mental exam
+
+**Pertinent Results:**
+- Labs: Elevated BNP, mild anemia, metabolic alkalosis
+- Imaging: MRI showed metastatic lesions in T5, T7, T8 with mild spinal cord compression; TTE showed mild left ventricular dysfunction and moderate mitral regurgitation; CT abdomen/pelvis showed no new metastasis.
+
+**Hospital Course:**
+1. **Altered Mental Status:** Likely due to benzo withdrawal; managed with lorazepam and haloperidol.
+2. **Spinal Metastasis:** Underwent 3 sessions of XRT; no further aggressive treatment planned.
+3. **Disposition:** Returned to skilled nursing facility; DNR/DNI status.
+
+**Discharge Medications:**
+- Ipratropium Bromide, Aspirin, Omeprazole, Clopidogrel, Lorazepam, Furosemide, Simvastatin, Metoprolol, Duloxetine, Albuterol, Magnesium Hydroxide, Lisinopril, Insulin Lispro, Heparin, Morphine, Dexamethasone, Trimethoprim-Sulfamethoxazole, Senna, Bisacodyl, Acetaminophen, Thiamine, Folic Acid, Prochlorperazine, Haloperidol, Docusate, Polyethylene Glycol.
+
+**Discharge Diagnosis:**
+- Primary: Spinal metastasis with unclear primary tumor, Altered mental status
+- Secondary: History of renal cell carcinoma, Chronic diastolic heart failure, Coronary artery disease, Dementia
+
+**Discharge Condition:**
+- Stable
+
+**Discharge Instructions:**
+- Continue medications as prescribed.
+- Major changes: Started dexamethasone, lisinopril, increased lasix, changed metoprolol dosage, stopped valtrex.
+- Seek medical attention for any concerning symptoms.
+
+**Follow-up Instructions:**
+- [Redacted]

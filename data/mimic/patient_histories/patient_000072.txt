@@ -1,0 +1,371 @@
+Patient ID: 72
+
+Clinical History & Examination:
+Name:  ___              Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: CARDIOTHORACIC
+ 
+Allergies: 
+No Known Allergies / Adverse Drug Reactions
+ 
+Attending: ___
+ 
+Chief Complaint:
+Chest pain
+
+ 
+Major Surgical or Invasive Procedure:
+___
+Urgent coronary artery bypass graft x3, left internal
+    mammary artery to left anterior descending artery,
+    saphenous vein graft to diagonal and distal right
+    coronary arteries.
+2. Endoscopic harvesting of long saphenous vein.
+
+ 
+History of Present Illness:
+___ old male hx of CAD, underwent PCI ___ ago BMS to left circ
+and balloon angioplasty to diagonal branch. At that time was 
+note
+to have RCA and LAD disease. He reports that over the past few
+months he has been having worsening chest discomfort, described
+as burning sensation mid chest that radiates down both arms. He
+has pain with exertion, relieved with rest. Yesterday he
+developed chest pain and took SL nitro,pain reslved. He was seen
+by his PCP today who referred him to  ___. His EKG was
+unremarkable, troponin 0.22. He underwent cardiac cath today
+which revealed significant multivessel disease. He was
+transferred to ___ for CABG evaluation. 
+
+ 
+Past Medical History:
+Past Medical History:
+CAD,
+HTN,
+Hypercholesterolemia
+Past Surgical History:
+PCI ___
+s/p T+A
+
+ 
+Social History:
+___
+Family History:
+unremarkable
+
+ 
+Physical Exam:
+___:
+Skin: Dry [x] intact [x]
+HEENT: PERRLA [x] EOMI [x]
+Neck:  Supple [x] Full ROM [x]
+Chest: Lungs clear bilaterally [x]
+Heart: RRR [x]  Irregular []  Murmur [] grade ______ 
+Abdomen: Soft [x] non-distended [x] non-tender [x]  bowel sounds
++[x]
+
+Extremities: Warm [x] well-perfused [x]  Edema [] _____
+Varicosities: None [x]
+Neuro: Grossly intact [x]
+Pulses:
+Femoral      Right: 2+  Left: 2+
+DP           Right: 1+  Left: 1+
+___           Right: 1+  Left: 1+
+Radial       Right: cath site  Left: 2+
+
+Carotid Bruit:        Right: no   Left: no
+
+ 
+Pertinent Results:
+Cardiac Catheterization: Date: ___    Place: ___
+LM 90% stenosis
+LAD ___ 90% stenosis
+Circ: 100% stenosis, existing stent unknown, instent stenosis, 
+no
+thrombosis
+RCA: mid ___ 60% stenosis, mid 70%
+
+Left heart cath revealed: EF 65% grade 2 MR, aortic valve Ok
+Cardiac Echocardiogram:
+
+___ ECHOCARDIOGRAPHY REPORT
+
+___       ___ MRN:   ___       TEE 
+(Complete) Done ___ at 9:24:37 AM      FINAL  
+Referring Physician      ___   
+___ of Cardiothoracic Surg
+___ ___
+___  Status: Inpatient DOB: ___ 
+Age (years): ___ M  Hgt (in): 70  
+BP (mm Hg): 127/60  Wgt (lb): 143  
+HR (bpm): 68  BSA (m2): 1.81 m2  
+Indication: Intraoperative TEE for CABG  
+Diagnosis: I25.9, I34.0 
+___ Information   
+Date/Time: ___ at 09:24    ___ MD: ___, 
+MD 
+___ Type: TEE (Complete) Sonographer: ___, MD 
+Doppler: Full Doppler and color Doppler ___ Location: 
+Anesthesia West OR cardiac 
+Contrast: None Tech Quality: Adequate 
+    Machine:  
+Echocardiographic Measurements   
+
+Results  
+
+Measurements  
+
+Normal Range  
+
+Left Ventricle - Septal Wall Thickness:   *1.2 cm   0.6 - 1.1 cm 
+  
+Left Ventricle - Inferolateral Thickness:   1.1 cm   0.6 - 1.1 
+cm   
+Left Ventricle - Ejection Fraction:   60% to 65%   >= 55%   
+  
+Findings   
+LEFT ATRIUM: Dilated LA. 
+
+RIGHT ATRIUM/INTERATRIAL SEPTUM: Dilated RA. 
+
+LEFT VENTRICLE: Normal LV wall thickness, cavity size, and 
+global systolic function (LVEF>55%). Normal regional LV systolic 
+function. 
+
+RIGHT VENTRICLE: Normal RV chamber size and free wall motion. 
+
+AORTA: Normal ascending aorta diameter. Normal aortic arch 
+diameter. Focal calcifications in aortic arch. Normal descending 
+aorta diameter. Simple atheroma in descending aorta. Focal 
+calcifications in descending aorta. 
+
+AORTIC VALVE: Normal aortic valve leaflets (3). No AS. No AR. 
+
+MITRAL VALVE: Mildly thickened mitral valve leaflets. No MS. 
+___ (1+) MR. 
+
+___ VALVE: Normal tricuspid valve leaflets with trivial 
+TR. No TS. 
+
+PULMONIC VALVE/PULMONARY ARTERY: Pulmonic valve not visualized. 
+No PS. Physiologic PR. 
+
+PERICARDIUM: Very small pericardial effusion. 
+
+___ COMMENTS: Written informed consent was obtained from the 
+___. The ___ was under ___ anesthesia throughout the 
+procedure. No TEE related complications. The ___ appears to 
+be in sinus rhythm. Results were personally reviewed with the MD 
+caring for the ___. See Conclusions for post-bypass data   
+Conclusions   
+PRE-BYPASS: 
+
+ The left atrium is dilated. The right atrium is dilated. Left 
+ventricular wall thickness, cavity size, and global systolic 
+function are normal (LVEF>55%). Regional left ventricular wall 
+motion is normal. Right ventricular chamber size and free wall 
+motion are normal. The aortic valve leaflets (3) appear 
+structurally normal with good leaflet excursion and no aortic 
+stenosis or aortic regurgitation. The mitral valve leaflets are 
+mildly thickened. There is billowing of the anterior mitral 
+leaflet. Mild (1+) mitral regurgitation is seen. Trace tricuspid 
+regurgitation is seen. There is a very small pericardial 
+effusion. 
+
+ POST-BYPASS: 
+
+ The ___ is in sinus rhythm and receiving a phenylephrine 
+infusion.
+ Biventricular function remains preserved. There are no regional 
+wall motion abnormalities.
+ Valvular function is unchanged.
+ The thoracic aorta is intact following decannulation.
+
+ 
+Brief Hospital Course:
+Mr. ___ was transferred to ___ on ___. On ___ he 
+underwent a coronary artery bypass grafting times three. Please 
+see operative note for full details. He tolerated the procedure 
+well and was transferred to the CVICU in stable condition for 
+recovery and invasive monitoring. He was weaned from sedation, 
+awoke neurologically intact, and was extubated on post-operative 
+day one. He weaned from inotropic and vasopressor support. Beta 
+blocker was initiated and he was diuresed toward his 
+preoperative weight. Mr. ___ remained hemodynamically 
+stable and was transferred to the telemetry floor for further 
+recovery. Chest tubes and epicardial wires were removed per 
+protocol. He was evaluated by the physical therapy service for 
+assistance with strength and mobility. On the evening of 
+post-operative day two he had about two hours of atrial 
+fibrillation and therefore was placed on oral amiodarone. His 
+beta blockade was up-titrated as tolerated. By the time of 
+discharge on post-operative day four he was ambulating freely, 
+his wounds were healing well, and his pain was controlled with 
+oral analgesics. He was discharged to home in good condition 
+with appropriate follow up instructions.
+
+ 
+Medications on Admission:
+ASA 81mg daily
+atenolol 25mg daily
+atorvastatin 80mg daily 
+ 
+Discharge Medications:
+1.  Acetaminophen 1000 mg PO/PR QID:PRN pain or temperature 
+>38.0  
+2.  Amiodarone 200 mg PO BID 
+take 200mg twice daily for one week, then decrease to 200mg 
+daily ongoing 
+RX *amiodarone 200 mg one tablet(s) by mouth twice daily Disp 
+#*120 Tablet Refills:*2 
+3.  Metoprolol Succinate XL 150 mg PO DAILY 
+RX *metoprolol succinate 50 mg three tablet(s) by mouth daily 
+Disp #*90 Tablet Refills:*2 
+4.  OxyCODONE (Immediate Release) ___ mg PO Q4H:PRN Pain: 
+moderate/severe 
+RX *oxycodone 5 mg ___ tablet(s) by mouth every four hours Disp 
+#*40 Tablet Refills:*0 
+5.  Aspirin 81 mg PO DAILY  
+6.  Atorvastatin 80 mg PO QPM  
+
+ 
+Discharge Disposition:
+Home With Service
+ 
+Facility:
+___
+ 
+Discharge Diagnosis:
+Coronary Artery Disease
+Hypertension
+HTN,
+Hypercholesterolemia
+
+ 
+Discharge Condition:
+Alert and oriented x3 nonfocal 
+Ambulating with steady gait
+Incisional pain managed with oral analgesics
+Incisions: 
+Sternal - healing well, no erythema or drainage 
+Leg Right/Left - healing well, no erythema or drainage. 
+Edema trace
+
+ 
+Discharge Instructions:
+ Please shower daily including washing incisions gently with 
+mild soap, no baths or swimming until cleared by surgeon. Look 
+at your incisions daily for redness or drainage
+Please NO lotions, cream, powder, or ointments to incisions 
+ Each morning you should weigh yourself and then in the evening 
+take your temperature, these should be written down on the chart 
+
+ No driving for approximately one month and while taking 
+narcotics, will be discussed at follow up appointment with 
+surgeon when you will be able to drive 
+ No lifting more than 10 pounds for 10 weeks
+ Females: Please wear bra to reduce pulling on incision, avoid 
+rubbing on lower edge
+
+**Please call cardiac surgery office with any questions or 
+concerns ___. Answering service will contact on call 
+person during off hours**
+
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Male
+- **Service:** Cardiothoracic
+- **Attending:** [Redacted]
+
+**Admission and Discharge:**
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Chest pain
+
+**Major Surgical Procedure:**
+- Urgent coronary artery bypass graft x3 (LIMA to LAD, SVG to diagonal and distal RCA)
+- Endoscopic harvesting of long saphenous vein
+
+**History of Present Illness:**
+- Male with CAD, previous PCI with BMS to left circumflex and balloon angioplasty to diagonal branch. Recent worsening chest discomfort, relieved with rest and SL nitro. Referred for CABG evaluation after significant multivessel disease found on cardiac cath.
+
+**Past Medical History:**
+- CAD, HTN, Hypercholesterolemia
+
+**Past Surgical History:**
+- PCI, T+A
+
+**Social History:**
+- [Redacted]
+
+**Family History:**
+- Unremarkable
+
+**Physical Exam:**
+- Skin: Dry, intact
+- HEENT: PERRLA, EOMI
+- Neck: Supple, full ROM
+- Chest: Lungs clear bilaterally
+- Heart: RRR
+- Abdomen: Soft, non-distended, non-tender, bowel sounds +
+- Extremities: Warm, well-perfused, no edema, no varicosities
+- Neuro: Grossly intact
+- Pulses: Femoral 2+ bilaterally, DP 1+ bilaterally, Radial 2+ left, cath site right
+- Carotid Bruit: None
+
+**Pertinent Results:**
+- **Cardiac Catheterization:** Significant stenosis in LM, LAD, Circ, and RCA. EF 65%, grade 2 MR, aortic valve OK.
+- **Echocardiogram:** Dilated LA and RA, normal LV and RV function, mild MR, trivial TR, very small pericardial effusion.
+
+**Brief Hospital Course:**
+- Underwent CABG x3 on [Redacted]. Post-op recovery in CVICU, extubated on POD1, weaned from inotropic and vasopressor support, initiated on beta blocker, diuresed to pre-op weight. Transferred to telemetry floor, chest tubes and epicardial wires removed. Developed atrial fibrillation on POD2, started on oral amiodarone. Discharged on POD4, ambulating freely, wounds healing well, pain controlled with oral analgesics.
+
+**Medications on Admission:**
+- ASA 81mg daily
+- Atenolol 25mg daily
+- Atorvastatin 80mg daily
+
+**Discharge Medications:**
+1. Acetaminophen 1000 mg PO/PR QID PRN pain/temperature >38.0
+2. Amiodarone 200 mg PO BID (then 200mg daily after one week)
+3. Metoprolol Succinate XL 150 mg PO daily
+4. Oxycodone (Immediate Release) [Redacted] mg PO Q4H PRN pain
+5. Aspirin 81 mg PO daily
+6. Atorvastatin 80 mg PO QPM
+
+**Discharge Disposition:**
+- Home with service
+
+**Discharge Diagnosis:**
+- Coronary Artery Disease
+- Hypertension
+- Hypercholesterolemia
+
+**Discharge Condition:**
+- Alert and oriented x3, ambulating with steady gait, incisional pain managed with oral analgesics, incisions healing well, trace edema
+
+**Discharge Instructions:**
+- Shower daily, wash incisions gently, no baths/swimming until cleared by surgeon
+- Monitor incisions for redness/drainage, no lotions/creams/powders/ointments
+- Weigh daily in the morning, take temperature in the evening, record both
+- No driving for one month and while on narcotics
+- No lifting >10 pounds for 10 weeks
+- Females: Wear a bra to reduce pulling on incision
+
+**Follow-up Instructions:**
+- Contact cardiac surgery office with any questions or concerns.

@@ -1,0 +1,316 @@
+Patient ID: 111
+
+Clinical History & Examination:
+Name:  ___   Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: SURGERY
+ 
+Allergies: 
+No Allergies/ADRs on File
+ 
+Attending: ___
+ 
+Chief Complaint:
+Left chest pain
+ 
+Major Surgical or Invasive Procedure:
+None
+
+ 
+History of Present Illness:
+Mr. ___ is a ___ year old man who was sleeping lying on a 
+driveway and was run over by backing out car, causing 3 left 
+ribs fracture.
+ 
+Past Medical History:
+DM (not treated) 
+? head aneurysm ___ years ago, seen in ___
+ 
+Social History:
+___
+Family History:
+non-contributory
+ 
+Physical Exam:
+PHYSISCAL EXAM ON ADIMSSION (___)
+
+Constitutional: Comfortable, intoxicated
+HEENT: Pupils equal, round and reactive to light,
+Normocephalic, atraumatic
+Ccollar in place
+Chest: Clear to auscultation, diffuse tenderness, L crepitus
+Cardiovascular: Regular Rate and Rhythm
+Abdominal: Soft, Nontender
+Extr/Back: No cyanosis, clubbing or edema
+Skin: abrasions to anterior chest wall
+Neuro: GCS 14 ( -1 for spont eye opening), otherwise intact
+Psych: Normal mood
+
+PHYSISCAL EXAM ON DISCHARGE (___)
+
+Constitutional: Comfortable, AAOX3
+HEENT: Pupils equal, round and reactive to light, normocephalic
+Chest: Clear to auscultation, mild diffuse tenderness on 
+anterior chest wall
+Cardiovascular: Regular Rate and Rhythm, no m/r/g
+Abdominal: Soft, Nontender, non-distended, no organomegaly
+Extr/Back: No cyanosis, clubbing or edema
+Skin: abrasions to anterior chest wall
+Neuro: GCS 15, strength ___
+Psych: Normal mood
+ 
+Pertinent Results:
+LAB RESULTS
+
+___ 08:45AM BLOOD WBC-7.6 RBC-4.12* Hgb-13.3* Hct-40.4 
+MCV-98 MCH-32.3* MCHC-32.9 RDW-15.5 RDWSD-55.6* Plt ___
+___ 06:02AM BLOOD WBC-7.9 RBC-4.02* Hgb-13.1* Hct-38.1* 
+MCV-95 MCH-32.6* MCHC-34.4 RDW-14.7 RDWSD-51.2* Plt ___
+___ 08:47AM BLOOD WBC-7.2 RBC-4.13* Hgb-13.3* Hct-39.5* 
+MCV-96 MCH-32.2* MCHC-33.7 RDW-14.8 RDWSD-51.8* Plt ___
+___ 05:35AM BLOOD WBC-7.8 RBC-3.99* Hgb-12.9* Hct-38.7* 
+MCV-97 MCH-32.3* MCHC-33.3 RDW-14.6 RDWSD-52.1* Plt ___
+___ 05:35AM BLOOD Plt ___
+___ 08:47AM BLOOD Plt ___
+___ 08:45AM BLOOD Plt ___
+___ 05:35AM BLOOD Glucose-159* UreaN-5* Creat-0.6 Na-132* 
+K-3.5 Cl-94* HCO3-26 AnGap-16
+___ 08:47AM BLOOD Glucose-126* UreaN-8 Creat-0.7 Na-130* 
+K-3.9 Cl-91* HCO3-22 AnGap-21*
+___ 06:02AM BLOOD Glucose-149* UreaN-8 Creat-0.6 Na-132* 
+K-3.7 Cl-92* HCO3-26 AnGap-18
+___ 05:35AM BLOOD Calcium-8.8 Phos-2.6* Mg-1.8
+___ 08:47AM BLOOD Calcium-8.9 Phos-1.2* Mg-2.0
+
+___ 08:45AM BLOOD Calcium-8.8 Phos-3.8 Mg-1.8
+
+IMAGING
+
+CXR (___)
+IMPRESSION:  
+Small amount of subcutaneous emphysema along the mid left 
+lateral chest wall with concern for nondisplaced fracture of the 
+left sixth and seventh ribs.  CT pending 
+
+CT SPINE (___)
+1. No acute traumatic abnormality. 
+2. Severe paraseptal emphysema. 
+3. Small left thyroid nodule could be further evaluate dedicated 
+ultrasound, if clinically indicated. 
+
+CT HEAD (___)
+IMPRESSION:   
+1. Left lamina papyracea probable chronic fracture. 
+2. No intracranial hemorrhage. 
+
+CT TORSO (___)
+IMPRESSION:
+1. Small left pneumothorax with adjacent anterolateral left 
+fifth through 
+seventh rib fractures and small amount of adjacent subcutaneous 
+emphysema. 
+2. Small foci of cortical regularity in the anterior right ribs 
+may reflect a nutrient foramen. If pain is present in this 
+location, however, subtle nondisplaced fractures could be 
+considered. 
+3. Severe paraseptal emphysema with a significant component of 
+centrilobular emphysema. 
+4. Scattered calcified pulmonary granulomas likely reflect prior 
+granulomatous  infection. 
+
+CXR (___)
+IMPRESSION:    
+Small left pneumothorax, more fully assessed by recent CT. 
+
+CXR (___)
+IMPRESSION:   
+Resolution of pneumothorax.  Unchanged left sixth and seventh 
+rib fractures.  
+No other acute cardiopulmonary process. 
+
+ 
+Brief Hospital Course:
+The patient presented to Emergency Department on ___. Upon 
+arrival to ED the patient was evaluated for anterior chest pain. 
+Several imaging studies were done including CXR, CT scan of 
+Torson, spine and head showing only left ___ ribs fracture and 
+a small apical pneumothorax which did not need placement of a 
+chest tube. He was admitted to the floor for pain control.   
+Neuro: The patient was alert and oriented throughout 
+hospitalization; pain was initially managed with a dilaudid PCA 
+and then transitioned to oral oxycodone, ketorolac and a 
+lidocaine patch. 
+CV: The patient remained stable from a cardiovascular 
+standpoint; vital signs were routinely monitored.
+Pulmonary: The patient remained stable from a pulmonary 
+standpoint; vital signs were routinely monitored. Good pulmonary 
+toilet, early ambulation and incentive spirometry were 
+encouraged throughout hospitalization. 
+GI/GU/FEN: Patient was always on a regular diet and with 
+bathroom privileges. 
+ID: The patient's fever curves were closely watched for signs of 
+infection, of which there were none.
+HEME: The patient's blood counts were closely watched for signs 
+of bleeding, of which there were none.
+Prophylaxis: The patient received subcutaneous heparin and ___ 
+dyne boots were used during this stay and was encouraged to get 
+up and ambulate as early as possible.
+At the time of discharge, the patient was doing well, afebrile 
+and hemodynamically stable.  The patient was tolerating a diet, 
+ambulating, voiding without assistance, and pain was well 
+controlled.  The patient received discharge teaching and 
+follow-up instructions with understanding verbalized and 
+agreement with the discharge plan.
+
+ 
+Medications on Admission:
+None
+ 
+Discharge Medications:
+OxyCODONE (Immediate Release) ___ mg PO/NG Q3H:PRN Pain - 
+Moderate
+Lidocaine 5% Patch 1 PTCH TD QAM 
+Ketorolac 30 mg IV Q8H 
+Docusate Sodium 100 mg PO/NG BID
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+Left ___ rib fracture
+Left small apical pneumothorax
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+ 
+Discharge Instructions:
+Dear Mr. ___,
+
+You were admitted to ___ for 
+rib fractures and were treated conservatively. You are 
+recovering well and are now ready for discharge. Please follow 
+the instructions below to continue your recovery:
+
+* Your injury caused 3 rib fractures which can cause severe pain 
+and subsequently cause you to take shallow breaths because of 
+the pain.
+ 
+* You should take your pain medication as directed to stay ahead 
+of the pain otherwise you won't be able to take deep breaths. If 
+the pain medication is too sedating take half the dose and 
+notify your physician.
+ 
+* Pneumonia is a complication of rib fractures.  In order to 
+decrease your risk you must use your incentive spirometer 4 
+times every hour while awake.  This will help expand the small 
+airways in your lungs and assist in coughing up secretions that 
+pool in the lungs.
+ 
+* You will be more comfortable if you use a cough pillow to hold 
+against your chest and guard your rib cage while coughing and 
+deep breathing.
+ 
+* Symptomatic relief with ice packs or heating pads for short 
+periods may ease the pain.
+ 
+* Narcotic pain medication can cause constipation therefore you 
+should take a stool softener twice daily and increase your fluid 
+and fiber intake if possible.
+ 
+* Do NOT smoke
+ 
+* If your doctor allows, non-steroidal ___ drugs 
+are very effective in controlling pain ( ie, Ibuprofen, Motrin, 
+Advil, Aleve, Naprosyn) but they have their own set of side 
+effects so make sure your doctor approves.
+ 
+* Return to the Emergency Room right away for any acute 
+shortness of breath, increased pain or crackling sensation 
+around your ribs (crepitus).
+
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Male
+- **Service:** Surgery
+- **Attending:** [Redacted]
+
+**Admission and Discharge:**
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Left chest pain
+
+**History of Present Illness:**
+- Patient, a [Redacted]-year-old male, was run over by a car while lying on a driveway, resulting in fractures of three left ribs.
+
+**Past Medical History:**
+- Diabetes Mellitus (not treated)
+- Possible head aneurysm [Redacted] years ago
+
+**Physical Exam:**
+- **On Admission:** Intoxicated, GCS 14, abrasions on chest, left rib crepitus, otherwise stable.
+- **On Discharge:** Comfortable, AAOX3, GCS 15, mild chest tenderness, otherwise stable.
+
+**Pertinent Results:**
+- **Labs:** Mild anemia, elevated glucose, mild electrolyte imbalances.
+- **Imaging:**
+  - CXR: Small left pneumothorax, rib fractures.
+  - CT Spine: No acute trauma, severe paraseptal emphysema.
+  - CT Head: No intracranial hemorrhage.
+  - CT Torso: Small pneumothorax, rib fractures, severe emphysema.
+
+**Hospital Course:**
+- Admitted for pain control after imaging confirmed rib fractures and a small pneumothorax.
+- Pain managed with dilaudid PCA, transitioned to oral oxycodone, ketorolac, and lidocaine patch.
+- Stable cardiovascular and pulmonary status, encouraged early ambulation and incentive spirometry.
+- No signs of infection or bleeding.
+- Prophylaxis with subcutaneous heparin and dyne boots.
+
+**Discharge Condition:**
+- **Mental Status:** Clear and coherent.
+- **Level of Consciousness:** Alert and interactive.
+- **Activity Status:** Ambulatory, independent.
+
+**Discharge Medications:**
+- OxyCODONE (Immediate Release) [Redacted] mg PO Q3H PRN Pain
+- Lidocaine 5% Patch 1 PTCH TD QAM
+- Ketorolac 30 mg IV Q8H
+- Docusate Sodium 100 mg PO BID
+
+**Discharge Disposition:**
+- Home
+
+**Discharge Diagnosis:**
+- Left rib fractures
+- Left small apical pneumothorax
+
+**Discharge Instructions:**
+- Take pain medication as directed to manage pain and facilitate deep breathing.
+- Use incentive spirometer 4 times every hour while awake to prevent pneumonia.
+- Use a cough pillow for comfort during coughing and deep breathing.
+- Apply ice packs or heating pads for pain relief.
+- Take stool softeners to prevent constipation from narcotic pain medication.
+- Do not smoke.
+- Consult with a doctor before taking non-steroidal anti-inflammatory drugs.
+- Return to the ER for acute shortness of breath, increased pain, or crepitus.
+
+**Follow-up Instructions:**
+- [Redacted]

@@ -1,0 +1,368 @@
+Patient ID: 161
+
+Clinical History & Examination:
+Name:  ___                    Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: MEDICINE
+ 
+Allergies: 
+Iodine-Iodine Containing
+ 
+Attending: ___.
+ 
+Chief Complaint:
+Fever
+
+ 
+Major Surgical or Invasive Procedure:
+none
+ 
+History of Present Illness:
+___ with history of prostate cancer (s/p chemo on Thurday), 
+recent aortic valve Enterococcus faecalis endocarditis, and 
+chronic uteral stent with intermittent hematuria who presents 
+with fevers. He underwent his first dose of chemo on ___ 
+(___) as treatment of his prostate cancer. He was in his 
+ususal state of health until last night, at which point he 
+developed chills and sweats. He has also had some worsening 
+abdominal pain. He denies any chest pain, cough, or shortness of 
+breath. 
+
+In the ___, initial vs were: 100.6 130 138/64 16 98% RA. Labs 
+were remarkable for a very dirty UA and a lactate of 2.9. CT 
+ABD/PEL showed moderate-severe left hydronephrosis despite left 
+sided ureteral stent placement, as well as obstructing bladder 
+mass at the UVJ junction on that side as well, and some 
+stranding surrounding that left kidney. CXR normal. He was seen 
+by urology while in the ___, who recommended admission to 
+medicine for antibiotics and possible stent removal/exchange. ID 
+was also consulted, and agreed with this plan. Of note, on 
+admission to the ___ he triggered for tachycardia to the 130s. He 
+was given 2L NS bolus, and his heart rate normalized. 
+Additionally, he was started on vanc/cefepime, and given tylenol 
+for fever. 
+
+On the floor, he denies any fevers, chills, but had experienced 
+these earlier today. He does endorse intermittent hematuria and 
+dysuria, but none since two days ago. His highest fever today 
+was 101.1.
+  
+
+ 
+Past Medical History:
+CAD with single coronary artery stent around ___
+HTN 
+H/O atrial fibrillation developed during his recent 
+hospitalization
+Osteoarthritis
+Hyprelipidemia
+DVT RUE
+hemoptysis on Coumadin
+peptic ulcer disease
+nephrolithiasis
+inguinal hernia repair
+
+ 
+Social History:
+___
+Family History:
+Mother: died of MI
+Father: lung cancer and diabetes, nephrolithiasis
+
+ 
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+Vitals:99.3, 117/76, 84, 20, 99%RA pain ___  
+General: NAD, pleasant
+HEENT:   NC/AT, MMM
+Neck:   supple
+CV:  RRR, no M/R/G
+Lungs: CTAB
+Abdomen: +BS, soft/non-tender/non-distended. No rebound or 
+guarding, no palpable masses
+GU: condom cath in place
+Neuro: A+Ox3, CN ___ grossly intact
+Skin: no rashes
+
+DISCHARGE PHYSICAL EXAM: 
+***
+***
+***
+ 
+Pertinent Results:
+ADMISSION LABS: 
+
+___ 10:50AM URINE  BLOOD-LG NITRITE-POS PROTEIN-100 
+GLUCOSE-NEG KETONE-NEG BILIRUBIN-NEG UROBILNGN-0.2 PH-6.0 
+LEUK-LG
+___ 10:38AM   LACTATE-2.9*
+___ 10:30AM   GLUCOSE-161* UREA N-17 CREAT-0.8 SODIUM-139 
+POTASSIUM-4.3 CHLORIDE-100 TOTAL CO2-19* ANION GAP-24*
+___ 10:30AM   ALT(SGPT)-17 AST(SGOT)-39 ALK PHOS-184* TOT 
+BILI-0.5
+___ 10:30AM   LIPASE-21
+___ 10:30AM   ALBUMIN-4.2
+___ 10:30AM   WBC-6.5 RBC-3.64* HGB-11.4* HCT-32.0* MCV-88 
+MCH-31.2 MCHC-35.6* RDW-14.0
+
+IMAGING: 
+- CXR (___): IMPRESSION: No acute cardiopulmonary process.  
+ 
+
+- CT ABD/PEL (___): 
+
+ 
+Brief Hospital Course:
+___ with history of prostate cancer (s/p chemo on ___ at OSH), 
+recent aortic valve Enterococcus faecalis endocarditis, and 
+chronic ureteral stent with intermittent hematuria who presents 
+with fevers, likely pyelonephritis and now with Neutropenia.  
+ 
+# Pyelonephritis/Sepsis from Urinary source: Resolved. Initially 
+septic with UA indicative of UTI.Risk factors for pyelonephritis 
+include chronic incontinence from prior TURP, bladder mass 
+causing obstruction and hydronephrosis. Complicating matters is 
+a left ureteral Double J stent, which will likely need to be 
+removed and/or replaced. All culture data is negative so far 
+(urine with mixed flora). Patient is currently neutropenic, 
+however, has been afebrile and was not admitted with neutropenia 
+and so will not treat as neutropenic fever . Vancomycin and 
+Cefepime discontinued ___ and now on ciprofloxacin monotherapy 
+which he was discharged on to complete 14 day course.
+.
+# Neutropenia: Related to recent chemotherapy, currently C1D7 
+and so likely reached nadir and now uptrending. He is afebrile 
+and doing well with PO Cipro to cover Pyelonephritis. Received 
+neupogen ___, will receive dose on ___ at ___.
+- Neupogen 480mcg SC x5days (___)
+
+#Back Pain: likely combination of chronic back pain. received 
+oxycodone x1, already receiving lidocaine patch, will add 
+tramadol.
+-lidocaine patch
+-tramadol
+-consider muscle relaxant, already on lorazepam qhs
+        
+#  Prostate Cancer: Pt has now undergone first cycle of chemo on 
+___. He had previously been trialed on Zytiga, 
+but failed this, as his PSA rose substantially despite therapy. 
+Per the patient, on last check on ___ his PSA was 100 (had 
+previously been ___. At this time he was started on chemo. 
+Discussed case with outpatient Oncologist Dr. ___ and 
+___ on ___. 
+
+# Prostate Cancer: Pt has a history of locally invasive prostate 
+cancer with bladder mets, and has now undergone first cycle of 
+chemo on ___. He had previously been trialed on Zytiga, 
+but failed this, as his PSA rose substantially despite therapy. 
+Per the patient, on last check on ___ his PSA was 100 (had 
+previously been ___.  
+
+CHRONIC ISSUES: 
+# HTN: Continued lisinopril, metoprolol
+
+# A-fib: Rate well controlled. CHADS 2 score of 1. Continued 
+aspirin, metoprolol.
+
+# CAD: Continue aspirin, metoprolol.
+
+# GERD: His home medication nexium is not on formulary, so he 
+was treated with omeprazole instead. 
+
+# Anxiety: Continued ativan home regimen.
+
+TRANSITIONAL ISSUES: 
+-Pt should receive neupogen from his ___ provider
+-___ with outpatient PCP
+-___. diff assay was negative, patient notified over phone
+ 
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. clotrimazole *NF* 1 % Topical TID 
+Apply to affected hands and foot  
+2. Lotrisone *NF* (clotrimazole-betamethasone) ___ % Topical 
+QHS 
+Apply to affected areas 
+3. NexIUM *NF* (esomeprazole magnesium) 20 mg Oral daily 
+4. Hydrocortisone Cream 1% 1 Appl TP BID 
+apply to affected areas 
+5. Lisinopril 10 mg PO DAILY 
+please hold for SBP<90 
+6. Lorazepam 0.5 mg PO QPM 
+Please give at 1600. Please hold for RR<12 or sedation. 
+7. Lorazepam 2 mg PO HS 
+Please give at 2355. Please hold for RR<12 or sedation 
+8. Metoprolol Succinate XL 100 mg PO DAILY 
+Please hold for SBP<90, HR <60 
+9. Aspirin 325 mg PO DAILY 
+10. Docusate Sodium 100 mg PO BID 
+please hold for loose stools 
+11. Lactinex *NF* (lactobacillus acidoph & bulgar) 1 million 
+cell Oral TID 
+12. Multivitamins 1 TAB PO DAILY 
+
+ 
+Discharge Medications:
+1. Aspirin 325 mg PO DAILY 
+2. Lisinopril 10 mg PO DAILY 
+3. Docusate Sodium 100 mg PO BID 
+4. Lorazepam 0.5 mg PO QPM 
+5. Lorazepam 2 mg PO HS 
+6. Metoprolol Succinate XL 100 mg PO DAILY 
+7. Multivitamins 1 TAB PO DAILY 
+8. Ciprofloxacin HCl 500 mg PO Q12H Duration: 10 Days 
+Last dose on ___ 
+RX *ciprofloxacin 500 mg 1 tablet(s) by mouth q12 Disp #*20 
+Tablet Refills:*0
+9. Lidocaine 5% Patch 1 PTCH TD DAILY 
+RX *lidocaine 5 % (700 mg/patch) apply 1 patch to affected areas 
+daily Disp #*10 Unit Refills:*0
+10. TraMADOL (Ultram) 50 mg PO Q6H:PRN pain 
+RX *tramadol 50 mg 1 tablet(s) by mouth every six (6) hours Disp 
+#*30 Tablet Refills:*0
+11. clotrimazole *NF* 1 % Topical TID 
+12. Hydrocortisone Cream 1% 1 Appl TP BID 
+13. Lactinex *NF* (lactobacillus acidoph & bulgar) 1 million 
+cell Oral TID 
+14. Lotrisone *NF* (clotrimazole-betamethasone) ___ % Topical 
+QHS 
+15. NexIUM *NF* (esomeprazole magnesium) 20 mg Oral daily 
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+Primary: Urosepsis, pyelonephritis
+
+Secondary: prostate cancer, hypertension, atrial fibrillation, 
+anxiety, gastroesophageal reflux disorder, hyperlipidemia
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+ 
+Discharge Instructions:
+Dear Mr. ___, 
+
+It was a pleasure taking care of you at ___ 
+___. You were admitted for evaluaion of your fevers. 
+While you were here you were found to have an infection in your 
+urine, which extended up to your left kidney. You were treated 
+with antibiotics, and you improved. Additionally, you were seen 
+by urology, who felt that your ureteral stent should be removed 
+once you finish antibiotics.
+
+Your white blood cell count dropped so we started you on a 
+medication called Neupogen.  We spoke with Dr. ___ will 
+see you in her clinic on ___ to receive your 4th dose of 
+neupogen.  Please continue to take antibiotics until ___.
+
+Please call your PCP or return to the hospital if you develop 
+worsening abdominal pain, fevers, or bloody bowel movements.
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+- **Date of Birth:** [Redacted]
+- **Sex:** M
+- **Service:** Medicine
+- **Attending:** [Redacted]
+
+**Allergies:**
+- Iodine-Iodine Containing
+
+**Chief Complaint:**
+- Fever
+
+**History of Present Illness:**
+- Patient with history of prostate cancer (s/p chemo), recent aortic valve Enterococcus faecalis endocarditis, and chronic ureteral stent with intermittent hematuria presented with fever, chills, sweats, and worsening abdominal pain. Initial workup showed signs of UTI and pyelonephritis. 
+
+**Past Medical History:**
+- CAD with coronary artery stent
+- Hypertension
+- Atrial fibrillation
+- Osteoarthritis
+- Hyperlipidemia
+- DVT RUE
+- Hemoptysis on Coumadin
+- Peptic ulcer disease
+- Nephrolithiasis
+- Inguinal hernia repair
+
+**Family History:**
+- Mother: died of MI
+- Father: lung cancer, diabetes, nephrolithiasis
+
+**Physical Exam:**
+- **Admission:** NAD, pleasant, vitals stable, no acute distress.
+- **Discharge:** [Details not provided]
+
+**Pertinent Results:**
+- **Labs:** UA indicative of UTI, lactate 2.9, WBC 6.5, HGB 11.4, HCT 32.0
+- **Imaging:** CXR normal, CT ABD/PEL showed left hydronephrosis and bladder mass.
+
+**Hospital Course:**
+- **Pyelonephritis/Sepsis:** Resolved with antibiotics. Initially septic, treated with vancomycin and cefepime, switched to ciprofloxacin.
+- **Neutropenia:** Related to chemotherapy, treated with Neupogen.
+- **Back Pain:** Managed with lidocaine patch, tramadol.
+- **Prostate Cancer:** Undergoing chemotherapy, previously failed Zytiga.
+
+**Chronic Issues:**
+- **HTN:** Continued lisinopril, metoprolol.
+- **A-fib:** Rate controlled, continued aspirin, metoprolol.
+- **CAD:** Continued aspirin, metoprolol.
+- **GERD:** Treated with omeprazole.
+- **Anxiety:** Continued lorazepam.
+
+**Discharge Medications:**
+1. Aspirin 325 mg PO DAILY
+2. Lisinopril 10 mg PO DAILY
+3. Docusate Sodium 100 mg PO BID
+4. Lorazepam 0.5 mg PO QPM
+5. Lorazepam 2 mg PO HS
+6. Metoprolol Succinate XL 100 mg PO DAILY
+7. Multivitamins 1 TAB PO DAILY
+8. Ciprofloxacin HCl 500 mg PO Q12H for 10 days
+9. Lidocaine 5% Patch 1 PTCH TD DAILY
+10. Tramadol 50 mg PO Q6H PRN pain
+11. Clotrimazole 1% Topical TID
+12. Hydrocortisone Cream 1% BID
+13. Lactinex 1 million cell Oral TID
+14. Lotrisone Topical QHS
+15. Nexium 20 mg Oral daily
+
+**Discharge Disposition:**
+- Home
+
+**Discharge Diagnosis:**
+- Primary: Urosepsis, pyelonephritis
+- Secondary: Prostate cancer, hypertension, atrial fibrillation, anxiety, GERD, hyperlipidemia
+
+**Discharge Condition:**
+- Mental Status: Clear and coherent
+- Level of Consciousness: Alert and interactive
+- Activity Status: Ambulatory - Independent
+
+**Discharge Instructions:**
+- Continue antibiotics until [date].
+- Follow up with Dr. [Redacted] for Neupogen dose.
+- Call PCP or return to hospital if worsening symptoms occur.
+
+**Follow-up Instructions:**
+- [Details not provided]

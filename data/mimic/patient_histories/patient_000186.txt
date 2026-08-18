@@ -1,0 +1,145 @@
+Patient ID: 186
+
+Clinical History & Examination:
+Name:  ___              Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: SURGERY
+ 
+Allergies: 
+Patient recorded as having No Known Allergies to Drugs
+ 
+Attending: ___.
+ 
+Chief Complaint:
+assault
+ 
+Major Surgical or Invasive Procedure:
+None
+
+ 
+History of Present Illness:
+___ s/p assault with fists/feet. GCS 12 > 8 - intubated @ OSH. 
+ETOH.
+ 
+Past Medical History:
+ETOH abuse, drug use, undiagnosed DM 
+ 
+Social History:
+EtOH abuse, polysubstance abuse
+ 
+Pertinent Results:
+___ 07:36AM BLOOD WBC-14.0* RBC-4.67 Hgb-14.5 Hct-43.6 
+MCV-93 MCH-31.1 MCHC-33.3 RDW-13.6 Plt ___
+___ 05:41AM BLOOD WBC-16.4* RBC-4.84 Hgb-15.2 Hct-44.7 
+MCV-92 MCH-31.4 MCHC-34.0 RDW-13.7 Plt ___
+___ 07:36AM BLOOD ___ PTT-28.0 ___
+___ 07:36AM BLOOD Glucose-82 UreaN-16 Creat-1.1 Na-142 
+K-4.4 Cl-104 HCO3-27 AnGap-15
+___ 07:36AM BLOOD ALT-164* AST-186* AlkPhos-120* 
+TotBili-0.4
+___ 07:36AM BLOOD Calcium-9.3 Phos-3.4 Mg-2.1
+___ 07:36AM BLOOD Ethanol-41*
+___ 05:50AM BLOOD Glucose-86 Lactate-2.7* Na-144 K-5.6* 
+Cl-107 calHCO3-23
+ 
+Brief Hospital Course:
+Patient was initially seen at an outside hospital after being 
+involved in an assault. Patient was intoxicated upon arriving to 
+the outside hospital and then became agitated requiring 
+intubation. Patient was then transferred to ___ and was 
+admitted to the TICU where he was weaned off sedation and 
+subsequently extubated and then transferred to the floor. He 
+also suffered a lip laceration which was repaired by the plastic 
+surgery service. He was also evaluated by PRS service for a 
+oribal wall fracture which was believed to be nonsurgical. 
+Patient was also evaluated by social work who attempted to place 
+the patient into a ___ facility, however the patient did not 
+meet criteria for those facilities. Social work was however able 
+to arrange for an outpatient treatment program. Patient will be 
+discharged home to his aunt's house where he will begin his 
+outpatient treatment on ___ for alcohol abuse.
+ 
+Discharge Medications:
+1. Oxycodone-Acetaminophen ___ mg Tablet Sig: ___ Tablets PO 
+Q4H (every 4 hours) as needed.
+Disp:*20 Tablet(s)* Refills:*0*
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+s/p assault resulting in R medial orbital wall fracture and Lip 
+laceration  
+
+ 
+Discharge Condition:
+Good
+
+ 
+Discharge Instructions:
+___ call MD or visit ER if you experience any of the 
+following: Temp>101.5, chest pain, shortness of breath, severe 
+nausea/vomiting, abdominal pain, inability to tolerate food, or 
+any other problems concerning to you.
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Male
+- **Service:** Surgery
+- **Attending:** [Redacted]
+
+**Admission Date:** [Redacted]
+**Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Assault
+
+**Major Surgical or Invasive Procedure:**
+- None
+
+**History of Present Illness:**
+- Assault with fists/feet, GCS 12 > 8, intubated at OSH, ETOH.
+
+**Past Medical History:**
+- ETOH abuse, drug use, undiagnosed diabetes mellitus.
+
+**Social History:**
+- Alcohol abuse, polysubstance abuse.
+
+**Pertinent Results:**
+- Elevated WBC, ALT, AST, AlkPhos, Ethanol, and Lactate levels.
+- Normal glucose, urea nitrogen, creatinine, electrolytes, and other blood parameters.
+
+**Brief Hospital Course:**
+- Patient was transferred from an outside hospital after an assault, requiring intubation due to agitation. Admitted to TICU, weaned off sedation, extubated, and transferred to the floor. Lip laceration repaired by plastic surgery. Orbital wall fracture evaluated as nonsurgical. Social work arranged outpatient treatment for alcohol abuse. Discharged to aunt's house.
+
+**Discharge Medications:**
+- Oxycodone-Acetaminophen [Redacted] mg Tablet, 20 tablets, take every 4 hours as needed.
+
+**Discharge Disposition:**
+- Home
+
+**Discharge Diagnosis:**
+- Post-assault resulting in right medial orbital wall fracture and lip laceration.
+
+**Discharge Condition:**
+- Good
+
+**Discharge Instructions:**
+- Call MD or visit ER if experiencing fever >101.5°F, chest pain, shortness of breath, severe nausea/vomiting, abdominal pain, inability to tolerate food, or any other concerning problems.
+
+**Follow-up Instructions:**
+- [Redacted]

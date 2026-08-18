@@ -1,0 +1,560 @@
+Patient ID: 171
+
+Clinical History & Examination:
+Name:  ___                   Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: MEDICINE
+ 
+Allergies: 
+Patient recorded as having No Known Allergies to Drugs
+ 
+Attending: ___.
+ 
+Chief Complaint:
+Fever
+Chest pain
+Shortness of Breath
+ 
+Major Surgical or Invasive Procedure:
+Transesophageal Echo
+Oral Maxillo Facial surgery for teeth extraction
+
+ 
+History of Present Illness:
+___ with a history of rheumatic heart disease s/p mechanical 
+mitral valve on warfarin presented to the ED with 12 hours of 
+sudden onset fevers, HA, and chest pain. She reports that at 
+approximately 10pm the night prior to admission she developed 
+fevers and chills along with HA and CP. She had some 
+palpitations as well as SOB. She reports that she often gets CP, 
+palpitations, and SOB at random but not associated with 
+exertion. This CP was different somehow. She denies cough, 
+mylagias, rhinorrhea, or sick contacts. She reports a tooth ache 
+for some time as well as some dysuria. She took tylenol for her 
+symptoms, with no relief. She came to the ED for further 
+evaluation.  
+.  
+In the ED, initial vital signs were T 100.1 P ___ BP 144/69 RR 
+20 100 on RA. Given concern for influenza, was given a dose of 
+osteltamivir. A DFA for influenza was subsequently negative. She 
+complained of CP with radiation to the back, so was sent for CTA 
+to r/o dissection. CTA was negative for dissection, but she 
+became increasingly tachycardic after the scan. Received 
+lorazepam 0.5mg IV x 2 and morphine 4mg IV x 1 but continued to 
+be anxious and tachycardic. She then received lorazepam 1mg IV 
+without change in tachycardia, but became somnolent and was 
+placed on an NRB. Then spiked to 104.4 with rigors. BCx x2 were 
+sent as well as UA and UCx. UA was bland. Received vancomycin 1g 
+IV x1 and pip/tazo 4.5g IV x1 as antibiosis and ketoralac 30mg 
+on top of ASA 325. Of note, the patient had an INR of 4.4 on 
+arrival in the ED.  
+.  
+ 
+Past Medical History:
+- Rheumatic heart disease complicated by mitral stenosis, s/p 
+mechanical valve replecement in ___. On warfarin with goal INR 
+2.5 to 3.5  
+- Hypertension  
+- Hyperlipidemia 
+ 
+Social History:
+___
+Family History:
+- Father with CAD and DM  
+- Mother with CAD  
+- Brothers with CAD and DM-II  
+ 
+Physical Exam:
+GEN: Middle aged woman in NAD  
+HEENT: MMM, poor dentition with foul odor, rotten teeth 
+bilaterally on the lower jaw, mild R mandibular tenderness but 
+no erythema  
+CV: RR, loud S2, no MRG. JVP 12cm. Pulses 2+ of the radial and 
+DP arteries.  
+PULM: Bilateral crackles to the mid lungs bilaterally, dense on 
+percussion to the mid lungs, prolonged expiration.  
+ABD: BS+ NTND, no masses or HSM, gas on percussion.  
+LIMBS: No clubbing, tremors, or cyanosis. No ___ edema.  
+SKIN: No rashes, splinter hemorrhages, or skin lesions. Dry skin 
+only.  
+NEURO: PERRLA, EOMI, moving all limbs, reflexes 2+ of the biceps 
+and patellar tendons, toes down bilaterally.  
+.  
+ 
+Pertinent Results:
+___ 10:30 am URINE     Site: CLEAN CATCH
+
+                            **FINAL REPORT ___
+
+   URINE CULTURE (Final ___: 
+      Culture workup discontinued. Further incubation showed 
+contamination
+      with mixed skin/genital flora. Clinical significance of 
+isolate(s)
+      uncertain. Interpret with caution. 
+      ESCHERICHIA COLI.    >100,000 ORGANISMS/ML.. 
+         PRESUMPTIVE IDENTIFICATION. 
+
+                              SENSITIVITIES: MIC expressed in 
+MCG/ML
+                      
+_________________________________________________________
+                             ESCHERICHIA COLI
+                             |   
+AMPICILLIN------------   <=2 S
+AMPICILLIN/SULBACTAM--   <=2 S
+CEFAZOLIN-------------   <=4 S
+CEFEPIME--------------   <=1 S
+CEFTAZIDIME-----------   <=1 S
+CEFTRIAXONE-----------   <=1 S
+CIPROFLOXACIN---------<=0.25 S
+GENTAMICIN------------   <=1 S
+MEROPENEM-------------<=0.25 S
+NITROFURANTOIN--------  <=16 S
+PIPERACILLIN/TAZO-----   <=4 S
+TOBRAMYCIN------------   <=1 S
+TRIMETHOPRIM/SULFA----   <=1 S
+
+___ 9:00 am BLOOD CULTURE      #1. 
+
+                            **FINAL REPORT ___
+
+   Blood Culture, Routine (Final ___: 
+      STAPH AUREUS COAG +. 
+         Consultations with ID are recommended for all blood 
+cultures
+         positive for Staphylococcus aureus and ___ species. 
+
+         FINAL SENSITIVITIES. 
+         Staphylococcus species may develop resistance during 
+prolonged
+         therapy with quinolones.   Therefore, isolates that are 
+initially
+         susceptible may become resistant within three to four 
+days after
+         initiation of therapy.  Testing of repeat isolates may 
+be
+         warranted. 
+
+                              SENSITIVITIES: MIC expressed in 
+MCG/ML
+                      
+_________________________________________________________
+                             STAPH AUREUS COAG +
+                             |   
+CLINDAMYCIN-----------<=0.25 S
+ERYTHROMYCIN----------<=0.25 S
+GENTAMICIN------------ <=0.5 S
+LEVOFLOXACIN----------<=0.12 S
+OXACILLIN-------------   0.5 S
+TRIMETHOPRIM/SULFA---- <=0.5 S
+
+   Aerobic Bottle Gram Stain (Final ___: 
+      REPORTED BY PHONE TO ___. ___ ON ___ AT 
+0050. 
+      GRAM POSITIVE COCCI IN CLUSTERS. 
+
+   Anaerobic Bottle Gram Stain (Final ___: 
+      GRAM POSITIVE COCCI IN CLUSTERS. 
+
+___ 9:10 am BLOOD CULTURE      #2. 
+
+                            **FINAL REPORT ___
+
+   Blood Culture, Routine (Final ___: 
+      STAPH AUREUS COAG +. 
+         Consultations with ID are recommended for all blood 
+cultures
+         positive for Staphylococcus aureus and ___ species. 
+
+         SENSITIVITIES PERFORMED ON CULTURE # 287-___ 
+___. 
+
+   Aerobic Bottle Gram Stain (Final ___: 
+      GRAM POSITIVE COCCI IN CLUSTERS. 
+
+   Anaerobic Bottle Gram Stain (Final ___: 
+      GRAM POSITIVE COCCI IN CLUSTERS. 
+
+Time Taken Not Noted     Log-In Date/Time: ___ 11:56 am
+      Influenza A/B by ___      Source: Nasopharyngeal swab. 
+
+                            **FINAL REPORT ___
+
+   DIRECT INFLUENZA A ANTIGEN TEST (Final ___: 
+      Negative for Influenza A. 
+
+   DIRECT INFLUENZA B ANTIGEN TEST (Final ___: 
+      Negative for Influenza B. 
+
+___ 3:30 pm BLOOD CULTURE      LINE #3. 
+
+                            **FINAL REPORT ___
+
+   Blood Culture, Routine (Final ___: 
+      STAPH AUREUS COAG +. 
+         Consultations with ID are recommended for all blood 
+cultures
+         positive for Staphylococcus aureus and ___ species. 
+
+         SENSITIVITIES PERFORMED ON CULTURE # 287-___ 
+___. 
+
+   Aerobic Bottle Gram Stain (Final ___: 
+      GRAM POSITIVE COCCI IN CLUSTERS. 
+
+   Anaerobic Bottle Gram Stain (Final ___: 
+      GRAM POSITIVE COCCI IN CLUSTERS. 
+
+___ Blood cultures - negative
+___ Blood cultures - still pending
+
+Mandible XRAY
+IMPRESSION:
+1. There have been multiple extractions.
+2. There is periapical lucency surrounding the roots of two 
+right-sided
+molars, raising the possiblity of abscesses.
+3. Dental caries is identified.
+
+CT CHEST
+MPRESSION:
+1. No evidence of aortic dissection or pulmonary emboli.
+2. Mild interlobular septal thickening could reflect mild 
+pulmonary edema. No
+pleural effusion.
+3. Hiatal hernia.
+ 
+The study and the report were reviewed by the staff radiologist.
+
+___ TEE-
+No spontaneous echo contrast or thrombus is seen in the body of 
+the left atrium/left atrial appendage or the body of the right 
+atrium/right atrial appendage. No mass or thrombus is seen in 
+the right atrium or right atrial appendage. No atrial septal 
+defect is seen by 2D or color Doppler. Right ventricular chamber 
+size and free wall motion are normal. There are simple atheroma 
+in the descending thoracic aorta. The aortic valve leaflets (3) 
+appear structurally normal with good leaflet excursion. No 
+masses or vegetations are seen on the aortic valve. No aortic 
+valve abscess is seen. No aortic regurgitation is seen. A 
+bileaflet mitral valve prosthesis is present. The prosthetic 
+mitral leaflets appear normal. The transmitral gradient is 
+normal for this prosthesis. There is small linear echodensity at 
+the mitral prosthesis annulus (cine loop #16 and others). The 
+echodensity may represent a loose suture, although it is also 
+entirely consistent with a vegetation in the appropriate 
+clinical context. No mitral valve abscess is seen. Trivial 
+mitral regurgitation is seen. The degree of mitral regurgitation 
+seen is normal for this prosthesis. The estimated pulmonary 
+artery systolic pressure is normal. No vegetation/mass is seen 
+on the pulmonic valve. There is no pericardial effusion.
+
+IMPRESSION: Probable prosthetic mitral valve vegetation. No 
+other vegetations, paravalvular abscess or significant mitral 
+regurgitation seen.
+
+___ TEE:
+No spontaneous echo contrast or thrombus is seen in the body of 
+the left atrium/left atrial appendage or the body of the right 
+atrium/right atrial appendage. No mass or thrombus is seen in 
+the right atrium or right atrial appendage. No atrial septal 
+defect is seen by 2D or color Doppler. Right ventricular chamber 
+size and free wall motion are normal. There are simple atheroma 
+in the descending thoracic aorta. The aortic valve leaflets (3) 
+appear structurally normal with good leaflet excursion. No 
+masses or vegetations are seen on the aortic valve. No aortic 
+valve abscess is seen. No aortic regurgitation is seen. A 
+bileaflet mitral valve prosthesis is present. The prosthetic 
+mitral leaflets appear normal. The transmitral gradient is 
+normal for this prosthesis. There is small linear echodensity at 
+the mitral prosthesis annulus (cine loop #16 and others). The 
+echodensity may represent a loose suture, although it is also 
+entirely consistent with a vegetation in the appropriate 
+clinical context. No mitral valve abscess is seen. Trivial 
+mitral regurgitation is seen. The degree of mitral regurgitation 
+seen is normal for this prosthesis. The estimated pulmonary 
+artery systolic pressure is normal. No vegetation/mass is seen 
+on the pulmonic valve. There is no pericardial effusion. 
+
+IMPRESSION: Probable prosthetic mitral valve vegetation. No 
+other vegetations, paravalvular abscess or significant mitral 
+regurgitation seen.  
+
+___ Portable CXR:
+INDICATION: ___ female status post new right PICC.   
+COMPARISON: Chest radiograph available from ___. 
+UPRIGHT AP VIEW OF THE CHEST: There is a new right-sided PICC 
+terminating at the low SVC. There is no pneumothorax. Cardiac 
+and mediastinal contours are unchanged. 
+IMPRESSION: New right-sided PICC terminating at the low SVC. 
+  
+
+ 
+Brief Hospital Course:
+___ y.o. F with history of rheumatic fever and mechanical mitral 
+valve who presented with fevers, chest pain, and shortness of 
+breath, found to have MSSA Bacteremia and endocarditis.
+
+# MSSA Bacteremia / Endocarditis:  This was initially a presumed 
+diagnosis based on her history of oral lesion with fevers and a 
+prosthetic mitral valve.  She received vancomycin and pip/tazo 
+in the ED.  Eventually blood cultures grew back MSSA, and 
+coverage was changed to gentamicin (2 weeks, lst day ___, 
+rifampin (6 weeks, last day ___, and nafcillin(6 weeks, 
+last day ___. TEE was performed which revealed a small 
+vegetation, and Cardiac Surgery was consulted and did not think 
+she was a surgical candidate at this time.  During her course of 
+antibiotics, her rifampin was held due to elevated total 
+bilirubin, a known side effect; however, this normalized and 
+restarted per ID.  Daily EKG's were checked which never revealed 
+concerning signs of abscess.  Daily screening BCx x2 were never 
+positive after the initial set.  The patient is scheduled for an 
+outpatient transesophageal echocardiogram in ___ at 
+9 AM per her outpatient cardiologist.
+.  
+# Poor dentition and possible dental abscesses: Ms ___ had a 
+mandible series and a panorex and was then seen by OMF who 
+pulled several teeth.  Per patient, she has chronic poor 
+dentition and tooth aches.  This is suspicious as a source for 
+her bacteremia, but is unlikely given that MSSA is an odd mouth 
+flora.  Patient needs a general dentist for oral hygiene as 
+outpatient.
+.  
+# Possible UTI: UCx grew out Gentamicin sensitive E. Coli. 
+Treatment decision was moot as the E. Coli was covered by 
+Gentamicin.  
+
+# Chest Pain: Had Chest pain in unit, ruled out, EKG changes 
+were stable.  Had CTA which was negative for dissection. 
+Resolved with magic mouthwash and ativan.
+.  
+# Prosthetic mitral valve: On warfarin with goal INR 2.5 to 3.5 
+as an outpatient.  After several high and low periods of INR, 
+she became therapeutic, with heparin bridging when low.    
+.  
+# Anxiety: Minimize BZs as became somnolent in the ED with high 
+doses of lorazepam.  
+- Lorazepam 0.5mg PO Q6H PRN  
+.  
+# Pain: Low dose PO opiates for pain as became somnolent in the 
+ED from high doses of morphine IV.  
+- Morphine 15mg PO Q6H PRN  
+.
+# Headache:  Patient has been having a headache at home and 
+continues to complain of headache with fevers.  Likely ___ to 
+fevers, as patient has normal neurologic exam, but given high 
+grade bacteremia and high risk, will r/o septic emboli.  Had 
+normal head CT and MRI that were both negative.   
+.
+# Anemia:  She had labs consistent with MAHA across her mitral 
+valve, and she did require 2 units PRBC on the day of her oral 
+surgery.  Her MCV was low normal, and it was postulated that 
+chronic MAHA might have led to iron deficiency anemia.  Iron 
+studies showed were unrevealing.
+ 
+Medications on Admission:
+Fosamax 70 mg po weekly
+Flonase 50 mcg spray 2 puffs daily
+Metoprolal tartrate 25 mg po BID
+Simvastatin 20 mg po daily
+Warfarin 5 mg po daily
+ 
+Discharge Medications:
+1. Alendronate 70 mg Tablet Sig: One (1) Tablet PO once a week.  
+
+2. Flonase 50 mcg/Actuation Spray, Suspension Sig: Two (2) puffs 
+Nasal once a day.  
+3. Metoprolol Tartrate 25 mg Tablet Sig: One (1) Tablet PO BID 
+(2 times a day).  
+4. Warfarin 5 mg Tablet Sig: One (1) Tablet PO Once Daily at 4 
+___.  
+5. Simvastatin 20 mg Tablet Sig: One (1) Tablet PO once a day.  
+6. Docusate Sodium 100 mg Capsule Sig: One (1) Capsule PO BID (2 
+times a day).  
+7. Acetaminophen 325 mg Tablet Sig: ___ Tablets PO Q6H (every 6 
+hours) as needed for pain, fever.  
+8. Ranitidine HCl 150 mg Tablet Sig: One (1) Tablet PO BID (2 
+times a day).  
+9. Aspirin 81 mg Tablet, Chewable Sig: One (1) Tablet, Chewable 
+PO DAILY (Daily).  
+10. Lorazepam 0.5 mg Tablet Sig: One (1) Tablet PO Q6H (every 6 
+hours) as needed for anxiety.  
+11. Morphine 15 mg Tablet Sig: One (1) Tablet PO Q6H (every 6 
+hours) as needed for Pain.  
+12. Calcium Carbonate 500 mg Tablet, Chewable Sig: Three (3) 
+Tablet, Chewable PO BID (2 times a day).  
+13. Sodium Chloride 0.65 % Aerosol, Spray Sig: ___ Sprays Nasal 
+QID (4 times a day) as needed for nasal congestion.  
+14. Senna 8.6 mg Tablet Sig: One (1) Tablet PO BID (2 times a 
+day) as needed for constipation.  
+15. Bisacodyl 5 mg Tablet, Delayed Release (E.C.) Sig: Two (2) 
+Tablet, Delayed Release (E.C.) PO DAILY (Daily).  
+16. Loperamide 2 mg Capsule Sig: One (1) Capsule PO QID (4 times 
+a day) as needed for diarrhea.  
+17. Sodium Chloride 0.9%  Flush 3 mL IV Q8H:PRN line flush 
+Peripheral line: Flush with 3 mL Normal Saline every 8 hours and 
+PRN. 
+18. Morphine Sulfate ___ mg IV PRN PAIN Q5MIN 
+Maximum total dose not to exceed 0.3 mg/kg
+PACU ONLY 
+19. Heparin Flush (10 units/ml) 2 mL IV PRN line flush 
+PICC, heparin dependent: Flush with 10mL Normal Saline followed 
+by Heparin as above daily and PRN per lumen. 
+20. Rifampin 300 mg Capsule Sig: One (1) Capsule PO Q12H (every 
+12 hours): last day ___.  
+21. Nafcillin 2 g IV Q4H Duration: 6 Weeks 
+___. Gentamicin 60 mg IV Q12H Duration: 7 Days 
+23. Outpatient Lab Work
+Please draw weekly labs on ___ with CBC/diff, BUN/Cr, LFTs.  
+Fax to attn: Dr. ___ ___
+
+24. Outpatient Lab Work
+Please draw INR 4 x weekly until INR therapeutic between 2.5 to 
+3.5
+
+ 
+Discharge Disposition:
+Extended Care
+ 
+Facility:
+___
+ 
+___ Diagnosis:
+Final Diagnosis:
+Bacteremia
+Endocarditis
+
+ 
+Discharge Condition:
+Mental Status:Clear and coherent
+Level of Consciousness:Alert and interactive
+Activity Status:Ambulatory - Independent
+
+ 
+Discharge Instructions:
+You were admitted to the hospital with chest pain, and you were 
+subsequently found to have an infection in your blood that may 
+have landed on your mechanical mitral valve.  You were seen by 
+CT surgery who deemed that you did not need surgery. You were 
+seen by infectious disease specialists who recommended a 
+prolonged course of IV antibiotics.  You also had several teeth 
+removed by our dental surgery colleagues.
+
+You were started on the following medications
+Nafcillin 2 grams IV q4h (last day = ___
+Rifampin 300 mg BID (last day = ___
+Gentamicin 60 mg IV q12 hours (last day ___
+Aspirin 81 mg daily
+
+Please continue all your home medications as prescribed.
+
+Please keep all your medical appointments. 
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Female
+- **Service:** Medicine
+- **Attending:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Fever
+- Chest pain
+- Shortness of breath
+
+**Major Procedures:**
+- Transesophageal Echo (TEE)
+- Oral Maxillofacial surgery for teeth extraction
+
+**History of Present Illness:**
+Patient with a history of rheumatic heart disease and mechanical mitral valve on warfarin presented with 12 hours of fever, headache, and chest pain. Initial ED evaluation included negative influenza tests, CTA, and treatment with antibiotics and antivirals. Blood cultures revealed MSSA bacteremia.
+
+**Past Medical History:**
+- Rheumatic heart disease with mechanical mitral valve replacement
+- Hypertension
+- Hyperlipidemia
+
+**Family History:**
+- Father: CAD, DM
+- Mother: CAD
+- Brothers: CAD, DM-II
+
+**Physical Exam:**
+- Poor dentition, bilateral crackles in lungs, loud S2 heart sound, no significant skin or neurological findings.
+
+**Pertinent Results:**
+- Blood cultures: MSSA
+- Urine culture: E. Coli
+- CT Chest: No aortic dissection, mild pulmonary edema
+- TEE: Probable prosthetic mitral valve vegetation
+- Mandible X-ray: Possible dental abscesses
+
+**Brief Hospital Course:**
+- **MSSA Bacteremia/Endocarditis:** Treated with vancomycin, pip/tazo, then switched to gentamicin, rifampin, and nafcillin. TEE showed small vegetation; not a surgical candidate.
+- **Poor Dentition:** Teeth extraction performed; needs outpatient dental care.
+- **Possible UTI:** E. Coli covered by gentamicin.
+- **Chest Pain:** Resolved; CTA negative for dissection.
+- **Prosthetic Mitral Valve:** Managed with warfarin, therapeutic INR achieved.
+- **Anxiety:** Managed with lorazepam.
+- **Pain:** Managed with low-dose morphine.
+- **Headache:** Likely due to fever; normal head CT and MRI.
+- **Anemia:** Managed with PRBC transfusion; iron studies unrevealing.
+
+**Medications on Admission:**
+- Fosamax, Flonase, Metoprolol, Simvastatin, Warfarin
+
+**Discharge Medications:**
+1. Alendronate 70 mg weekly
+2. Flonase 50 mcg daily
+3. Metoprolol Tartrate 25 mg BID
+4. Warfarin 5 mg daily
+5. Simvastatin 20 mg daily
+6. Docusate Sodium 100 mg BID
+7. Acetaminophen 325 mg Q6H PRN
+8. Ranitidine 150 mg BID
+9. Aspirin 81 mg daily
+10. Lorazepam 0.5 mg Q6H PRN
+11. Morphine 15 mg Q6H PRN
+12. Calcium Carbonate 500 mg BID
+13. Sodium Chloride 0.65% nasal spray QID PRN
+14. Senna 8.6 mg BID PRN
+15. Bisacodyl 5 mg daily
+16. Loperamide 2 mg QID PRN
+17. Sodium Chloride 0.9% IV flush Q8H PRN
+18. Heparin flush 10 units/ml PRN
+19. Rifampin 300 mg Q12H
+20. Nafcillin 2 g IV Q4H
+21. Gentamicin 60 mg IV Q12H
+
+**Discharge Disposition:**
+- Extended Care Facility
+
+**Final Diagnosis:**
+- Bacteremia
+- Endocarditis
+
+**Discharge Condition:**
+- Mental Status: Clear and coherent
+- Level of Consciousness: Alert and interactive
+- Activity Status: Ambulatory - Independent
+
+**Discharge Instructions:**
+- Continue all home medications as prescribed.
+- Follow up with outpatient transesophageal echocardiogram and weekly lab work.
+- Maintain all medical appointments.
+
+**Follow-up Instructions:**
+- [Redacted]

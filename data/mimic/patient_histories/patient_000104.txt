@@ -1,0 +1,279 @@
+Patient ID: 104
+
+Clinical History & Examination:
+Name:  ___                     Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: SURGERY
+ 
+Allergies: 
+ACE Inhibitors / sertraline
+ 
+Attending: ___.
+ 
+Chief Complaint:
+Carotid body tumor
+ 
+Major Surgical or Invasive Procedure:
+Excision of right carotid body tumor
+
+ 
+History of Present Illness:
+This is a woman with a 3-cm right carotid body tumor who 
+underwent coil embolization of the feeding external carotid 
+branches yesterday and presents now for resection.
+ 
+Past Medical History:
+PMHx: carotid body tumor, HTN, depression, dizziness, DM, HLD, 
+arthritis, obesity, hip/lower leg fx, R wrist fx
+PSHx: gastric bypass, repair L hip/lower leg/R arm
+ 
+Social History:
+___
+Family History:
+not illicited 
+ 
+Physical Exam:
+Discharge physical exam:
+AVSS
+A&Ox3
+HEENT: CN2-12 intact, appropriate, face symmetric, neck soft and 
+without hematoma, drain removed prior to d/c
+Abd soft NTND
+Ext warm, b/l p/p/p/p, ___ strength symmetric
+ 
+Pertinent Results:
+___ 05:51PM   GLUCOSE-141* UREA N-9 CREAT-0.4 SODIUM-128* 
+POTASSIUM-3.3 CHLORIDE-92* TOTAL CO2-23 ANION GAP-16
+___ 05:51PM   estGFR-Using this
+___ 05:51PM   CALCIUM-7.5* MAGNESIUM-1.3*
+___ 05:51PM   HCT-27.3*
+___ 05:51PM   ___ PTT-46.3* ___
+ 
+Brief Hospital Course:
+Mrs. ___ is a ___ year old female with a right carotid body 
+tumor who was admitted to the ___ 
+___ on ___. The patient was taken to the endovascular 
+suite and underwent angioembolization of her tumor. For details 
+of the procedure, please see the surgeon's operative note. Pt 
+tolerated the procedure well without complications and was 
+brought to the post-anesthesia care unit in stable condition. 
+She subsequently underwent resection of right carotid body 
+tumor, with preservation of the internal and external carotid 
+arteries and facial nerve monitoring on ___. After a brief 
+stay, pt was transferred to the vascular surgery floor where she 
+remained through the rest of the hospitalization.
+
+Post-operatively, she did well without any groin swelling nor 
+facial or other neuro deficits. She remained neurologically 
+intact throughout her hospitalization.  She had a right JP drain 
+below her incision to monitor drainage which initially was 
+sanguineous but soon became sero-sanguineous. By POD 4 the 
+draining volume had decreased to less than 30mL per day and the 
+drain was removed. 
+
+She was able to tolerate a regular diet, get out of bed and 
+ambulate without assistance, void without issues, and pain was 
+controlled on oral medications alone. She was deemed ready for 
+discharge, and was given the appropriate discharge and follow-up 
+instructions.
+ 
+Medications on Admission:
+The Preadmission Medication list may be inaccurate and requires 
+futher investigation.
+1. Fluticasone Propionate NASAL Dose is Unknown  NU Frequency is 
+Unknown 
+2. Gabapentin 100 mg PO BID:PRN pain 
+3. MetFORMIN (Glucophage) 850 mg PO BID 
+4. Omeprazole 20 mg PO DAILY 
+5. Pravastatin 40 mg PO QPM 
+6. Ranitidine 300 mg PO BID 
+7. Sucralfate 1 gm PO QID 
+8. Aspirin 81 mg PO DAILY 
+9. Vitamin D Dose is Unknown  PO Frequency is Unknown 
+10. Cyanocobalamin Dose is Unknown  PO Frequency is Unknown 
+11. Multivitamins 1 TAB PO DAILY 
+12. NPH 40 Units Breakfast
+
+ 
+Discharge Medications:
+1. Aspirin 81 mg PO DAILY 
+2. MetFORMIN (Glucophage) 850 mg PO BID 
+3. Omeprazole 20 mg PO DAILY 
+4. Ranitidine 300 mg PO BID 
+5. Sucralfate 1 gm PO QID 
+6. Acetaminophen 650 mg PO Q4H:PRN pain, fever 
+7. Docusate Sodium 100 mg PO BID 
+8. OxycoDONE (Immediate Release)  ___ mg PO Q4H:PRN pain 
+RX *oxycodone 5 mg 1 tablet(s) by mouth q4hrs Disp #*20 Tablet 
+Refills:*0
+9. Senna 8.6 mg PO BID:PRN constipation 
+10. Cyanocobalamin 50 mcg PO DAILY 
+11. Fluticasone Propionate NASAL 1 SPRY NU DAILY 
+12. Gabapentin 100 mg PO BID:PRN pain 
+13. Multivitamins 1 TAB PO DAILY 
+14. Pravastatin 40 mg PO QPM 
+15. Vitamin D 1000 UNIT PO DAILY 
+16. NPH 40 Units Breakfast
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+Carotid body tumor
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+ 
+Discharge Instructions:
+Division of Vascular and Endovascular Surgery
+Carotid Body Surgery Discharge Instructions
+
+WHAT TO EXPECT:
+
+1. Surgical Incision:
+It is normal to have some swelling and feel a firm ridge along 
+the incision
+Your incision may be slightly red and raised, it may feel 
+irritated from the staples
+2. You may have a sore throat and/or mild hoarseness
+Try warm tea, throat lozenges or cool/cold beverages 
+3. You may have a mild headache, especially on the side of your 
+surgery
+Try ibuprofen, acetaminophen, or your discharge pain 
+medication
+If headache worsens, is associated with visual changes or 
+lasts longer than 2 hours- call vascular surgeons office
+4. It is normal to feel tired, this will last for ___ weeks 
+You should get up out of bed every day and gradually increase 
+your activity each day 
+You may walk and you may go up and down stairs 
+Increase your activities as you can tolerate- do not do too 
+much right away!
+5. It is normal to have a decreased appetite, your appetite will 
+return with time 
+You will probably lose your taste for food and lose some 
+weight 
+Eat small frequent meals
+It is important to eat nutritious food options (high fiber, 
+lean meats, vegetables/fruits, low fat, low cholesterol) to 
+maintain your strength and assist in wound healing
+To avoid constipation: eat a high fiber diet and use stool 
+softener while taking pain medication
+
+MEDICATION:
+Take all of your medications as prescribed in your discharge 
+ACTIVITIES:
+
+No driving until post-op visit and you are no longer taking 
+pain medications
+No excessive head turning, lifting, pushing or pulling 
+(greater than 5 lbs) until your post op visit
+You may shower (no direct spray on incision, let the soapy 
+water run over incision, rinse and pat dry)
+Your incision may be left uncovered, unless you have small 
+amounts of drainage from the wound, then place a dry dressing 
+over the area
+
+CALL THE OFFICE FOR: ___
+
+Changes in vision (loss of vision, blurring, double vision, 
+half vision)
+Slurring of speech or difficulty finding correct words to use
+Severe headache or worsening headache not controlled by pain 
+medication
+A sudden change in the ability to move or use your arm or leg 
+or the ability to feel your arm or leg
+Trouble swallowing, breathing, or talking
+Temperature greater than 101.5F for 24 hours
+Bleeding, new or increased drainage from incision or white, 
+yellow or green drainage from incisions
+
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Female
+- **Service:** Surgery
+- **Attending:** [Redacted]
+
+**Admission and Discharge:**
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Carotid body tumor
+
+**Major Procedure:**
+- Excision of right carotid body tumor
+
+**History of Present Illness:**
+- 3-cm right carotid body tumor, underwent coil embolization of feeding external carotid branches prior to resection.
+
+**Past Medical History:**
+- Carotid body tumor, hypertension, depression, dizziness, diabetes mellitus, hyperlipidemia, arthritis, obesity, hip/lower leg fracture, right wrist fracture.
+- Previous surgeries: gastric bypass, repair of left hip/lower leg/right arm.
+
+**Physical Exam:**
+- Vital signs stable, alert and oriented x3, cranial nerves 2-12 intact, no hematoma, drain removed, abdomen soft, extremities warm with symmetric strength.
+
+**Pertinent Results:**
+- Glucose: 141*, Sodium: 128*, Chloride: 92*, Calcium: 7.5*, Magnesium: 1.3*, Hematocrit: 27.3*, PTT: 46.3*
+
+**Hospital Course:**
+- Admitted for resection of right carotid body tumor after successful angioembolization. Post-op course was uneventful with no neuro deficits. Drain removed by POD 4. Patient tolerated regular diet, ambulated independently, and had controlled pain on oral medications.
+
+**Medications on Admission:**
+- Fluticasone Propionate, Gabapentin, Metformin, Omeprazole, Pravastatin, Ranitidine, Sucralfate, Aspirin, Vitamin D, Cyanocobalamin, Multivitamins, NPH insulin.
+
+**Discharge Medications:**
+1. Aspirin 81 mg daily
+2. Metformin 850 mg BID
+3. Omeprazole 20 mg daily
+4. Ranitidine 300 mg BID
+5. Sucralfate 1 gm QID
+6. Acetaminophen 650 mg Q4H PRN
+7. Docusate Sodium 100 mg BID
+8. Oxycodone 5 mg Q4H PRN
+9. Senna 8.6 mg BID PRN
+10. Cyanocobalamin 50 mcg daily
+11. Fluticasone Propionate nasal spray daily
+12. Gabapentin 100 mg BID PRN
+13. Multivitamins daily
+14. Pravastatin 40 mg QPM
+15. Vitamin D 1000 units daily
+16. NPH insulin 40 units at breakfast
+
+**Discharge Disposition:**
+- Home
+
+**Discharge Diagnosis:**
+- Carotid body tumor
+
+**Discharge Condition:**
+- Clear and coherent mental status, alert and interactive, ambulatory and independent.
+
+**Discharge Instructions:**
+- **Incision Care:** Expect some swelling and redness. Use warm tea, throat lozenges, or cool beverages for sore throat. Manage mild headaches with ibuprofen or acetaminophen.
+- **Activity:** Gradually increase activity, avoid excessive head movements, lifting, or driving until post-op visit.
+- **Diet:** Eat small, frequent, nutritious meals to aid recovery and prevent constipation.
+- **Medications:** Take all prescribed medications.
+- **When to Call:** Vision changes, speech difficulties, severe headaches, movement issues, trouble swallowing/breathing, fever >101.5°F, or unusual drainage from incision.
+
+**Follow-up Instructions:**
+- [Redacted]

@@ -1,0 +1,317 @@
+Patient ID: 151
+
+Clinical History & Examination:
+Name:  ___                     Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: CARDIOTHORACIC
+ 
+Allergies: 
+Patient recorded as having No Known Allergies to Drugs
+ 
+Attending: ___.
+ 
+Chief Complaint:
+Syncope
+ 
+Major Surgical or Invasive Procedure:
+___ Aortic Valve Replacement (25mm ___ Porcine valve)
+
+ 
+History of Present Illness:
+___ y/o female with know aortic stenosis who experienced a 
+syncopal episode in ___. Otherwise she is relatively 
+asymptomatic with mild dyspnea on exertion. Last echo revealed 
+severe AS with ___ 0.5 cm2 and now presents for surgery.
+ 
+Past Medical History:
+Aortic Stenosis, Hypertension, Hypercholesterolemia, Diabetes 
+Mellitus, Dementia, Lung nodule, s/p Cholecystectomy
+ 
+Social History:
+___
+Family History:
+Denies premature CAD.
+ 
+Physical Exam:
+Gen: WDWN male in NAD, poor historian
+Skin: Chronic venous stasis BLE
+HEENT: EOMI, PERRL, NCAT
+Neck: Supple, FROM, -JVD, Trans. murmur vs. carotid bruit
+Chest: CTAB -w/r/r
+Heart: RRR ___ SEM
+Abd: Soft, NT/ND +BS
+Ext: Warm, trace edema, -varicosities
+Neuro: Grossly intact w/ some difficulty following instructions
+ 
+Pertinent Results:
+___ Echo: Pre bypass: The left atrium is normal in size. A 
+definite thrombus is seen in the left atrial appendage. No 
+atrial septal defect is seen by 2D or color Doppler. Left 
+ventricular wall thicknesses and cavity size are normal. 
+Regional left ventricular wall motion is normal. Overall left 
+ventricular systolic function is normal (LVEF>55%). Right 
+ventricular chamber size and free wall motion are normal. There 
+are complex (>4mm) atheroma in the ascending aorta. The aortic 
+arch is mildly dilated. There are complex (>4mm) atheroma in the 
+aortic arch. The descending thoracic aorta is mildly dilated. 
+There are complex (>4mm), mobile atheroma in the descending 
+thoracic aorta. There are three aortic valve leaflets. The 
+aortic valve leaflets are severely thickened/deformed. There is 
+moderate to severe aortic valve stenosis (area 0.8-1.0cm2). Mild 
+(1+) aortic regurgitation is seen. The mitral valve leaflets are 
+mildly thickened. Mild to moderate (___) mitral regurgitation 
+is seen. There is no pericardial effusion. Post bypass: Patient 
+is AV paced, on no drips. Perserved biventricular function. LVEF 
+>55%. Septal motion is dyskinetic, c/w v pacing. A bioprosthetic 
+arotic valve is seen and well seated. No AI. Peak gradients 37, 
+mean 20 mm hg with Cardiac output 7 lpm, peak 18, mean 6 mm Hg 
+with cardiac output 5 lpm. No paravalvular leaks on 
+bioprosthesis. Left atrial appendage is poorly seen now, but is 
+still suspicious for the presence of a clot. Mitral 
+regurgitation is now 1+. Aortic contours intact. Remaining exam 
+is unchanged. All findings discussed with the surgeons at the 
+time of each exam.  
+
+___ 11:23AM BLOOD WBC-3.0*# RBC-3.12*# Hgb-9.4*# Hct-26.8*# 
+MCV-86 MCH-30.2 MCHC-35.1* RDW-14.7 Plt ___
+___ 05:10AM BLOOD WBC-10.2 RBC-2.97* Hgb-9.0* Hct-25.7* 
+MCV-86 MCH-30.1 MCHC-35.0 RDW-14.7 Plt ___
+___ 11:23AM BLOOD ___ PTT-33.9 ___
+___ 01:12PM BLOOD ___ PTT-39.6* ___
+___ 12:43PM BLOOD UreaN-22* Creat-0.9 Cl-110* HCO3-28
+___ 05:10AM BLOOD Glucose-74 UreaN-23* Creat-0.7 Na-137 
+K-3.2* Cl-98 HCO3-32 AnGap-10
+___ 08:23AM BLOOD Glucose-98 Lactate-0.9 Na-140 K-4.1 
+Cl-101
+RADIOLOGY  Final Report
+
+CHEST (PA & LAT)  ___ 12:02 ___
+
+CHEST (PA & LAT)
+
+Reason: eval for pleural effusions 
+
+UNDERLYING MEDICAL CONDITION:
+___ year old man s/p AVR 
+REASON FOR THIS EXAMINATION:
+eval for pleural effusions 
+HISTORY: Pleural effusion.
+
+Three radiographs of the chest demonstrate a right-sided pleural 
+effusion. The left costophrenic angle is excluded. The patient 
+is status post median sternotomy. Three markers from a 
+non-radiopaque cardiac prosthetic valve remain unchanged in 
+position compared with ___. No pneumothorax is evident. No 
+consolidation is seen. Increased opacity projecting over the 
+right apex and right lung base are less conspicuous than seen on 
+the previous study.
+
+IMPRESSION:
+
+Persistent right-sided pleural effusion.
+
+Persistent right basilar atelectasis. Patchy airspace opacity 
+projecting over the right upper lung is less typical for 
+atelectasis. Diagnostic considerations would include pneumonia 
+as well.
+
+___. ___: SAT ___ 2:04 ___
+
+___ 07:35AM BLOOD WBC-7.5 RBC-2.86* Hgb-8.6* Hct-25.3* 
+MCV-88 MCH-30.0 MCHC-33.9 RDW-14.8 Plt ___
+___ 06:10AM BLOOD ___ PTT-30.3 ___
+___ 07:35AM BLOOD Glucose-79 UreaN-20 Creat-0.9 Na-139 
+K-3.7 Cl-102 HCO3-30 AnGap-11
+ 
+Brief Hospital Course:
+Mr. ___ was a same day admit after undergoing pre-operative 
+work-up as an outpatient. On day of admission he was brought 
+directly to the operating room where he underwent an aortic 
+valve replacement. Please see operative report for surgical 
+details. Following surgery he was transferred to the CVICU for 
+invasive monitoring in stable condition. Within 24 hours he was 
+weaned from sedation, awoke neurologically intact and extubated. 
+On post-op day one he was started on usual post-op medications 
+but beta blockers were held due to junctional rhythm. Later on 
+this day he appeared to be doing well and was transferred to the 
+telemetry floor for further care. On post-op day two his chest 
+tubes and epicardial pacing wires were removed. On post-op day 
+three his rhythm between atrial fibrillation and AV-block and 
+was therefor started on Coumadin. He continued to make good 
+progress and worked with physical therapy for strength and 
+mobility. On ___ he was discharged home with ___ services 
+and the appropriate follow-up appointments. Dr. ___ will follow 
+INR and adjust Coumadin.
+ 
+Medications on Admission:
+Lexapro 20mg qd, Lipitor 20mg qd, Quinapril 20mg qd, HCTZ 12.5mg 
+qd, Zetia 10mg qd, Aspirin 325mg qd, Aricept 10mg qd, Trazadone, 
+NPH Insulin
+ 
+Discharge Medications:
+1. Aspirin 81 mg Tablet, Delayed Release (E.C.) Sig: One (1) 
+Tablet, Delayed Release (E.C.) PO DAILY (Daily).
+Disp:*30 Tablet, Delayed Release (E.C.)(s)* Refills:*0*
+2. Atorvastatin 20 mg Tablet Sig: One (1) Tablet PO DAILY 
+(Daily).
+Disp:*30 Tablet(s)* Refills:*0*
+3. Docusate Sodium 100 mg Capsule Sig: One (1) Capsule PO BID (2 
+times a day).
+Disp:*60 Capsule(s)* Refills:*0*
+4. Ezetimibe 10 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*0*
+5. Ranitidine HCl 150 mg Tablet Sig: One (1) Tablet PO once a 
+day.
+Disp:*30 Tablet(s)* Refills:*0*
+6. Lexapro 20 mg Tablet Sig: One (1) Tablet PO once a day.
+Disp:*30 Tablet(s)* Refills:*0*
+7. Metoprolol Tartrate 25 mg Tablet Sig: One (1) Tablet PO BID 
+(2 times a day).
+Disp:*60 Tablet(s)* Refills:*0*
+8. Aricept 10 mg Tablet Sig: One (1) Tablet PO once a day.
+Disp:*30 Tablet(s)* Refills:*0*
+9. Furosemide 20 mg Tablet Sig: One (1) Tablet PO once a day for 
+7 days.
+Disp:*7 Tablet(s)* Refills:*0*
+10. Insulin NPH & Regular Human 100 unit/mL (70-30) Suspension 
+Sig: ___ (38) units Subcutaneous once a day: please 
+take in am before breakfast.
+Disp:*qs qs* Refills:*2*
+11. Insulin NPH & Regular Human 100 unit/mL (70-30) Suspension 
+Sig: ___ (28) units Subcutaneous once a day: please 
+take before dinner.
+Disp:*qs qs* Refills:*2*
+12. Quinapril 20 mg Tablet Sig: One (1) Tablet PO once a day.
+Disp:*30 Tablet(s)* Refills:*0*
+
+ 
+Discharge Disposition:
+Home With Service
+ 
+Facility:
+___
+ 
+Discharge Diagnosis:
+Aortic Stenosis s/p Aortic Valve Replacement
+PMH: Hypertension, Hypercholesterolemia, Diabetes Mellitus, 
+Dementia, Lung nodule, s/p Cholecystectomy
+
+Post-operative Atrial Fibrillation
+
+ 
+Discharge Condition:
+Good
+
+ 
+Discharge Instructions:
+Please shower daily including washing incisions, no baths or 
+swimming 
+Monitor wounds for infection - redness, drainage, or increased 
+pain 
+Report any fever greater than 101 
+Report any weight gain of greater than 2 pounds in 24 hours or 5 
+pounds in a week 
+No creams, lotions, powders, or ointments to incisions 
+No driving for approximately one month 
+No lifting more than 10 pounds for 10 weeks 
+Please call with any questions or concerns ___
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Male
+- **Service:** Cardiothoracic
+- **Attending:** [Redacted]
+- **Allergies:** No known drug allergies
+
+**Admission and Discharge:**
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Syncope
+
+**Major Surgical Procedure:**
+- Aortic Valve Replacement (25mm Porcine valve)
+
+**History of Present Illness:**
+- [Redacted] y/o male with known aortic stenosis, experienced a syncopal episode. Mild dyspnea on exertion. Severe AS with 0.5 cm² area, presented for surgery.
+
+**Past Medical History:**
+- Aortic Stenosis, Hypertension, Hypercholesterolemia, Diabetes Mellitus, Dementia, Lung nodule, s/p Cholecystectomy
+
+**Social History:**
+- [Redacted]
+
+**Family History:**
+- Denies premature CAD
+
+**Physical Exam:**
+- General: WDWN male, NAD, poor historian
+- Skin: Chronic venous stasis BLE
+- HEENT: EOMI, PERRL, NCAT
+- Neck: Supple, FROM, -JVD, Trans. murmur vs. carotid bruit
+- Chest: CTAB -w/r/r
+- Heart: RRR, SEM
+- Abdomen: Soft, NT/ND, +BS
+- Extremities: Warm, trace edema, -varicosities
+- Neuro: Grossly intact, some difficulty following instructions
+
+**Pertinent Results:**
+- Echo: Severe aortic valve stenosis (0.8-1.0 cm²), mild aortic regurgitation, mild to moderate mitral regurgitation, complex atheroma in aorta, preserved biventricular function post-bypass, bioprosthetic aortic valve well-seated, no paravalvular leaks.
+- Blood Tests: Anemia (Hgb 8.6-9.4), mild renal impairment (UreaN 20-23), electrolytes within normal limits.
+- Radiology: Persistent right-sided pleural effusion, right basilar atelectasis, possible pneumonia.
+
+**Brief Hospital Course:**
+- Admitted same day for aortic valve replacement. Post-op, transferred to CVICU, extubated within 24 hours. Beta blockers held due to junctional rhythm. Transferred to telemetry on post-op day one. Chest tubes and pacing wires removed on post-op day two. Developed atrial fibrillation and AV-block, started on Coumadin. Discharged home with services and follow-up appointments.
+
+**Medications on Admission:**
+- Lexapro, Lipitor, Quinapril, HCTZ, Zetia, Aspirin, Aricept, Trazadone, NPH Insulin
+
+**Discharge Medications:**
+1. Aspirin 81 mg daily
+2. Atorvastatin 20 mg daily
+3. Docusate Sodium 100 mg BID
+4. Ezetimibe 10 mg daily
+5. Ranitidine 150 mg daily
+6. Lexapro 20 mg daily
+7. Metoprolol Tartrate 25 mg BID
+8. Aricept 10 mg daily
+9. Furosemide 20 mg daily for 7 days
+10. Insulin NPH & Regular Human 100 unit/mL (70-30) AM and PM doses
+11. Quinapril 20 mg daily
+
+**Discharge Disposition:**
+- Home with services
+
+**Discharge Diagnosis:**
+- Aortic Stenosis s/p Aortic Valve Replacement
+- PMH: Hypertension, Hypercholesterolemia, Diabetes Mellitus, Dementia, Lung nodule, s/p Cholecystectomy
+- Post-operative Atrial Fibrillation
+
+**Discharge Condition:**
+- Good
+
+**Discharge Instructions:**
+- Shower daily, no baths/swimming
+- Monitor wounds for infection
+- Report fever >101°F
+- Report weight gain >2 lbs in 24 hours or 5 lbs in a week
+- No creams/lotions on incisions
+- No driving for one month
+- No lifting >10 lbs for 10 weeks
+- Contact with any questions or concerns
+
+**Follow-up Instructions:**
+- [Redacted]

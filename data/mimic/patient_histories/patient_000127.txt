@@ -1,0 +1,425 @@
+Patient ID: 127
+
+Clinical History & Examination:
+Name:  ___                Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: PSYCHIATRY
+ 
+Allergies: 
+No Known Allergies / Adverse Drug Reactions
+ 
+Attending: ___.
+ 
+Chief Complaint:
+"I need to get my life on track"
+ 
+Major Surgical or Invasive Procedure:
+defer
+ 
+History of Present Illness:
+___ Caucasian male with reported history of bipolar disorder,
+anxiety, ADD, and alcohol dependence self-presented to ED s/p
+ingestion 1 liter of vodka and 15 seroquel tabs (100mg). Pt
+denies suicide attempt and says ingestion was an effort to
+relieve anxiety. Pt was released from jail in ___ and has
+since struggled to receive psychiatric/substance abuse 
+treatment.
+He reports drinking ___ liters of vodka daily for the last two
+weeks and was at this ED on ___ with similar presentation. Last
+drink was evening of ___ He was supposed to start Arbour/HRI 
+PHP
+yesterday but felt this level of care was insufficient, given 
+his
+level of depression and anxiety and inability to stay away from
+alcohol when not supervised. At pt's initial intake with a
+psychiatrist at the ___, he was given prescriptions for 
+Seroquel,
+Prozac, trileptal, and buspirone. Patient reports that during
+incarceration, he was taking Prozac, Seroquel, mirtazapine,
+eleval, trileptal, buspar, and trazodone but was released with
+prescriptions for these medications.
+
+When pt presented to the Emergency department yesterday, he
+reported having visual and auditory hallucinations and 
+difficulty
+thinking and speaking clearly. Over the course of his stay in 
+the
+ED, his symptoms improved slightly, and upon examination this
+evening, his speech and thought had regained some clarity. He
+continued to feel quite anxious but was calmed by the news of 
+his
+admission to the inpatient unit. Pt continued to deny any 
+current
+or previous SI or HI and reported that he was no longer having
+visual or auditory hallucinations or paranoia. He continues to 
+be
+very concerned and anxious about his emotional instability,
+tendency towards alcohol/prescription medical abuse, and lack of
+social and financial supports but does not know how to get back
+on track.
+ 
+Past Medical History:
+Psychiatric Hx: 
+Diagnosed with bipolar disorder, anxiety, ADD, and alcohol
+dependence.
+Hospitalized in ___ ED ___, intake at ___/HRI PHP 
+___,
+CCS ___ from ___ ___ months ago,
+and ___ ___. More than 10 detoxes at CAB in
+___ and ___.
+Patient previously in care of psychiatrist Dr. ___ at
+___ but has not seen in over a year. 
+Medication/ECT trials: Seroquel, Elavil, Zoloft and Ritalin,
+concerta, Adderall, vivance and straterra for ADD as child. 
+Self-Injury: Hx of OD on ___ and last night but denies
+suicide attempt.
+Access to weapons: Denies.
+
+Medical Hx:
+Abdominal hernia s/p surgery.
+Left hip fracture s/p surgical rod replacement.
+ 
+Social History:
+___
+Family History:
+Brother with depression, maternal grandmother and uncle with
+alcoholism
+
+ 
+Physical Exam:
+Per Dr. ___ on admission on ___:
+PE:
+General: Well-nourished, in no distress.
+HEENT: Normocephalic. PERRL, EOMI. Oropharynx clear.
+Neck: Supple, trachea midline.  No adenopathy or thyromegaly.
+Back: No significant deformity, no focal tenderness.
+Lungs: Clear to auscultation; no crackles or wheezes.
+CV: Regular rate and rhythm; no murmurs/rubs/gallops
+Abdomen: Positive bowel sounds. Firmly distended. Slightly 
+tender
+to deep palpation in LLQ. No rebound tenderness, guarding, or
+organomegaly.
+Extremities: No clubbing, cyanosis, or edema.
+Skin: Warm and dry, no rash or significant lesions.
+Neurological:
+  *Cranial Nerves-
+       I: Not tested
+       II: Pupils equally round and reactive to light
+bilaterally. 
+      III, IV, VI: Extraocular movements intact bilaterally
+without
+nystagmus.
+      V, VII: Facial strength and sensation intact and 
+symmetric.
+      VIII: Hearing intact to voice.
+      IX, X: Palatal elevation symmetrical.
+      XI: Sternocleidomastoid and trapezius normal bilaterally.
+      XII: Tongue midline without fasciculations.
+  *Motor- Normal bulk and tone bilaterally.
+Strength full power ___ throughout. No pronator drift. 
+Gait: Wide-based. Limp favoring right leg. Difficulty with
+heel-toe walk.
+  *Sensation- Intact to light touch.
+  *Coordination- Normal on finger-nose-finger
+
+ 
+Pertinent Results:
+___ 02:13PM URINE  HOURS-RANDOM
+___ 02:13PM URINE  bnzodzpn-POS barbitrt-NEG opiates-NEG 
+cocaine-NEG amphetmn-NEG mthdone-NEG
+___ 06:35AM   GLUCOSE-108* UREA N-14 CREAT-0.7 SODIUM-138 
+POTASSIUM-3.7 CHLORIDE-104 TOTAL CO2-28 ANION GAP-10
+___ 06:35AM   estGFR-Using this
+___ 06:35AM   ALT(SGPT)-18 AST(SGOT)-19 ALK PHOS-90 TOT 
+BILI-0.4
+___ 06:35AM   LIPASE-47
+___ 06:35AM   CALCIUM-8.5 PHOSPHATE-3.4 MAGNESIUM-2.0
+___ 06:35AM   VIT B12-314 FOLATE-10.8
+___ 06:35AM   TSH-2.2
+___ 06:35AM   HBs Ab-POSITIVE
+___ 06:35AM   ASA-NEG ETHANOL-NEG ACETMNPHN-NEG 
+bnzodzpn-NEG barbitrt-NEG tricyclic-NEG
+___ 06:35AM   HCV Ab-NEGATIVE
+___ 06:35AM   WBC-5.9 RBC-3.67* HGB-12.0* HCT-35.6* MCV-97 
+MCH-32.8* MCHC-33.8 RDW-12.6
+___ 06:35AM   NEUTS-61.5 ___ MONOS-5.7 EOS-2.1 
+BASOS-1.0
+___ 06:35AM   PLT COUNT-229
+ 
+Brief Hospital Course:
+#) PSYCHIATRIC
+
+1.  Alcohol dependence
+Pt reported symptoms/hx of high tolerance, withdrawal, extra 
+time spent seeking out (described 'dine and dash' at restaurants 
+to obtain liquor), use despite rec difficulties (parents/friends 
+have estranged themselves ___ pt's
+substance use), failure to be able to cut back (described 
+immediate relapse after last hospitalization).  
+
+We initiatiated treatment with Naltrexone and the pt was 
+discharged on 50mg oral qday to help with alcohol cravings.  We 
+discussed strategies to help maintain sobriety and pt. attested 
+that the found regular AA attendance with a sponsor most 
+helpful; we have encouraged that participate in AA extensively 
+after discharge in addition to attend the ___ program 
+for sobriety.
+
+2.  SIMD
+The pt has reported being given a diagnosis of bipolar d/o and 
+depression in the past.  We discussed this at length with him, 
+and he shared that since age ___ he has been consuming a heavy 
+quantity of alcohol.  The pt has experienced both 'manic' and 
+'depressive' sx in the past but those were in the context of 
+etoh or cocaine intake.  Therefore, we did not believe the pt 
+has a primary mood d/o and we encouraged him to gain sobriety 
+and continue to f/u for assessments of his mood.  At the pt's 
+insistence, we continued w/ his home med of Trileptal during the 
+admission, but we would again recommend that outpt team consider 
+tapering this down as the pt's diagnosis is solidified.
+
+3.  Antisocial Traits
+The pt exhibits many traits c/w antisocial personality.  He has 
+a long h/o criminal activity and per family, lacks any remorse 
+for his actions.  Pt is impulsive, reckless, and has caused his 
+friends/family to estrange themselves from his life.  
+
+#) MEDICAL
+
+1.  Alcohol withdrawal
+Given pt's long history of alcohol dependence, and his previous 
+history of delerium tremens including one grand mal seizure in 
+the past, we treated this pt with a CIWA scale for administering 
+diazepam, and added in a standing diazepam dosage in light of 
+pt's elevations in blood pressure and heart rate.  We were able 
+to discontinue to CIWA scale by ___ and started a successful 
+diazepam taper which concluded on ___.
+
+2.  Abdominal pain
+Pt c/o ___ pain on the unit and was consulted on by internal 
+medicine who opined that he had a benign exam, normal ___ 
+x-ray, and no further w/u was necessary. 
+
+#) SOCIAL/GROUPS/MILIEU
+
+1.  Groups
+The pt attended groups on the unit and was observed to be 
+euthymic.  He participated in the education/coping groups and 
+often cited his background in psychology as an area that he felt 
+accomplished in and hoped to find gainful employment someday 
+again.
+
+2.  Milieu
+The pt was cooperative with peers in the milieu.  He was 
+observed to be calm and euthymic.  There were no problems with 
+aggression or lack of cooperation.
+
+3.  Family Contacts
+The pt's mother spoke with our LICSW and shared that he has a 
+very long h/o continuous etoh use and that he is now estranged 
+from most family and friends.  Mother reported that the family 
+would not assist pt w/ housing due to his frequent relapses and 
+criminal behaviors.  
+The family agreed that pt's main problem is etoh dependence.  
+There were no safety concerns reported.  Family were contacted 
+on date of d/c to inform them that pt is going to ___ House 
+for rehab.
+
+#) LEGAL
+Pt came in on a conditional voluntary basis.  He signed a 3-day 
+notice on ___.
+
+#) RISK ASSESSMENT
+Mr. ___ has a low imminent risk of harm to himself/others at 
+this time.  He has not been suicidal nor homicidal throughout 
+this hospital stay or in the immediate time preceeding his 
+admssion.  
+Mr. ___ is currently motivated for sobriety and agrees to 
+transition to an extended care facility for rehab from this 
+hospital.  The pt is nevertheless a high chronic risk for 
+relapse on etoh which could inadvertantly lead to serious harm.  
+To mitigate this risk we successfully detoxed him during this 
+admission, prescribed naltrexone to reduce cravings, gave much 
+psychoeducation about the risks of etoh use, and referred him to 
+an extended care facility.
+At this time the least restrictive setting for care is 
+outpatient.
+
+ 
+Medications on Admission:
+Per Dr. ___ evaluation on ___:
+The Preadmission Medication list is accurate and complete.
+1. QUEtiapine Fumarate 100 mg PO QHS 
+2. Oxcarbazepine 300 mg PO BID 
+3. Fluoxetine 15 mg PO DAILY 
+
+ 
+Discharge Medications:
+1. FoLIC Acid 1 mg PO DAILY 
+RX *folic acid 1 mg 1 (One) tablet(s) by mouth once a day Disp 
+#*30 Tablet Refills:*0
+2. Multivitamins 1 TAB PO DAILY 
+RX *multivitamin [Chewable Multi Vitamin]   1 (One) tablet, 
+chewable(s) by mouth once a day Disp #*30 Capsule Refills:*0
+3. Thiamine 100 mg PO DAILY 
+RX *thiamine HCl 100 mg 1 (One) tablet(s) by mouth once a day 
+Disp #*30 Tablet Refills:*0
+4. naltrexone *NF* 50 mg ORAL DAILY Alcohol dependence Reason 
+for Ordering: Wish to prescribe this medication for alcohol 
+dependence for this patient, as there is no acceptable 
+substitude drug available on formulary.
+RX *naltrexone 50 mg 1 (One) tablet(s) by mouth once a day Disp 
+#*30 Tablet Refills:*0
+5. Oxcarbazepine 300 mg PO BID 
+RX *oxcarbazepine 300 mg 1 (One) tablet(s) by mouth twice a day 
+Disp #*60 Tablet Refills:*0
+
+ 
+Discharge Disposition:
+Extended Care
+ 
+Discharge Diagnosis:
+AXIS I
+etoh dependence
+h/o cocaine dependence in remission
+
+AXIS II
+antisocial traits
+
+ 
+Discharge Condition:
+Good
+Stable
+Pt is dressed casually and makes fair eye contact w/ the team.  
+He is 'fine' in mood and affect is constricted yet appears mood 
+congruent.  His speech is normal - fluent, reg rate/vol/tone.  
+He has no perceptual disturbances, thoughts are linear/organized 
+and he lacks delusions/ruminations.  Pt has no 
+suicidal/homicidal thoughts.  His insight/judgment are currently 
+fair.  Pt's cognition is intact.  He is alert and oriented x3, 
+recall for short/long-term are fair, he can perform tasks of 
+executive function and is able to abstract think.
+
+ 
+Discharge Instructions:
+Please avoid abusing alcohol and any drugs--whether prescription 
+drugs or illegal drugs--as this can further worsen your medical 
+and psychiatric illnesses.
+
+Dear Mr. ___,
+You were admitted for treatment of etoh dependence and were 
+placed on a valium taper and CIWA protocol for safe withdrawal.
+During your hospital stay we monitored you for safety and 
+administered multivitamins and other medications.
+You were safe throughout the duration of your admission and you 
+are now ready for discharge.
+It is imperative that you remain sober to avoid any future mood 
+disturbance or risk of self-harm.
+Please f/u with your referrals including ___ House and AA.  
+At ___ House you will be given appropriate psychiatric 
+follow-up.
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Male
+- **Service:** Psychiatry
+- **Attending:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+"I need to get my life on track"
+
+**History of Present Illness:**
+- Caucasian male with bipolar disorder, anxiety, ADD, and alcohol dependence.
+- Self-presented after ingesting 1 liter of vodka and 15 Seroquel tabs (100mg) to relieve anxiety.
+- Recently released from jail and struggling with psychiatric/substance abuse treatment.
+- Reports daily consumption of 1-2 liters of vodka for the past two weeks.
+- Previous similar presentation to ED.
+- Denied suicidal intent; ingestion was to relieve anxiety.
+- Experienced visual and auditory hallucinations, which improved during ED stay.
+
+**Past Medical History:**
+- Bipolar disorder, anxiety, ADD, alcohol dependence.
+- Multiple hospitalizations and detoxes.
+- Abdominal hernia surgery, left hip fracture with surgical rod replacement.
+
+**Social History:**
+- Estranged from family and friends due to substance use and criminal behavior.
+
+**Family History:**
+- Brother with depression, maternal grandmother and uncle with alcoholism.
+
+**Physical Exam:**
+- Well-nourished, no distress.
+- Clear lungs, regular heart rate, and rhythm.
+- Abdominal distension with slight tenderness.
+- Neurological exam: Intact cranial nerves, normal motor strength, wide-based gait favoring right leg.
+
+**Pertinent Results:**
+- Urine: Positive for benzodiazepines.
+- Blood tests: Slightly elevated glucose, normal liver enzymes, and electrolytes.
+- CBC: Mild anemia.
+
+**Hospital Course:**
+1. **Psychiatric:**
+   - **Alcohol Dependence:** Treated with Naltrexone 50mg daily. Encouraged AA attendance and participation in a sobriety program.
+   - **SIMD:** No primary mood disorder identified; continued Trileptal.
+   - **Antisocial Traits:** Exhibits traits consistent with antisocial personality disorder.
+
+2. **Medical:**
+   - **Alcohol Withdrawal:** Managed with CIWA scale and diazepam taper.
+   - **Abdominal Pain:** Evaluated by internal medicine; benign findings.
+
+3. **Social/Groups/Milieu:**
+   - Attended and participated in group therapy.
+   - Cooperative and calm in the milieu.
+   - Family reported long history of alcohol use and estrangement.
+
+**Legal:**
+- Admitted on a conditional voluntary basis; signed a 3-day notice.
+
+**Risk Assessment:**
+- Low imminent risk of harm; high chronic risk for alcohol relapse.
+- Detoxed successfully, prescribed Naltrexone, and referred to extended care facility.
+
+**Medications on Admission:**
+1. Quetiapine 100 mg PO QHS
+2. Oxcarbazepine 300 mg PO BID
+3. Fluoxetine 15 mg PO DAILY
+
+**Discharge Medications:**
+1. Folic Acid 1 mg PO DAILY
+2. Multivitamins 1 TAB PO DAILY
+3. Thiamine 100 mg PO DAILY
+4. Naltrexone 50 mg PO DAILY
+5. Oxcarbazepine 300 mg PO BID
+
+**Discharge Disposition:**
+- Extended Care
+
+**Discharge Diagnosis:**
+- **AXIS I:** Alcohol dependence, history of cocaine dependence in remission.
+- **AXIS II:** Antisocial traits.
+
+**Discharge Condition:**
+- Good, stable, oriented, and cooperative.
+
+**Discharge Instructions:**
+- Avoid alcohol and drugs.
+- Follow up with referrals including [Redacted] House and AA.
+
+**Follow-up Instructions:**
+- [Redacted]

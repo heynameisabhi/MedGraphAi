@@ -1,0 +1,474 @@
+Patient ID: 183
+
+Clinical History & Examination:
+Name:  ___                   Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: NEUROLOGY
+ 
+Allergies: 
+shellfish derived
+ 
+Attending: ___
+ 
+Chief Complaint:
+dizziness, gait unsteadiness
+ 
+Major Surgical or Invasive Procedure:
+None
+
+ 
+History of Present Illness:
+Ms. ___ is a ___ year old woman with history of chronic
+left ear pulsatile tinnitus of unclear etiology and GERD who
+presents with 1 day history of dizziness and gait unsteadiness,
+for whom neurology is consulted due to question of posterior
+circulation etiology. History provided by patient.
+
+Ms. ___ reports she was in her usual state of health until 4
+___ yesterday.  At that time, she got out of her car on the way
+home from work, and felt significant dizziness.  Reports that
+this started suddenly.  She describes her dizziness as a
+combination of feeling disequilibrium, off-balance, and with 
+some
+room spinning sensation.  She reported that when she tried to
+walk, it felt like she "drank 20 beers."  She struggled walking
+back into the house, but eventually was able to do so, and
+immediately went to lie down the couch.  She right on the couch
+and rested for 1 hour, and then felt back to her baseline.  Last
+night, she spent most of the night with her father who was
+hospitalized at ___ and felt fine.  During that time
+she was able to ambulate without any symptoms.
+
+The patient woke up this morning feeling in her usual state of
+health.  She got to ___ at 10 AM for a tour of the
+stadium, and felt fine walking around the park.  She had a
+breakfast sandwich and 2 beers with breakfast.  Shortly after 
+the
+game started at 1 ___, she went to the bathroom.  After standing
+for a few minutes after using the restroom, while washing her
+hands, she felt the dizziness come back.  Dizziness was similar
+to yesterday, described as a combination of disequilibrium, gait
+unsteadiness, with some room spinning component.  It was more
+severe than usual.  She sat down and put her head in her hands,
+covering her eyes.  She felt significantly nauseous but did not
+vomit.  She sat in the chair but that it did not help.  There 
+was
+no difference or change positions.  She tried to stand up, but
+was swaying back and forth, not in any particular direction, and
+unable to take steps.  EMS was called and she was transferred to
+___ emergency department for further
+evaluation.
+
+On the emergency department evaluation, vitals were notable for
+elevated blood pressures with systolic blood pressures 
+180s-190s.
+Shortly after being in triage, she took a 20 minute nap and felt
+some transient improvement, but by 5:30 ___, symptoms resumed.
+
+Currently, patient reports low-grade dizziness and room spinning
+vertigo.  When she sits upright or tries to walk, it becomes
+unbearable.  She cannot ambulate unless she has significant
+assistance, which is far from her baseline.  Her blood pressures
+continue to be elevated to 170s-180s.
+
+Of note, the patient has baseline, chronic left ear pulsatile
+tinnitus.  She reports her left ear always feels blocked.  This
+has been worked up in the past with MRI head and MRA's, which 
+she
+reports been overall unrevealing.  She believes that over the
+last day, this left ear sensation has been somewhat more
+prominent than usual.  She otherwise denies any new symptoms,
+including denying focal weakness, sensory changes, visual
+changes, difficulties understanding or expressing speech.
+
+Prior to the above, the only change to her routine is that she
+has had significant stress recently due to her father being ill
+with pneumonia.  She stayed up late last night overnight in the
+hospital caring for him.  She otherwise denies any recent
+illnesses, denies fevers/chills, denies any new or missed
+medications.
+ 
+On neuro ROS, the pt reports dizziness and gait unsteadiness. 
+Denies headache, loss of vision, blurred vision, diplopia,
+dysarthria, dysphagia. Denies difficulties producing or
+comprehending speech.  Denies focal weakness, numbness,
+parasthesiae. No bowel or bladder incontinence or retention. 
+ 
+On general review of systems, the pt reports nausea.  Denies
+recent fever or chills.  No night sweats or recent weight loss 
+or
+gain. Denies cough, shortness of breath.  Denies chest pain or
+tightness, palpitations.  Denies vomiting, diarrhea, 
+constipation
+or abdominal pain.  No recent change in bowel or bladder habits. 
+
+No dysuria.  Denies arthralgias or myalgias. Denies rash.
+
+ 
+Past Medical History:
+-Chronic pulsatile tinnitus of the left ear
+-GERD
+ 
+Social History:
+___
+Family History:
+Denies any family history of stroke or neurologic
+conditions
+ 
+Physical Exam:
+ADMISSION PHYSICAL EXAM
+=========================
+Vitals: 97.3F, heart rate ___, blood pressure 178-191/94-109, RR
+18, O2 94% RA 
+
+Orthostatic vital signs in ED: 
+Supine HR 74, BP 181/104
+Sitting HR 81, BP 178/109
+Standing HR 73, BP 180/108 
+
+General: Awake, cooperative, NAD.
+HEENT: NC/AT, no scleral icterus noted, MMM, no lesions noted in
+oropharynx
+Neck: Supple, No nuchal rigidity
+Pulmonary: Normal work of breathing
+Cardiac: RRR, warm, well-perfused
+Abdomen: soft, non-distended
+Extremities: No ___ edema.
+Skin: no rashes or lesions noted.
+ 
+Neurologic:
+-Mental Status: Alert, oriented x 3. Able to relate history
+without difficulty. Attentive, able to name ___ backward without
+difficulty. Language is fluent with intact repetition and
+comprehension. Normal prosody. There were no paraphasic errors.
+Pt was able to name both high and low frequency objects.  Able 
+to
+read without difficulty. Speech was not dysarthric. Able to
+follow both midline and appendicular commands.  There was no
+evidence of apraxia or neglect.
+
+-Cranial Nerves:
+II, III, IV, VI:  PERRL 3 to 2mm and brisk. EOMI without
+nystagmus. No skew. Head impulse test indeterminate. Normal
+saccades. VFF to confrontation. Visual acuity ___ bilaterally. 
+
+V: Facial sensation intact to light touch.
+VII: Mild left nasolabial fold flattening at rest, symmetric 
+upon
+activation. Obtained previous license photos and photos from
+phone; difficult to appreciate if this was present previously.
+Symmetric smile after hearing a joke. Symmetric forehead wrinkle
+and eyeclosure. Facial musculature symmetric.
+VIII: Hearing intact to finger-rub bilaterally.
+IX, X: Palate elevates symmetrically.
+XI: ___ strength in trapezii bilaterally.
+XII: Tongue protrudes in midline with good excursions. Strength
+full with tongue-in-cheek testing.
+
+-Motor: Normal bulk, tone throughout. No pronator drift
+bilaterally. No adventitious movements, such as tremor, noted. 
+No
+asterixis noted.
+  Delt Bic Tri WrE  FE  IP Quad Ham  TA ___  ___ 
+L  5    ___    ___    5    5    5      5
+R  5    ___    ___    5    5    5      5 
+
+-Sensory: No deficits to light touch, pinprick, proprioception
+throughout. No extinction to DSS.
+
+-DTRs:
+  Bi Tri ___ Pat Ach
+L  3  2+   2+   3   2+
+R  3  2+   2+   3   2+
+Pectoralis jerks and crossed adductors present b/l 
+Plantar response was flexor bilaterally.
+
+-Coordination: When attempting to sit up, there appears to be
+truncal ataxia, more prominent upon standing. No intention
+tremor. Normal finger-tap bilaterally. No dysmetria on FNF or 
+HKS
+bilaterally. No overshoot on cerebellar mirroring. 
+
+-Gait: Stands without assistance, but sways back and forth with 
+a
+wide base at rest. Falls backward when attempting to do
+Unteberger testing. Requires one person assistance to ambulate.
+Gait is wide-based, normal stride and arm swing.  Cannot walk in
+tandem. 
+
+DISCHARGE PHYSICAL EXAM
+==========================
+General: no acute distress
+HEENT: NC/AT, no scleral icterus noted, MMM, no lesions noted in
+oropharynx, Tympanic membranes with no infection or effusion. 
+Neck: Supple, No nuchal rigidity
+Pulmonary: Normal work of breathing
+Cardiac: RRR, warm, well-perfused
+Abdomen: soft, non-distended
+Extremities: no cyanosis, clubbing, edema.
+Skin: no rashes or lesions noted.
+ 
+Neurologic:
+-Mental Status: Alert, oriented x 3. Able to relate history
+without difficulty. Attentive. Language is fluent with intact 
+repetition and
+comprehension. Normal prosody. There were no paraphasic errors.
+Pt was able to name both high and low frequency objects.  Able 
+to
+read without difficulty. Speech was not dysarthric. Able to
+follow both midline and appendicular commands.  There was no
+evidence of apraxia or neglect.
+
+-Cranial Nerves:
+II, III, IV, VI:  PERRL 3 to 2mm and brisk. R gaze nystagmus. No 
+skew. Head impulse test indeterminate. Normal saccades. VFF to 
+confrontation.
+V: Facial sensation intact to light touch.
+VII: No nasolabial fold flattening. Smile symmetric.
+VIII: Hearing intact to finger-rub bilaterally.
+IX, X: Palate elevates symmetrically.
+XI: ___ strength in trapezii bilaterally.
+XII: Tongue protrudes in midline with good excursions. Strength
+full with tongue-in-cheek testing.
+
+-Motor: Normal bulk, tone throughout. No pronator drift
+bilaterally. No adventitious movements, such as tremor, noted. 
+No
+asterixis noted.
+  Delt Bic Tri WrE  FE  IP Quad Ham  TA ___  ___ 
+L  5    ___    ___    5    5    5      5
+R  5    ___    ___    5    5    5      5 
+
+-Sensory: No deficits to light touch, pinprick, proprioception
+throughout. No extinction to DSS.
+
+-DTRs:
+  Bi Tri ___ Pat Ach
+L  3  2+   2+   3   2+
+R  3  2+   2+   3   2+
+Pectoralis jerks and crossed adductors present b/l 
+Plantar response was flexor bilaterally.
+
+-Coordination: When attempting to sit up, there appears to be
+truncal ataxia, more prominent upon standing. No intention
+tremor. Normal finger-tap bilaterally. No dysmetria on FNF or 
+HKS
+bilaterally. No overshoot on cerebellar mirroring. 
+
+-Gait: Stands without assistance, veers to left with eyes 
+closed. Requires one person assistance to ambulate.
+ 
+Pertinent Results:
+ADMISSION LABS
+===============
+___ 05:00PM BLOOD WBC-10.6* RBC-4.45 Hgb-13.7 Hct-40.7 
+MCV-92 MCH-30.8 MCHC-33.7 RDW-12.8 RDWSD-41.7 Plt ___
+___ 05:00PM BLOOD Neuts-76.7* Lymphs-17.6* Monos-4.7* 
+Eos-0.3* Baso-0.4 Im ___ AbsNeut-8.11* AbsLymp-1.86 
+AbsMono-0.50 AbsEos-0.03* AbsBaso-0.04
+___ 05:00PM BLOOD Plt ___
+___ 05:00PM BLOOD Glucose-114* UreaN-10 Creat-0.6 Na-142 
+K-4.3 Cl-105 HCO3-21* AnGap-16
+___ 05:00PM BLOOD ALT-18 AST-21 AlkPhos-97 TotBili-0.3
+___ 05:00PM BLOOD Lipase-29
+___ 05:00PM BLOOD cTropnT-<0.01
+___ 05:00PM BLOOD Albumin-4.5 Cholest-243*
+___ 05:00PM BLOOD Triglyc-312* HDL-47 CHOL/HD-5.2 
+LDLcalc-134*
+___ 05:00PM BLOOD TSH-2.8
+___ 05:00PM BLOOD ASA-NEG Ethanol-NEG Acetmnp-NEG 
+Tricycl-NEG
+
+DISCHARGE LABS
+=================
+___ 04:25AM BLOOD WBC-7.0 RBC-4.01 Hgb-12.3 Hct-37.0 MCV-92 
+MCH-30.7 MCHC-33.2 RDW-12.7 RDWSD-43.3 Plt ___
+___ 04:25AM BLOOD Neuts-40.8 ___ Monos-7.8 Eos-3.4 
+Baso-0.3 Im ___ AbsNeut-2.87 AbsLymp-3.34 AbsMono-0.55 
+AbsEos-0.24 AbsBaso-0.02
+___ 04:25AM BLOOD Plt ___
+___ 04:25AM BLOOD ___ PTT-27.3 ___
+___ 04:25AM BLOOD Glucose-92 UreaN-11 Creat-0.7 Na-144 
+K-4.1 Cl-108 HCO3-25 AnGap-11
+___ 04:25AM BLOOD Calcium-9.1 Phos-3.4 Mg-2.0
+
+IMAGING
+===========
+CT HEAD W/O CONTRAST Study Date of ___  
+FINDINGS:
+There is no evidence of acute large territorial infarction, 
+hemorrhage, edema,or mass effect.  The ventricles and sulci are 
+normal in size and configuration.There is no evidence of 
+fracture.  Minimal mucosal thickening is seen within the right 
+sphenoid sinus posteriorly.  The visualized portion of the 
+remaining paranasal sinuses, mastoid air cells, and middle ear 
+cavities are clear.  The visualized portion of the orbits are 
+unremarkable. 
+IMPRESSION: 
+No acute intracranial abnormality.
+
+MR HEAD W/O CONTRAST Study Date of ___  
+FINDINGS:
+There is no evidence of hemorrhage, edema, masses, mass effect, 
+midline shift or infarction. The ventricles and sulci are normal 
+in caliber and 
+configuration. Normal flow voids are demonstrated bilaterally. 
+IMPRESSION:
+1. Normal brain MRI.
+
+ 
+Brief Hospital Course:
+Ms. ___ is a ___ year old woman with history of chronic left 
+ear pulsatile tinnitus of unclear etiology and GERD who 
+presented with 1 day history of dizziness and gait unsteadiness. 
+She was ruled out for acute stroke.
+
+#Vestibulopathy of unclear etiology:
+Initially presented with intermittent dizziness, described as a 
+combination of dysequilibrium, gait unsteadiness and room 
+spinning over one day. Her dizziness was positional and worse 
+with standing, she was unable to ambulate independently which is 
+a change from her baseline. She also developed new left ear 
+"fullness". Initial exam notable for unremarkable HINTS exam, 
+however did have truncal ataxia. Interval repeat examination was 
+notable for persistent gait unsteadiness (veered to left), and 
+right beating nystagmus on right gaze. Tympanic membranes had no 
+evidence of infection or effusion. Head CT and MRI with no 
+evidence of stroke. Etiology of her symptoms is unclear, has 
+mixed features. Peripheral vestibulopathy possible, lower 
+suspicion for vestibular neuritis (no preceding viral symptoms, 
+nausea, or vomiting), BPPV (negative ___, Menieres 
+(late age of onset). Stroke risk factors were checked: LDL 134, 
+A1C 5.9. Initiated atorvastatin 40 mg daily. At the time of 
+discharge, patient felt subjectively better although still 
+required some assistance with walking. ___ recommended discharge 
+home with ___ rehab.
+
+TRANSITIONAL ISSUES:
+=====================
+[] A1C 5.9, prediabetic range, continue to monitor and consider 
+metformin initiation
+[] LDL 134, started atorvastatin 40 mg daily
+[] noted to be hypertensive throughout admission (in ED SBP 
+180s-190s, on floor 140-160s/60-70s), consider addition of 
+antihypertensive
+[] please perform outpatient audiogram, consider VNG pending 
+audiogram results and evolution of symptoms (Scheduled for ENT) 
+ 
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Omeprazole 40 mg PO DAILY 
+2. Cetirizine 10 mg PO DAILY 
+
+ 
+Discharge Medications:
+1.  Atorvastatin 40 mg PO QPM 
+RX *atorvastatin 40 mg 1 tablet(s) by mouth daily Disp #*30 
+Tablet Refills:*0 
+2.  Cetirizine 10 mg PO DAILY  
+3.  Omeprazole 40 mg PO DAILY  
+4.Outpatient Physical Therapy
+___ rehab
+ICD-10: H81.90 
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+#Vestibulopathy of unclear etiology
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker 
+or cane).
+ 
+Discharge Instructions:
+Dear Ms. ___,
+
+It was a pleasure to care for you at the ___ 
+___.
+
+You came to the hospital because you developed dizziness, ear 
+fullness, and unsteadiness when walking at home. These symptoms 
+were concerning for a stroke. We performed blood tests and 
+imaging of your brain and determined that you did not have a 
+stroke. We also performed examinations of your ears and found no 
+abnormalities. We believe your symptoms are related to a problem 
+in your inner ears, which is an area of your body that controls 
+balance. It is safe for you to return home. ENT also evaluated 
+you and recommended you follow up in their clinic on ___ 
+at ___:30 AM for a hearing test. 
+
+While in the hospital, we found that your cholesterol levels 
+were high and we started you on a medication to lower your 
+cholesterol ("atorvastatin"). You will also have ___ 
+rehab" sessions which will help you regain and improve your 
+balance.
+
+Please continue to take your medications as prescribed and to 
+___ with your doctors as ___.
+
+We wish you all the best,
+Your ___ care team
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Female
+- **Service:** Neurology
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+- **Attending:** [Redacted]
+
+**Chief Complaint:**
+- Dizziness, gait unsteadiness
+
+**History of Present Illness:**
+- Patient with chronic left ear pulsatile tinnitus and GERD presented with 1-day history of dizziness and gait unsteadiness. Symptoms included disequilibrium, off-balance sensation, and room spinning. Symptoms worsened with standing and improved with rest. No focal neurological deficits were noted.
+
+**Physical Exam:**
+- **Admission:** Elevated BP (178-191/94-109), normal mental status, mild left nasolabial fold flattening, truncal ataxia, wide-based gait, required assistance to ambulate.
+- **Discharge:** Persistent gait unsteadiness, right gaze nystagmus, no acute distress, normal mental status, and coordination.
+
+**Pertinent Results:**
+- **Labs:** Elevated cholesterol (LDL 134), prediabetic A1C (5.9), normal CBC and metabolic panel.
+- **Imaging:** CT and MRI of the head showed no acute intracranial abnormalities.
+
+**Hospital Course:**
+- **Vestibulopathy of unclear etiology:** Symptoms included intermittent dizziness, gait unsteadiness, and room spinning. No evidence of stroke on imaging. Mixed features suggest possible peripheral vestibulopathy. Initiated atorvastatin for elevated LDL. Discharged with outpatient rehab and ENT follow-up.
+
+**Discharge Medications:**
+1. Atorvastatin 40 mg PO QPM
+2. Cetirizine 10 mg PO DAILY
+3. Omeprazole 40 mg PO DAILY
+
+**Discharge Disposition:**
+- Home
+
+**Discharge Diagnosis:**
+- Vestibulopathy of unclear etiology
+
+**Discharge Condition:**
+- Mental Status: Clear and coherent
+- Level of Consciousness: Alert and interactive
+- Activity Status: Ambulatory with assistance
+
+**Discharge Instructions:**
+- Follow up with ENT for a hearing test.
+- Continue prescribed medications.
+- Attend outpatient physical therapy for balance improvement.
+
+**Follow-up Instructions:**
+- [Redacted]

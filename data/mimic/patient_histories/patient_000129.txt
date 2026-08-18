@@ -1,0 +1,379 @@
+Patient ID: 129
+
+Clinical History & Examination:
+Name:  ___                  Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: MEDICINE
+ 
+Allergies: 
+___
+ 
+Attending: ___.
+ 
+Chief Complaint:
+liver failure
+ 
+Major Surgical or Invasive Procedure:
+esophagogastroduodenoscopy (EGD)
+large volume paracentesis x 2
+
+ 
+History of Present Illness:
+Ms. ___ is a ___ year old female with MELD 24 EtOH cirrhosis 
+complicated by recurrent ascites admitted for liver evaluation. 
+The patient reports that she was first told that she had liver 
+disease in ___ after presenting with abdominal distension. She 
+reports that she had 2 therapeutic paracenteses over the summer, 
+but in the past month has required 3 large volume paracenteses 
+(6L x2 most recently) in the past month. She reports that she 
+has never had formal outpatient hepatology evaluation, and 
+denies any history of encephalopathy, hematemesis, 
+melena/hematochezia. The patient was most recently admitted to 
+___ on ___ for increased abdominal girth s/p 
+therapeutic paracentesis. During her prior admission to ___. 
+___, she had negative ceruloplasmin, alpha 1 antitrypsin, and 
+iron levels. During her last admission, the patient was noted to 
+have a leukocytosis to 18 of unclear etiology, although was 
+treated for a UTI earlier this month during an admission to ___ 
+___ with a quinolone.  
+.  
+Of note, the patient reports a history of heavy EtOH use 
+described as ___ pints/day of vodka, with her last drink on 
+___. She states that she voluntarily admitted herself to an 
+___ facility. She denies a history of withdrawal 
+symptoms including seizures.  
+.  
+On arrival to the ___ ED, VS 97.9 70 100/50 18 100%RA. He had 
+an abodminal ulrasound performed, negative diagnostic 
+paracentesis, and was admitted to E-T for further management.  
+.  
+Currently, the patient is reporting increased abdominal girth 
+over the past week with associated abdominal tenderness. Denies 
+any CP/SOB, f/c/s, n/v/d, abd pain, HA, palpitations, or 
+dysuria. Patient does report chronic diarrhea in setting of 
+lactulose use.  
+.  
+Review of systems: As above, otherwise negative.
+ 
+Past Medical History:
+EtOH cirrhosis complicated by recurrent ascites  
+EtOH abuse/dependence
+ 
+Social History:
+___
+Family History:
+Negative for family history of liver disease
+ 
+Physical Exam:
+-- per admitting resident --
+Gen: Age appropriate female in NAD  
+HEENT: Perrl, eomi, scleral icterus. MMM, OP clear without 
+lesions, exudate, or erythema. Neck supple without LAD.  
+CV: Nl S1+S2, no m/r/g  
+Pulm: CTAB  
+Abd: Distended, umbilical hernia. TTP bilaterally in subcostal 
+region (chronic per patient). +BS.  
+GU: OB brown positive  
+Ext: No c/c/e (R>L, present since last admission with negative 
+___ per patient).
+ 
+Pertinent Results:
+___ 06:10AM BLOOD WBC-10.5 RBC-2.57* Hgb-8.5* Hct-26.5* 
+MCV-103* MCH-33.0* MCHC-32.1 RDW-15.9* Plt Ct-94*
+___ 04:30AM BLOOD ___
+___ 04:30AM BLOOD Glucose-105* UreaN-16 Creat-1.1 Na-134 
+K-3.9 Cl-99 HCO3-27 AnGap-12
+___ 06:10AM BLOOD ALT-10 AST-62* AlkPhos-125* TotBili-2.5*
+___ 06:10AM BLOOD Albumin-2.8* Calcium-8.7 Phos-4.2 Mg-1.5*
+___ 05:45AM BLOOD calTIBC-105* VitB12-1281* Folate-17.4 
+Ferritn-140 TRF-81*
+___ 06:00AM BLOOD HBsAg-NEGATIVE HBsAb-NEGATIVE 
+HBcAb-NEGATIVE HAV Ab-NEGATIVE
+___ 06:05AM BLOOD Smooth-POSITIVE *
+___ 06:00AM BLOOD AMA-NEGATIVE
+___ 06:00AM BLOOD ___
+___ 06:00AM BLOOD AFP-1.5
+___ 06:05AM BLOOD IgG-1602* IgM-157
+___ 06:00AM BLOOD HCV Ab-NEGATIVE
+RUQ U/S: 1. Cirrhosis, splenomegaly, ascites, with reversal of 
+flow in the portal venous system, compatible with portal 
+hypertension. 
+2. CBD dilated up to 1 cm without evidence of choledocho- or 
+cholelithiasis. 
+3. Distended gallbladder with gallbladder wall edema in the 
+absence of focal sonographic ___ sign. The gallbladder wall 
+edema may be attributable to third spacing. Overall, findings 
+are inconclusive for acute cholecystitis. 
+4. Patent hepatic arterial and systemic venous vasculature. 
+.
+MRCP: 1. Evidence of hepatic cirrhosis with portal hypertension. 
+
+2. No intrahepatic or extrahepatic biliary duct dilatation. 
+.
+CXR: No evidence of acute cardiopulmonary process.
+.
+EGD: 
+- Erythema, congestion and abnormal vascularity in the fundus 
+and stomach body compatible with portal hypertensive gastropathy
+- Linear erythema with erosions in the antrum compatible with 
+erosive gastritis (biopsy)
+- Large bezoar noted in fundus. No clear underlying mucosal 
+abnormality.
+- Abnormal mucosa in the duodenum (biopsy)
+- Erythema with erosion in the duodenal bulb and first part of 
+the duodenum compatible with erosive duodenitis
+- Otherwise normal EGD to third part of the duodenum
+.
+GI biopsy:
+Gastrointestinal mucosal biopsies:
+A.  Antrum: Antral mucosa with mild vascular congestion, 
+otherwise within normal limits.
+B.  Duodenum: Duodenal mucosa with no diagnostic abnormalities 
+recognized.
+ 
+Brief Hospital Course:
+# ARF, EtOH cirrhosis - The patient presented in acute renal 
+failure with Cr 2.3 on admission (0.9 per outside hospital 
+records on ___.  She was given an albumin challenge for 
+assessment of pre-renal vs. hepatorenal syndrome, and her 
+creatinine quickly improved.  Her diuretics, which had initially 
+been held for renal failure, were restarted; she was unable to 
+have a significant negative diuresis but maintained relatively 
+even I+Os once uptitrated to lasix 40 mg po bid and aldactone 
+100 mg/d.  She required two large volume paracenteses during 
+this admission, in which a total of 6.5 L was removed (2L, 
+4.5L).
+
+As part of workup for cirrhosis, outside records were reviewed, 
+which indicated a normal a1-antitrypsin, ceruloplasmin levels.  
+Iron levels were WNL, although one note mentions a high 
+transferrin saturation and a possible workup for 
+hemachromatosis.
+
+On our workup, hepatitis A, B, C serologies were sent and were 
+negative, including HbsAb.  ___ neg, IgG/IgM WNL.  Anti-SMA 
+was positive at 1:20 titer.  At this time we believe the 
+anti-SMA titer is not significant enough to raise strong 
+clinical suspicion for an autoimmune hepatitis, especially given 
+a strong EtOH history and an AST/ALT ratio consistent with this. 
+ Further assessment to be done as as an outpatient.
+
+# leukocytosis - DDx initially worrisome for cholangitis (given 
+CBD dilation on RUQ U/S) or SBP (although diagnostic para in ED 
+was negative; this was in the setting of ongoing levofloxacin 
+therapy).  MRCP was performed and was negative for evidence of 
+dilation or stone in biliary tree.  Patient was treated 
+empirically for SBP regardless with five days of high dose CTX 
+and was switched to cipro for ppx.  Pt was initially febrile 
+during admission but defervesced with no proven source of 
+infection.  Leukocytosis improved during hospitalization (10.8 
+<-- 17.8 since admission).
+- UCx ___ shows <10^5 VRE in setting of normal urine dipstick.  
+Repeat UCx ___ negative.  All UAs have been negative.  Likely 
+represents contaminant, no role for treatment.
+
+# EtOH abuse - Patient reports that last drink was over two 
+weeks ago, with no history of withdrawal or seizures.  Stressed 
+significance of total alcohol cessation on discharge.  Patient 
+was discharged on thiamine, folate, MVI.
+
+# anemia - Hct decreased to 22.0 (<-- 26.2 <-- 31.0) earlier in 
+admission. Hct stabilized at ___ after 1u pRBC ___.  ___ be 
+partially ___ intravascular volume depletion and subsequent 
+expansion with albumin, but positive stool guaiac on admission 
+was concerning for GI process, especially as patient has never 
+had an endoscopy.  Repeat guaiac was negative ___.  EGD showed 
+evidence of gastritis / duodenitis but no e/o varices.
+
+# gastritis/duodenitis - As seen on EGD.  Of note, gastric 
+bezoar was seen on EGD, but as this is unlikely to be playing 
+any role in her current symptoms, no role for further active 
+management.
+- GI biopsies showed no abnormal findings
+- started PPI
+ 
+Medications on Admission:
+Folate 1 mg daily  
+Lactulose 30 mL po bid  
+Levofloaxcin 750 mg po daily x5 days (completed today)  
+Nicotine patch 14 mg TD daily  
+KCl 10 meq daily
+ 
+Discharge Medications:
+1. Thiamine HCl 100 mg Tablet Sig: One (1) Tablet PO DAILY 
+(Daily).
+Disp:*30 Tablet(s)* Refills:*0*
+2. Folic Acid 1 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*0*
+3. Lactulose 10 gram/15 mL Syrup Sig: Thirty (30) ML PO TID (3 
+times a day).
+Disp:*2700 ML(s)* Refills:*0*
+4. Oxycodone 5 mg Tablet Sig: One (1) Tablet PO every twelve 
+(12) hours as needed for pain.
+Disp:*10 Tablet(s)* Refills:*0*
+5. Spironolactone 100 mg Tablet Sig: One (1) Tablet PO DAILY 
+(Daily).
+Disp:*30 Tablet(s)* Refills:*0*
+6. Furosemide 40 mg Tablet Sig: One (1) Tablet PO BID (2 times a 
+day).
+Disp:*60 Tablet(s)* Refills:*0*
+7. Ciprofloxacin 250 mg Tablet Sig: One (1) Tablet PO Q24H 
+(every 24 hours).
+Disp:*30 Tablet(s)* Refills:*0*
+8. Omeprazole 40 mg Capsule, Delayed Release(E.C.) Sig: One (1) 
+Capsule, Delayed Release(E.C.) PO once a day.
+Disp:*30 Capsule, Delayed Release(E.C.)(s)* Refills:*0*
+9. Multivitamin     Tablet Sig: One (1) Tablet PO DAILY (Daily).
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+Primary Diagnosis:
+1. alcoholic cirrhosis with ascites
+2. anemia
+3. acute renal failure
+4. leukocytosis
+
+ 
+Discharge Condition:
+Mental Status:Clear and coherent
+Level of Consciousness:Alert and interactive
+Activity Status:Ambulatory - Independent
+
+ 
+Discharge Instructions:
+You were seen at ___ for liver failure, kidney failure, and 
+ascites.  We improved your kidney function with an albumin 
+(protein) infusion and fluids.  You received two large volume 
+paracenteses to remove some of your ascites from your abdomen.  
+Additionally, you had low-grade fevers during your 
+hospitalization that was concerning for a possible infection of 
+the fluid in your belly.  You were treated with antibiotics for 
+this infection and were started on prophylactic antibiotics to 
+be continued to decrease the chance of recurrence of infection.
+
+Additionally, you were found to have developing low blood counts 
+during this hospitalization that was concerning for a bleed in 
+your gastrointestinal tract.  You received a blood transfusion 
+and an EGD (endoscopy).  The endoscopy revealed no evidence of 
+esophageal varices, but did show that your stomach and intestine 
+were inflamed (gastritis, duodenitis).  You were started on a 
+proton-pump inhibitor (omeprazole) to help treat this condition.
+
+It is extremely important that you COMPLETELY ABSTAIN from 
+alcohol.  Any further alcohol at this point will severely damage 
+your liver and put you at increased risk for complete liver 
+failure and death.
+
+Please make your follow up appointments as listed below.
+
+The following medications were changed:
+ADDED ciprofloxacin to decrease the chance of infection in your 
+abdomen
+ADDED omeprazole to treat your gastritis / duodenitis
+ADDED furosemide (lasix), a diuretic to help reduce the 
+accumulation of fluid in your abdomen
+ADDED spironolactone, a diuretic to help reduce the accumulation 
+of fluid in your abdomen
+ADDED lactulose, a laxative medication that helps to decrease 
+the risk of developing confusion in patients with liver failure
+ADDED oxycodone to help you with pain control from your 
+abdominal swelling in the short term
+ADDED thiamine and folate, vitamins to help supplement your diet
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Female
+- **Service:** Medicine
+- **Attending:** [Redacted]
+
+**Admission and Discharge:**
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Liver failure
+
+**Procedures:**
+- Esophagogastroduodenoscopy (EGD)
+- Large volume paracentesis x2
+
+**History of Present Illness:**
+- [Redacted] is a [Redacted] year-old female with MELD 24 EtOH cirrhosis and recurrent ascites, admitted for liver evaluation. History of heavy alcohol use (last drink on [Redacted]). No formal outpatient hepatology evaluation prior. Recent admissions for increased abdominal girth and therapeutic paracentesis.
+
+**Physical Exam:**
+- General: Age-appropriate female, no acute distress
+- HEENT: Scleral icterus, clear oral cavity
+- CV: Normal heart sounds
+- Pulm: Clear to auscultation bilaterally
+- Abd: Distended, umbilical hernia, tenderness in subcostal region
+- GU: Brown positive
+- Ext: No significant edema
+
+**Pertinent Results:**
+- Blood tests: Elevated WBC, low Hgb, elevated AST, AlkPhos, and total bilirubin, low albumin
+- Imaging: RUQ U/S showed cirrhosis, splenomegaly, ascites, portal hypertension, and gallbladder wall edema. MRCP confirmed hepatic cirrhosis with portal hypertension.
+- EGD: Portal hypertensive gastropathy, erosive gastritis, large bezoar, and erosive duodenitis.
+- GI biopsy: Mild vascular congestion in antrum, no diagnostic abnormalities in duodenum.
+
+**Hospital Course:**
+1. **Acute Renal Failure (ARF) and EtOH Cirrhosis:**
+   - Presented with Cr 2.3, improved with albumin challenge. Diuretics restarted, required two large volume paracenteses (6.5L total).
+   - Hepatitis serologies negative, anti-SMA positive but not significant for autoimmune hepatitis.
+
+2. **Leukocytosis:**
+   - Initially concerning for cholangitis or SBP. Treated empirically for SBP with CTX, switched to ciprofloxacin for prophylaxis. Leukocytosis improved.
+
+3. **EtOH Abuse:**
+   - Last drink over two weeks ago. Emphasized importance of total alcohol cessation. Discharged on thiamine, folate, MVI.
+
+4. **Anemia:**
+   - Hct decreased, stabilized after 1u pRBC transfusion. Positive stool guaiac on admission, EGD showed gastritis/duodenitis but no varices.
+
+5. **Gastritis/Duodenitis:**
+   - EGD findings, started on PPI. Gastric bezoar noted but not actively managed.
+
+**Medications on Discharge:**
+1. Thiamine HCl 100 mg daily
+2. Folic Acid 1 mg daily
+3. Lactulose 10g/15mL TID
+4. Oxycodone 5 mg every 12 hours as needed
+5. Spironolactone 100 mg daily
+6. Furosemide 40 mg BID
+7. Ciprofloxacin 250 mg daily
+8. Omeprazole 40 mg daily
+9. Multivitamin daily
+
+**Discharge Disposition:**
+- Home
+
+**Discharge Diagnosis:**
+1. Alcoholic cirrhosis with ascites
+2. Anemia
+3. Acute renal failure
+4. Leukocytosis
+
+**Discharge Condition:**
+- Mental Status: Clear and coherent
+- Level of Consciousness: Alert and interactive
+- Activity Status: Ambulatory - Independent
+
+**Discharge Instructions:**
+- Abstain completely from alcohol to prevent further liver damage.
+- Follow up with appointments as scheduled.
+- Medications added for infection prevention, fluid reduction, and gastrointestinal treatment.
+
+**Follow-up Instructions:**
+- [Redacted]

@@ -1,0 +1,695 @@
+Patient ID: 188
+
+Clinical History & Examination:
+Name:  ___                   Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: MEDICINE
+ 
+Allergies: 
+No Known Allergies / Adverse Drug Reactions
+ 
+Attending: ___.
+ 
+Chief Complaint:
+Complete Heart Block
+ 
+Major Surgical or Invasive Procedure:
+None
+ 
+History of Present Illness:
+Ms. ___ is an ___ female with history of A. fib on 
+Coumadin, chronic kidney disease, COPD on 2L O2, severe 
+pulmonary hypertension who is presenting as a transfer from ___ 
+___ for concern for 3rd degree heart block. 
+
+The patient was recently admitted to ___ in ___ for 
+syncope. She was walking through a store to buy medications for 
+her constipation and she became lightheaded, weak, and she fell 
+to the floor and hit her head. She endorsed epigastric pain 
+prior to event but no other prodrome of diaphoresis, nausea, or 
+tunnel vision. The event was thought to be due to pulmonary HTN 
+from
+chronic COPD as her TTE showed elevated PA pressures as well as 
+a possible orthostatic component. She was given gentle fluids 
+and her Lasix was held but resumed at a decreased dose prior to 
+discharge.  She was also given prednisone 30mg PO daily, 
+levaquin 250mg daily, and started on albuterol nebulizers. She 
+was discharged on 2L NC with plan to get outpatient PFTs. 
+
+She states that she has not been the same since discharge.  She 
+used to be  able to walk her dog around the block multiple times 
+but in the past month, she has been so short of breath she has 
+not been able to walk her dog at all. The most activity she is 
+able to perform is chores around the house. She has noticed 
+lower extremity swelling but no orthopnea, PND, nausea, or 
+vomiting.
+She does not weigh herself as she does not have a scale but she 
+does not think she has gained weight. She manages all of her 
+medications on her own and does not think she missed any doses. 
+
+The patient was cooking dinner for herself the night prior to 
+admission when she developed a sharp chest pressure in the left 
+side of her chest.  The pain progressed so she called EMS.  She 
+denied any palpitations, shortness of breath, nausea, or 
+vomiting.  The pain lasted about one hour. When EMTs arrived, 
+she was bradycardic to the ___. 
+
+On arrival to ___, her blood pressure was 82/39 with a heart 
+rate of ___. EKG was concerning for complete heart block. She 
+had minimal response to atropine so was started on transvenous 
+pacing without capture. She was then given pushes of 
+epinepherine then started on an epinepherine drip. Her lowest 
+blood pressure was 70/40. Labs were notable for a creatinine of 
+3.1, potassium of
+6.2, ph on the VBG of 7.10 with a pCO2 of 34 and a bicarbonate 
+of 10. She was then given IVF boluses and started on a 
+bicarbonate drip. She was also given 1 amp of calcium gluconate 
+and 3mg of glucagon given concern for AV nodal blockage 
+overdose. 
+
+The patient was transferred to ___ for further management of 
+complete heart block.  Blood pressure was 90/40 on transfer and 
+she was placed on epinepherine and norepinephrine. In the ED, 
+epinephrine and norepinephrine were weaned off and she was 
+placed on dopamine 2.5 mcg/kg/min. 
+
+In the ED,  
+ - Initial vitals were:  
+97.3 66 100/58 12 96% 3L NC 
+ 
+ - Exam notable for:  
+None documented 
+
+ - Labs notable for:  
+WBC of 27.6, hgb of 8.5, plt of 338
+
+Na of 141, K of 5.9, Cl of 115, HCO3 of 13, BUN 46, Cr of 2.8 
+
+ALT of 21, AST of 51, ALP of 89, Tbili of 0.4
+
+VBG with ___
+lactate of 1.9
+
+ - Studies notable for:  
+CXR with Apparent opacities projecting over the right lower lung 
+may partially be due to costochondral calcifications but cannot 
+exclude possible lung parenchymal opacities.
+
+ - Patient was given:  
+ IV DRIP DOPamine 2.5 mcg/kg/min 
+500 cc IVF
+IV Calcium Gluconate 1 gm 
+
+On arrival to the CCU,  the patient endorses shortness of breath 
+mildly improved from prior.  She denies any chest pain, nausea, 
+vomiting, palpitations, dysuria, urgency, frequency, or 
+diarrhea. She has been eating and drinking normally over the 
+past few days.
+
+In speaking with renal this morning, they recommended 1L of 
+Nabicarb for his acidosis.  
+
+ 
+Past Medical History:
+Cardiac History:  
+ -  type 2 diabetes
+ -  hypertension
+ -  dyslipidemia
+ -  atrial fibrillation
+ -  HFpEF 
+Other PMH:  
+ -  CKD stage III
+ -  COPD
+
+ 
+Social History:
+___
+Family History:
+FATHER, ___ Cause: CVA (cerebral vascular accident).
+MOTHER, ___ Cause: Colon cancer.
+DAUGHTER, ___, Age ___ Cause: Diabetes mellitus.
+SON, ___, Age ___ Cause: ___ syndrome.
+SON, ___, Age ___ Cause: Hydrocephalus.
+ 
+Physical Exam:
+ADMISSION EXAM
+===============
+VS:  Reviewed in Metavision 
+GENERAL: Well developed, well nourished in NAD. Oriented x3.
+Mood, affect appropriate.  
+HEENT: Normocephalic, atraumatic. Sclera anicteric. PERRL. EOMI. 
+
+
+NECK: Supple. JVP at 11 cm at 90 degrees.  
+CARDIAC: Normal rate, regular rhythm. No murmurs, rubs, or
+gallops.  
+LUNGS: No chest wall deformities or tenderness. scattered 
+wheezes
+throughout both lung fields 
+ABDOMEN: Soft, non-tender, non-distended. No palpable
+hepatomegaly or splenomegaly.  
+EXTREMITIES: Warm, well perfused. 2+ pitting edema of both lower
+extremities bilaterally 
+SKIN: No significant lesions or rashes.  
+PULSES: Distal pulses palpable and symmetric. 
+
+DISCHARGE EXAM
+================
+24 HR Data (last updated ___ @ 516)
+    Temp: 97.6 (Tm 98.0), BP: 149/70 (109-149/43-70), HR: 83
+(___), RR: 20 (___), O2 sat: 90% (84-93), O2 delivery: 3L,
+Wt: 168.21 lb/76.3 kg   
+GENERAL: Well developed, well nourished in NAD. Oriented x3.
+Mood, affect appropriate.  
+CARDIAC: RRR. No murmurs, rubs, or gallops.  
+LUNGS: Decreased breath sounds. No wheezing, no increased WOB or
+use of accessory muscles
+ABDOMEN: Soft, NTND. No palpable hepatomegaly or splenomegaly.  
+EXTREMITIES:   1+ pitting edema of both lower extremities
+bilaterally to mid shin. 
+PULSES: Distal pulses palpable and symmetric.  
+NEURO: Alert, conversant, no gross focal deficits
+ 
+Pertinent Results:
+ADMISSION LABS 
+================
+___ 11:59PM BLOOD WBC-27.6* RBC-3.71* Hgb-8.5* Hct-30.3* 
+MCV-82 MCH-22.9* MCHC-28.1* RDW-21.0* RDWSD-59.8* Plt ___
+___ 11:59PM BLOOD Neuts-85.5* Lymphs-6.9* Monos-6.2 
+Eos-0.0* Baso-0.3 NRBC-0.3* Im ___ AbsNeut-23.60* 
+AbsLymp-1.90 AbsMono-1.72* AbsEos-0.01* AbsBaso-0.08
+___ 11:59PM BLOOD ___ PTT-27.4 ___
+___ 11:59PM BLOOD ALT-21 AST-51* CK(CPK)-67 AlkPhos-89 
+TotBili-0.4
+___ 11:59PM BLOOD Albumin-3.4*
+
+INTERVAL LABS
+===============
+___ 12:05AM BLOOD ___ pO2-72* pCO2-36 pH-7.16* 
+calTCO2-14* Base XS--15 Comment-GREEN TOP
+___ 07:46AM BLOOD ___ pO2-133* pCO2-37 pH-7.37 
+calTCO2-22 Base XS--3 Comment-GREEN TOP
+___ 05:37AM BLOOD Cortsol-15.3
+___ 11:59PM BLOOD TSH-2.1
+___ 05:55AM BLOOD calTIBC-300 Ferritn-31 TRF-231
+___ 11:59PM BLOOD cTropnT-<0.01
+___ 05:37AM BLOOD CK-MB-3 cTropnT-<0.01
+
+MICROBIOLOGY 
+=============
+___ 12:05 am BLOOD CULTURE
+
+   Blood Culture, Routine (Preliminary): 
+      STAPHYLOCOCCUS, COAGULASE NEGATIVE. 
+         Isolated from only one set in the previous five days. 
+
+___ BLOOD CULTURE 
+NO GROWTH  
+
+___ URINE CULTURE 
+NO GROWTH - FINAL 
+
+MRSA SWAB - PENDING 
+
+___ BLOOD CULTURE 
+NO GROWTH TO DATE (PENDING)
+
+___ BLOOD CULTURE 
+NO GROWTH TO DATE (PENDING)
+
+IMAGING 
+==========
+TTE (___) 
+The left atrial volume index is normal. The right atrium is 
+mildly enlarged. There is no evidence for an atrial
+septal defect by 2D/color Doppler. The estimated right atrial 
+pressure is ___ mmHg. There is normal leftventricular wall 
+thickness with a normal cavity size. There is normal regional 
+and global left ventricular systolic
+function. Quantitative biplane left ventricular ejection 
+fraction is 73 %. Left ventricular cardiac index is depressed 
+(less than 2.0 L/min/m2). There is no resting left ventricular 
+outflow tract gradient. Diastolic
+parameters are indeterminate. Mildly dilated right ventricular 
+cavity with moderate global free wall hypokinesis. Tricuspid 
+annular plane systolic excursion (TAPSE) is depressed. There is 
+abnormal interventricular septal motion c/w right ventricular 
+pressure and volume overload. The aortic sinus diameter is 
+normal for gender with normal ascending aorta diameter for 
+gender. The aortic arch diameter is normal with a normal 
+descending aorta diameter. The aortic valve leaflets (3) appear 
+structurally normal. There is no aortic valve stenosis. There is 
+no aortic regurgitation. The mitral valve leaflets appear 
+structurally normal with no
+mitral valve prolapse. There is trivial mitral regurgitation. 
+The pulmonic valve leaflets are not well seen. The tricuspid 
+valve leaflets appear structurally normal. There is moderate 
+[2+] tricuspid regurgitation. There is moderate to severe 
+pulmonary artery systolic hypertension. There is no pericardial 
+effusion.
+
+IMPRESSION: Moderate to severe pulmonary artery systolic 
+hypertension. Right ventricular cavity dilation with free wall 
+hypokinesis. Moderate tricuspid regurgitation.
+
+RENAL U.S. Study Date of ___ 6:20 ___ 
+1. Atrophic kidneys bilaterally.  No hydronephrosis. 
+2. Small right pleural effusion. 
+
+CXR (___)
+Heart size is top-normal.  Mediastinum is stable.  Right basal 
+opacities are minimal and unchanged, unlikely to represent 
+infectious process but attention on the subsequent radiographs 
+is recommended to this area.  No pleural effusion or 
+pneumothorax is seen 
+
+___: CT chest w/o contrast:
+
+1.  No evidence of interstitial lung disease. 
+2.  Moderate upper lobe predominant centrilobular emphysema. 
+3.  Small bilateral pleural effusions with minor associated 
+atelectasis. '' 
+4.  Coronary calcification. 
+5.  Cholelithiasis without evidence of acute cholecystitis. 
+6.  Few small lung nodules measuring up to at most 4 mm.  These 
+are very 
+likely benign, but noting emphysema may be appropriate to 
+consider follow-up 
+chest CT for surveillance in ___ year. 
+  
+RECOMMENDATION(S):  Follow-up chest CT is recommended for 
+surveillance of very 
+small, probably benign, lung nodules in ___ year.3. 
+
+___: RUQUS with duplex 
+
+1. Patent hepatic vasculature.  No evidence for portal vein 
+thrombosis 
+2. Loss of diastolic flow in the main hepatic artery is likely 
+secondary to 
+hepatic congestion. 
+3. Cholelithiasis without cholecystitis. 
+4. Small right pleural effusion. 
+
+V/Q Scan: 
+FINDINGS:
+ 
+Ventilation images demonstrate irregular tracer distribution in 
+both lung
+fields.
+ 
+Perfusion images demonstrate irregular tracer uptake in both 
+lung fields, worse
+on the left compared to the right.  All perfusion images are 
+matched but less
+apparent than the defects noted on ventilation imaging.
+ 
+Chest x-ray shows bibasilar infiltrates and pulmonary 
+congestion.
+ 
+IMPRESSION: Ventilation images more apparent than perfusion 
+images, most
+consistent with COPD/airways disease.  No clear evidence of 
+pulmonary
+thromboembolism.
+ 
+
+DISCHARGE LABS 
+===============
+___ 06:19AM BLOOD WBC-9.8 RBC-3.47* Hgb-8.1* Hct-28.6* 
+MCV-82 MCH-23.3* MCHC-28.3* RDW-22.3* RDWSD-65.3* Plt ___
+___ 06:19AM BLOOD ___
+___ 06:19AM BLOOD Plt ___
+___ 06:19AM BLOOD Glucose-80 UreaN-44* Creat-1.7* Na-139 
+K-4.7 Cl-107 HCO3-22 AnGap-10
+___ 06:10AM BLOOD ALT-12 AST-17 LD(LDH)-242 AlkPhos-100 
+TotBili-0.4
+___ 06:00AM BLOOD ___
+___ 05:37AM BLOOD CK-MB-3 cTropnT-<0.01
+___ 06:19AM BLOOD Calcium-9.0 Phos-3.3 Mg-2.1
+___ 05:55AM BLOOD calTIBC-300 Ferritn-31 TRF-231
+___ 06:47AM BLOOD ANCA-PND
+___ 06:47AM BLOOD RheuFac-<10 ___ Cntromr-NEGATIVE
+___ 06:47AM BLOOD C3-110 C4-23
+___ 06:47AM BLOOD HIV Ab-NEG
+___ 05:55AM BLOOD Vanco-13.6
+ 
+Brief Hospital Course:
+Ms. ___ is an ___ female with history of A. fib on 
+Coumadin, chronic kidney disease, COPD on 2L O2, severe 
+pulmonary hypertension who is presenting as a transfer from ___ 
+___ for bradycardia likely due to metabolic disturbances in 
+the setting ___ from right sided heart failure/HFpEF, thought 
+related to new severe pulmonary hypertension. 
+
+Discharge Cr: 1.7
+Discharge Weight: 168.21 lb (76.3 kg)
+Discharge Diuretic: Furosemide 10 mg daily
+Discharge Hgb: 8.1
+
+ACUTE ISSUES: 
+============= 
+#Bradycardia
+The patient presented with bradycardia in the setting of 
+electrolyte disturbance and acidosis as transfer from ___ 
+___. Reportedly at the OSH her ECG was concerning for 
+possible atrial fibrillation w/ complete heart block and both 
+atropine and transcutaneous pacing were attempted prior to 
+transfer. Of note, on arrival to ___ she was noted to be in 
+atrial fibrillation w/ slow ventricular response and rates 
+___. Sequence of causality is unclear: ie, if patient was 
+bradycardic leading to decreased renal perfusion and thus an 
+acidosis or if patient was acidotic due to renal failure (or 
+other cause) leading to bradycardia. However, given lack of 
+other end organ damage, more likely the latter. Her troponins 
+were negative so unlikely to be ischemic in etiology. She is on 
+high doses of metoprolol and Diltiazem at home and denies taking 
+more medications than prescribed. On arrival, the pt was briefly 
+on a dopamine drip. In this setting, her metoprolol and 
+dilitiazem were held and her metoprolol was slowly reintroduced. 
+Her Bradycardia resolved. 
+
+#Pulmonary Hypertension 
+The patient had evidence of volume overload with elevated JVP 
+and lower extremity edema consistent with right sided heart 
+failure exacerbation. However with diuresis, the patient became 
+orthostatic. RHC showed severe pulmonary hypertension. Likely 
+group III iso oxygen dependent COPD but evaluation for other 
+causes was recommended by pulmonary. Group I work up included 
+___, ANCA, CCP, anti-centromere pending at time of discharge, 
+C3: 110, C4: 23, RF: <10, anti-RNP: negative, HIV: negative. She 
+is s/p RUQUS with doppler for portopulmonary HTN: No evidence of 
+porto-pulmonary HTN. Group III work up: was unable to acquire 
+full PFTs - (spirometry, DLCO, lung volumes), has appointment on 
+___. A Non con CT chest: demonstrated emphysema. Regarding 
+group IV workup, a VQ scan was performed without evidence of PE. 
+
+
+#HFpEF
+Patient with new diagnosis of HFpEF with evidence of right-sided 
+HF likely secondary to COPD given elevated RV pressures on her 
+TTE, right axis deviation/low limb lead voltage on her EKG. She 
+is chronically on 3L but had an increased oxygen requirement 
+intitially. She was initially diuresed with IV Lasix but this 
+was ultimately held given mild ___. TTE this admission notable 
+for RV dilation w free wall hypokinesis. She was diuresed with 
+IV Lasix transitioned to torsemide. Held ACEi in the setting of 
+___. Received metoprolol as above, continued to hold diltiazem. 
+Imdur was discontinued given absence of angina. Continued with 
+IV Lasix lead to orthostatic hypotension and RHC was done to 
+evaluate for volume overload. PCWP was normal at 10 and CI was 
+normal at 2.82. PA pressure was ___ (47) consistent for severe 
+pulmonary hypertension as above. At discharge, diuretic was her 
+home dose of furosemide 10mg PO. 
+
+#Atrial Fibrillation
+CHADS2VASC of 5 on warfarin. INR supratherapeutic on admission, 
+initially held diltiazem and metoprolol iso of bradycardia. High 
+doses of AV nodal blocking agents suggest that she has difficult 
+to control rates. She had intermittent bouts of AF w/ RVR to 
+150s while her nodal agents were being held. We restarted her 
+metoprolol and uptitrated to metoprolol tartrate 25mg q6H (her 
+home dose of metop) and consolidated to 100mg succinate prior to 
+discharge. Anticoagulation was continued with warfarin 3 mg 
+after correction of coagulopathy. 
+
+#Coagulopathy
+On arrival pt's INR was supratherapeutic to 6.0 with prolonged 
+PTT and decreasing platelets. Possibly in the setting of 
+congestive hepatopathy vs. due to changes in her PO intake prior 
+to arrival. She was given PO vitamin K for three days, w/ 
+normalization of her INR. Fibrinogen normal, blood smear showed 
+1+ schistocytes. Warfarin was restarted as above. 
+
+#Iron Deficiency Anemia 
+Pt w/ Hgb ___ this admission. Required intermittent pRBC. Her 
+iron studies are consistent w/ Fe deficiency anemia (Ferritin 
+31, TIBC 300, Fe 17). Stool guaiac positive, but brown. Likely 
+slow lower GI bleed iso supratherapeutic INR. INR reversed with 
+vitamin K and Hgb stabilized. She should undergo EGD and a 
+colonoscopy as an outpatient, but had adamantly refused 
+inpatient evaluation. She received IV iron repletion x3 days. 
+
+#Non-Anion Gap Metabolic Acidosis: 
+Patient with non anion gap metabolic acidosis with respiratory 
+acidosis. Bicarbonate is chronically around 18 but ph was 7.16 
+on presentation. Non anion gap metabolic acidosis likely due to 
+renal failure from worsening heart failure or injury due to 
+hypotensive event. She required small quantities of bicarb 
+initially before her pH normalized. Renal was consulted while 
+she was inpatient and improved without intervention.
+
+___ on CKD: Patient has been seen by nephrologist with workup 
+notable for negative spep, upep. Baseline creatinine in ___ 
+~1.5. Give exertional dyspnea, lower extremity dyspnea, and 
+volume overload, likely pre-renal from decreased effective 
+circulatory volume. Cr was 2.8 on admission and improved 
+initially with diuresis. Diuresis was restarted with increase in 
+Cr. on discharge Cr was 1.7. 
+
+#Positive blood cultures 
+#Leukocytosis 
+#Possible Cellulitis
+She was briefly on vancomycin for possible GPC bactermia, but 
+given speciation as CoNS only in one bottle, suspect this may 
+have been contaminant. She had a full infectious workup which 
+was negative and we transitioned her to Keflex to complete a 5 
+day course for cellulitis (___). 
+
+CHRONIC ISSUES:
+===============
+#Diabetes mellitus: on levemir 10U SQ qhs so switched to 
+glargine 10mg qhs with sliding scale insulin while inpatient.
+
+#COPD: Baseline 3L of home O2 with extensive smoking history. 
+Continued Advair.
+
+#gout: continued allopurinol, dose reduced to every other day in 
+setting of worsening renal function. 
+
+#CODE: DNR/okay to intubate 
+#CONTACT/HCP: ___ ___ (son) 
+
+TRANSITIONAL ISSUES 
+=====================
+[] Recommend performance of Full PFTs - spirometry, DLCO, lung 
+volumes, which are scheduled at ___ on ___. 
+[] Recommend follow up with a pulmonologist (she preferred to 
+see a provider closer to home as outpatient follow up in ___ 
+will be challenging for her to keep.) If possible outpatient 
+follow-up should involve a local Pulmonologist (at ___) and PH 
+specialist at ___. She has had relatively extensive pulmonary 
+hypertension workup however still needs PFTs. We have scheduled 
+an appointment for her on ___ at ___ with a pulmonary 
+hypertension specialist. 
+[] Recommend referral to a cardiologist given her bradycardia 
+with heart block on admission and further titration of nodal 
+blockers.
+[] Few small lung nodules measuring up to at most 4 mm. These 
+are very likely benign, but noting emphysema may be appropriate 
+to consider follow-up chest CT for surveillance in ___ year. 
+[] Pt w/ iron deficiency anemia this admission w/ Hgb ___. Her 
+stool was guaic positive, but pt did not have any BRBPR or 
+melena, so suspecting slow ooze. She was repleted with IV iron. 
+Consider EGD/Colonscopy as an outpatient.
+[] Consider transition from colesevelam to a statin.
+[] Consider continuing iron repletion as an outpatient. 
+[] Diuretic management: she was discharged on lasix 10mg PO with 
+notable lower extremity edema, further attempts at diuresis were 
+made during her hospital course with worsening of her kidney 
+function, absent of resolution of her edema and orthostasis. 
+[] INR management: She was supratherapeutic with INR of 6 on 
+admission please continue to monitor INR closely on discharge. 
+She was ultimately continued on her home dose of 3 mg daily. 
+[] Reduced allopurinol to every other day dosing due to 
+decreased CrCl, if Cr improves can consider increasing dose. 
+[] Monitor BP. Stopped ACE because she was normotensive at rest 
+and intermittently orthostatic. 
+ 
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Albuterol 0.083% Neb Soln 1 NEB IH Q6H:PRN shortness of 
+breath 
+2. fosinopril 10 mg oral DAILY 
+3. levemir 10 Units Bedtime
+4. Fluticasone-Salmeterol Diskus (250/50)  1 INH IH BID 
+5. WelChol (colesevelam) 1875 mg oral BID 
+6. Isosorbide Mononitrate (Extended Release) 60 mg PO DAILY 
+7. Omeprazole 40 mg PO DAILY 
+8. Allopurinol ___ mg PO DAILY 
+9. Metoprolol Succinate XL 100 mg PO DAILY 
+10. Diltiazem Extended-Release 240 mg PO DAILY 
+11. Warfarin 3 mg PO DAILY16 
+12. Vitamin D 1000 UNIT PO DAILY 
+13. Aspirin 81 mg PO DAILY 
+14. Furosemide 10 mg PO DAILY 
+
+ 
+Discharge Medications:
+1.  Allopurinol ___ mg PO EVERY OTHER DAY 
+RX *allopurinol ___ mg 1 tablet(s) by mouth every other day Disp 
+#*15 Tablet Refills:*0 
+2.  levemir 10 Units Bedtime 
+3.  Albuterol 0.083% Neb Soln 1 NEB IH Q6H:PRN shortness of 
+breath  
+4.  Aspirin 81 mg PO DAILY  
+5.  Fluticasone-Salmeterol Diskus (250/50)  1 INH IH BID  
+6.  Furosemide 10 mg PO DAILY  
+7.  Metoprolol Succinate XL 100 mg PO DAILY  
+8.  Omeprazole 40 mg PO DAILY  
+9.  Vitamin D 1000 UNIT PO DAILY  
+10.  Warfarin 3 mg PO DAILY16  
+11.  WelChol (___) 1875 mg oral BID  
+
+ 
+Discharge Disposition:
+Home With Service
+ 
+Facility:
+___
+ 
+Discharge Diagnosis:
+PRIMARY DIAGNOSIS:
+==================
+Bradycardia
+Pulmonary hypertension  
+
+SECONDARY DIAGNOSIS:
+====================
+Atrial fibrillation 
+Anemia 
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker 
+or cane).
+
+ 
+Discharge Instructions:
+Dear Ms. ___,
+
+Thank you for allowing us to participate in your care. 
+
+WHY WAS I ADMITTED TO THE HOSPITAL?
+- Your heart rates were extremely slow.
+
+WHAT DID YOU DO FOR ME WHILE I WAS HERE?
+- Your heart rates were monitored closely.
+- We slowly restarted some your medications to control your 
+heart rates.
+- You were treated with antibiotics for a possible skin 
+infection. 
+- Your blood was too thin, so we held a few doses of your blood 
+thinner until it normalized. 
+- You had a right heart catheterization which showed severe 
+pulmonary hypertension so you were seen by lung doctors . 
+
+After you leave:
+================
+- Please take your medications as prescribed.
+- Please attend any outpatient follow-up appointments you have 
+upcoming.
+- Your primary care doctor ___ refer you to a local 
+pulmonologist. We would also recommend that you follow up with a 
+pulmonary hypertension specialist here at ___. We have made an 
+appointment for you (see below) and there are pulmonary function 
+tests scheduled for the same day. If you feel that you do not 
+want to keep this appointment, please call the clinic to cancel. 
+
+- Please work with your primary care provider to monitor your 
+warfarin level or INR closely, if the level is too high it can 
+cause bleeding. If it is too low, it can increase your risk of a 
+stroke. 
+- Please ask your primary care doctor to assist you in finding a 
+pulmonologist close to your home. They can help further evaluate 
+the causes of your shortness of breath. 
+
+It was a pleasure participating in your care! We wish you the 
+very best!
+
+Sincerely,
+
+Your ___ HealthCare Team
+
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Female
+- **Service:** Medicine
+- **Attending:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Complete Heart Block
+
+**Major Procedures:**
+- None
+
+**History of Present Illness:**
+- Female with history of A. fib on Coumadin, CKD, COPD on 2L O2, severe pulmonary hypertension. Transferred for 3rd degree heart block. Recent syncope episode, bradycardia, and chest pain. Initial treatment included fluids, prednisone, levaquin, and albuterol. 
+
+**Hospital Course:**
+- **Bradycardia:** Managed with dopamine drip, held metoprolol and diltiazem, reintroduced metoprolol.
+- **Pulmonary Hypertension:** Severe, likely secondary to COPD. Diuresed with Lasix, transitioned to torsemide.
+- **HFpEF:** Managed with diuretics, metoprolol, and held ACEi.
+- **Atrial Fibrillation:** Managed with warfarin, metoprolol.
+- **Coagulopathy:** Managed with vitamin K, warfarin restarted.
+- **Iron Deficiency Anemia:** Managed with IV iron, outpatient EGD/colonoscopy recommended.
+- **Non-Anion Gap Metabolic Acidosis:** Managed with bicarbonate.
+- **Positive Blood Cultures:** Treated with vancomycin, transitioned to Keflex.
+- **Chronic Issues:** Managed diabetes, COPD, gout, and other conditions.
+
+**Discharge Medications:**
+1. Allopurinol [dose] mg PO every other day
+2. Levemir 10 Units Bedtime
+3. Albuterol 0.083% Neb Soln 1 NEB IH Q6H PRN
+4. Aspirin 81 mg PO Daily
+5. Fluticasone-Salmeterol Diskus (250/50) 1 INH IH BID
+6. Furosemide 10 mg PO Daily
+7. Metoprolol Succinate XL 100 mg PO Daily
+8. Omeprazole 40 mg PO Daily
+9. Vitamin D 1000 UNIT PO Daily
+10. Warfarin 3 mg PO Daily
+11. WelChol (colesevelam) 1875 mg oral BID
+
+**Discharge Disposition:**
+- Home with Service
+
+**Discharge Diagnosis:**
+- **Primary:** Bradycardia, Pulmonary Hypertension
+- **Secondary:** Atrial Fibrillation, Anemia
+
+**Discharge Condition:**
+- Mental Status: Clear and coherent
+- Level of Consciousness: Alert and interactive
+- Activity Status: Ambulatory with assistance
+
+**Discharge Instructions:**
+- Take medications as prescribed.
+- Attend all follow-up appointments.
+- Monitor warfarin levels closely with primary care provider.
+- Follow up with a local pulmonologist and pulmonary hypertension specialist.
+- Consider outpatient EGD/colonoscopy for anemia evaluation.
+
+**Follow-Up Appointments:**
+- Pulmonary function tests and pulmonary hypertension specialist appointment scheduled. 
+
+**Contact:**
+- Primary care doctor to assist with local pulmonologist referral.
+
+**Sincerely,**
+- Your [Hospital] HealthCare Team

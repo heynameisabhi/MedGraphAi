@@ -1,0 +1,364 @@
+Patient ID: 120
+
+Clinical History & Examination:
+Name:  ___                Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: SURGERY
+ 
+Allergies: 
+shellfish derived
+ 
+Attending: ___.
+ 
+Chief Complaint:
+Enlargement of pararenal abdominal aortic aneurysm with 
+impingement on the para-visceral segment.
+ 
+Major Surgical or Invasive Procedure:
+Endovascular repair of abdominal aortic aneurysm using 
+physician-modified fenestrated ___.
+
+ 
+History of Present Illness:
+Mr. ___ is a ___ gentleman with history of small 
+bowel obstructions, last occurring in ___, coronary 
+artery disease, hypertension and atrial fibrillation on Coumadin 
+who presents for repair of a pararenal abdominal aortic 
+aneurysm.  Mr. ___ has a vascular history to include 
+bilateral popliteal artery aneurysms repaired via above-knee to 
+below-knee popliteal artery bypass. Recently, his aneurysm had 
+grown and had impinged on the para-visceral segment. He was 
+therefore referred to Dr. ___ risks, benefits, 
+and alternatives to open versus endovascular repair were 
+explained to the patient in detail and he elected to pursue 
+physician-modified ___.  The risks, benefits and 
+alternatives to this treatment were explained to the patient in 
+detail and he consented to proceed.
+ 
+Past Medical History:
+PAST MEDICAL HISTORY:  
+- Abdominal aortic aneurysm 
+- Bilateral popliteal artery aneurysms
+- Small-bowel obstruction.
+- Atrial fibrillation - (Coumadin) 
+- Coronary artery disease 
+- Hypertension 
+- Arthritis 
+- Gastroesophageal reflux disease  
+
+PAST SURGICAL HISTORY: 
+- Incarcerated incisional hernia repair with mesh (___)
+-  L3-L4 revision decompression with foraminotomy and discectomy
+in ___, 
+- Exploratory laparotomy (___).  
+- Lumbar laminectomy L2 through L5 (___)
+- Left total knee replacement (___) 
+- Multiple trigger finger releases 
+- Coronary artery bypass graft x 3 at ___ (___) 
+- Anterior cervical discectomy at C3 and C4, anterior body 
+fusion
+(___) 
+- Ligation of popliteal artery aneurysm with AK to BK popliteal
+artery bypass (___). 
+- Ligation of a right popliteal artery aneurysm with AK to BK
+popliteal artery bypass (___)  
+- Partial medial meniscectomy left knee (___). 
+- Left shoulder revision arthroscopy with repair of the rotator
+cuff (___) 
+- Right shoulder revision and arthroscopy with primary repair of
+the rotator cuff in ___.  
+- Umbilical hernia repair 
+- Right total knee replacement (___) 
+- Partial meniscectomy and debridement arthritis right knee
+(___) 
+- Ankle arthroscopy and ___ 
+- Appendectomy.
+ 
+Social History:
+___
+Family History:
+Father:  ___ ___, colon cancer.  
+Mother:  ___ at ___ years old, coronary artery disease. 
+Sister #1:  Deceased at ___ years old, lung carcinoma.  
+Sister #2:  Deceased at ___, uterine cancer.
+ 
+Physical Exam:
+Vitals: T97.7, HR76, 148/84, 20RR, 96%RA
+General: NAD, comfortable
+HEENT: NCAT, PERRL, MMM
+Chest/CV: RRR, no MRG
+Pulmonary: CTAB
+ABD: SNT/ND, normoactive BS, no palpable masses
+Neuro: A/O, CN II-XII intact, steady gait with walker
+Extremities: palpable DP and ___ pulses, no edema, motor and 
+sensation intact in bilateral lower extremities; no erythema, 
+warmth, or swelling at wound sites on R ___. Minimal back pain 
+and. Resolved Right groin pain.
+ 
+Brief Hospital Course:
+Mr. ___ arrived to ___ on ___ 
+for an elective fenestrated endovascular aneurysm repair after 
+enlargement of a pararenal abdominal aortic aneurysm with 
+impingement on the para-visceral segment. The patient presented 
+to pre-operative admission and was evaluated by anesthesia. The 
+patient was taken to the operating room for an endovascular 
+repair of abdominal aortic aneurysm using ___-modified 
+fenestrated ___. Both rentals and SMA were stunted and had 
+bilateral percutaneous access. At the completion of this, the 
+patient had soft groins without any evidence of hematoma or 
+bleeding. Pulses in the feet were checked and all pedal pulses, 
+which had been palpable preoperatively, were still palpable. 40 
+mg of Protamine were administered and the patient was extubated 
+in the operating room and taken to the PACU for further 
+recovery. There were no adverse events in the operating room; 
+please see the operative note for more details. After a brief 
+stay in PACU, the patient was transferred to the vascular 
+surgery floor where he remained through the rest of the 
+hospitalization.
+
+Post-operatively he did well without any groin swelling and 
+neurological exams were intact following his surgery. He was 
+able to tolerate a regular diet, get out of bed and ambulate 
+with assistance. On POD1 he did complain of pain in his back 
+which was later on well controlled with PO Dilaudid. He 
+preferred to stay in ___ that night due to pain control. On 
+POD2, Mr. ___ began complaining of severe back pain and 
+inability to lift his legs secondary to pain in his groins. A 
+CTA of torso was ordered which showed no evidence of endoleak, 
+retroperitoneal hematoma, or groin access complications. Later 
+that day, symptoms subsided and the patient was able to get out 
+of bed to chair and ambulate and reported absence of pain in 
+both groins and minimal back pain. Previous dose of Coumadin was 
+restarted. Mr. ___ was deemed ready for discharge, and was 
+given the appropriate discharge and follow-up instructions.
+ 
+Medications on Admission:
+Medications - Prescription
+DILTIAZEM HCL - diltiazem ER 360 mg capsule,extended release. 1
+capsule(s) by mouth q am -  (Prescribed by Other Provider)
+ESOMEPRAZOLE MAGNESIUM [NEXIUM] - Nexium 40 mg capsule,delayed
+release. 1 capsule(s) by mouth q am -  (Prescribed by Other
+Provider)
+METOPROLOL SUCCINATE - metoprolol succinate ER 100 mg
+tablet,extended release 24 hr. 1 tablet(s) by mouth twice a day 
+-
+(Prescribed by Other Provider)
+NITROGLYCERIN - nitroglycerin 0.4 mg sublingual tablet. 1
+tablet(s) sublingually as directed for chest pain -  (Prescribed
+by Other Provider)
+PRAVASTATIN - pravastatin 10 mg tablet. 1 tablet(s) by mouth q 
+hs
+-  (Prescribed by Other Provider)
+RANITIDINE HCL - ranitidine 150 mg capsule. 1 capsule(s) by 
+mouth
+q hs -  (Prescribed by Other Provider)
+WARFARIN - warfarin 5 mg tablet. 1 tablet(s) by mouth qd on a
+sliding scale based on INR results -  (Prescribed by Other
+Provider)
+ZALEPLON - zaleplon 10 mg capsule. 1 capsule(s) by mouth q hs - 
+(Prescribed by Other Provider)
+ 
+Medications - OTC
+ASPIRIN - aspirin 81 mg tablet,delayed release. 1 tablet(s) by
+mouth once a day -  (Prescribed by Other Provider)
+ 
+Discharge Medications:
+1.  Acetaminophen 1000 mg PO Q8H  
+2.  Clopidogrel 75 mg PO DAILY 
+RX *clopidogrel 75 mg 1 (One) tablet(s) by mouth once a day Disp 
+#*30 Tablet Refills:*0 
+3.  Diltiazem Extended-Release 360 mg PO DAILY  
+4.  Metoclopramide 10 mg PO QIDACHS  
+5.  Metoprolol Succinate XL 100 mg PO BID  
+6.  Omeprazole 40 mg PO DAILY 
+Alternatively you can take Esomeprazole - Nexium 40mg capsule - 
+1 capsule by mouth q am  
+7.  Pravastatin 10 mg PO QPM  
+8.  Ranitidine 150 mg PO QHS  
+9.  Warfarin 5 mg PO 5X/WEEK (___)  
+10.  Warfarin 2.5 mg PO 2X/WEEK (MO,TH)  
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+Abdominal aortic aneurysm status post Fenestrated Endovascular 
+Aneurysm Repair.
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker 
+or cane).
+
+ 
+Discharge Instructions:
+Dear Mr. ___,
+
+You were admitted to ___ and 
+underwent a FENESTRATED ENDOVASCULAR ANEURYSM REPAIR. You have 
+now recovered from surgery and are ready to be discharged. 
+Please follow the instructions below to continue your recovery:
+
+MEDICATIONS:
+ Please stop taking your Aspirin while taking Plavix. Resume 
+Aspirin 81mg in one(1) month when you stop taking your Plavix. 
+ Take Plavix 75mg once daily for one month.
+ Please restart your Coumadin at your usual dose. 5 mg ___, 
+___, and ___. 2.5 mg ___ and 
+___.
+ Continue all other medications you were taking before surgery, 
+unless otherwise directed
+ You make take Tylenol or prescribed pain medications for any 
+post procedure pain or discomfort
+
+WHAT TO EXPECT AT HOME:
+ It is normal to have slight swelling of the legs:
+ Elevate your leg above the level of your heart (use ___ 
+pillows or a recliner) every ___ hours throughout the day and at 
+night
+ Avoid prolonged periods of standing or sitting without your 
+legs elevated
+ It is normal to feel tired and have a decreased appetite, your 
+appetite will return with time 
+ Drink plenty of fluids and eat small frequent meals
+ It is important to eat nutritious food options (high fiber, 
+lean meats, vegetables/fruits, low fat, low cholesterol) to 
+maintain your strength and assist in wound healing
+ To avoid constipation: eat a high fiber diet and use stool 
+softener while taking pain medication
+
+ACTIVITIES:
+ When you go home, you may walk and go up and down stairs
+ You may shower (let the soapy water run over groin incision, 
+rinse and pat dry)
+ Your incision may be left uncovered, unless you have small 
+amounts of drainage from the wound, then place a dry dressing or 
+band aid over the area that is draining, as needed
+ No heavy lifting, pushing or pulling (greater than 5 lbs) for 
+1 week (to allow groin puncture to heal)
+ After 1 week, you may resume sexual activity
+ After 1 week, gradually increase your activities and distance 
+walked as you can tolerate
+ No driving until you are no longer taking pain medications
+
+CALL THE OFFICE FOR: ___
+ Numbness, coldness or pain in lower extremities 
+ Temperature greater than 101.5F for 24 hours
+ New or increased drainage from incision or white, yellow or 
+green drainage from incisions
+ Bleeding from groin puncture site
+
+FOR SUDDEN, SEVERE BLEEDING OR SWELLING (Groin puncture site or 
+incision)
+ Lie down, keep leg straight and have someone apply firm 
+pressure to area for 10 minutes. If bleeding stops, call 
+vascular office. If bleeding does not stop, call ___ for 
+transfer to closest Emergency Room. 
+
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Male
+- **Service:** Surgery
+- **Attending:** [Redacted]
+- **Allergies:** Shellfish derived
+
+**Admission and Discharge:**
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Enlargement of pararenal abdominal aortic aneurysm with impingement on the para-visceral segment.
+
+**Major Procedure:**
+- Endovascular repair of abdominal aortic aneurysm using physician-modified fenestrated [Redacted].
+
+**History of Present Illness:**
+- Patient with history of small bowel obstructions, coronary artery disease, hypertension, and atrial fibrillation on Coumadin presented for repair of a pararenal abdominal aortic aneurysm. The aneurysm had grown and impinged on the para-visceral segment.
+
+**Past Medical History:**
+- Abdominal aortic aneurysm
+- Bilateral popliteal artery aneurysms
+- Small-bowel obstruction
+- Atrial fibrillation (on Coumadin)
+- Coronary artery disease
+- Hypertension
+- Arthritis
+- GERD
+
+**Past Surgical History:**
+- Multiple surgeries including hernia repairs, lumbar laminectomy, knee replacements, coronary artery bypass graft, and others.
+
+**Family History:**
+- Father: Colon cancer
+- Mother: Coronary artery disease
+- Sister #1: Lung carcinoma
+- Sister #2: Uterine cancer
+
+**Physical Exam:**
+- Vitals: T97.7, HR76, BP148/84, RR20, SpO2 96%RA
+- General: NAD, comfortable
+- HEENT: NCAT, PERRL, MMM
+- Chest/CV: RRR, no MRG
+- Pulmonary: CTAB
+- ABD: SNT/ND, normoactive BS, no palpable masses
+- Neuro: A/O, CN II-XII intact, steady gait with walker
+- Extremities: Palpable DP and [Redacted] pulses, no edema, motor and sensation intact in bilateral lower extremities; no erythema, warmth, or swelling at wound sites on R [Redacted]. Minimal back pain and resolved right groin pain.
+
+**Hospital Course:**
+- Underwent elective fenestrated endovascular aneurysm repair. Post-operatively, no complications were noted. The patient experienced back pain on POD1, controlled with PO Dilaudid. On POD2, severe back pain and groin pain were reported but resolved later. CTA showed no complications. The patient was able to ambulate and was discharged with appropriate instructions.
+
+**Medications on Admission:**
+- Diltiazem ER, Esomeprazole, Metoprolol Succinate, Nitroglycerin, Pravastatin, Ranitidine, Warfarin, Zaleplon, Aspirin
+
+**Discharge Medications:**
+1. Acetaminophen 1000 mg PO Q8H
+2. Clopidogrel 75 mg PO DAILY
+3. Diltiazem Extended-Release 360 mg PO DAILY
+4. Metoclopramide 10 mg PO QIDACHS
+5. Metoprolol Succinate XL 100 mg PO BID
+6. Omeprazole 40 mg PO DAILY
+7. Pravastatin 10 mg PO QPM
+8. Ranitidine 150 mg PO QHS
+9. Warfarin 5 mg PO 5X/WEEK
+10. Warfarin 2.5 mg PO 2X/WEEK (MO,TH)
+
+**Discharge Disposition:**
+- Home
+
+**Discharge Diagnosis:**
+- Abdominal aortic aneurysm status post Fenestrated Endovascular Aneurysm Repair.
+
+**Discharge Condition:**
+- Mental Status: Clear and coherent
+- Level of Consciousness: Alert and interactive
+- Activity Status: Ambulatory with assistance (walker or cane)
+
+**Discharge Instructions:**
+- Stop Aspirin while taking Plavix; resume after one month.
+- Restart Coumadin at usual dose.
+- Continue pre-surgery medications unless directed otherwise.
+- Use Tylenol or prescribed pain medications for post-procedure pain.
+- Elevate legs to reduce swelling, avoid prolonged standing/sitting.
+- Maintain a nutritious diet and stay hydrated.
+- Gradually increase activity, avoid heavy lifting for one week.
+- No driving while on pain medications.
+- Call the office for numbness, coldness, pain in lower extremities, fever, or unusual drainage.
+
+**Follow-up Instructions:**
+- [Redacted]

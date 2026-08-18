@@ -44,10 +44,12 @@ def start_diagnosis(
 
     # Instantiate orchestrator
     try:
+        mode = getattr(payload, "mode", "graph") or "graph"
         orch = DiagnosisOrchestrator(
             db_uri=settings.NEO4J_URI,
             db_username=settings.NEO4J_USERNAME,
             db_password=settings.NEO4J_PASSWORD,
+            question_mode=mode,
         )
     except Exception as e:
         raise HTTPException(
@@ -59,7 +61,7 @@ def start_diagnosis(
     session_mgr.create_session(session_id, orch)
 
     # Execute orchestrator start
-    diag_resp = orch.start(cleaned_message)
+    diag_resp = orch.start(cleaned_message, mode=mode)
 
     return DiagnosisResponseSchema(
         status=diag_resp.status,
@@ -109,7 +111,8 @@ def answer_question(
         )
 
     # Execute orchestrator answer
-    diag_resp = orch.answer(symptom=symptom_to_answer, response=payload.answer)
+    mode = getattr(payload, "mode", None)
+    diag_resp = orch.answer(symptom=symptom_to_answer, response=payload.answer, mode=mode)
 
     return DiagnosisResponseSchema(
         status=diag_resp.status,

@@ -1,0 +1,490 @@
+Patient ID: 191
+
+Clinical History & Examination:
+Name:  ___     Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: MEDICINE
+ 
+Allergies: 
+Celebrex / Excedrin Migraine / Fluzone / glyburide / ibuprofen / 
+metformin / tizanidine
+ 
+Attending: ___.
+ 
+Chief Complaint:
+Epigastric pain
+ 
+Major Surgical or Invasive Procedure:
+___ Cardiac Catheterization with DES to RCA
+
+ 
+History of Present Illness:
+Ms. ___ is a ___ speaking ___ y/o female 
+with a history of DMII on insulin, HLD, HTN, systolic heart 
+failure EF 20%  who presents with ___ days of epigastric and 
+substernal CP as well as GI upset. Patient started having 
+epigastric pain and fatigue on ___ night about 3 days ago per 
+the patient and her daughter. She says that she was out with her 
+friends coming home from church when she started having 
+symptoms. She was walking home but had to take the T given her 
+fatigue and epigastric pain. She tried drinking some Tea at home 
+but continued having pain. She then was home and could not get 
+out of bed due to worsening symptoms. Patient denies worsening 
+pain with exertion but does endorse feeling malaise with her 
+pain. 
+
+The pain persisted and began to be more retrosternal in 
+location, and she presented to ___. 
+
+At CHA TnI was ___ and she was found the be in second degree 
+heart block so was transferred. In the ED the cardiac fellow was 
+consulted. EKGs in the ED demonstrated ST elevations in II, III, 
+AVF which evolved on multiple EKGs. There were also noted 
+reciprocal lateral anterior depressions. Trop T 2.97 on arrival. 
+ 
+
+Patient was taken to the cath lab where she was found to have a 
+100% RCA occlusion which was stented with a DES, she also had 
+Left Cx occlusion of 80% but was not intervened upon. During the 
+procedure she was intermittently in variable block and 2:1 
+block. 
+
+She was transferred to the CCU for further observation and 
+management of her heart block. 
+
+In the ED initial vitals were:  98.8  100   ___   98% RA 
+
+
+EKG: ST Elevations in inferior leads II,III, AVF with reciprocal 
+later and anterior depressions. Also noted to have 2:1 heart 
+block.   
+
+Labs/studies notable for:
+WBC-14.3  HgB-10.0  Plt-292 
+
+133  93  27         AGap=17 
+
+-------------<201
+
+5.0  23  1.3  
+
+Trop-T: 2.97 
+CK: 1415  MB: 59  MBI: 4.2  
+Dig: 0.9 
+
+Patient was given: 
+-Atorvastatin 80 mg PO/NG QPM  
+-Aspirin 243 mg PO ONCE  
+-Heparin IV 
+
+Vitals on transfer: 
+97.8   86   128/55   16   100% RA 
+
+On arrival to the CCU: the patient appears comfortable. She 
+denies any chest pain, shortness of breath, lightheadedness or 
+dizziness.  
+
+ 
+
+ 
+
+ 
+Past Medical History:
+1. CARDIAC RISK FACTORS  
+- Diabetes  
+- Hypertension  
+- Dyslipidemia  
+2. CARDIAC HISTORY  
+-Nonischemic cardiomyopathy (LVEF ___ 
+3. OTHER PAST MEDICAL HISTORY
+-Chronic low back pain  
+
+ 
+Social History:
+___
+Family History:
+No family history of early MI, arrhythmia, cardiomyopathies, or 
+sudden cardiac death.  
+
+Brother with HTN, mother died in ___
+ 
+Physical Exam:
+ADMISSION PHYSICAL EXAM
+========================
+VS: Temp: 98.1  HR: 56 BP:115/81 RR:18 02: 92% RA
+GENERAL: Well developed, well nourished in NAD. Oriented x3. 
+Mood, affect appropriate.  
+HEENT: Normocephalic atraumatic. Sclera anicteric. Conjunctiva 
+were pink. No pallor or cyanosis of the oral mucosa. No 
+xanthelasma.  
+NECK: Supple. JVP of suprclavicularly about 5-6cm.  
+CARDIAC: bradycardic rate, regular rhythm. Normal S1. No 
+murmurs, rubs, or gallops.  
+LUNGS: No chest wall deformities or tenderness. Respiration is 
+unlabored with no accessory muscle use. No crackles, wheezes or 
+rhonchi.  
+ABDOMEN: Soft, non-tender, non-distended. No hepatomegaly. No 
+splenomegaly.  
+EXTREMITIES: Warm, well perfused. No clubbing, cyanosis, trace 
+edema bilaterally.  
+SKIN: No significant skin lesions or rashes.  
+
+DISCHARGE PHYSICAL EXAM
+========================
+VITALS: Reviewed in OMR. 
+I/O: Reviewed in OMR.
+GEN: Well appearing woman, laying in bed, no pain or distress
+HEENT: EOMI, MMM
+NECK: supple, JVP mid-neck augments with Hepatojugular Reflex 
+CV: RRR, S1/S2, no m/r/g
+PULM: unlabored, mild crackles in right lung base 
+GI: soft, NT, ND, no organomegaly
+EXT: warm, well perfused
+NEURO: non-focal
+
+ 
+Pertinent Results:
+ADMISSION LABS
+===============
+___ 10:30AM   WBC-14.3* RBC-4.04 HGB-10.0* HCT-32.5* 
+MCV-80* MCH-24.8* MCHC-30.8* RDW-18.7* RDWSD-53.1*
+___ 10:30AM   NEUTS-79.3* LYMPHS-13.3* MONOS-6.5 EOS-0.1* 
+BASOS-0.2 IM ___ AbsNeut-11.30* AbsLymp-1.90 AbsMono-0.92* 
+AbsEos-0.01* AbsBaso-0.03
+___ 10:30AM   GLUCOSE-201* UREA N-27* CREAT-1.3* SODIUM-133 
+POTASSIUM-5.0 CHLORIDE-93* TOTAL CO2-23 ANION GAP-17*
+___ 10:30AM   CK(CPK)-1415*
+___ 10:30AM   cTropnT-2.97*
+___ 10:30AM   CK-MB-59* MB INDX-4.2
+___ 10:30AM   DIGOXIN-0.9
+
+INTERVAL LABS
+==============
+___ 08:56AM BLOOD TSH-0.92
+___ 03:13AM BLOOD CK-MB-18* cTropnT-5.09*
+___ 08:56AM BLOOD CK-MB-4 cTropnT-5.71*
+
+DISCHARGE LABS
+===============
+___ 07:35AM BLOOD WBC-5.3 RBC-3.54* Hgb-8.7* Hct-27.8* 
+MCV-79* MCH-24.6* MCHC-31.3* RDW-18.4* RDWSD-52.2* Plt ___
+___ 07:35AM BLOOD Plt ___
+___ 07:35AM BLOOD Glucose-111* UreaN-22* Creat-1.1 Na-144 
+K-5.0 Cl-105 HCO3-23 AnGap-16
+___ 07:35AM BLOOD Calcium-9.3 Phos-4.7* Mg-2.0
+
+MICROBIOLOGY
+=============
+None.
+
+IMAGING
+========
+___ TTE
+2:1 atrioventricular conduction block was present during this 
+study. The left atrial volume index is severely increased. There 
+is mild symmetric left ventricular hypertrophy. The left 
+ventricular cavity is moderately dilated. There is severe global 
+left ventricular hypokinesis (LVEF = 20 %). The right 
+ventricular free wall thickness is normal. Right ventricular 
+chamber size is normal with depressed free wall contractility. 
+The aortic valve leaflets (3) are mildly thickened but aortic 
+stenosis is not present. No aortic regurgitation is seen. The 
+mitral valve leaflets are mildly thickened. Moderate (2+) mitral 
+regurgitation is seen. The left ventricular inflow pattern 
+suggests a restrictive filling abnormality, with elevated left 
+atrial pressure. There is moderate pulmonary artery systolic 
+hypertension. There is no pericardial effusion.  
+
+___ Cardiac Cath
+Left main normal
+LAD mild disease
+LCX 70-80% mid
+RCA occluded mid-->crossed, dilated and stented with 0% residual 
+and normal flow
+
+ 
+Brief Hospital Course:
+Patient is a ___ year old female with a history of DMII, HTN, 
+HLD, and systolic heart failure (EF 20%), who presented to ___ 
+___ with acute onset epigastric/retrosternal chest pain and 
+troponemia with ST elevations in the inferior leads so was 
+transferred to ___ for cath. The patient had a DES placed to 
+the RCA with LCx disease as well, and course complicated by 
+transient heart block. Following her cath the patient had 2:1 AV 
+block. The patient was transferred to the ICU for monitoring. In 
+the CCU her course was uncomplicated and she was subsequently 
+transferred to the floor for further monitoring. For a brief 
+period her block became more high grade but did evolve to 4:3 
+block and eventually 1:1 conduction. During her stay we 
+restarted her home metoprolol with good tolerance. We did hold 
+off on starting back her ACEi due to hyperkalemia. 
+
+#STEMI s/p DES to RCA: Patient presented with elevated troponin 
+at ___ and upon evaluation at ___ was found to have 
+ECG changes with ST elevation in inferior leads II,III, AVF with 
+lateral anterior depressions. She was taken to the cath lab, 
+loaded with Plavix and ASA, and received a DES to RCA for 100% 
+occlusion. LCx had 80% stenosis and was not intervened upon. 
+CK-MB continued to trend down and the pt was continued on daily 
+ASA, Plavix, and statin and a beta blocker. She was not started 
+on an ACE inhibitor due to borderline hyperkalemia.
+
+#AV Block: The patient with 2:1 block in setting of RCA 
+occlusion. EKGs demonstrated prolonged PR with dropped QRS 
+indicating possible second degree type 1 heart block. Her rhythm 
+transitioned to complete heart block, but she remained 
+asymptomatic and normotensive. It again changed back to 2:1 
+block before converting back to sinus rhythm.  Heart rates were 
+stable > 60 on discharge.
+
+#Systolic Heart Failure EF 20%: The patient has a history of non 
+ischemic cardiomyopathy with baseline EF ___. A TTE at ___ 
+demonstrated stable ventricular function EF=205. She was not 
+volume overloaded appearing on exam, so home diuretics were 
+held. 
+ 
+___: The patient's baseline Cr. is 1.2 per outside record, was 
+increased to 1.3 on admission. The small increase may be simple 
+due to normal lab variation or from cardiac cath contrast. 
+Creatinine was monitored daily.
+
+#Leukocytosis: She also had an elevated WBC on admission, likely 
+in the setting of MI stress induced. There were no signs of 
+infection and the patient remained afebrile. CBC was trended 
+daily.
+
+#Elevated LFTs at OSH: AST/ALT were measured to be 273/40 in 
+setting of ACS. No signs of volume overload to suggest 
+congestive hepatopathy. Given history of HLD and DM, NAFLD also 
+a possibility. 
+
+#Microcytic Anemia: Hgb 10 on admission with iron studies at 
+outside hospital suggestive of chronic iron deficiency anemia. 
+
+#DMII: The patient was placed on ISS while in house.
+
+#HTN: The patient's home BP meds were initially held due to 
+concern for heart block and normotensive BPs.
+ 
+#HLD: She was continued on home rosuvastatin 40mg daily.
+
+#Chronic Pain: She was continued on home tramadol and Tylenol.
+
+TRANSITIONAL ISSUES
+====================
+[ ] Please review all medication changes.
+[ ] Patient was started on DAPT (clopidogrel and aspirin) given 
+___ in RCA. She should continue uninterrupted 
+clopidogrel use for at least ___ year.
+[ ] Patient previously on digoxin although indication unclear. 
+Was held in acute setting. Decision to restart at the discretion 
+of primary cardiologist.
+[ ] Patient previously on spironolactone that was held in the 
+acute setting. It should be restarted within 1 week of discharge 
+with follow-up labs to ensure stable potassium.
+[ ] Patient not on ACE inhibitor ___ despite EF of 20%. This 
+was not started given hyperkalemia and presumed intolerability. 
+Should be on ___ if the patient can tolerate it. Decision 
+to start at the discretion of primary cardiologist.
+[ ] Please continue to uptitrate metoprolol with target HR of 
+60.
+[ ] Patient will need follow-up with EP regarding ICD placement 
+given her current HFrEF (20%). 
+[ ] Patient should have follow-up labs (CHEM10) on ___ and 
+should be faxed to her primary cardiologist Dr. ___ 
+(___). Script was provided to patient.
+[] Patient will need ICD implantation post discharge 
+[] Consider Fe supplementation
+[] Consider Hepatitis serologies given elevated LFTs 
+
+# CODE: FULL CODE
+# CONTACT/HCP: ___: ___
+                                ___: ___
+
+ 
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Omeprazole 40 mg PO BID 
+2. Gabapentin 600 mg PO TID 
+3. Digoxin 0.125 mg PO DAILY 
+4. Rosuvastatin Calcium 40 mg PO QPM 
+5. Tizanidine 8 mg PO Q8H:PRN spasm 
+6. Aspirin 81 mg PO DAILY 
+7. Spironolactone 25 mg PO DAILY 
+8. Acetaminophen 500 mg PO Q6H:PRN Pain - Mild 
+9. TraMADol 50 mg PO Q8H:PRN Pain - Moderate 
+10. Torsemide 20 mg PO DAILY 
+11. Metoprolol Succinate XL 200 mg PO DAILY 
+12. Glargine 50 Units Bedtime
+Humalog 10 Units Breakfast
+Humalog 10 Units Lunch
+Humalog 10 Units Dinner
+
+ 
+Discharge Medications:
+1.  Clopidogrel 75 mg PO DAILY 
+RX *clopidogrel 75 mg 1 tablet(s) by mouth daily Disp #*30 
+Tablet Refills:*5 
+2.  HydrALAZINE 10 mg PO TID 
+RX *hydralazine 10 mg 1 tablet(s) by mouth three times a day 
+Disp #*90 Tablet Refills:*0 
+3.  Isosorbide Dinitrate 10 mg PO TID 
+RX *isosorbide dinitrate 10 mg 1 tablet(s) by mouth three times 
+a day Disp #*90 Tablet Refills:*0 
+4.  Glargine 50 Units Bedtime
+Humalog 10 Units Breakfast
+Humalog 10 Units Lunch
+Humalog 10 Units Dinner 
+5.  Metoprolol Succinate XL 75 mg PO DAILY 
+RX *metoprolol succinate [Toprol XL] 25 mg 3 tablet(s) by mouth 
+daily Disp #*90 Tablet Refills:*0 
+6.  Acetaminophen 500 mg PO Q6H:PRN Pain - Mild  
+7.  Aspirin 81 mg PO DAILY  
+8.  Gabapentin 600 mg PO TID  
+9.  Omeprazole 40 mg PO BID  
+10.  Rosuvastatin Calcium 40 mg PO QPM  
+11.  Tizanidine 8 mg PO Q8H:PRN spasm  
+12.  Torsemide 20 mg PO DAILY  
+13.  TraMADol 50 mg PO Q8H:PRN Pain - Moderate  
+14. HELD- Digoxin 0.125 mg PO DAILY  This medication was held. 
+Do not restart Digoxin until you are instructed by your 
+cardiologist.
+15. HELD- Spironolactone 25 mg PO DAILY  This medication was 
+held. Do not restart Spironolactone until you are instructed by 
+your cardiologist.
+16.Outpatient Lab Work
+___.11
+Please check CHEM10 on ___ and fax results to Dr. ___ at 
+___ 
+
+ 
+Discharge Disposition:
+Home With Service
+ 
+Facility:
+___
+ 
+___ Diagnosis:
+PRIMARY DIAGNOSIS
+STEMI
+High Degree AV block
+Acute on Chronic Systolic Heart Failure
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker 
+or cane).
+
+ 
+Discharge Instructions:
+It was a pleasure taking care of you during your hospitalization 
+at ___.
+
+You came to the hospital because you were having chest pain. We 
+did tests that showed you were having a heart attack. You 
+underwent a procedure called a cardiac catheterization which 
+showed a blockage in one of the vessels that brings blood to 
+your heart which was the cause of your heart attack. A stent was 
+placed to keep the blood vessel open. Your hospital course was 
+complicated by a slow heart rate which is often seen after the 
+type of heart attack you had.
+
+We started you on medications called blood thinners to prevent 
+the stent placed in your heart from getting clogged. It is very 
+important that you take this medicine every day. We also gave 
+you medicines to prevent another heart attack.
+
+Your medications and discharge follow up appointments are 
+detailed below.
+
+We wish you the best!
+
+Your ___ Care team
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Female
+- **Service:** Medicine
+- **Attending:** [Redacted]
+
+**Admission and Discharge:**
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Epigastric pain
+
+**Major Procedures:**
+- Cardiac Catheterization with DES to RCA
+
+**History of Present Illness:**
+- [Redacted] is a [Redacted] y/o female with DMII, HLD, HTN, and systolic heart failure (EF 20%) presenting with 3 days of epigastric and substernal chest pain. Symptoms began after returning from church. Initial evaluation showed ST elevations and second-degree heart block. Transferred for cardiac catheterization revealing 100% RCA occlusion, stented with DES, and 80% LCx occlusion not intervened upon. Post-procedure, monitored in CCU for heart block.
+
+**Physical Exam:**
+- **Admission:** Well-developed, oriented, bradycardic, no murmurs, unlabored respiration, soft abdomen, no edema.
+- **Discharge:** Comfortable, no distress, mild crackles in right lung base, stable vitals.
+
+**Pertinent Results:**
+- **Admission Labs:** Elevated WBC, Hgb 10, elevated troponin (2.97), CK-MB (59).
+- **Discharge Labs:** WBC 5.3, Hgb 8.7, stable electrolytes.
+- **Imaging:** TTE showed severe global hypokinesis (EF 20%), moderate mitral regurgitation, no pericardial effusion.
+
+**Hospital Course:**
+- **STEMI:** Treated with DES to RCA, continued on ASA, Plavix, statin, and beta-blocker. ACE inhibitor held due to hyperkalemia.
+- **AV Block:** Monitored for heart block, transitioned from 2:1 block to sinus rhythm.
+- **Systolic Heart Failure:** Managed with home diuretics held, stable EF.
+- **Other Issues:** Monitored for leukocytosis, elevated LFTs, microcytic anemia, and DMII managed with insulin.
+
+**Discharge Medications:**
+1. Clopidogrel 75 mg daily
+2. Hydralazine 10 mg TID
+3. Isosorbide Dinitrate 10 mg TID
+4. Insulin regimen (Glargine and Humalog)
+5. Metoprolol Succinate XL 75 mg daily
+6. Acetaminophen 500 mg PRN
+7. Aspirin 81 mg daily
+8. Gabapentin 600 mg TID
+9. Omeprazole 40 mg BID
+10. Rosuvastatin 40 mg daily
+11. Tizanidine 8 mg PRN
+12. Torsemide 20 mg daily
+13. Tramadol 50 mg PRN
+14. Digoxin and Spironolactone held
+
+**Follow-Up:**
+- Continue DAPT for at least one year.
+- Follow-up with primary cardiologist for potential restart of Digoxin and Spironolactone.
+- Monitor potassium levels and consider ACE inhibitor if tolerated.
+- Follow-up with EP for ICD placement.
+- Outpatient labs (CHEM10) to be faxed to primary cardiologist.
+
+**Discharge Disposition:**
+- Home with services
+
+**Primary Diagnosis:**
+- STEMI
+- High Degree AV Block
+- Acute on Chronic Systolic Heart Failure
+
+**Discharge Condition:**
+- Clear mental status, alert, ambulatory with assistance.
+
+**Discharge Instructions:**
+- Detailed medication regimen and follow-up appointments provided.
+- Emphasis on the importance of taking blood thinners daily to prevent stent occlusion.
+
+**Follow-Up Instructions:**
+- [Redacted]

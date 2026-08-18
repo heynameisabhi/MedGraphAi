@@ -1,0 +1,391 @@
+Patient ID: 194
+
+Clinical History & Examination:
+Name:  ___            Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: MEDICINE
+ 
+Allergies: 
+No Known Allergies / Adverse Drug Reactions
+ 
+Attending: ___.
+ 
+Chief Complaint:
+Abdominal pain
+ 
+Major Surgical or Invasive Procedure:
+none
+
+ 
+History of Present Illness:
+Patient is a ___ M with PMHx of atrial fibrillation s/p recent 
+cardioversion on anticoagulation, T2DM (insulin dependent), HTN, 
+and HLD who presents with abdominal pain.
+Patient called his PCP's office on the day of presentation to 
+the ED because of abdominal pain. Pain started around noon on 
+the day of presentation. Initially, the pain was present across 
+the patient's lower abdomen, but has since localized to the 
+middle and LLQ. Patient complained of moderate diarrhea for the 
+past few weeks, which has since resolved. He has been feeling 
+fatigued and occasionally dizzy. Pain is described as cramping 
+and causes patient to keel over, sweat and become lightheaded. 
+Pain is improved with curling up. Pain is rated ___. The 
+pain is moderate with rest and severe with movement. Patient 
+reports taking 2 Percocet without effect. Last urine and bowel 
+movement was ___ days prior to presentation. Last BM was nml per 
+patient, but he is unable to describe the BM. Patient denies 
+dysuria. Reports nausea, denies vomiting. No fevers/chills. 
+Patient reports intentional weight loss ___ pounds over 2 
+months. Patient has never had a colonoscopy. Denies recent 
+travel, no new pets, trial of no strange foods. Patient reporst 
+compliance with coumadin. No recent abdominal surgeries. Denies 
+rashes or mouth sores. Reports passing gas. Patient cannot 
+identify exacerbating factors. He denies recent medication 
+changes. Reports that his son was recently ill with a cold, but 
+no other sick contacts, specifically diarrheal illnesses.
+In the ED, initial VS were: 8 97.7 92 96/39 16 93% RA. Guiaic 
+negative in the ED. Patient underwent CT abdomen/pelvis that 
+showed an ill-defined hypodense lesion in caudate lobe. 
+Patient's LFTs WNL but with elevated serum creatinine at 1.7. 
+Patient's INR therapeutic at 2.5 with lactate 1.7. Patient 
+received Ciprofloxacin 400mg IV as well as Flagyl 500mg IV for 
+empiric tretment of colitis. Patient also recieved 1.5grams of 
+APAP and 1g IV dilaudid. Magnesium was also replaced.
+Vitals prior to transfer: 97.9 72 121/74 16 96%.
+On arrival to the floor, is lying in bed in NAD.
+REVIEW OF SYSTEMS:
+(+) per HPI
+(-) fever, chills, night sweats, headache, vision changes, 
+rhinorrhea, congestion, sore throat, cough, shortness of breath, 
+chest pain, dysuria, hematuria.Patient is a ___ M with PMHx of 
+atrial fibrillation s/p recent cardioversion on anticoagulation, 
+T2DM (insulin dependent), HTN, and HLD who presents with 
+abdominal pain.
+Patient called his PCP's office on the day of presentation to 
+the ED because of abdominal pain. Pain started around noon on 
+the day of presentation. Initially, the pain was present across 
+the patient's lower abdomen, but has since localized to the 
+middle and LLQ. Patient complained of moderate diarrhea for the 
+past few weeks, which has since resolved. He has been feeling 
+fatigued and occasionally dizzy. Pain is described as cramping 
+and causes patient to keel over, sweat and become lightheaded. 
+Pain is improved with curling up. Pain is rated ___. The 
+pain is moderate with rest and severe with movement. Patient 
+reports taking 2 Percocet without effect. Last urine and bowel 
+movement was ___ days prior to presentation. Last BM was nml per 
+patient, but he is unable to describe the BM. Patient denies 
+dysuria. Reports nausea, denies vomiting. No fevers/chills. 
+Patient reports intentional weight loss ___ pounds over 2 
+months. Patient has never had a colonoscopy. Denies recent 
+travel, no new pets, trial of no strange foods. Patient reporst 
+compliance with coumadin. No recent abdominal surgeries. Denies 
+rashes or mouth sores. Reports passing gas. Patient cannot 
+identify exacerbating factors. He denies recent medication 
+changes. Reports that his son was recently ill with a cold, but 
+no other sick contacts, specifically diarrheal illnesses.
+In the ED, initial VS were: 8 97.7 92 96/39 16 93% RA. Guiaic 
+negative in the ED. Patient underwent CT abdomen/pelvis that 
+showed an ill-defined hypodense lesion in caudate lobe. 
+Patient's LFTs WNL but with elevated serum creatinine at 1.7. 
+Patient's INR therapeutic at 2.5 with lactate 1.7. Patient 
+received Ciprofloxacin 400mg IV as well as Flagyl 500mg IV for 
+empiric tretment of colitis. Patient also recieved 1.5grams of 
+APAP and 1g IV dilaudid. Magnesium was also replaced.
+Vitals prior to transfer: 97.9 72 121/74 16 96%.
+On arrival to the floor, is lying in bed in NAD.
+REVIEW OF SYSTEMS:
+(+) per HPI
+(-) fever, chills, night sweats, headache, vision changes, 
+rhinorrhea, congestion, sore throat, cough, shortness of breath, 
+chest pain, dysuria, hematuria.
+ 
+Past Medical History:
+Neuropathy
+Insomnia
+Hypercholesteremia
+Hypertension
+DM (diabetes mellitus) type II controlled, neurological 
+manifestation
+Atrial fibrillation s/p cardioversion ___
+ 
+Social History:
+___
+Family History:
+Mother had a large MI at age ___ and died from cancer/heart 
+failure at age ___. Uncle had an MI in his late ___. Father's hx 
+unknown.
+
+ 
+Physical Exam:
+PHYSICAL EXAM:
+VS - Temp 98.3F, BP 143/88, HR 72, R 18, O2-sat 96% RA Weight 
+140.9kg
+GENERAL - Man in NAD, comfortable, appropriate
+HEENT - NC/AT, PERRLA, EOMI, sclerae anicteric, MMM, OP clear
+NECK - supple
+LUNGS - CTA bilat, no r/rh/wh, good air movement, resp 
+unlabored, no accessory muscle use
+HEART - PMI non-displaced, RRR, no MRG, nl S1-S2
+ABDOMEN - Obese. NABS+, soft/ND, TTP in the LLQ and inferior to 
+umbilicus, no masses or HSM, no rebound/guarding
+EXTREMITIES - WWP, no c/c/e, 2+ peripheral pulses (radials, 
+DPs). Left second digit with ulceration at the tip with no 
+surrounding erythema or appreciable drainage.
+SKIN - no rashes or lesions
+NEURO - awake, A&Ox3, CNs II-XII grossly intact, muscle strength 
+___ throughout, sensation grossly intact throughout with 
+exception of lack of sensation below the knees bilaterally ___ 
+to neuropathy
+ 
+Pertinent Results:
+Admission labs:
+
+___ 05:10PM BLOOD WBC-11.5* RBC-5.26 Hgb-15.8 Hct-43.4 
+MCV-83 MCH-30.1 MCHC-36.4* RDW-13.2 Plt ___
+___ 08:10PM BLOOD ___ PTT-49.0* ___
+___ 05:10PM BLOOD Glucose-229* UreaN-23* Creat-1.9* Na-138 
+K-5.3* Cl-98 HCO3-27 AnGap-18
+___ 05:10PM BLOOD ALT-32 AST-25 AlkPhos-102 TotBili-0.5
+___ 05:10PM BLOOD Lipase-34
+___ 05:10PM BLOOD Albumin-4.9 Calcium-9.6 Phos-3.7 Mg-1.5*
+___ 08:10PM BLOOD Lactate-1.7
+
+___ 05:38AM URINE Color-Yellow Appear-Clear Sp ___
+___ 05:38AM URINE Blood-NEG Nitrite-NEG Protein-NEG 
+Glucose-150 Ketone-NEG Bilirub-NEG Urobiln-NEG pH-5.5 Leuks-NEG
+___ 05:38AM URINE RBC-0 WBC-0 Bacteri-NONE Yeast-NONE Epi-0
+___ 05:38AM URINE Hours-RANDOM UreaN-661 Creat-106 Na-135 
+K-39 Cl-128
+___ 05:38AM URINE Osmolal-619
+
+Imaging:
+___  RadiologyCT ABD & PELVIS without CONTRAST
+IMPRESSION: 1. 4.5-cm vague hypodense area within the caudate 
+lobe likely represents an area of focal fatty infiltration. 
+Recommend follow up ultrasound to exclude a mass lesion. 2. Mild 
+coronary artery calcifications and atherosclerosis. 3. No acute 
+abdominal process. Specifically, no diverticulitis, colitis, or 
+renal calculi.
+
+___  CardiovascularECG
+Borderline resting sinus tachycardia. Relatively low limb and 
+lateral
+precodial voltage. P-R interval at the upper limits of normal. 
+Probable left atrial abnormality. Non-diagnostic Q wave in lead 
+III. Slow R wave
+progression. Compared to the previous tracing of ___ no 
+diagnostic
+change.
+
+Discharge labs:
+
+___ 07:30AM BLOOD WBC-9.0 RBC-4.65 Hgb-13.7* Hct-38.7* 
+MCV-83 MCH-29.4 MCHC-35.3* RDW-13.4 Plt ___
+___ 07:30AM BLOOD ___ PTT-40.7* ___
+___ 07:30AM BLOOD Glucose-203* UreaN-22* Creat-1.2 Na-137 
+K-4.6 Cl-101 HCO3-27 AnGap-14
+ 
+Brief Hospital Course:
+Patient is a ___ M with PMHx of atrial fibrillation s/p recent 
+cardioversion on anticoagulation, T2DM (insulin dependent), HTN, 
+and HLD who presents with abdominal pain.
+
+# Abdominal pain: Suspect diverticulitis given location and 
+description of symptoms in LLQ. Pt has not had a colonoscopy 
+yet. CT Abd/Pelvis did not show any acute abdominal process but 
+was done without contrast due to Pt's acute renal insufficiency. 
+Infectious colitis also possible given 2 week history of 
+diarrhea, but no fever, no leukocytosis, and diarrhea resolved. 
+Pt also has diabetes, coronary artery disease, but no evidence 
+of ischemic bowel, with normal lactates. C. diff negative per 
+PCP. Given leading diagnosis of mild diverticulitis, Pt's diet 
+was advanced. He had no issues with oral intake and no further 
+pain. He was discharged on a 10 day course of oral amox/clav 
+875mg po q12 (metronidazole interacts w/ warfarin). He did not 
+require any additional medications for pain, and he remained 
+afebrile. Pt will need an outpatient colonoscopy, which he 
+should have for screening purposes anyway given his age.
+
+# ___: Patient's serum creatinine at 1.7. Baseline 1.1-1.39, 
+most likely pre-renal due to dehydration from diarrhea. Cr 
+improved to 1.2 w/ fluids. Pt's diuretic was held while 
+inpatient but continued on discharge. 
+
+# Atrial fibrillation: Patient s/p recent cardioversion at 
+___. Patient currently in sinus rhythm. His home dose of 
+warfarin was continued, as were his home Metoprolol 100mg BID 
+and Diltiazem 300 mg daily
+
+# HTN: His home BP meds were continued after resolution of his 
+ARF w/ IV fluids (lisinopril, metoprolol, diltiazem. 
+
+# T2DM: continued home insulin regimen
+
+# HLD: Continue Atorvastatin at home dosing.
+
+# Toe ulcer: Does not look actively infected. Patient followed 
+by Podiatry as an outpatient.
+
+# FEN: IVFs / replete lytes prn / regular diet
+
+TRANSITIONAL ISSUES:
+-will need outpatient colonoscopy
+ 
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Glargine 50 Units Breakfast
+Glargine 30 Units Bedtime
+Humalog 18 Units Breakfast
+Humalog 18 Units Lunch
+Humalog 18 Units Dinner
+2. Zolpidem Tartrate 5 mg PO HS:PRN insomnia 
+3. Warfarin 8.75 mg PO DAILY16 
+4. Lisinopril 20 mg PO DAILY 
+HOLD for SBP < 100  
+5. Metoprolol Tartrate 100 mg PO BID 
+HOLD for SBP < 100, HR < 60  
+6. Furosemide 20 mg PO DAILY 
+HOLD for SBP < 100  
+7. Diltiazem Extended-Release 300 mg PO DAILY 
+HOLD for SBP < 100, HR < 60  
+8. MetFORMIN (Glucophage) 1000 mg PO BID 
+9. Atorvastatin 20 mg PO DAILY 
+10. Vitamin D Dose is Unknown  PO DAILY 
+11. oxyCODONE-acetaminophen *NF* ___ mg Oral q6h severe pain 
+
+ 
+Discharge Medications:
+1. Atorvastatin 20 mg PO DAILY 
+2. Glargine 50 Units Breakfast
+Glargine 30 Units Bedtime
+Humalog 18 Units Breakfast
+Humalog 18 Units Lunch
+Humalog 18 Units Dinner
+3. Metoprolol Tartrate 100 mg PO BID 
+HOLD for SBP < 100, HR < 60  
+4. Warfarin 8.75 mg PO DAILY16 
+5. Diltiazem Extended-Release 300 mg PO DAILY 
+HOLD for SBP < 100, HR < 60  
+6. Furosemide 20 mg PO DAILY 
+HOLD for SBP < 100  
+7. Lisinopril 20 mg PO DAILY 
+HOLD for SBP < 100  
+8. MetFORMIN (Glucophage) 1000 mg PO BID 
+9. oxyCODONE-acetaminophen *NF* ___ mg ORAL Q6H severe pain 
+10. Vitamin D 800 UNIT PO DAILY 
+11. Zolpidem Tartrate 5 mg PO HS:PRN insomnia 
+12. Amoxicillin-Clavulanic Acid ___ mg PO Q12H Duration: 10 Days 
+
+RX *amoxicillin-pot clavulanate 875 mg-125 mg 1 tablet(s) by 
+mouth q 12 hrs Disp #*20 Tablet Refills:*0
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+acute diverticulitis
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+ 
+Discharge Instructions:
+Mr. ___,
+
+You were admitted to the hospital for abdominal pain. You most 
+likely have diverticulitis, which is an inflammation of the 
+outpouchings from your colon. You were given antibiotics, and 
+your symptoms improved. You tolerated an oral diet, and you were 
+discharged home. You will need to continue oral antibiotics for 
+10 days. Please discuss your need for a colonoscopy with your 
+primary care physician.
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Male
+- **Service:** Medicine
+- **Attending:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Abdominal pain
+
+**History of Present Illness:**
+- Male with PMHx of atrial fibrillation (s/p recent cardioversion on anticoagulation), T2DM (insulin-dependent), HTN, and HLD presented with abdominal pain. Pain localized to middle and LLQ, associated with moderate diarrhea (resolved), fatigue, occasional dizziness, and cramping. No fever, chills, vomiting, or recent travel. 
+
+**Physical Exam:**
+- **VS:** Temp 98.3F, BP 143/88, HR 72, R 18, O2-sat 96% RA, Weight 140.9kg
+- **General:** NAD, comfortable
+- **HEENT:** NC/AT, PERRLA, EOMI, sclerae anicteric, MMM, OP clear
+- **Neck:** Supple
+- **Lungs:** CTA bilat, no r/rh/wh, good air movement
+- **Heart:** RRR, no MRG, nl S1-S2
+- **Abdomen:** Obese, soft, TTP in LLQ, no masses or HSM, no rebound/guarding
+- **Extremities:** WWP, no c/c/e, 2+ peripheral pulses, left second digit ulceration
+- **Skin:** No rashes or lesions
+- **Neuro:** A&Ox3, CNs II-XII intact, muscle strength and sensation intact except below knees due to neuropathy
+
+**Pertinent Results:**
+- **Labs:** Elevated WBC, glucose, urea nitrogen, creatinine, and potassium. Normal LFTs, lipase, and lactate.
+- **Imaging:** CT Abd/Pelvis showed a 4.5-cm hypodense area in the caudate lobe, mild coronary artery calcifications, no acute abdominal process.
+- **ECG:** Borderline resting sinus tachycardia, probable left atrial abnormality.
+
+**Hospital Course:**
+- **Abdominal Pain:** Suspected mild diverticulitis. CT Abd/Pelvis did not show acute process. Treated with oral amox/clav 875mg q12h for 10 days. No further pain, tolerated oral intake.
+- **Acute Renal Insufficiency:** Likely pre-renal due to dehydration. Improved with fluids.
+- **Atrial Fibrillation:** Continued home warfarin, metoprolol, and diltiazem.
+- **HTN:** Continued home BP meds after resolution of ARF.
+- **T2DM:** Continued home insulin regimen.
+- **HLD:** Continued atorvastatin.
+- **Toe Ulcer:** Followed by Podiatry outpatient.
+- **FEN:** IVFs, replete lytes prn, regular diet.
+
+**Discharge Medications:**
+1. Atorvastatin 20 mg PO DAILY
+2. Glargine 50 Units Breakfast, 30 Units Bedtime
+3. Humalog 18 Units Breakfast, Lunch, Dinner
+4. Metoprolol Tartrate 100 mg PO BID
+5. Warfarin 8.75 mg PO DAILY
+6. Diltiazem Extended-Release 300 mg PO DAILY
+7. Furosemide 20 mg PO DAILY
+8. Lisinopril 20 mg PO DAILY
+9. Metformin 1000 mg PO BID
+10. Oxycodone-acetaminophen [Redacted] mg ORAL Q6H severe pain
+11. Vitamin D 800 UNIT PO DAILY
+12. Zolpidem Tartrate 5 mg PO HS PRN insomnia
+13. Amoxicillin-Clavulanic Acid 875 mg PO Q12H for 10 days
+
+**Discharge Disposition:**
+- Home
+
+**Discharge Diagnosis:**
+- Acute diverticulitis
+
+**Discharge Condition:**
+- Mental Status: Clear and coherent
+- Level of Consciousness: Alert and interactive
+- Activity Status: Ambulatory - Independent
+
+**Discharge Instructions:**
+- Continue oral antibiotics for 10 days.
+- Discuss the need for a colonoscopy with your primary care physician.
+
+**Follow-up Instructions:**
+- [Redacted]

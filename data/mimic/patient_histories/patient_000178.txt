@@ -1,0 +1,330 @@
+Patient ID: 178
+
+Clinical History & Examination:
+Name:  ___                 Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: MEDICINE
+ 
+Allergies: 
+Patient recorded as having No Known Allergies to Drugs
+ 
+Attending: ___.
+ 
+Chief Complaint:
+chest pain
+ 
+Major Surgical or Invasive Procedure:
+Cardiac catheterization with stending of the right coronary 
+artery
+
+ 
+History of Present Illness:
+___ F with h/o gastric bypass surgery presented with crushing 
+chest pain while on treadmill after 18 minutes of walking this 
+afternoon, lasted ___ hours. The pain radiated to bilateral arms 
+and was associated with some mild SOB, no N/V or diaphoresis. 
+She went to ___ where she had a neg CT chest for 
+dissection or PE and given nitro, asa with improvement in pain. 
+First set of enzymes at OSH negative (CK: 116 MB: 4 Tn 0.01 ) 
+but while there had evolving T wave changes, biphasics in V2-3 
+and TWI V4-5 and was sent here.  
+.  
+In ED here at ___, EKG showed biphasic TW V3-V5, Trop 0.40 and 
+started on heparin gtt, remained CP free. By the next morning 
+she remained CP free but had a 4 beat run of NSVT on tele and 
+Trp rose to 1.31 with CK of 444 and MB fraction of 47.  
+
+ 
+Past Medical History:
+Glucose intolerance  
+s/p Gastric Bypass Surgery ___  
+s/p Abdominoplasty  
+s/p Herniarraphy  
+Anemia (baseline unknown)  
+.  
+CARDIAC RISK FACTORS: -Diabetes, -Dyslipidemia, -Hypertension  
+
+ 
+Social History:
+___
+Family History:
+Mother with HTN and DM, brother with DM, Father with HTN. 
+Multiple relatives with cancer. 
+ 
+Physical Exam:
+VS: 97.9 104/70 60 16 99% on 2L  
+GENERAL: NAD. Oriented x3. Mood, affect appropriate.  
+HEENT: NCAT. Sclera anicteric. PERRL, EOMI. Conjunctiva were 
+pink, no pallor or cyanosis of the oral mucosa.  
+NECK: Supple, no JVD or LAD  
+CARDIAC: PMI located in ___ intercostal space, midclavicular 
+line. RR, normal S1, S2. No m/r/g. No thrills, lifts. No S3 or 
+S4.  
+LUNGS: No chest wall deformities, scoliosis or kyphosis. Resp 
+were unlabored, no accessory muscle use. CTAB, no crackles, 
+wheezes or rhonchi.  
+ABDOMEN: Soft, obese, NTND, no masses or HSM  
+EXTREMITIES: No c/c/e.  
+SKIN: No stasis dermatitis  
+.  
+Right: DP 2+ ___ 2+ radial 2+  
+Left: DP 2+ ___ 2+ radial 2+  
+
+ 
+Pertinent Results:
+ADMISSION LABS:
+___ 10:30PM BLOOD WBC-8.8 RBC-3.88* Hgb-11.5* Hct-32.9* 
+MCV-85 MCH-29.6 MCHC-34.9 RDW-13.6 Plt ___
+___ 10:30PM BLOOD ___ PTT-21.9* ___
+___ 10:30PM BLOOD Glucose-113* UreaN-9 Creat-0.6 Na-141 
+K-3.8 Cl-107 HCO3-24 AnGap-14
+.
+DISCHARGE LABS:
+___ 06:05AM BLOOD WBC-6.4 RBC-3.31* Hgb-9.9* Hct-27.7* 
+MCV-84 MCH-30.1 MCHC-35.8* RDW-13.6 Plt ___
+___ 06:05AM BLOOD Glucose-85 UreaN-12 Creat-0.6 Na-141 
+K-3.9 Cl-108 HCO3-25 AnGap-12
+___ 05:40AM BLOOD ___ PTT-24.4 ___
+.
+CARDIAC ENZYMES:
+___ 10:30PM BLOOD CK-MB-27* MB Indx-10.6* cTropnT-0.40*
+___ 04:15AM BLOOD CK-MB-47* MB Indx-10.6* cTropnT-1.31*
+___ 02:00PM BLOOD CK-MB-29* MB Indx-8.0* cTropnT-1.16*
+___ 05:40AM BLOOD CK-MB-11* MB Indx-6.3* cTropnT-0.64*
+.
+LIPID PROFILE:
+___ 10:30PM BLOOD Triglyc-40 HDL-84 CHOL/HD-1.8 LDLcalc-61 
+LDLmeas-65
+.
+C.CATH Study Date of ___ 1. Selective coronary angiography 
+of this right dominant system revealed one vessel CAD. The LMCA 
+was patent. The LAD was patent, but with slow flow suggestive of 
+microvascular dysfunction and tortuous terminal vessels. The LCX 
+was patent but with slow flow and tortuous terminal vessels. 
+There was a single large OM2 and a modest LPL/OM5. The RCA had a 
+short horizontal origin with early upward shepherd's crook bend. 
+The distal RCA was diffusely small in caliber (suggestive of a 
+spontaneous arterial dissection with a secondary hematoma 
+compressing the lumen), with up to 75% narrowing extending to 
+hazy filling defect at origin of RPDA/bifurcation with small 
+distal AV groove RCA. There was a tortuous hairpin turn in the 
+mid RPDA. 2. Limited resting hemodynamics demonstrated mildly 
+elevated LVEDP of 15 mmHg and normal systemic arterial 
+pressures. There was no transaortic gradient on catheter 
+pullback from LV to aorta. 3. Left ventriculography demonstrated 
+global hypokinesis, worse inferiorly and inferoapically. The 
+calculated LVEF was 47%. There was no non-ectopic mitral 
+regurgitation. 4. Successful PTCA and placement of bare-metal 
+stents in the RCA were performed. The procedure was complicated 
+by proximal-mid RCA dissection. Overlapping bare-metal stents 
+were placed in the RCA (proximal-to-distal), with 4.0x12 mm 
+Vision, 3.5x18 mm Driver, 3.0x30 mm Driver, 3.0x30 mm Driver, 
+2.5x24 mm Micro Driver, 2.5x8 mm Micro Driver, and 2.25x24 mm 
+Micro Driver.  Final angiography showed TIMI 2 flow in the RCA, 
+slightly slow flow in the jailed AM branches, no residual 
+stenoses in the stents, a slight amount of contrast staining 
+outside of the proximal stents due to the dissection, and a mild 
+(grade B) dissection in the proximal RPDA (See ___ Comments). 
+5. Limited angiography of the right femoral artery showed the 
+arteriotomy puncture site in the body of the right common 
+femoral artery.  There was a corrugated appearance of the common 
+femoral artery and the superficial femoral artery that was 
+suggestive of fibromuscular dysplasia.  A 6 ___ Angioseal VIP 
+was deployed successfully with good hemostasis. 6. Monitoring 
+for radiation-induced skin injury is recommended given nominal 
+IRP fluoroscopic skin exposure >4 Gy. FINAL DIAGNOSIS: 1. One 
+vessel coronary artery disease, possibly due to spontaneous 
+arterial dissection. 
+2. Mild diffuse, heterogeneous left ventricular systolic 
+dysfunction. 3. Mild left ventricular diastolic dysfunction. 4. 
+Placement of bare-metal stents in the distal RCA. 5. PCI 
+complicated by proximal-mid RCA dissection that was successfully 
+rescued by placement of additional bare metal stents. 6. 
+Possible fibromuscular dysplasia, based on the angiographic 
+appearance of the right CFA and SFA. 7. Successful Angioseal 
+closure of the right femoral arteriotomy. 8. Monitoring for 
+radiation-induced skin injury is recommended given nominal IRP 
+fluoroscopic skin exposure >4 Gy. 
+.
+TTE (Complete) Done ___ at 8:25:18 AM The left atrium is 
+mildly dilated. Left ventricular wall thicknesses are normal. 
+The left ventricular cavity size is normal. Overall left 
+ventricular systolic function is low normal (LVEF 50%) secondary 
+to hypokinesis of the inferior and posterior walls. There is no 
+ventricular septal defect. Right ventricular chamber size and 
+free wall motion are normal. The aortic valve leaflets (3) 
+appear structurally normal with good leaflet excursion and no 
+aortic regurgitation. The mitral valve appears structurally 
+normal with trivial mitral regurgitation. There is no mitral 
+valve prolapse. The estimated pulmonary artery systolic pressure 
+is normal. There is no pericardial effusion.  
+.
+INITIAL ECG: NSR @58, LAD, Q in III, biphasic TW in V3-V5
+ 
+Brief Hospital Course:
+___ yo female with history of gastric bypass surgery/obesity 
+presented with chest pain and found to have NSTEMI + RCA lesion. 
+No history of coagulopathy. On OCPs. Denied cigarettes. 
+.  
+# CORONARIES: Pt has no known CAD or risk factors but is obese, 
+pre-diabetic, and is on OCPs. On admission ECG showed TWI in 
+V3-V5 concerning for possible LAD lesion. CK and TnT were 
+elevated on admission. Cath on ___ showed there was diffuse 
+small caliber distal RCA with up to 75% narrowing extending to 
+hazy filling defect at origin of RPDA/bifurcation with small 
+distal AV groove RCA and EF of 47%. The RCA was stented and 
+blood flow was restored. Pt was chest pain free post cath. ECHO 
+post cath was WNL. Pt was discharged aspirin, atorvastatin 80 
+and low dose BB, and Plavix. She was on Aggrenox for a total on 
+18 hours. Lipid panel within acceptable limits. HgbA1c WNL. She 
+was advised to discontinue OCPs. Scheduled for stress MIBI on 
+___ and follow up with Dr. ___ office ___ contact Pt to 
+set up appointment).  
+.  
+# PUMP: No known diastolic/systolic function; euvolemic on exam. 
+ECHO was WNL with EF 50%.
+.  
+# h/o Glucose Intolerance: Appears under control given pt was 
+not fasting and has acceptable glucose ranges. HbA1c WNL. 
+ 
+Medications on Admission:
+OCP  
+Ambien 5mg qhs  
+
+ 
+Discharge Medications:
+1. Aspirin 325 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*5*
+2. Clopidogrel 75 mg Tablet Sig: One (1) Tablet PO DAILY 
+(Daily).
+Disp:*30 Tablet(s)* Refills:*12*
+3. Atorvastatin 80 mg Tablet Sig: One (1) Tablet PO once a day.
+Disp:*30 Tablet(s)* Refills:*5*
+4. Metoprolol Succinate 25 mg Tablet Sustained Release 24 hr 
+Sig: One (1) Tablet Sustained Release 24 hr PO once a day.
+Disp:*30 Tablet Sustained Release 24 hr(s)* Refills:*5*
+5. Nitroglycerin 0.3 mg Tablet, Sublingual Sig: One (1) Tablet, 
+Sublingual Sublingual PRN (as needed) as needed for chest pain.
+Disp:*1 Bottle* Refills:*5*
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+Primary diagnosis: NSTEMI, likely iatrogenic coronary artery 
+dissection
+
+ 
+Discharge Condition:
+Good, stable vital signs, ambulating at baseline
+
+ 
+Discharge Instructions:
+You were admitted for chest pain. We did tests which showed that 
+you had a minor heart attack called an NSTEMI. We did cardiac 
+catheterizatrion to repair a blockage in an artery of your 
+heart. You will need to continue to take several medications 
+from now until told to stop by your cardiologist. It is very 
+important that you do not stop these medications. 
+.
+Please stop taking your contraceptive pills as these increase 
+your risk of blood clots. 
+.
+Please attend your follow up appointments. 
+.
+Please call your doctor or come to the emergency department if 
+you experience chest pain, shortness of breath, palpitations, 
+bleeding, excessive bruising, decreased urination, or other 
+concerning symptoms. 
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Female
+- **Service:** Medicine
+- **Attending:** [Redacted]
+
+**Admission and Discharge:**
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Chest pain
+
+**Major Procedure:**
+- Cardiac catheterization with stenting of the right coronary artery
+
+**History of Present Illness:**
+- Female with a history of gastric bypass surgery presented with crushing chest pain during treadmill exercise. Pain radiated to arms, associated with mild shortness of breath. Initial treatment included nitroglycerin and aspirin with pain improvement. Evolving T wave changes and elevated troponin levels led to transfer for further management.
+
+**Past Medical History:**
+- Glucose intolerance
+- Status post gastric bypass surgery
+- Status post abdominoplasty
+- Status post herniorrhaphy
+- Anemia
+- Cardiac risk factors: Diabetes, Dyslipidemia, Hypertension
+
+**Family History:**
+- Mother with hypertension and diabetes
+- Brother with diabetes
+- Father with hypertension
+- Multiple relatives with cancer
+
+**Physical Exam:**
+- Vital signs stable
+- No acute distress, oriented, appropriate mood and affect
+- Normal cardiac and lung examination
+- No significant abnormalities in other systems
+
+**Pertinent Results:**
+- **Admission Labs:** Mild anemia, normal electrolytes, elevated cardiac enzymes
+- **Discharge Labs:** Persistent mild anemia, normal electrolytes, decreasing cardiac enzymes
+- **Cardiac Enzymes:** Elevated troponin and CK-MB levels
+- **Lipid Profile:** Within acceptable limits
+- **C. Cath Findings:** One vessel coronary artery disease, successful stenting of RCA, mild left ventricular dysfunction
+- **TTE:** Mildly dilated left atrium, low normal LVEF (50%), no significant valvular abnormalities
+
+**Hospital Course:**
+- Diagnosed with NSTEMI and RCA lesion
+- Underwent successful cardiac catheterization and stenting
+- Post-procedure, patient remained chest pain-free
+- Discharged on aspirin, atorvastatin, beta-blocker, and clopidogrel
+- Advised to discontinue oral contraceptive pills
+
+**Discharge Medications:**
+1. Aspirin 325 mg daily
+2. Clopidogrel 75 mg daily
+3. Atorvastatin 80 mg daily
+4. Metoprolol Succinate 25 mg daily
+5. Nitroglycerin 0.3 mg sublingual as needed for chest pain
+
+**Discharge Disposition:**
+- Home
+
+**Discharge Diagnosis:**
+- NSTEMI, likely iatrogenic coronary artery dissection
+
+**Discharge Condition:**
+- Good, stable vital signs, ambulating at baseline
+
+**Discharge Instructions:**
+- Continue prescribed medications without interruption
+- Discontinue oral contraceptive pills
+- Attend follow-up appointments
+- Seek medical attention for chest pain, shortness of breath, palpitations, bleeding, excessive bruising, or other concerning symptoms
+
+**Follow-up Instructions:**
+- [Redacted]

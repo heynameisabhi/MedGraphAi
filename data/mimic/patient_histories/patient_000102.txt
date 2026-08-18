@@ -1,0 +1,543 @@
+Patient ID: 102
+
+Clinical History & Examination:
+Name:  ___                 Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: SURGERY
+ 
+Allergies: 
+Morphine Sulfate / Codeine / Dilaudid (PF)
+ 
+Attending: ___.
+ 
+Chief Complaint:
+Dizziness, fatigue, and possible syncopal episode x 2 weeks. 
+ 
+Major Surgical or Invasive Procedure:
+Carotid endarterectomy (CEA)
+ 
+History of Present Illness:
+___ is a ___ right handed woman with PMH of HTN, HL, 
+DM II c/b peripheral neuropathy, current smoking, an episode of 
+pericarditis, family history of early MI, and poor previous 
+medical care (has not seen a physician in over ___ years), who 
+initially presented with HTN (SBP 190-210) and nonspecific 
+symptoms of postural lightheadedness, bilateral hand numbness 
+and tingling, left retro-orbital headaches, some transient 
+visual blurring, and a possible syncopal episode. 
+ 
+Past Medical History:
+PmHX:  
+DMII - ___ years, complicated with neuropathy and retinopathy.  
+pericarditis  
+HTN
+Hyperlipidemia   
+abd pain, s/p x-lap ___, unrevealing; appendectomy  
+ETT ___ with small anterior defect (likely artifact). EF 73%. 
+ 
+Nephrolithiasis
+ALL: Codeine, morphine, dilaudid - all cause nausea, vomiting, 
+itching  
+
+ 
+Social History:
+___
+Family History:
+No family history of neurologic disease including stroke, 
+seizures, movement disorders, demyelinating diseases, or 
+migraines.  
+# Mother: ___  
+# Father: Fatal MI at age ___.  
+# Siblings: Three sisters and one brother, all well.  
+
+ 
+Physical Exam:
+PER OMR on ___
+
+T 98.8  BP 115/74 (110-150s)  HR 79  RR 18  O2 100% RA 
+Blood glucose ranging from 200-252
+
+General: Awake, cooperative, NAD.
+HEENT: NC/AT
+Neck: Supple, soft bruit in left neck, high by the angle of jaw.
+Pulmonary: CTABL
+Cardiac: RRR, III/VI murmur in mitral area
+Abdomen: soft, nontender, nondistended
+Extremities: no edema, warm to palpation
+Skin: no rashes or lesions noted.
+
+Neurologic:
+-Mental Status: Alert, oriented to self, ___ and ___. 
+
+-Cranial Nerves:
+I: Olfaction not tested.
+II: PERRL briskly, L>R by <1mm. VFF to confrontation. 
+III, IV, VI: Some difficulty with smooth pursuit but EOMI 
+without
+nystagmus. Normal saccades.
+V: Facial sensation intact to light touch.
+VII: R NLF, symmetric activation
+VIII: Hearing intact to finger-rub bilaterally.
+IX, X: Palate elevates symmetrically.
+XI: ___ strength in trapezii and SCM bilaterally.
+XII: Tongue protrudes in midline.
+
+- Motor: Normal bulk, tone throughout. Mild atrophy of small
+muscles of hand/feet. +R pronator drift.
+No adventitious movements, such as tremor, noted. No asterixis
+noted.
+  Delt Bic Tri WrE FFl FE IO IP Quad Ham TA ___
+L  5    ___   ___ 4+  5    4+ 5     5     4   4
+R  4+   5   4+  ___  4+ 4+  5    4  5     5     4   4
+
+-Sensory: No deficits to light touch throughout. Decreased
+vibration at the toes bilaterally. Decreased pinprick to just
+below the knees bilaterally. Decreased proprioception at the 
+toes
+> fingers. 
+
+-DTRs:
+  Bi Tri ___ Pat Ach
+L  1  1    1    1   0
+R  1  1    1    1   0
+Plantar response was tonically extensor.
+
+-Coordination: Mild dysmetria on FNF on R, worse when eyes 
+closed
+?related to proprioceptive loss. Somewhat slow/clumsier on R 
+hand
+with finger tapping and rapid alternating movement.
+
+-Gait: +Romberg. Somewhat unsteady gait but not broad based. 
+ 
+Pertinent Results:
+ADMISSION LABS
+
+___ 07:53PM BLOOD WBC-8.5 RBC-4.82 Hgb-14.7 Hct-42.0 MCV-87 
+MCH-30.5 MCHC-35.1* RDW-12.3 Plt ___
+___ 07:53PM BLOOD Neuts-63.0 ___ Monos-3.9 Eos-2.1 
+Baso-1.1
+___ 06:10AM BLOOD ___ PTT-29.5 ___
+___ 07:53PM BLOOD Glucose-152* UreaN-17 Creat-0.8 Na-138 
+K-3.7 Cl-98 HCO3-28 AnGap-16
+
+PERTINENT LABS
+___ 07:53PM BLOOD ALT-19 AST-24 CK(CPK)-212* AlkPhos-81 
+TotBili-1.1
+___ 07:53PM BLOOD Calcium-9.9 Phos-3.3 Mg-1.6
+___ 07:53PM BLOOD Lipase-53
+___ 07:53PM BLOOD CK-MB-5 cTropnT-<0.01
+___ 06:10AM BLOOD CK-MB-3 cTropnT-<0.01
+___ 06:10AM BLOOD VitB12-PND
+___ 06:10AM BLOOD %HbA1c-9.3* eAG-220*
+___ 06:10AM BLOOD Triglyc-PND HDL-PND LDLmeas-PND
+
+DISCHARGE LABS
+                    WBC  RBC  Hgb  Hct  MCV MCH  MCHC RDW  Plt
+___          9.6 4.13* 12.3 35.7* 87 29.7 34.3 12.6 256 
+
+                   Glucose UreaN Creat Na   K   Cl HCO3 AnGap 
+___ 05:15    173     9     0.6  138 3.9 ___ 
+
+                   Calcium  Phos   Mg 
+___           8.6     3.9   2.0 
+
+MICRO
+__________________________________________________________
+___ 6:10 am SEROLOGY/BLOOD      CHEM # ___ ___. 
+
+
+   RAPID PLASMA REAGIN TEST (Pending): NON-REACTIVE
+__________________________________________________________
+___ 9:00 pm URINE      802S. 
+
+   URINE CULTURE (Pending): MIXED BACTERIAL FLORA ( >= 3 COLONY 
+TYPES), CONSISTENT WITH SKIN AND/OR GENITAL CONTAMINATION.
+__________________________________________________________
+___ 8:32 pm BLOOD CULTURE
+
+   Blood Culture, Routine (Pending): NO GROWTH.
+__________________________________________________________
+___ 7:53 pm BLOOD CULTURE
+
+   Blood Culture, Routine (Pending): NO GROWTH.
+
+STUDIES
+
+___: CTA NECK W&W/OC & RECONS
+
+IMPRESSION: 
+  
+Increase in size of hypodensities in the left basal ganglia and 
+left 
+frontal lobe compared to the previous MR, which could represent 
+evolution of the infarct; however, new infarcts are also 
+possible.  Consider MRI to 
+evaluate for acute or progressive infarct if clinically 
+indicated. The left common carotid artery is widely patent 
+status post endarterectomy. 
+Patent right carotid arterie, vertebral arteries and major 
+branches.  
+  
+
+___:  MR HEAD W/O CONTRAST
+
+IMPRESSION:  Multiple, predominantly left infarctions as above, 
+with interval increase in the size of infarctions seen 
+previously, as well as multiple new foci of infarction, 
+including a right paramedian focus.  A small amount of interval 
+susceptibility artifact in the confluent left frontal infarction 
+suggests minimal interval intracranial blood. 
+
+___:  MR HEAD W/O CONTRAST
+
+IMPRESSION:  Redemonstration of numerous bilateral cerebral foci 
+of abnormally slow diffusion consistent with infarction, overall 
+unchanged from the most recent comparison.  A small amount of 
+left frontal hypointensity on gradient-echo imaging suggesting 
+blood products seen on the most recent examination is no longer 
+apparent. 
+
+ 
+Brief Hospital Course:
+___ woman h/o HTN, DMII c/b neuropathy and retinopathy, daily 
+tobacco abuse, alcohol dependence,  presented with postural 
+lightheadedness, visual obscurations, bilateral hand tingling 
+and numbness. She also had fluctuating inattentiveness. Was 
+initially admitted to medicine, but MRI showed scattered 
+punctate left hemisphere deep ___ infarctions as well as one in 
+the splenium of the CC. MRA shows what looks like critical 
+stenosis of the left carotid bifurcation
+
+___:
+- Patient presented to ED with dizziness and subtle left-sided 
+weakness with high BP (194/95). In the ED, she remained quite 
+hypertensive (SBP 190-210), and all parts
+of neurological examination were normal except for a mild distal 
+symmetric peripheral neuropathy in a stocking distribution. 
+Overnight, her blood pressures were improved, remaining in the 
+130-140s, with blood sugars in the 200-250 range. She spiked one 
+low grade fever to 100.2 while in house, but this spontaneously 
+resolved. On my examination, she had a delayed reaction time and 
+was quite indifferent and dysprosodic. There was a paucity of 
+emotionality and facial expressions. She had no aphasia or 
+dysarthria, and followed commands well. There was no neglect. 
+The remainder of the examination was unremarkable. 
+
+___: With the nonspecific findings on examination, the 
+patient was admitted to the medicine service for a presumed 
+hypertensive emergency. She was started on a baby aspirin. An 
+MRI was recommended, and identified multiple small areas of 
+restricted diffusion in the left hemisphere and splenium all 
+consistent with a shower of emboli from a proximal embolic 
+source. An MRA done at that time showed the presence of a 
+stenosed left carotid bifurcation. Labs showed hyperglycemia and 
+an elevated A1c to 9.3, consistent with poorly controlled DM. 
+Her lipid panel returned showing an elevated TC (277), elevated 
+LDL (169) and normal HDL(46). Her UA showed a urinary tract 
+infection, and so she was started on ceftriaxone. Upon discovery 
+of the stroke, the patient has been transferred to the neurology 
+stroke service for continued work up and care.
+
+Echo on ___ showed:
+IMPRESSION: Mild symmetric left ventricular hypertrophy with
+preserved regional and global biventricular systolic function
+(LVEF >55%). No valvular pathology or pathologic flow 
+identified.
+No structural cardiac cause of syncope identified.
+
+Carotid Duplex on ___ showed:
+IMPRESSION:   
+Significant stenosis at the origin of the left internal carotid 
+artery, estimated between 80 and 99%. On the right, there is 
+also significant stenosis at the origin of the ICA, with 
+estimated 40-59% narrowing. 
+
+___: In light of discovering significant stenosis at the 
+origin of the left internal carotid artery, estimated between 80 
+and 99%, urgent vascular surgery consult was initiated and 
+heparin gtt was started (goal 50-70, PTT q6h).
+- Will stop ASA 325mg daily while on heparin drip
+- HOB down and allow BP autoregulation. 
+- Continue atorvastatin 40mg daily 
+- Supportive care with insulin sliding scale, PRN tylenol, CIWA
+scale, nicotine patch, etc. 
+- Continue ceftriaxone for UTI 
+- ___ consult
+- Placed SW consults in light of poor previous medical care, new 
+diagnosis. 
+
+The patient underwent emergent left CEA on ___ (see 
+operative note for details). The patient tolerated the procedure 
+well, was extubated in the OR and was taken to the recovery room 
+in stable condition.
+
+Overnight on ___, the patient experienced confusion and 
+weakness of the right upper extremity; anisocria was seen on 
+examination. Neurology was consulted who recommended avoidance 
+of hypotension with goal SBP 120-160, continue aspirin/statin
+and repeat MRI of head to look for additional infarcts. A CTA of 
+the head and neck was performed on ___ that showed increase 
+in size of hypodensities in the left basal ganglia and left 
+frontal lobe compared to the previous MR with possibility of new 
+infarcts. This was followed by a MR1 Head that confirmed the 
+presence of multiple, predominantly left infarctions as above, 
+with interval increase in the size of infarctions, as well as 
+multiple new foci of infarction, including a right paramedian 
+focus. There was also concern for a left frontal hypointensity 
+on gradient-echo imaging suggesting blood products. 
+
+The next day on ___ the patient complained of headache so 
+Neurology was consulted again who recommended obtaining a repeat 
+CT brain to document stability of
+the left frontal lobe petechial hemorrhage. The patient's 
+aspirin and SQH were held and an MRI Head w/o contrast was 
+performed on ___. The repeat MRI confirmed resolution of 
+hemorrhage seen the previous day. That same day the patient 
+underwent a speech/swallowing evaluation the next day following 
+which her diet was progressed. ___ were on board throughout 
+the ___ hospital stay. 
+
+On ___, the patient's motor function appeared to be stable 
+(barring some fluctuation due to difficulty with cooperating) 
+and there was improvement in
+speech so the goal was to achieve normotension with a SBP <150, 
+avoid hypotension, continue aspirin/statin, re-start heparin SQ 
+TID for DVT prophylaxis, diabetic diet/heart healthy diet, and 
+insulin sliding scale for goal normoglycemia.
+
+___ was consulted, given the patient's 
+uncontrolled blood sugar levels and HBA1C of 9%, following which 
+she was started on oral hyperglycemics and 
+Humalog sliding scale.
+
+Over ___, the patient has continued to make excellent 
+progress. Her medical issues are well under control and after 
+soliciting re-evaluation from Neurology and ___ 
+___ she was deemed stable for discharge to an acute rehab 
+facility of her family's choice in ___. There the patient 
+will continue to receive extensive ___ and speech therapy and 
+will follow up with Vascualr Surgery, Neurology and ___ 
+___ in the coming weeks.
+
+ 
+Medications on Admission:
+None.
+ 
+Discharge Medications:
+1. Senna 1 TAB PO BID:PRN constipation 
+2. Acetaminophen 1000 mg PO Q6H:PRN pain 
+3. Aspirin EC 325 mg PO DAILY 
+4. Atorvastatin 80 mg PO DAILY 
+RX *atorvastatin 80 mg 1 tablet(s) by mouth once a day Disp #*60 
+Tablet Refills:*1
+5. Heparin 5000 UNIT SC TID 
+6. Metoprolol Tartrate 12.5 mg PO TID 
+RX *metoprolol tartrate 25 mg Half tablet(s) by mouth once a day 
+Disp #*30 Tablet Refills:*1
+7. GlipiZIDE 5 mg PO DAILY 
+RX *glipizide 5 mg 1 tablet(s) by mouth once a day Disp #*30 
+Tablet Refills:*0
+8. MetFORMIN (Glucophage) 1000 mg PO BID 
+RX *metformin [Glucophage] 1,000 mg 1 tablet(s) by mouth twice a 
+day Disp #*60 Tablet Refills:*1
+9. Insulin SC 
+      Sliding Scale
+
+Fingerstick QID
+Insulin SC Sliding Scale using HUM Insulin
+RX *insulin lispro [Humalog] 100 unit/mL As per attached 
+schedule Up to 10 Units QID per sliding scale Disp #*2 Cartridge 
+Refills:*0
+10. Nicotine Patch 7 mg TD DAILY 
+11. Docusate Sodium 100 mg PO BID:PRN constipation 
+12. Acetaminophen-Caff-Butalbital ___ TAB PO Q8H:PRN headache 
+Duration: 1 Weeks 
+RX *butalbital-acetaminophen-caff [Fioricet] 50 mg-325 mg-40 mg 
+___ tablet(s) by mouth three times a day Disp #*30 Tablet 
+Refills:*0
+
+ 
+Discharge Disposition:
+Extended Care
+ 
+Facility:
+___
+ 
+Discharge Diagnosis:
+Left-sided carotid stenosis s/p Left Carotid Endarterectomy 
+(___)
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires supervision because of 
+some motor weakness on the right upper extremity.
+
+ 
+Discharge Instructions:
+Please monitor your blood glucose levels frequently and alter 
+insulin dose according to the attached Insulin Sliding Scale 
+guidleines.
+
+WHAT TO EXPECT:
+
+1. Surgical Incision:
+It is normal to have some swelling and feel a firm ridge along 
+the incision
+Your incision may be slightly red and raised, it may feel 
+irritated from the staples
+2. You may have a sore throat and/or mild hoarseness
+Try warm tea, throat lozenges or cool/cold beverages 
+3. You may have a mild headache, especially on the side of your 
+surgery
+Try ibuprofen, acetaminophen, or your discharge pain 
+medication
+If headache worsens, is associated with visual changes or 
+lasts longer than 2 hours- call vascular surgeons office
+4. It is normal to feel tired, this will last for ___ weeks 
+You should get up out of bed every day and gradually increase 
+your activity each day 
+You may walk and you may go up and down stairs 
+Increase your activities as you can tolerate- do not do too 
+much right away!
+5. It is normal to have a decreased appetite, your appetite will 
+return with time 
+You will probably lose your taste for food and lose some 
+weight 
+Eat small frequent meals
+It is important to eat nutritious food options (high fiber, 
+lean meats, vegetables/fruits, low fat, low cholesterol) to 
+maintain your strength and assist in wound healing
+To avoid constipation: eat a high fiber diet and use stool 
+softener while taking pain medication
+
+MEDICATION:
+Take all of your medications as prescribed in your discharge 
+ACTIVITIES:
+
+No driving until post-op visit and you are no longer taking 
+pain medications
+No excessive head turning, lifting, pushing or pulling 
+(greater than 5 lbs) until your post op visit
+You may shower (no direct spray on incision, let the soapy 
+water run over incision, rinse and pat dry)
+Your incision may be left uncovered, unless you have small 
+amounts of drainage from the wound, then place a dry dressing 
+over the area
+
+CALL THE OFFICE FOR: ___
+
+Changes in vision (loss of vision, blurring, double vision, 
+half vision)
+Slurring of speech or difficulty finding correct words to use
+Severe headache or worsening headache not controlled by pain 
+medication
+A sudden change in the ability to move or use your arm or leg 
+or the ability to feel your arm or leg
+Trouble swallowing, breathing, or talking
+Temperature greater than 101.5F for 24 hours
+Bleeding, new or increased drainage from incision or white, 
+yellow or green drainage from incisions
+
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Female
+- **Service:** Surgery
+- **Attending:** [Redacted]
+
+**Admission and Discharge:**
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Dizziness, fatigue, and possible syncopal episode for 2 weeks.
+
+**Major Procedure:**
+- Carotid endarterectomy (CEA)
+
+**History of Present Illness:**
+- Right-handed woman with PMH of hypertension (HTN), hyperlipidemia (HL), type 2 diabetes mellitus (DM II) complicated by peripheral neuropathy, current smoker, history of pericarditis, family history of early myocardial infarction (MI), and poor previous medical care. Presented with high blood pressure (SBP 190-210), postural lightheadedness, bilateral hand numbness and tingling, left retro-orbital headaches, transient visual blurring, and a possible syncopal episode.
+
+**Past Medical History:**
+- DM II with neuropathy and retinopathy
+- Pericarditis
+- HTN
+- Hyperlipidemia
+- Abdominal pain, s/p exploratory laparotomy, appendectomy
+- Nephrolithiasis
+
+**Allergies:**
+- Morphine Sulfate, Codeine, Dilaudid (cause nausea, vomiting, itching)
+
+**Social History:**
+- [Redacted]
+
+**Family History:**
+- No family history of neurologic disease
+- Mother: [Redacted]
+- Father: Fatal MI at age [Redacted]
+- Siblings: Three sisters and one brother, all well
+
+**Physical Exam:**
+- Vital signs stable, blood glucose 200-252
+- General: Awake, cooperative, no acute distress
+- HEENT: Normal
+- Neck: Soft bruit in left neck
+- Pulmonary: Clear
+- Cardiac: Regular rhythm, III/VI murmur
+- Abdomen: Soft, non-tender
+- Extremities: No edema
+- Neurologic: Mild atrophy of hand/feet muscles, decreased sensation in lower extremities, mild dysmetria, unsteady gait
+
+**Pertinent Results:**
+- Admission Labs: Elevated glucose, HbA1c 9.3%, elevated cholesterol
+- Imaging: CTA and MRI showed multiple infarctions, significant stenosis in left carotid artery
+
+**Hospital Course:**
+- Admitted with dizziness, high BP, and subtle left-sided weakness. MRI showed multiple small infarctions. MRA revealed critical stenosis of the left carotid bifurcation.
+- Treated with aspirin, statin, ceftriaxone for UTI, and heparin drip.
+- Underwent emergent left carotid endarterectomy (CEA).
+- Post-op: Experienced confusion, right upper extremity weakness, anisocoria. Repeat imaging showed new infarcts and resolved hemorrhage.
+- Managed with supportive care, insulin sliding scale, and speech/swallowing evaluation.
+
+**Discharge Plan:**
+- Discharged to an acute rehab facility for continued therapy.
+- Follow-up with Vascular Surgery, Neurology, and primary care.
+
+**Medications on Discharge:**
+1. Senna 1 TAB PO BID PRN constipation
+2. Acetaminophen 1000 mg PO Q6H PRN pain
+3. Aspirin EC 325 mg PO DAILY
+4. Atorvastatin 80 mg PO DAILY
+5. Heparin 5000 UNIT SC TID
+6. Metoprolol Tartrate 12.5 mg PO TID
+7. Glipizide 5 mg PO DAILY
+8. Metformin 1000 mg PO BID
+9. Insulin SC Sliding Scale
+10. Nicotine Patch 7 mg TD DAILY
+11. Docusate Sodium 100 mg PO BID PRN constipation
+12. Acetaminophen-Caff-Butalbital PRN headache
+
+**Discharge Instructions:**
+- Monitor blood glucose levels frequently.
+- Follow surgical incision care guidelines.
+- Gradually increase activity, avoid heavy lifting.
+- Call the office for any changes in vision, speech, severe headache, or new motor/sensory deficits.
+
+**Follow-up Instructions:**
+- [Redacted]

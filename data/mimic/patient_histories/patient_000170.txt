@@ -1,0 +1,337 @@
+Patient ID: 170
+
+Clinical History & Examination:
+Name:  ___                  Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: MEDICINE
+ 
+Allergies: 
+Tylenol / Codeine
+ 
+Attending: ___.
+ 
+Chief Complaint:
+dizziness, abdominal pain 
+ 
+Major Surgical or Invasive Procedure:
+None 
+
+ 
+History of Present Illness:
+Ms. ___ is a ___ year old ___ female who 
+presents with ___ months of dizziness, abdominal pain, s/p 
+multiple falls. Patient reports that she was in her usual state 
+of health until ___ months prior. She began experiencing 
+dizziness when she missed meals. The dizziness is described as 
+lightheadedness and not a feeling of the room spinning. Patient 
+has had 4 falls in the past month as a result of this dizziness. 
+Her most recent fall was last ___ and has resulted in right 
+mid back pain and right ankle pain that continues to today. 
+
+Patient also describes abdominal pain that occurs when she does 
+not eat. The abdominal pain is described as epigastric and 
+resolves with food intake. She has occasional nausea and 
+vomiting with this epigastric pain. Patient does report a remote 
+history of peptic ulcer disease in ___. Pt endorses occasional 
+non-bloody diarrhea that is unrelated to these dizzy/abdominal 
+pain episodes.
+
+Patient eats approx ___ meals a day. She reports that she is 
+unable to eat more because she lives with her daughter who is 
+gone all day and cannot cook for her. She has to go out to eat 
+and can only do this once a day. Patient reports that she does 
+not feel safe at home. She denies physical abuse from daughter 
+but does report feeling emotionally unsafe because her daughter 
+smokes ___ and drinks alcohol. 
+
+In the ED, initial vitals: 97.2 97 114/64 16 99%RA 
+Patient had CXR, EKG, CTA chest/abd/pelvis, Noncontrast head CT, 
+right ankle plain films, and RLE US that were largely 
+unremarkable.
+Labs wnl.
+Patient given Cephalexin 250mg dose given concern for RLE 
+cellulitis.
+  
+Vitals prior to transfer:  98.1 78 128/86 20 99% RA 
+Currently, patient reports that she has mild pain in her right 
+ankle and right mid back but otherwise denies significant pain. 
+She has epigastric abdominal pain and reports that this is 
+because she hasn't eaten recently. She denies dizziness. Denies 
+N/V. Denies CP/SOB.   
+ 
+ROS: As per HPI, otherwise negative.   
+No fevers, chills, night sweats, or weight changes. No changes 
+in vision or hearing, no changes in balance. No cough, no 
+shortness of breath, no dyspnea on exertion. No chest pain or 
+palpitations. No dysuria or hematuria. No hematochezia, no 
+melena. No numbness or weakness, no focal deficits.  
+ 
+Past Medical History:
+s/p appendectomy
+s/p hysterectomy?
+seasonal allergies
+osteopenia
+
+ 
+Social History:
+___
+Family History:
+noncontributory 
+ 
+Physical Exam:
+ADMISSION PHYSICAL EXAM:  
+Vitals- 97.6 133/68 91 16 98RA 
+General- Alert, oriented, no acute distress  
+HEENT- Sclerae anicteric, MMM, oropharynx clear  
+Lungs- CTAB no wheezes, rales, rhonchi  
+CV- RRR, Nl S1, S2, No MRG  
+Abdomen- soft, nondistended, mild tenderness to palpation of 
+epigastric region, no rebound tenderness or guarding, no 
+organomegaly  
+GU- no foley  
+Ext- warm, well perfused, mild swelling of right ankle, right 
+ankle is warm to touch compared to left ankle, no skin changes, 
+no erythema/induration   
+Neuro- CNs2-12 intact, motor function grossly normal  
+
+DISCHARGE PHYSICAL EXAM:  
+Vitals- 98.8 142/68 86 18 100RA
+General- Alert, oriented, no acute distress  
+HEENT- Sclerae anicteric, MMM, oropharynx clear  
+Lungs- CTAB no wheezes, rales, rhonchi  
+CV- RRR, Nl S1, S2, No MRG  
+Abdomen- soft, nontender, nondistended, +BS 
+GU- no foley  
+Ext- warm, well perfused, mild swelling of right ankle, no skin 
+changes, no erythema/induration, ambulatory without assistance  
+Neuro- CNs2-12 intact, motor function grossly normal 
+ 
+Pertinent Results:
+ADMISSION LABS:
+___ 12:10PM BLOOD WBC-6.3 RBC-4.60 Hgb-13.6 Hct-41.0 MCV-89 
+MCH-29.6 MCHC-33.2 RDW-14.4 Plt ___
+___ 12:10PM BLOOD Neuts-51 Bands-0 ___ Monos-9 Eos-0 
+Baso-0 Atyps-1* ___ Myelos-0
+___ 12:10PM BLOOD ___ PTT-20.1* ___
+___ 12:10PM BLOOD Glucose-98 UreaN-15 Creat-0.8 Na-140 
+K-3.6 Cl-103 HCO3-27 AnGap-14
+___ 4:00 pm URINE
+
+                            **FINAL REPORT ___
+
+   URINE CULTURE (Final ___: 
+      MIXED BACTERIAL FLORA ( >= 3 COLONY TYPES), CONSISTENT 
+WITH SKIN
+      AND/OR GENITAL CONTAMINATION. 
+
+IMAGING ___:
+CT C-spine w/o contrast: 
+1.  No fracture or subluxation. 
+2.  1.4 cm right thyroid nodule, last evaluated by sonography in 
+our 
+department in ___.
+ 
+CT head w/o contrast:
+No acute intracranial abnormality
+
+Right Ankle films:
+No fracture identified
+
+Unilat lower ext veins:
+No evidence of DVT in the RLE
+
+CXR: No evidence of acute cardiopulmonary process
+
+CTA Chest/abd/pelvis:
+1. No acute abnormality visualized on CTA of the thorax.  
+2. Two 4 mm pulmonary nodules at the right lung. If the patient 
+is at low risk of malignancy, no further followup is required, 
+but if the patient is at elevated risk of malignancy, a 12 month 
+followup chest CT is recommended. 
+3.  Stable T7 vertebral body fracture unchanged compared to 
+___, but new compared to ___.
+
+DISCHARGE LABS:
+___ 04:37AM BLOOD WBC-4.9 RBC-4.25 Hgb-12.4 Hct-38.3 MCV-90 
+MCH-29.1 MCHC-32.4 RDW-14.7 Plt ___
+___ 04:37AM BLOOD Glucose-90 UreaN-12 Creat-0.7 Na-139 
+K-3.7 Cl-104 HCO___-32 AnGap-7*
+___ 04:37AM BLOOD Calcium-9.6 Phos-3.9 Mg-2.___ generally healthy presents with ___ months of dizziness s/p 
+multiple falls and abdominal pain that occurs on empty stomach 
+and resolves with food that is likely related to peptic ulcer 
+disease. 
+ 
+# Syncope: Patient has been experiencing dizziness (described as 
+lightheadedness) for the past ___ months. This occurs in 
+conjunction with abdominal pain when the patient has not eaten a 
+meal. She describes this as a "hypoglyemic episode" and may be 
+related to decreased blood glucose levels when patient has not 
+had adequate PO intake. Imaging has resulted in multiple falls 
+this past month. Most recent fall was ___ PTA from which 
+patient continues to have right ankle swelling. Noncontrast head 
+CT in ED was not concerning for intracranial hemorrhage. Right 
+ankle film not concerning for fracture. Patient was monitored on 
+telemetry overnight with no abnormal telemetry events. 
+Orthostatic vital signs were not concerning for orthostatic 
+hypotension. Patient did not experience dizziness in the 
+hospital. Patient advised to eat frequent small meals throughout 
+the day to prevent dizziness. 
+ 
+# Abdominal pain epigastric: Patient describes that she has had 
+this pain for ___ months. It is associated with the dizzinesss 
+and occurs on an empty stomach. Pain localized to epigastric 
+region and does not radiate. Pain improves after eating. She 
+describes N/V that sometimes accompanies her dizziness. Endorses 
+occasional diarrhea but denies dark stool or BRBPR. Patient had 
+CTA chest/abd/pelvis in ED that does not show evidence of acute 
+pathology. She does have history of PUD and has not been taking 
+a PPI or H2 blocker. The description of pain possibly suggestive 
+of PUD/gastritis, and patient will need outpatient endoscopy to 
+further investigate this new onset dyspepsia. She was started on 
+pantoprazole for management and advised to eat frequent small 
+meals throughout the day.   
+
+# right sprain: On exam, patient has minimal swelling of her 
+right ankle. There are no skin changes such as erythema or 
+induration overlying this area. Ankle films do not show 
+fracture. Patient reports that ankle pain is improving. RLE U/S 
+in ED not concerning for DVT. Patient given dose of cephalexin 
+in ED because there was initial concern for cellulitis. Based on 
+physical exam findings, there is low suspicion for cellulitis.  
+This swelling thought to be result of trauma from fall and 
+antibiotics were discontinued. Patient reports that ankle pain 
+is improving and she is able to ambulate without difficulty. She 
+will follow up with PCP to ensure resolution of swelling.  
+
+FULL CODE
+
+TRANSITIONAL ISSUES:
+1. Patient will need outpatient upper endoscopy to further 
+assess gastritis/PUD.
+2. Please evaluate patient's right ankle swelling s/p fall to 
+ensure resolution. Per patient, this swelling and pain has been 
+improving in past few days. Xray negative for fracture. 
+3. Please determine necessity of future imaging for 4mm 
+pulmonary nodules. 
+4. CT C-spine also reveals 1.4 cm right thyroid nodule, last 
+evaluated by sonography in our department in ___.
+
+ 
+Medications on Admission:
+The Preadmission Medication list may be inaccurate and requires 
+futher investigation.
+1. Loratadine 10 mg PO DAILY 
+2. Alendronate Sodium 35 mg PO 1X/WEEK (___) 
+3. Levothyroxine Sodium 25 mcg PO DAILY 
+
+ 
+Discharge Medications:
+1. Levothyroxine Sodium 25 mcg PO DAILY 
+2. Loratadine 10 mg PO DAILY 
+3. Pantoprazole 40 mg PO Q24H 
+Please take one pill daily.  
+RX *pantoprazole 40 mg 1 tablet(s) by mouth once a day Disp #*30 
+Tablet Refills:*0
+4. Alendronate Sodium 35 mg PO 1X/WEEK (___) 
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+Gastritis
+Peptic ulcer disease
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+ 
+Discharge Instructions:
+Dear Ms. ___,
+You were admitted to the hospital because you have had recent 
+abdominal pain and dizziness with some falls. We did imaging of 
+your head, chest, abdomen, pelvis, and right ankle that were not 
+concerning for acute problem. We also monitored your heart 
+overnight and there were no issues with your heart rhythm. You 
+also told us that you have not been eating regular meals and low 
+blood sugar could be contributing to you passing out. Please 
+make sure to eat frequent meals throughout the day.
+
+During this admission you also complained of abdominal pain and 
+dizziness when you have not eaten a meal. Given your history of 
+gastric ulcers, these symptoms are likely caused by acid reflux 
+and stomach inflammation. We started you on a medication, 
+pantoprazole which you should take daily for four weeks and this 
+will help control the symptoms. Please follow up with your 
+primary care doctor as you may need further outpatient 
+procedures to evaluate this stomach inflammation. 
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Female
+- **Service:** Medicine
+- **Attending:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Allergies:**
+- Tylenol / Codeine
+
+**Chief Complaint:**
+- Dizziness
+- Abdominal pain
+
+**History of Present Illness:**
+- [Redacted] year-old female with several months of dizziness and abdominal pain, leading to multiple falls. Symptoms worsen with missed meals, suggesting hypoglycemia. Recent fall resulted in right mid-back and ankle pain. Abdominal pain is epigastric, resolving with food, and associated with occasional nausea and vomiting. History of peptic ulcer disease.
+
+**Social History:**
+- Lives with daughter who smokes and drinks, causing emotional distress.
+
+**Physical Exam:**
+- **Admission:** Mild epigastric tenderness, right ankle swelling.
+- **Discharge:** No acute distress, mild right ankle swelling, ambulatory without assistance.
+
+**Pertinent Results:**
+- **Imaging:** No acute intracranial abnormality, no fractures, no DVT, stable T7 vertebral body fracture, 4mm pulmonary nodules.
+- **Labs:** Within normal limits.
+
+**Discharge Diagnosis:**
+- Gastritis
+- Peptic ulcer disease
+
+**Discharge Medications:**
+1. Levothyroxine Sodium 25 mcg PO daily
+2. Loratadine 10 mg PO daily
+3. Pantoprazole 40 mg PO daily
+4. Alendronate Sodium 35 mg PO weekly
+
+**Discharge Condition:**
+- Mental Status: Clear and coherent
+- Level of Consciousness: Alert and interactive
+- Activity Status: Ambulatory - Independent
+
+**Discharge Instructions:**
+- Eat frequent small meals to prevent dizziness.
+- Take pantoprazole daily for four weeks.
+- Follow up with primary care doctor for further evaluation of stomach inflammation and right ankle swelling.
+
+**Follow-up:**
+- Outpatient upper endoscopy for gastritis/PUD.
+- Evaluate right ankle swelling.
+- Assess necessity of future imaging for pulmonary nodules.
+- Follow up on right thyroid nodule.

@@ -1,0 +1,288 @@
+Patient ID: 199
+
+Clinical History & Examination:
+Name:  ___                Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: MEDICINE
+ 
+Allergies: 
+Patient recorded as having No Known Allergies to Drugs
+ 
+Attending: ___.
+ 
+Chief Complaint:
+fever, SOB
+ 
+Major Surgical or Invasive Procedure:
+none
+
+ 
+History of Present Illness:
+The patient is a ___ y.o.m. with paranoid schizophrenia who 
+presents with fevers. ___ started to feel unwell last week with 
+myalgias, slight cough, and fatigue. 3 days ago ___ developed 
+fevers and chills, but thermometer at home was not working and 
+therefore unsure if ___ had an objective fever. His myalgias 
+continued to worsen to the point of feeling extremely weak. Was 
+able to eat soup and drink PO's. No nausea, emesis, diarrhea, 
+URI sxs such as nasal congestion or sore throat. No sick 
+contacts or recent travel. Developed SOB today, mostly when 
+lying flat and speaking full sentences. No PND, ___ edema, or 
+recent weight gain. No history of CAD. Cough has also worsened 
+more recently.  
+.  
+In the ED, 99.5, 97, 106/63 17, 95% on RA. Spiked a temp to max 
+of 105, down to 102.4 prior to transfer. CXR felt to be 
+multifocal PNA vs multifocal subsegmental atelectasis. Given 
+vancomycin and levofloxacin for concern of MRSA on top of 
+influenza. Also recieved tylenol, IVFs, flu aspirate, tessalon 
+pearls, and motrin.  
+.  
+ROS negative for HA, neck stiffness, URI sxs, CP, abdominal 
+pain, dysuria, skin lesions.  
+.  
+
+ 
+Past Medical History:
+# Paranoid schizophrenia - hospitalized in the past, last 
+admission at ___ in ___, seen in ED in ___ but discharged 
+home  
+# Acne  
+
+ 
+Social History:
+___
+Family History:
+non-contrib
+ 
+Physical Exam:
+VS: 99.3, 103/69, 88, 98% on 2L  
+GEN: NAD, diaphoretic, pleasant, conversive  
+HEENT: AT, NC, PERRLA, EOMI, no conjuctival injection, 
+anicteric, OP clear, MMM, Neck supple, no LAD, no carotid bruits 
+ 
+CV: RRR, nl s1, s2, no m/r/g  
+PULM: rhonchi bilaterally, worse in right mid lung, occasional 
+wheeze, no crackles  
+ABD: soft, NT, ND, + BS, no HSM  
+EXT: warm, dry, +2 distal pulses ___, no femoral bruits  
+NEURO: alert & oriented, CN II-XII grossly intact, ___ strength 
+throughout. No sensory deficits to light touch appreciated. No 
+asterixis  
+PSYCH: appropriate affect  
+
+ 
+Pertinent Results:
+___ 04:05PM   LACTATE-1.3
+___ 03:45PM   GLUCOSE-101 UREA N-10 CREAT-1.2 SODIUM-139 
+POTASSIUM-4.5 CHLORIDE-102 TOTAL CO2-26 ANION GAP-16
+___ 03:45PM   WBC-12.0* RBC-5.37 HGB-15.4 HCT-43.4 MCV-81* 
+MCH-28.7 MCHC-35.6* RDW-13.1
+___ 03:45PM   NEUTS-86.2* LYMPHS-10.1* MONOS-2.7 EOS-0.5 
+BASOS-0.4
+___ 03:45PM   PLT COUNT-348
+
+CHEST (PA & LAT)  ___ 3:52 ___
+
+CHEST (PA & LAT)
+
+Reason: r/o pneumonia. 
+
+UNDERLYING MEDICAL CONDITION:
+___ year old man with SOB and fevers for 3xdays 
+REASON FOR THIS EXAMINATION:
+r/o pneumonia. 
+TWO-VIEW CHEST DATED ___
+
+HISTORY: ___ man with shortness of breath and fever 
+times three days; rule out pneumonia.
+
+FINDINGS: Two views with no comparisons. There are patchy 
+band-like opacities involving both mid lungs and bases, perhaps 
+most confluent at the right lung base, with low lung volumes. 
+The remainder of the lungs is clear. Allowing for this, the 
+cardiomediastinal silhouette and pulmonary vessels are within 
+normal limits with no pleural effusion.
+
+IMPRESSION: Findings most suggestive of multifocal subsegmental 
+atelectasis; however, early pneumonic infiltrates cannot be 
+excluded with this imaging appearance.
+
+ABDOMEN U.S. (COMPLETE STUDY)  ___ 9:24 AM
+
+ABDOMEN U.S. (COMPLETE STUDY)
+
+Reason: eval for lesion 
+
+UNDERLYING MEDICAL CONDITION:
+___ year old man with fevers, bacteremia, transaminitis. 
+REASON FOR THIS EXAMINATION:
+eval for lesion 
+STUDY: Abdominal ultrasound.
+
+INDICATION: ___ man with fevers, bacteremia, 
+transaminitis, question focal lesion 
+
+COMPARISON: None available.
+
+FINDINGS: The liver is somewhat echogenic consistent with fatty 
+infiltration. The gallbladder is normal without evidence of 
+stones. The CBD is not dilated measuring 5 mm. There is a small 
+area of increased echogenicity in the interpolar region of the 
+left kidney with some adjacent cortical thinning. The right 
+kidney is normal. There is no hydronephrosis or stones. The 
+pancreas and spleen are unremarkable. The aorta is of normal 
+caliber throughout.
+
+IMPRESSION: Echogenic liver consistent with fatty infiltration. 
+Other forms of liver disease and more advanced liver disease 
+including significant hepatic fibrosis/cirrhosis cannot be 
+excluded on this study. Probable scarring in the left kidney.
+
+ 
+Brief Hospital Course:
+A/P: The patient is a ___ y.o.m. with no PMH except for paranoid 
+schizophrenia who p/w fevers and SOB, found to have abnormal CXR 
+concerning for PNA.  
+.  
+# Fevers/myalgias/cough: Likely has a viral process based on 
+symptoms and severity, but there was also concern for either 
+superimposed pneumonia in the setting of influenza or isolated 
+multifocal pneumonia.  The patient was placed on levaquin and 
+cultured. Monospot and influenza tests were negative. A repeat 
+CXR showed improvement in the prior air-space disease.  The 
+patient defervesced and had no leukocytosis by the time of 
+dischare.  This was felt to be a viral infection.
+
+2.  Bacteremia--Initial blood cultures grew out coag neg staph 
+in one bottle with corynebacterium as well.  Until repeat cx's 
+could be obtained the patient was placed on empiric vancomycin.  
+Subsequent cultures were negative.  In discussion with the ID 
+team the one positive culture was felt to be a contaminant and 
+since the patient had improved clinically it was decided not to 
+continue the vancomycin on discharge.
+
+3.  Transaminitis:  the patient was noted to have rising LFTs.  
+Hep serologies were obtained that were negative.  A liver US was 
+obtained (see above).  Another viral etiology or medications 
+were also postulated for his transaminitis.  ___ was instructed 
+to abstain from Etoh in the future and have PCP follow ___.  ___ 
+refused an HIV test.
+-
+4.  Paranoid schizophrenia:  the patient was continued on his 
+prior regimen.
+ 
+Discharge Medications:
+1. Olanzapine 10 mg Tablet, Rapid Dissolve Sig: One (1) Tablet, 
+Rapid Dissolve PO BID (2 times a day).  
+2. Clonazepam 1 mg Tablet Sig: One (1) Tablet PO BID (2 times a 
+day).  
+3. Benztropine 0.5 mg Tablet Sig: One (1) Tablet PO BID (2 times 
+a day).  
+4. Codeine-Guaifenesin ___ mg/5 mL Syrup Sig: ___ MLs PO Q6H 
+(every 6 hours) as needed.
+Disp:*300 ML(s)* Refills:*0*
+5. Ipratropium-Albuterol ___ mcg/Actuation Aerosol Sig: ___ 
+Puffs Inhalation Q6H (every 6 hours) as needed.
+Disp:*1 inhaler* Refills:*2*
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+fever
+transaminitis
+viral URI
+bacteremia (? contaminant)
+paranoid schizophrenia
+
+ 
+Discharge Condition:
+stable, afebrile, pain free, tolerating regular diet
+
+ 
+Discharge Instructions:
+You were admitted with fevers, likely with a viral syndrome 
+although your Monospot and your Influenza screening tests were 
+negative.  You were found to have transaminitis (elevation of 
+your liver enzymes) likely caused by an acute viral infection.  
+You will need to have these repeated by your PCP.  Return to the 
+ER or call your PCP if you develop any fevers, chills or night 
+sweats.  
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Male
+- **Service:** Medicine
+- **Attending:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Allergies:**
+- No Known Allergies to Drugs
+
+**Chief Complaint:**
+- Fever, shortness of breath (SOB)
+
+**History of Present Illness:**
+- [Redacted] y.o. male with paranoid schizophrenia presented with fever, myalgias, cough, and fatigue. Symptoms worsened over a week, with SOB developing on the day of admission. No significant travel or sick contacts.
+
+**Physical Exam:**
+- Vital Signs: 99.3°F, BP 103/69, HR 88, SpO2 98% on 2L O2
+- General: No acute distress, diaphoretic
+- HEENT: Normal
+- CV: Regular rate and rhythm
+- Pulm: Bilateral rhonchi, occasional wheeze
+- Abd: Soft, non-tender
+- Ext: Warm, dry, +2 distal pulses
+- Neuro: Alert, oriented, no deficits
+- Psych: Appropriate affect
+
+**Pertinent Results:**
+- Labs: Elevated WBC (12.0), normal lactate (1.3), normal glucose (101), mild transaminitis
+- Imaging: CXR suggestive of multifocal subsegmental atelectasis or early pneumonia; Abdominal US showed fatty liver and probable scarring in the left kidney
+
+**Hospital Course:**
+1. **Fevers/Myalgias/Cough:** Likely viral infection. Treated with Levaquin and supportive care. Improved clinically with defervescence and no leukocytosis at discharge.
+2. **Bacteremia:** Initial blood cultures grew coag-negative staph (likely contaminant). Empiric vancomycin discontinued after negative repeat cultures.
+3. **Transaminitis:** Likely viral or medication-induced. Advised to abstain from alcohol and follow up with PCP.
+4. **Paranoid Schizophrenia:** Continued on prior medication regimen.
+
+**Discharge Medications:**
+1. Olanzapine 10 mg PO BID
+2. Clonazepam 1 mg PO BID
+3. Benztropine 0.5 mg PO BID
+4. Codeine-Guaifenesin syrup as needed
+5. Ipratropium-Albuterol inhaler as needed
+
+**Discharge Disposition:**
+- Home
+
+**Discharge Diagnosis:**
+- Fever
+- Transaminitis
+- Viral URI
+- Bacteremia (likely contaminant)
+- Paranoid schizophrenia
+
+**Discharge Condition:**
+- Stable, afebrile, pain-free, tolerating regular diet
+
+**Discharge Instructions:**
+- Follow up with PCP for repeat liver enzyme tests. Return to ER or contact PCP if experiencing fevers, chills, or night sweats.
+
+**Follow-up Instructions:**
+- [Redacted]

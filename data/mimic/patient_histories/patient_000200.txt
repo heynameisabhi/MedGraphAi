@@ -1,0 +1,474 @@
+Patient ID: 200
+
+Clinical History & Examination:
+Name:  ___                 Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: SURGERY
+ 
+Allergies: 
+No Known Allergies / Adverse Drug Reactions
+ 
+Attending: ___
+ 
+___ Complaint:
+Abdominal pain, constipation and large bowel obstruction
+ 
+Major Surgical or Invasive Procedure:
+Laparotomy and total colonic resection with proximal proctectomy 
+with end ileostomy.
+
+ 
+History of Present Illness:
+___ MEDICINE ATTENDING ADMISSION NOTE .
+.
+___
+Time: 0256
+.
+_
+________________________________________________________________
+
+PCP: Name: ___ 
+___: ___ 
+Address: ___ 
+Phone: ___ 
+Fax: ___ 
+
+CC: ___ pain and constipation
+
+_
+________________________________________________________________
+
+HPI:
+The patient is a ___ year old male with h/o BPAD self treated 
+with marijuana, who has never had a colonoscopy who presents 
+with abdominal distension, abdominal pain and decreased stool 
+output -> no stool output x 10 days. This was initially thought 
+to represent constpation, for which meds were attempted without 
+improvement. He reports that in the past ___ days he has not 
+stooled, and may not have had flatus. He was sent for CT scan 
+yesterday, where he was told that he had new colon ca. He was 
+referred to the ED given the finding of bowel obstruction on 
+imaging.
+.
+ 
+In ER: (Triage Vitals: 3 |98.4 |113 |135/92 |20 |98% RA ) 
+Meds Given: None
+Fluids given: 1L NS 
+Radiology Studies: abdominal CT/consults called- GI-ERCP for 
+placement of sigmoid stent and ACS
+.
+REVIEW OF SYSTEMS:
+CONSTITUTIONAL:  As per HPI- denies fevers or chills and he has 
+had a 20 lb intentional weight loss over the past year
+HEENT:  [X] All normal
+RESPIRATORY:  [+] cough which he states is secondary to the air 
+in the ED being dry
+CARDIAC:  [X] All normal
+GI:  As per HPI
+GU:  [X] All normal
+SKIN:  [X] All normal
+MUSCULOSKELETAL:  [X] All normal
+NEURO:  [X] All normal
+ENDOCRINE:  [X] All normal
+HEME/LYMPH:  [X]  All normal
+PSYCH:  [X] All normal
+All other systems negative except as noted above
+ 
+
+ 
+Past Medical History:
+PMH:
+Varicose veins
+? Bipolar affective disorder
+PSH:
+Microphlebectomy
+ 
+Social History:
+___
+Family History:
+Father died of metastatic melanoma at age ___. Mother is alive 
+and lives independently at  age ___. 
+ 
+Physical Exam:
+Vitals:  T 97.7  P 88  BP 148/79  RR 20  SaO2 97% on RA
+GEN: NAD, chronically ill appearing who appears older than his 
+stated age
+HEENT: ncat anicteric MMM  
+CV: s1s2 rr no m/r/g  
+RESP: b/l ae no w/c/r  
+ABD: no bowel sounds, distended, soft-> firm, with no rebound. 
+Mild tenderness with deep palpation throughout. 
+
+EXTR:? increased LLE edema compared to R 
+DERM: no rash  
+NEURO: face symmetric speech fluent  
+PSYCH: calm, cooperative  
+
+At discharge:
+NAD
+RRR
+EWOB
+Ab soft, slightly tender, ostomy pink, output WNL, surgical 
+incisions clean dry and intact
+Neuro grossly intact
+
+ 
+Pertinent Results:
+___ 09:01PM   LACTATE-1.6
+___ 08:50PM   GLUCOSE-89 UREA N-16 CREAT-0.9 SODIUM-138 
+POTASSIUM-5.4* CHLORIDE-99 TOTAL CO2-23 ANION GAP-21*
+___ 08:50PM   estGFR-Using this
+___ 08:50PM   CALCIUM-9.0 PHOSPHATE-4.0 MAGNESIUM-2.4
+___ 08:50PM   WBC-10.9* RBC-4.74 HGB-13.8 HCT-42.1 MCV-89 
+MCH-29.1 MCHC-32.8 RDW-13.9 RDWSD-44.9
+___ 08:50PM   NEUTS-64.3 ___ MONOS-8.5 EOS-0.1* 
+BASOS-0.5 IM ___ AbsNeut-6.99* AbsLymp-2.82 AbsMono-0.92* 
+AbsEos-0.01* AbsBaso-0.05
+___ 08:50PM   PLT COUNT-427*
+============================
+ADMISSION ABDOMINAL CT SCAN:
+ Large bowel obstruction - Narrowing/collapse of the large bowel 
+lumen in 
+at the site of focal apple core wall thickening in the region of 
+the distal 
+sigmoid/rectum junction which may correspond to the known colon 
+cancer 
+resulting in proximal large bowel dilation with stool. No free 
+air or 
+evidence of pneumatosis. Wall enhancement is normal. No evidence 
+of 
+lymphadenopathy. 
+  
+2. 8-mm right adrenal nodule of uncertain etiology. This could 
+be further 
+evaluated with MR or CT with adrenal protocol. 
+=================================================
+___
+ABDOMINAL CT SCAN IN ATRIUS
+Obstructing mass in the rectosigmoid with large and small bowel 
+dilatation
+
+proximally.  Adjacent involvement of the pararectal soft 
+tissues.  Enlarged
+
+right pararectal lymph node and mild free fluid in the pelvis.
+
+Small right pleural effusion.
+
+1 cm indeterminate nodule in the right adrenal.
+
+On discharge:
+___ 07:20AM BLOOD WBC-8.2 RBC-3.09* Hgb-8.9* Hct-28.2* 
+MCV-91 MCH-28.8 MCHC-31.6* RDW-14.1 RDWSD-47.3* Plt ___
+___ 07:20AM BLOOD Plt ___
+___ 06:40AM BLOOD Glucose-88 UreaN-12 Creat-0.6 Na-140 
+K-3.4 Cl-105 HCO3-25 AnGap-13
+___ 06:40AM BLOOD Calcium-8.2* Phos-2.5* Mg-2.1
+___ 07:20AM BLOOD calTIBC-160* TRF-123*
+ 
+Brief Hospital Course:
+___ presented to pre-op holding at ___ on ___ 
+
+for a proctocolectomy w/ end ilesotomy. He tolerated the 
+procedure well 
+without complications (Please see operative note for further 
+details). After a brief and uneventful stay in the PACU, the 
+patient was transferred to the floor for further post-operative 
+management. On ___, he was bolused 1L of fluid for low urine 
+output. On ___, his foley was discontinued. On ___, he was 
+tolerating PO and voided independently. On ___, his malecot 
+was discontinued, was started on a regular diet, and was started 
+on loperamide for high ostomy output. On ___, he received 
+ostomy teaching. On ___, his loperamide was increased for high 
+ostomy output. He also received ostomy teaching. 
+
+Neuro: The patient was alert and oriented throughout 
+hospitalization; pain was initially managed with a PCA. Pain was 
+
+very well controlled. The patient was then transitioned to oral 
+pain medication once tolerating a diet. 
+ 
+CV: The patient remained stable from a cardiovascular 
+standpoint; vital signs were routinely monitored.  
+
+Pulmonary: The patient remained stable from a pulmonary 
+standpoint; vital signs were routinely monitored. Good pulmonary 
+
+toilet, early ambulation and incentive spirometry were 
+encouraged throughout hospitalization.  
+
+GI/GU/FEN: The patient was initially kept NPO. The patient had 
+emesis that later resolved. She was then advanced to clears then 
+
+to a regular diet, which was tolerated. 
+
+ID: The patient's fever curves were closely watched for signs of 
+
+infection, of which there were none.  
+
+HEME: The patient's blood counts were closely watched for signs 
+of bleeding, of which there were none.  
+
+Prophylaxis: The patient received subcutaneous heparin and ___ 
+dyne boots were used during this stay and was encouraged to get 
+up and ambulate as early as possible.  
+
+On ___, the patient was discharged to home with services. 
+At discharge, 
+he was tolerating a regular diet, passing flatus, stooling, 
+voiding, and ambulating independently. He will follow-up in the 
+clinic in ___ weeks. This information was communicated to the 
+patient directly prior to discharge.  
+
+Include in Brief Hospital Course for Every Patient and check of 
+boxes that apply:  
+Post-Surgical Complications During Inpatient Admission:  
+[ ] Post-Operative Ileus resolving w/o NGT  
+[ ] Post-Operative Ileus requiring management with NGT  
+[ ] UTI  
+[ ] Wound Infection  
+[ ] Anastomotic Leak  
+[ ] Staple Line Bleed  
+[ ] Congestive Heart failure  
+[ ] ARF  
+[ ] Acute Urinary retention, failure to void after Foley D/C'd  
+[ ] Acute Urinary Retention requiring discharge with Foley  
+Catheter  
+[ ] DVT  
+[ ] Pneumonia  
+[ ] Abscess  
+[ X] None  
+Social Issues Causing a Delay in Discharge:  
+[ ] Delay in organization of ___ services  
+[ ] Difficulty finding appropriate rehabilitation hospital  
+disposition.  
+[ ] Lack of insurance coverage for ___ services  
+[ ] Lack of insurance coverage for prescribed medications.  
+[ ] Family not agreeable to discharge plan.  
+[ X] Patient knowledge deficit related to ileostomy delaying  
+discharge.  
+[ ] No social factors contributing in delay of discharge. 
+ 
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. This patient is not taking any preadmission medications
+
+ 
+Discharge Medications:
+1. Acetaminophen 1000 mg PO Q8H:PRN pain 
+Do not take over 3000 mg per day 
+RX *acetaminophen 500 mg 2 tablet(s) by mouth every eight (8) 
+hours Disp #*50 Tablet Refills:*0
+2. LOPERamide 2 mg PO TID ostomy output 
+please continue to monitor ileostomy output 
+RX *loperamide 2 mg 1 tablet by mouth three times a day Disp 
+#*100 Tablet Refills:*0
+3. OxycoDONE (Immediate Release)  ___ mg PO Q4H:PRN pain 
+do not drink alcohol or drive a car while taking this medication 
+
+RX *oxycodone 5 mg ___ tablet(s) by mouth every four (4) hours 
+Disp #*25 Tablet Refills:*0
+4. Nicotine Patch 14 mg TD DAILY 
+please take until ___, and then taper to lower dose patch 
+RX *nicotine 14 mg/24 hour 1 patch daily Disp #*10 Patch 
+Refills:*0
+5. Nicotine Patch 7 mg TD DAILY Duration: 14 Days 
+please take for two weeks after finishing 14mg patch 
+RX *nicotine 7 mg/24 hour 1 patch daily Disp #*14 Patch 
+Refills:*0
+
+ 
+Discharge Disposition:
+Home With Service
+ 
+Facility:
+___
+ 
+Discharge Diagnosis:
+Large bowel resections secondary to upper rectal cancer with 
+impending perforation.
+
+ 
+Discharge Condition:
+Activity Status: Ambulatory - Independent.
+Level of Consciousness: Alert and interactive.
+Mental Status: Clear and coherent.
+
+ 
+Discharge Instructions:
+___ were admitted to the hospital after a proctocolectomy with 
+end ilesotomy. ___ have recovered from this procedure well and 
+___ are now ready to return home. Samples from your colon were 
+taken and this tissue has been sent to the pathology department 
+for analysis. ___ will receive these pathology results at your 
+follow-up appointment. If there is an urgent need for the 
+surgeon to contact ___ regarding these results they will contact 
+___ before this time. ___ have tolerated a regular diet, are 
+passing gas and your pain is controlled with pain medications by 
+mouth. ___ may return home to finish your recovery.  
+ 
+Please monitor your bowel function closely. ___ may or may not 
+have had a bowel movement prior to your discharge which is 
+acceptable, however it is important that ___ have a bowel 
+movement in the next ___ days. After anesthesia it is not 
+uncommon for patients to have some decrease in bowel function 
+but ___ should not have prolonged constipation. Some loose stool 
+and passing of small amounts of dark, old appearing blood are 
+expected. However, if ___ notice that ___ are passing bright red 
+blood with bowel movements or having loose stool without 
+improvement please call the office or go to the emergency room 
+if the symptoms are severe. If ___ are taking narcotic pain 
+medications there is a risk that ___ will have some 
+constipation. Please take an over the counter stool softener 
+such as Colace, and if the symptoms do not improve call the 
+office. If ___ have any of the following symptoms please call 
+the office for advice or go to the emergency room if severe: 
+increasing abdominal distension, increasing abdominal pain, 
+nausea, vomiting, inability to tolerate food or liquids, 
+prolonged loose stool, or extended constipation.  
+ 
+___ have ___ laparoscopic surgical incisions on your abdomen 
+which are closed with internal sutures and a skin glue called 
+Dermabond. These are healing well however it is important that 
+___ monitor these areas for signs and symptoms of infection 
+including: increasing redness of the incision lines, 
+white/green/yellow/malodorous drainage, increased pain at the 
+incision, increased warmth of the skin at the incision, or 
+swelling of the area. Please call the office if ___ develop any 
+of these symptoms or a fever. ___ may go to the emergency room 
+if your symptoms are severe.  
+___ may shower; pat the incisions dry with a towel, do not rub. 
+The small incisions may be left open to the air. If closed with 
+steri-strips (little white adhesive strips) instead of 
+Dermabond, these will fall off over time, please do not remove 
+them. Please no baths or swimming for 6 weeks after surgery 
+unless told otherwise by your surgical team.
+ 
+___ will be prescribed narcotic pain medication. This medication 
+should be taken when ___ have pain and as needed as written on 
+the bottle. This is not a standing medication. ___ should 
+continue to take Tylenol for pain around the clock and ___ can 
+also take Advil. Please do not take more than 3000mg of Tylenol 
+in 14 hours. Do not drink alcohol while taking narcotic pain 
+medication or Tylenol. Please do not drive a car while taking 
+narcotic pain medication.
+
+  
+No heavy lifting greater than 6 lbs for until your first 
+post-operative visit after surgery. Please no strenuous activity 
+until this time unless instructed otherwise.  
+ 
+Thank ___ for allowing us to participate in your care! Our hope 
+is that ___ will have a quick return to your life and usual 
+activities. Good luck!  
+ 
+
+___ have a new ileostomy. The most common complication from a 
+new ileostomy placement is dehydration. The output from the 
+stoma is stool from the small intestine and the water content is 
+very high. The stool is no longer passing through the large 
+intestine which is where the water from the stool is reabsorbed 
+into the body and the stool becomes formed. ___ must measure 
+your ileostomy output for the next few weeks. The output from 
+the stoma should not be more than 1200cc or less than 500cc. If 
+___ find that your output has become too much or too little, 
+please call the office for advice. The office nurse or nurse 
+practitioner can recommend medications to increase or slow the 
+ileostomy output. Keep yourself well hydrated, if ___ notice 
+your ileostomy output increasing, take in more electrolyte drink 
+such as Gatorade. Please monitor yourself for signs and symptoms 
+of dehydration including: dizziness (especially upon standing), 
+weakness, dry mouth, headache, or fatigue. If ___ notice these 
+symptoms please call the office or return to the emergency room 
+for evaluation if these symptoms are severe. ___ may eat a 
+regular diet with your new ileostomy. However it is a good idea 
+to avoid fatty or spicy foods and follow diet suggestions made 
+to ___ by the ostomy nurses.  
+ 
+Please monitor the appearance of the ostomy and stoma and care 
+for it as instructed by the wound/ostomy nurses. ___ stoma 
+(intestine that protrudes outside of your abdomen) should be 
+beefy red or pink, it may ooze small amounts of blood at times 
+when touched and this should subside with time. The skin around 
+the ostomy site should be kept clean and intact. Monitor the 
+skin around the stoma for bulging or signs of infection listed 
+above. Please care for the ostomy as ___ have been instructed by 
+the wound/ostomy nurses. ___ will be able to make an appointment 
+with the ostomy nurse in the clinic 7 days after surgery. ___ 
+will have a visiting nurse at home for the next few weeks 
+helping to monitor your ostomy until ___ are comfortable caring 
+for it on your own.  
+
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Male
+- **Service:** Surgery
+- **Attending:** [Redacted]
+- **Allergies:** No Known Allergies
+
+**Admission Details:**
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Abdominal pain, constipation, and large bowel obstruction
+
+**Major Surgical Procedure:**
+- Laparotomy and total colonic resection with proximal proctectomy and end ileostomy
+
+**History of Present Illness:**
+- Male with history of BPAD, self-treated with marijuana, presented with abdominal distension, pain, and no stool output for 10 days. Diagnosed with new colon cancer and bowel obstruction via CT scan.
+
+**Physical Exam:**
+- Vitals: T 97.7, P 88, BP 148/79, RR 20, SaO2 97% on RA
+- General: NAD, appears older than stated age
+- Abdomen: No bowel sounds, distended, mild tenderness
+- Other systems: Normal except noted increased LLE edema
+
+**Pertinent Results:**
+- Initial labs: Elevated potassium and anion gap, normal lactate, glucose, and other electrolytes
+- Admission CT: Large bowel obstruction, colon cancer, right adrenal nodule
+- Discharge labs: Improved blood counts, normal electrolytes
+
+**Brief Hospital Course:**
+- Underwent proctocolectomy with end ileostomy, tolerated well
+- Post-op: Managed with fluids, transitioned to oral pain meds, started on regular diet, received ostomy teaching
+- No post-surgical complications
+- Discharged home with services, tolerating diet, passing flatus, stooling, and ambulating independently
+
+**Discharge Medications:**
+1. Acetaminophen 1000 mg PO Q8H PRN pain
+2. Loperamide 2 mg PO TID for ostomy output
+3. Oxycodone 5 mg PO Q4H PRN pain
+4. Nicotine Patch 14 mg TD daily, taper to 7 mg
+
+**Discharge Diagnosis:**
+- Large bowel resections secondary to upper rectal cancer with impending perforation
+
+**Discharge Condition:**
+- Ambulatory, alert, interactive, clear mental status
+
+**Discharge Instructions:**
+- Monitor bowel function, avoid prolonged constipation, and watch for signs of infection at surgical sites
+- Follow-up in clinic in [Redacted] weeks
+- Care for new ileostomy, monitor output, stay hydrated, and follow dietary recommendations
+- Contact office for any concerning symptoms or go to the emergency room if severe
+
+**Follow-up Instructions:**
+- Appointment with ostomy nurse in 7 days
+- Visiting nurse at home for ostomy care
+
+**Thank you for allowing us to participate in your care. We wish you a quick recovery.**

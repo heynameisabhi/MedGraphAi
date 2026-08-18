@@ -1,0 +1,213 @@
+Patient ID: 61
+
+Clinical History & Examination:
+Name:  ___                       Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: OBSTETRICS/GYNECOLOGY
+ 
+Allergies: 
+Sulfasalazine
+ 
+Attending: ___.
+ 
+Chief Complaint:
+Pelvic pain, ruptured ectopic pregnancy
+ 
+Major Surgical or Invasive Procedure:
+L/s as above.
+ 
+History of Present Illness:
+37 g2po (tab1) presents as transfer from ___ for 
+early pregnancy, ___ constant LLQ.  Pt s/p RSO.  U/s 
+demonstrated enlarged hyperstimulated left ovary w/ nl flow.  
+S/p IVF, VOR ___, UT ___ embryos transferred. 
+
+ 
+Past Medical History:
+GYN: IF, ovarian cysts
+PMH: None
+PSH: L/S, RSO, for ovarian cyst, ___
+MEDS: none
+ALL: sulfa -hives
+ 
+Social History:
+___
+Family History:
+Noncontributory
+ 
+Physical Exam:
+VSS at ED.  BP 100/60, P70.  Appeared in no distress.COR RRR, 
+PULM CTAB, abd mildly distended, moderately tender, no rbnd, no 
+guarding.  Ext w/o edema.
+
+ 
+Pertinent Results:
+Hct 29% (down from 37%). Labs otherwise unremarkable.
+TV u/s, preliminary read: Left adnexal mass likely hematoma 
+adjacent to the massive left ovary (hyperstimulated). Single 
+viable intrauterine gestation (7wks), a second intrauterine ___ 
+is nonviable.
+ 
+Brief Hospital Course:
+PREOP DX: Pelvic pain, possible ruptured heterotopic pregnancy 
+vs ruptured adnexal cyst
+POST OP DX: Ruptured left tubal ectopic pregnancy
+PROCEDURE: Operative l/s,  removal of EP, left salpngectomy
+___   ASST: ___: Gen
+FINDINGS:
+1- 150 cc hemoperitoneum
+2- 150 cc clot
+3- Left FT -  ruptured an bleeding at ventral surface ampulla 
+with surrounding clot and presumed gestational tissue.
+4 - Enlarged hyperstimulated left ovary w/ normal and 
+vascularized appearance  before, during and at the end of case
+5 - Surgically absent right FT and ovary
+6 - Adhesions of large bowel to LLQ side wall
+7 -Enlarged uterus c/w 7 wks GA
+IVF: ___ cc; 500 cc Hespan
+U/O:330 cc
+EBL:350
+COMPLICATIONS: none
+SPECIMEN: Left FT, EP, clot
+DISPO:  Stable to PACU
+
+INPATIENT NOTE - ___ SUMMARY
+
+Pt seen at ___ontrolled, DTV, no specific 
+complaints.  VSS w/ BP 100-110/ 50-60, p70.  Exam w/ clear 
+lungs, regular HR, abd mildly distended, mildly tender, incision 
+C/d/i though ecchymosis noted at ___ port site.  
+
+Labs notalble for :
+HCT
+5 AM   19.7
+9 AM   22.4
+1PM    21.1
+6PM    20
+
+Diet advanced once Hct determined to be stable.  
+TV u/s to be done bedside by residents to assess IU pregnancy 
+viabilit
+ 
+Medications on Admission:
+None
+ 
+Discharge Medications:
+1. Polysaccharide Iron Complex ___ mg Capsule Sig: One (1) 
+Capsule PO BID (2 times a day).
+Disp:*60 Capsule(s)* Refills:*2*
+2. Acetaminophen 325 mg Tablet Sig: Two (2) Tablet PO Q6H (every 
+6 hours) as needed.
+Disp:*0 Tablet(s)* Refills:*0*
+3. Oxycodone-Acetaminophen ___ mg Tablet Sig: One (1) Tablet 
+PO Q4H (every 4 hours) as needed.
+Disp:*30 Tablet(s)* Refills:*0*
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+Ruptured heterotopic pregnancy with concomittant intrauterine 
+pregnancy.
+ 
+Discharge Condition:
+Excellent.
+ 
+Discharge Instructions:
+Activity as tolerated; Niferex 2x day; Tylenol as needed.  
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **Date of Birth:** [Redacted]
+- **Sex:** Female
+- **Service:** Obstetrics/Gynecology
+- **Allergies:** Sulfasalazine
+
+**Admission and Discharge:**
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Attending Physician:** [Redacted]
+
+**Chief Complaint:**
+- Pelvic pain, ruptured ectopic pregnancy
+
+**Major Surgical Procedure:**
+- Laparoscopic surgery for ruptured ectopic pregnancy and left salpingectomy
+
+**History of Present Illness:**
+- 37-year-old G2P0 (TAB1) transferred for early pregnancy with constant left lower quadrant pain. Status post right salpingo-oophorectomy (RSO). Ultrasound showed an enlarged hyperstimulated left ovary with normal flow. Status post in vitro fertilization (IVF) with embryo transfer.
+
+**Past Medical History:**
+- **GYN:** Infertility, ovarian cysts
+- **PMH:** None
+- **PSH:** Laparoscopic surgery, RSO for ovarian cyst
+- **Medications:** None
+- **Allergies:** Sulfa (hives)
+
+**Social History:** [Redacted]
+
+**Family History:** Noncontributory
+
+**Physical Exam:**
+- Vital signs stable. BP 100/60, P 70. No distress. Clear lungs, regular heart rate, mildly distended and tender abdomen without rebound or guarding. No edema in extremities.
+
+**Pertinent Results:**
+- Hematocrit: 29% (down from 37%)
+- TV ultrasound: Left adnexal mass likely hematoma, single viable intrauterine gestation (7 weeks), second intrauterine nonviable.
+
+**Hospital Course:**
+- **Preoperative Diagnosis:** Pelvic pain, possible ruptured heterotopic pregnancy vs. ruptured adnexal cyst
+- **Postoperative Diagnosis:** Ruptured left tubal ectopic pregnancy
+- **Procedure:** Operative laparoscopy, removal of ectopic pregnancy, left salpingectomy
+- **Findings:**
+  1. 150 cc hemoperitoneum
+  2. 150 cc clot
+  3. Ruptured and bleeding left fallopian tube with surrounding clot and presumed gestational tissue
+  4. Enlarged hyperstimulated left ovary with normal vascularized appearance
+  5. Surgically absent right fallopian tube and ovary
+  6. Adhesions of large bowel to left lower quadrant side wall
+  7. Enlarged uterus consistent with 7 weeks gestational age
+- **IVF:** [Redacted] cc; 500 cc Hespan
+- **U/O:** 330 cc
+- **EBL:** 350 cc
+- **Complications:** None
+- **Specimen:** Left fallopian tube, ectopic pregnancy, clot
+- **Disposition:** Stable to PACU
+
+**Inpatient Note:**
+- Patient stable, no specific complaints. Vital signs stable. Mildly distended and tender abdomen, incision clean/dry/intact with ecchymosis at port site. Hematocrit levels monitored and diet advanced once stable.
+
+**Discharge Medications:**
+1. Polysaccharide Iron Complex [Redacted] mg Capsule, one capsule PO BID
+2. Acetaminophen 325 mg Tablet, two tablets PO Q6H as needed
+3. Oxycodone-Acetaminophen [Redacted] mg Tablet, one tablet PO Q4H as needed
+
+**Discharge Disposition:**
+- Home
+
+**Discharge Diagnosis:**
+- Ruptured heterotopic pregnancy with concomitant intrauterine pregnancy
+
+**Discharge Condition:**
+- Excellent
+
+**Discharge Instructions:**
+- Activity as tolerated
+- Niferex twice daily
+- Tylenol as needed
+
+**Follow-up Instructions:**
+- [Redacted]

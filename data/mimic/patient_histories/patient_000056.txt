@@ -1,0 +1,490 @@
+Patient ID: 56
+
+Clinical History & Examination:
+Name:  ___               Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: MEDICINE
+ 
+Allergies: 
+Sulfa (Sulfonamide Antibiotics) / nitrofurantoin
+ 
+Attending: ___.
+ 
+Chief Complaint:
+Fall from wheelchair
+ 
+Major Surgical or Invasive Procedure:
+None
+
+ 
+History of Present Illness:
+___ female with a history of peripheral vascular 
+disease, hypertension, coronary artery disease, emphysema, 
+pelvic fracture s/p hip replacement  presents to the ED after a 
+fall and a head CT from OSH showing ___ for neurosurgery 
+evaluation.
+
+Patient was in her usual state of health until today when she 
+fell from her wheelchair at home. Patient has a laceration to 
+her forehead. Per report from outside hospital, patient was 
+getting up from her wheelchair when she tripped and fell forward 
+hitting her head. Patient denies any chest pain and there is no 
+nausea or vomiting
+
+ 
+Past Medical History:
+Past medical history:
+- Peripheral vascular disease
+- Hypertension
+- Coronary artery disease
+- Emphysema 
+- Pelvic fracture 
+
+Past surgical history:
+- Right hip replacement
+ 
+Social History:
+___
+Family History:
+NC
+ 
+Physical Exam:
+ADMISSION:
+Vital signs: reviewed
+General: alert and oriented x3, cooperative, speaks in full
+sentences 
+HEENT: EOMI PERLA, left periorbital ecchymosis, left forehead
+laceration sutured by ED team. Neck supple.
+Pulmonary: clear to auscultation bilaterally
+Cardiovascular: regular rate and rhythm, no murmurs
+Abdomen: soft, nontedner, nondistended.
+Extremities: warm and well perfussed. Normal ___ 2+
+
+DISCHARGE
+Vitals: 97.5 122/58R Lying 87 18 95 Ra  
+Gen: Calm, alert, NAD
+HEENT: Ecchymosis surrounding the left eye, improving, no
+conjunctival hemorrhage
+CV: RRR, ___ harsh systolic murmur with radiation to the 
+carotids
+Resp: Lungs clear to auscultation bilaterally, no w/r/r
+Abd: Soft, NTND
+Ext: warm, no edema, L calf > R calf 
+MSK: ecchymosis of L shoulder, mild ttp and with movement, large
+hematoma on lateral L hip/buttock
+Neuro: alert, oriented to self and place, not date
+ 
+Pertinent Results:
+ADMISSION:
+___ 10:30PM BLOOD WBC-23.6* RBC-2.90* Hgb-9.4* Hct-29.5* 
+MCV-102* MCH-32.4* MCHC-31.9* RDW-15.0 RDWSD-55.3* Plt ___
+___ 10:30PM BLOOD Neuts-79.6* Lymphs-8.2* Monos-10.3 
+Eos-0.6* Baso-0.5 Im ___ AbsNeut-18.76* AbsLymp-1.92 
+AbsMono-2.42* AbsEos-0.15 AbsBaso-0.12*
+___ 10:30PM BLOOD ___ PTT-25.3 ___
+___ 10:30PM BLOOD Glucose-134* UreaN-16 Creat-0.5 Na-136 
+K-4.7 Cl-98 HCO3-26 AnGap-12
+___ 10:44AM BLOOD Calcium-8.0* Phos-3.4 Mg-1.6
+
+DISCHARGE:
+___ 05:57AM BLOOD WBC-9.9 RBC-2.42* Hgb-7.7* Hct-24.8* 
+MCV-103* MCH-31.8 MCHC-31.0* RDW-17.2* RDWSD-61.1* Plt ___
+
+MICRO:
+___ BLOOD CULTURE Blood Culture, 
+Routine-PENDING EMERGENCY WARD 
+___ BLOOD CULTURE Blood Culture, 
+Routine-PENDING 
+___ 1:52 am URINE
+
+                            **FINAL REPORT ___
+
+   URINE CULTURE (Final ___: 
+      ESCHERICHIA COLI.    >100,000 CFU/mL. 
+         Cefazolin interpretative criteria are based on a dosage 
+regimen of
+         2g every 8h. 
+
+                              SENSITIVITIES: MIC expressed in 
+MCG/ML
+                      
+_________________________________________________________
+                             ESCHERICHIA COLI
+                             |   
+AMPICILLIN------------     8 S
+AMPICILLIN/SULBACTAM--     4 S
+CEFAZOLIN-------------   <=4 S
+CEFEPIME--------------   <=1 S
+CEFTAZIDIME-----------   <=1 S
+CEFTRIAXONE-----------   <=1 S
+CIPROFLOXACIN---------<=0.25 S
+GENTAMICIN------------   <=1 S
+MEROPENEM-------------<=0.25 S
+NITROFURANTOIN--------  <=16 S
+PIPERACILLIN/TAZO-----   <=4 S
+TOBRAMYCIN------------   <=1 S
+TRIMETHOPRIM/SULFA----   <=1 S
+
+IMAGING
+___ CT C/A/P:
+1. Severe T12 compression fracture with slight retropulsion of 
+the superior T2 endplate, indeterminate age. 
+2. Multiple fractures of posterior and lateral ___ ribs, 
+some of which demonstrate developing callus, suggesting subacute 
+chronicity. 
+3. Acute appearing right L1 transverse process fracture, and 
+probable T10 and T11 spinous process fractures. 
+4. Status post aortic bifemoral bypass with complete occlusion 
+of right bypass graft. 
+5. 3.5 cm fluid collection encasing the left bypass graft in the 
+left lower quadrant, likely representing a seroma. 
+6. Apparent filling defect in the left common femoral vein, 
+likely mixing 
+artifact.  However, ultrasound is recommended to evaluate for 
+possible DVT. 
+7. UIP pattern of pulmonary fibrosis in the bilateral lung 
+bases. 
+8. Diverticulosis without evidence of acute diverticulitis. 
+9. 4.2 cm abdominal aortic aneurysm at the level of the aortic 
+hiatus. 
+
+___ L ___:
+IMPRESSION:  
+No evidence of deep venous thrombosis in the left lower 
+extremity veins. 
+
+___ CT head:
+1. Mild left frontal subarachnoid hemorrhage. No prior studies 
+available for comparison. 
+2. Presumed arachnoid cyst in the left middle cranial fossa. 
+
+___ TTE:
+The left atrial volume index is normal. There is no evidence for 
+an atrial septal defect by 2D/color Doppler.
+The estimated right atrial pressure is ___ mmHg. There is mild 
+(non-obstructive) hypertrophy of the basal
+septum with a normal cavity size. There is normal regional left 
+ventricular systolic function. Global left
+ventricular systolic function is normal. The visually estimated 
+left ventricular ejection fraction is 60%. Left
+ventricular cardiac index is normal (>2.5L/min/m2) No 
+ventricular septal defect is seen. There is no resting
+left ventricular outflow tract gradient. Normal right 
+ventricular cavity size with normal free wall motion. The
+aortic sinus diameter is normal with normal ascending aorta 
+diameter. The aortic arch diameter is normal.
+There are simple atheroma in the abdominal aorta. The aortic 
+valve leaflets (3) are mildly thickened. There is
+moderate aortic valve stenosis (valve area 1.0-1.5 cm2). There 
+is no aortic regurgitation. The mitral leaflets
+are mildly thickened with no mitral valve prolapse. There is 
+moderate mitral annular calcification. There is no
+mitral valve stenosis. There is mild [1+] mitral regurgitation. 
+Due to acoustic shadowing, the severity of mitral
+regurgitation could be UNDERestimated. The tricuspid valve 
+leaflets appear structurally normal. There is trivial
+tricuspid regurgitation. The estimated pulmonary artery systolic 
+pressure is normal. There is no pericardial
+effusion.
+IMPRESSION: Adequate image quality. Moderate low gradient aortic 
+stenosis. Normal biventricular systolic
+function.
+
+___ XR shoulder/humerus:
+1. No fracture or dislocation. 
+2. Multiple focal lucencies in the left humeral shaft could 
+reflect osteopenia but raise concern for multiple myeloma or 
+diffuse metastatic disease, which could be further evaluated 
+with MRI, SPEP, and UPEP. 
+3. Moderate to severe degenerative changes of the 
+acromioclavicular 
+glenohumeral joints. 
+
+ 
+Brief Hospital Course:
+___ is an ___ with history of dementia, PAD, HTN, 
+CAD, COPD, prior pelvic fracture s/p hip replacement who 
+presented to an OSH with an unwitnessed fall and was transferred 
+to ___ due to CT head showing SAH. Transferred to the medicine 
+service for encephalopathy. 
+
+# Encephalopathy, toxic/metabolic: Patient was acutely altered 
+on admission with waxing and waning mental status consistent 
+with delirium on baseline of mild dementia. Found to have 
+symptomatic UTI which was a like contributor as well as 
+pain/trauma from her fall. She was started on antibiotics and 
+improved back to baseline.
+
+# Small left frontal traumatic SAH: Sustained in her fall. She 
+had repeat head CT that showed stability. She was evaluated by 
+neurosurgery who felt no surgical intervention was needed. Her 
+home aspirin and prophylactic subcutaneous heparin were started 
+on ___. Her goal blood pressure was under 160 and was maintained 
+throughout her hospitalization. Per neurosurgery she did not 
+need seizure prophylaxis and did not need neurosurgery follow up 
+as an outpatient. Sutures were placed for her head laceration 
+and can be removed on ___. 
+ 
+# T12 compression fracture
+# L1 transverse fracture: Per orthospine, likely chronic and 
+unrelated to recent fall. She worked with ___ who recommended 
+rehab. She is weight bearing as tolerated and ROM as tolerated. 
+She should follow up with spine clinic 2 weeks after discharge. 
+Pain control was with lidocaine patch and Tylenol. Her home 
+tramadol was restarted on discharge at reduced dose.  
+
+# Fall: She suffered an unwitnessed fall and had poor memory of 
+the event. She is on a number of medications that could 
+pre-dispose to falls including multiple antihypertensives (and 
+had positive orthostatics in-house) and sedating/pain 
+mediations. Symptomatic UTI likely contributer as well. A TTE 
+revealed moderate AS. Telemetry revealed rare short runs of 
+self-terminating SVT. Low suspicion overall for cardiac cause of 
+her fall. Her antihypertensives were held with acceptable blood 
+pressures throughout (SBPs < 160). Her tramadol and gabapentin 
+(which had been newly started/uptitrated) were also held. 
+Tramadol was restarted at a lower dose on the day of discharge 
+and well tolerated.
+ 
+# Urinary tract infection: patient with urinary frequency and 
+pansensitive E coli in her urine culture. She was treated with 
+ceftriaxone starting ___ and discharged with one day of 
+cefpodoxime to complete a ___nemia: She was found to be anemic on admission around 7s with 
+a small drop to 6.4 for which she received 1U pRBC with 
+appropriate increase. Her H/H remained stable thereafter. Per 
+her family she has chronic anemia. She may have element of MDS 
+as she has borderline thrombocytopenia as well. She has a 
+hip/buttock hematoma that remained stable. Iron studies showed 
+an elevated ferritin and normal Fe, consistent with ACD. 
+
+TRANSITIONAL ISSUES:
+[] Patient discharged on cefpodoxime for 400 mg q12h for one day 
+to complete a 5 day course of antibiotics for UTI
+[] Patient with sutures in place; can be removed ___
+[] Patient found to be anemic with unknown baseline; if not 
+previously evaluated could consider further work up
+[] Xray of the L humerus revealed: "Multiple focal lucencies in 
+the left humeral shaft could reflect osteopenia but raise 
+concern for multiple myeloma or diffuse metastatic disease, 
+which could be further evaluated with MRI, SPEP, and UPEP."
+[] Patients antihypertensives (atenolol and lisinopril) were 
+stopped on admission due to fall and orthostatic hypotension. If 
+she develops hypertension, can consider restarting.
+[] Patient started on metoprolol succinate 25 mg daily for 
+cardiac protection as atenolol was stopped
+[] Patient's tramadol was decreased to 50 mg TID PRN
+[] Patient's gabapentin was held on discharge
+
+**The patient was seen and examined today and is stable for 
+discharge. Greater than 30 minutes were spent on discharge 
+coordination and counseling.**
+ 
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Aspirin 81 mg PO DAILY 
+2. Atenolol 25 mg PO DAILY 
+3. Atorvastatin 40 mg PO QPM 
+4. Calcium 500 + D (calcium carbonate-vitamin D3) 500 
+mg(1,250mg) -200 unit oral DAILY 
+5. Docusate Sodium 100 mg PO BID 
+6. Donepezil 5 mg PO QHS 
+7. Bisacodyl ___AILY:PRN constipation 
+8. DULoxetine 60 mg PO DAILY 
+9. Florastor (Saccharomyces boulardii) 250 mg oral BID 
+10. Gabapentin 100 mg PO QHS 
+11. Lisinopril 10 mg PO DAILY 
+12. Loratadine 10 mg PO DAILY 
+13. Milk of Magnesia 30 mL PO PRN constipation 
+14. Multivitamins 1 TAB PO DAILY 
+15. Nitroglycerin SL 0.4 mg SL Q5MIN:PRN chest pain 
+16. Omeprazole 20 mg PO BID 
+17. Senna 17.2 mg PO BID 
+18. TraMADol 100 mg PO TID 
+19. Acetaminophen 1000 mg PO Q8H 
+20. Acetaminophen 650 mg PO Q6H:PRN Pain - Mild 
+21. Ondansetron 4 mg PO Q8H:PRN nausea 
+
+ 
+Discharge Medications:
+1.  Cefpodoxime Proxetil 400 mg PO Q12H Duration: 2 Doses 
+Give on ___.  Metoprolol Succinate XL 25 mg PO DAILY  
+3.  TraMADol 50 mg PO TID:PRN Pain - Moderate  
+4.  Acetaminophen 1000 mg PO Q8H  
+5.  Aspirin 81 mg PO DAILY  
+6.  Atorvastatin 40 mg PO QPM  
+7.  Bisacodyl ___AILY:PRN constipation  
+8.  Calcium 500 + D (calcium carbonate-vitamin D3) 500 
+mg(1,250mg) -200 unit oral DAILY  
+9.  Docusate Sodium 100 mg PO BID  
+10.  Donepezil 5 mg PO QHS  
+11.  DULoxetine 60 mg PO DAILY  
+12.  Florastor (Saccharomyces boulardii) 250 mg oral BID  
+13.  Loratadine 10 mg PO DAILY  
+14.  Milk of Magnesia 30 mL PO PRN constipation  
+15.  Multivitamins 1 TAB PO DAILY  
+16.  Nitroglycerin SL 0.4 mg SL Q5MIN:PRN chest pain  
+17.  Omeprazole 20 mg PO BID  
+18.  Ondansetron 4 mg PO Q8H:PRN nausea  
+19.  Senna 17.2 mg PO BID  
+20. HELD- Gabapentin 100 mg PO QHS  This medication was held. Do 
+not restart Gabapentin until talking with your PCP
+21. HELD- Lisinopril 10 mg PO DAILY  This medication was held. 
+Do not restart Lisinopril until talking with your PCP
+
+ 
+___:
+Extended Care
+ 
+Facility:
+___
+ 
+Discharge Diagnosis:
+Small left frontal SAH
+T12 compression fracture
+Urinary tract infection
+Acute right L1 transverse process fracture and T10/T11 spinous 
+process fractures. 
+
+ 
+Discharge Condition:
+Mental Status: Confused - sometimes.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker 
+or cane).
+
+ 
+Discharge Instructions:
+Dear Ms. ___,
+
+You were admitted to the hospital after you fell and hit your 
+head. You had a bleed in your brain but did not need surgery. 
+You were found to have a small fracture in one of the small 
+bones in your back but this was thought to have been present 
+before you fell. You will follow up with spine doctors after ___ 
+leave the hospital for this. You also hit your arm and hip but 
+did not have any broken bones. 
+
+You were found to have a urinary tract infection and treated 
+with antibiotics. This may have contributed to your fall. You 
+also were found to have low blood pressure when you stand up, so 
+your blood pressure medications stopped. You can discuss 
+restarting them with your primary care doctor.
+
+You were found to be anemic (to have low blood counts) and got a 
+blood transfusion. Your blood counts were stable after this. You 
+may need further evaluation of your anemia by your primary care 
+doctor unless this has already been done.
+
+It was a pleasure participating in your care. We wish you all 
+the best in the future!
+
+Sincerely,
+
+Your ___ team
+
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Female
+- **Service:** Medicine
+- **Attending:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Allergies:**
+- Sulfa (Sulfonamide Antibiotics)
+- Nitrofurantoin
+
+**Chief Complaint:**
+- Fall from wheelchair
+
+**History of Present Illness:**
+- Female with a history of peripheral vascular disease, hypertension, coronary artery disease, emphysema, and pelvic fracture s/p hip replacement presented after a fall from her wheelchair, resulting in a forehead laceration and a head CT showing a small left frontal subarachnoid hemorrhage (SAH).
+
+**Past Medical History:**
+- Peripheral vascular disease
+- Hypertension
+- Coronary artery disease
+- Emphysema
+- Pelvic fracture
+
+**Past Surgical History:**
+- Right hip replacement
+
+**Physical Exam:**
+- **Admission:** Alert, oriented, forehead laceration sutured, clear lungs, regular heart rate, soft abdomen, warm extremities.
+- **Discharge:** Alert, oriented, improving ecchymosis, clear lungs, regular heart rate, soft abdomen, no edema, mild tenderness in left shoulder, large hematoma on left hip/buttock.
+
+**Pertinent Results:**
+- **Admission Labs:** Elevated WBC, low RBC, Hgb, Hct, normal electrolytes.
+- **Discharge Labs:** Improved WBC, low RBC, Hgb, Hct.
+- **Imaging:** Severe T12 compression fracture, multiple rib fractures, acute right L1 transverse process fracture, mild left frontal SAH, no DVT in left lower extremity, normal TTE with moderate aortic stenosis.
+- **Microbiology:** Urine culture positive for E. coli, sensitive to multiple antibiotics.
+
+**Hospital Course:**
+- **Encephalopathy:** Likely due to UTI and trauma. Treated with antibiotics, improved to baseline.
+- **SAH:** Stable on repeat CT, no surgical intervention needed, managed with aspirin and heparin.
+- **Fractures:** Likely chronic, managed with pain control and rehab, follow-up with spine clinic recommended.
+- **Fall:** Likely multifactorial, including UTI and medications. Adjusted medications accordingly.
+- **UTI:** Treated with ceftriaxone, discharged with cefpodoxime.
+- **Anemia:** Treated with blood transfusion, stable thereafter.
+
+**Discharge Medications:**
+1. Cefpodoxime Proxetil 400 mg PO Q12H for 2 doses
+2. Metoprolol Succinate XL 25 mg PO daily
+3. Tramadol 50 mg PO TID PRN
+4. Acetaminophen 1000 mg PO Q8H
+5. Aspirin 81 mg PO daily
+6. Atorvastatin 40 mg PO QPM
+7. Bisacodyl PRN
+8. Calcium + Vitamin D daily
+9. Docusate Sodium 100 mg PO BID
+10. Donepezil 5 mg PO QHS
+11. Duloxetine 60 mg PO daily
+12. Florastor 250 mg PO BID
+13. Loratadine 10 mg PO daily
+14. Milk of Magnesia PRN
+15. Multivitamins daily
+16. Nitroglycerin SL PRN
+17. Omeprazole 20 mg PO BID
+18. Ondansetron 4 mg PO Q8H PRN
+19. Senna 17.2 mg PO BID
+20. Gabapentin and Lisinopril held
+
+**Discharge Diagnosis:**
+- Small left frontal SAH
+- T12 compression fracture
+- Urinary tract infection
+- Acute right L1 transverse process fracture and T10/T11 spinous process fractures
+
+**Discharge Condition:**
+- Mental Status: Confused at times
+- Level of Consciousness: Alert and interactive
+- Activity Status: Ambulatory with assistance
+
+**Discharge Instructions:**
+- Follow up with spine clinic for fractures
+- Sutures to be removed on [date]
+- Discuss restarting blood pressure medications with primary care doctor
+- Further evaluation of anemia may be needed
+
+**Follow-up Instructions:**
+- [Redacted]
+
+**Facility:**
+- [Redacted]
+
+**Discharge Summary Prepared By:**
+- [Redacted]

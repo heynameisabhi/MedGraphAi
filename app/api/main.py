@@ -9,7 +9,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from api.config import settings
-from api.routes import health, diagnosis, session
+from api.routes import health, diagnosis, session, rag
 
 # Initialize FastAPI app
 app = FastAPI(
@@ -46,6 +46,7 @@ async def global_exception_handler(request: Request, exc: Exception):
 app.include_router(health.router, prefix=settings.API_V1_STR)
 app.include_router(diagnosis.router, prefix=settings.API_V1_STR)
 app.include_router(session.router, prefix=settings.API_V1_STR)
+app.include_router(rag.router, prefix=settings.API_V1_STR)
 
 
 @app.get("/")

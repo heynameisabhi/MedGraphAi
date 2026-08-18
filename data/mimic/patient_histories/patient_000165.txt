@@ -1,0 +1,346 @@
+Patient ID: 165
+
+Clinical History & Examination:
+Name:  ___                  Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: NEUROLOGY
+ 
+Allergies: 
+Patient recorded as having No Known Allergies to Drugs
+ 
+Attending: ___
+ 
+Chief Complaint:
+R sided weakness, confusion
+ 
+Major Surgical or Invasive Procedure:
+None
+
+ 
+History of Present Illness:
+___ RHW no sign PMH who presents after onset of slurred
+speech yesterday and ~3 falls since then.  History provided by 
+pt
+and her husband.
+
+Two days ago, on ___, pt began feeling tired.  Yesterday, pt
+thought she was coming down with a stomach flu.  Her husband 
+last
+saw her well at 2pm and on returning from work at 6pm, noted 
+that
+she was slurring her speech.  She was also off balance and over
+the course of the past 24 hours has fallen 3 times, described as
+slumping to the floor, no apparent LOC.
+
+Last week, patient apparently had an intermittent headache due 
+to
+pressure of hosting a small dinner party.  However, denies 
+recent
+illnesses, fevers/chills, nausea/vomiting, diarrhea, dysuria or
+palpitations
+
+ 
+Past Medical History:
+White coat HTN
+Significant Raynaud's dz
+H/o of endometrial polyp s/p removal
+Hormonal replacement therapy
+Elevated TChol but high HDL - no Rx
+ 
+Social History:
+___
+Family History:
+Mother had a stroke at age ___ and passed away from it. 
+Denies h/o of clotting d/o.  Father had TB and died at
+age ___ - unsure if this was cardiac or not. 
+ 
+Physical Exam:
+T- 98.8  BP- 145/85  HR- 102  RR- 16  100 O2Sat RA
+Gen: Frail elderly woman lying in bed, NAD
+HEENT: NC/AT, moist oral mucosa
+Neck: supple, no carotid or vertebral bruit
+CV: tachycardic, Nl S1 and S2, no murmurs/gallops/rubs
+Lung: Clear to auscultation bilaterally
+aBd: +BS soft, nontender
+ext: no edema
+
+Neurologic examination:
+MS:
+General:  alert, awake, normal affect 
+Orientation:  oriented to person, place, date, situation
+Attention:  unable to perform MOYbw "___, ___, ___, ___" and
+perseverates, follows simple commands. 
+___:  nonfluent; intact comprehension, repetition and
+reading.  Difficulty naming.
+Memory: Registers ___ despite given choices and Recalls ___ at 5
+min
+No L/R confusion or apraxia.
+
+CN:
+I: not tested
+II,III:  decreased blink to threat from right but could not
+cooperate for formal VF testing, PERRL 3mm to 2mm, fundi normal, 
+
+III,IV,V: EOMI, no ptosis. No nystagmus
+V:  sensation intact V1-V3 to LT
+VII:  right UMN facial weakness
+VIII:  hears finger snap bilaterally
+IX,X:  palate elevates symmetrically, uvula midline
+XI:  SCM/trapezeii ___ bilaterally
+XII:  tongue protrudes midline without atrophy or fasciculation,
+mild dysarthria
+
+Motor: no tremor, asterixis or myoclonus. right pronator drift.
+  Delt Bi Tri WE     FE     Grip 
+  C5   C6 C7  C6     C7     C8/T1 
+L 5-   ___-     5-      5-       
+R 4    5- 4+  4+     4-      5-        
+
+  IP Quad ___    PF
+  L2 L3   L4-S1 L4 L5     S1/S2
+L 5- 5-   5-    5- 5-     5-
+R 4+ 5-   4+    4+ 4+     5-
+
+Reflex: No clonus
+   Bi Tri Bra Pat An Plantar
+   C5 C7  C6  L4  S1 CST
+L  2+ 2+  2+  2+  2  w/d's
+R  3+ 3+  3+  3+  2  w/d's
+
+Sensation: Intact to light touch, cold, vibration and
+proprioception throughout.
+Coordination: finger-nose-finger normal, heel to shin normal,
+RAMs normal.  Except all slowed on right side.
+Gait: Widened base, falling to the right and back.
+Romberg: Unable to put feet together with eyes open without
+falling to the right.
+
+ 
+Pertinent Results:
+___ 05:45AM BLOOD Triglyc-101 HDL-80 CHOL/HD-3.0 
+LDLcalc-142*
+___ 05:45AM BLOOD Mg-1.9 Cholest-242*
+___ 05:45AM BLOOD %HbA1c-5.5
+___ 07:45PM BLOOD TSH-5.7*
+
+CBC, Chem 10, LFTs - normal. 
+
+ECHO ___ The left atrium is normal in size. Left ventricular 
+wall thickness, cavity size and regional/global systolic 
+function are normal (LVEF >55%) Right ventricular chamber size 
+and free wall motion are normal. The aortic valve leaflets (3) 
+appear structurally normal with good leaflet excursion and no 
+aortic regurgitation. Mild (1+) aortic regurgitation is seen. 
+There is mild mitral valve prolapse. The estimated pulmonary 
+artery systolic pressure is normal. There is a small pericardial 
+effusion. There is brief right atrial diastolic collapse and 
+brief right ventricular outflow tract collapse in late diastole. 
+IMPRESSION: Small pericardial effusion located mostly over the 
+distal right ventricular free wall and apex. There is no 
+clear-cut tamponade present but there is brief RVOT collapse 
+seen, consistent with elevated intra-pericardial pressures. 
+There is a right pleural effusion. 
+
+CT torso: 
+1. Focal area of ground-glass opacity within the right lower 
+___ represent focal infection or inflammation.
+2. Aspiration into the airway with the oral preparation.
+3. Thickened endometrium in this postmenopausal patient. 
+Recommend correlation with gynecological examination and pelvic 
+ultrasound
+
+MRI/MRA ___: 1. Subacute infarct involving the left putamen 
+and caudate.
+2. Atrophy predominantly involving the parietal lobes 
+bilaterally. 
+3. No intracranial aneurysms. Short segment stenosis of the P2 
+segment of the right PCA. 
+
+CT ___: Left putamen infarction, likely subacute. 
+
+EKG ___: Sinus rhythm at upper limits of normal rate. Q waves 
+in leads V1-V2. 
+Since the previous tracing of ___ the Q waves persist in 
+leads V1-V2 
+but the prominent R waves are no longer seen.  
+Intervals Axes 
+Rate PR QRS QT/QTc P QRS T 
+98 140 82 348/414 68 46 72 
+
+Duplex Carotids ___: There is no evidence of stenosis in the 
+internal carotid arteries.
+
+CXR: Severe thoracolumbar S-shaped scoliosis is accompanied by 
+degenerative changes of the thoracolumbar spine. The heart size 
+is normal. Mediastinal contours are unremarkable. The lungs are 
+slightly hyperinflated but essentially clear except for lingular 
+opacity most likely representing atelectasis. There is no 
+pleural effusion or pneumothorax.
+
+ 
+
+ 
+Brief Hospital Course:
+Patient was admitted to the neurology floor - the morning after 
+the exam she was more difficult to arouse, her hemiparesis was 
+now plegia and her mild phasic disturbance wild now a mixed 
+aphasia with marked hypohonia. Repeat CT on ___ for this 
+deterioration did not reveal a bleed, so it is either completion 
+of the stroke or edema. She also has a remote stroke in the R 
+basal ganglia on MRI, in a similar location. She was started on 
+Zocor and Lisinopril. Her FSBG were normal, no need for insulin 
+or OADs. Stroke work-up included normal carotid ultrasonography 
+and TTE. Etiology of the stroke was deemed to be secondary to 
+small vessel disease.
+
+Given her cachexia (family says it's habitual), her small 
+pericardial and pleural effusion and her stroke a pan-scan was 
+done (abd/chest/pelvis) revealing only a relatively thickened 
+endometrium - this should be followed up on by hher 
+gynaecologist, but is likely attributable to the HRT. 
+Endometrial imaging by means of pelvic U/S is recommnended. 
+
+She did not have any signficant in-house complications. Note 
+that her CT scan showed some aspiration of contrast in the 
+lungs. Speech and swallow cleared her for thickened liquids and 
+pureed foods. Pills are crushed. 
+
+She was discharged in stable condition. Neurologic examination 
+notable for hypophonic, dysarthric, nonfluent speech, right 
+hemiparesis. She will follow-up in Stroke Clinic in six weeks.
+
+ 
+Medications on Admission:
+Premarin 0.125mg PO QD and Prometrium 100mg QD
+ 
+Discharge Medications:
+1. Aspirin 325 mg Tablet, Delayed Release (E.C.) Sig: One (1) 
+Tablet, Delayed Release (E.C.) PO DAILY (Daily).  
+2. Heparin (Porcine) 5,000 unit/mL Solution Sig: One (1)  
+Injection BID (2 times a day).  
+3. Simvastatin 40 mg Tablet Sig: One (1) Tablet PO DAILY 
+(Daily).  
+4. Lisinopril 5 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).  
+
+5. Ranitidine HCl 150 mg Tablet Sig: One (1) Tablet PO BID (2 
+times a day).  
+6. Colace 50 mg/5 mL Liquid Sig: One (1) 10 ML PO twice a day.  
+
+ 
+Discharge Disposition:
+Extended Care
+ 
+Facility:
+___
+ 
+Discharge Diagnosis:
+Left sided basal ganglia stroke
+
+ 
+Discharge Condition:
+Stable. Neurologic examination notable for hypophonic, 
+dysarthric, nonfluent speech, right hemiparesis.
+
+ 
+Discharge Instructions:
+You have been admitted with a stroke of the left basal ganglia, 
+a structure that helps with motor control on the left side of 
+your brain. You have developed language problems and signficant 
+right sided weakness. Currently, we think the stroke is due to 
+"small vessel disease", meaning closing of smaller arteries over 
+time. It remains possible that a clot was launched from 
+somewhere else, but we have no evidence to suggest that. Your 
+neck vessels are fine. Your heart ECHO showed a small fluid 
+collection around your heart - this will be followed by your 
+PCP. We have done a body CAT scan which was normal. 
+Your risk factors for this type of stroke include a high 
+bloodpressure and a high cholesterol, for which you were started 
+on Lisinopril and Zocor, respectively. You have also been 
+started on Aspirin. Please take all your medications excactly as 
+directed and please attend all your follow-up appointments. 
+ 
+Please report to the nearest ER or call ___ or your PCP 
+immediately when you experience recurrence of weakness, 
+numbness, tingling, problems with vision, speech, language, 
+walking, thinking, headache, or difficulty with arousal, or any 
+other signs or symptoms of concern
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Female
+- **Service:** Neurology
+- **Attending:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Right-sided weakness, confusion
+
+**History of Present Illness:**
+- Patient presented with slurred speech and multiple falls over 24 hours. Symptoms began with fatigue and suspected stomach flu. No recent illnesses or significant medical history.
+
+**Past Medical History:**
+- White coat hypertension
+- Raynaud's disease
+- Endometrial polyp (removed)
+- Hormonal replacement therapy
+- Elevated cholesterol with high HDL
+
+**Family History:**
+- Mother had a stroke and passed away
+- Father had TB and died (uncertain if cardiac-related)
+
+**Physical Exam:**
+- Vital signs: T-98.8, BP-145/85, HR-102, RR-16, O2Sat 100% RA
+- General: Frail, elderly woman, no acute distress
+- Neurologic: Right UMN facial weakness, right pronator drift, right-sided hemiparesis, mixed aphasia, hypophonia
+
+**Pertinent Results:**
+- MRI/MRA: Subacute infarct in left putamen and caudate, parietal lobe atrophy, right PCA stenosis
+- CT: Left putamen infarction
+- ECHO: Small pericardial effusion, mild mitral valve prolapse
+- Carotid Duplex: No stenosis
+- Labs: Elevated cholesterol, TSH 5.7, other labs normal
+
+**Hospital Course:**
+- Admitted to neurology floor; condition worsened with increased hemiparesis and aphasia. Repeat CT showed no bleed. Stroke attributed to small vessel disease. Started on Zocor and Lisinopril. Speech and swallow evaluation cleared for thickened liquids and pureed foods. Discharged in stable condition.
+
+**Discharge Medications:**
+1. Aspirin 325 mg PO daily
+2. Heparin 5,000 units BID
+3. Simvastatin 40 mg PO daily
+4. Lisinopril 5 mg PO daily
+5. Ranitidine 150 mg PO BID
+6. Colace 10 mL PO BID
+
+**Discharge Disposition:**
+- Extended Care Facility
+
+**Discharge Diagnosis:**
+- Left-sided basal ganglia stroke
+
+**Discharge Condition:**
+- Stable with hypophonic, dysarthric, nonfluent speech, right hemiparesis
+
+**Discharge Instructions:**
+- Follow medication regimen strictly
+- Attend all follow-up appointments
+- Report to ER or contact PCP if experiencing recurrence of symptoms (weakness, numbness, vision/speech issues, headache, etc.)
+
+**Follow-up:**
+- Stroke Clinic in six weeks
+- Gynecological follow-up for thickened endometrium
+
+**Facility:**
+- [Redacted]

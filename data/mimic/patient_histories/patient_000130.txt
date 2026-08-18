@@ -1,0 +1,451 @@
+Patient ID: 130
+
+Clinical History & Examination:
+Name:  ___                     Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: MEDICINE
+ 
+Allergies: 
+No Known Allergies / Adverse Drug Reactions
+ 
+Attending: ___.
+ 
+Chief Complaint:
+lip and chin mass
+ 
+Major Surgical or Invasive Procedure:
+Biopsy of right chin mass ___
+
+ 
+History of Present Illness:
+Mr. ___ is a ___ gentleman followed at ___ with a 
+history of HIV (on HAART; ___ CD4+: 136, CD4%: 5, VL: <75) 
+and hepatitis C who present for management of R chin lesion.  
+Lesion first developed about three months ago and initially 
+looked like a small pimple; it has enlarged more rapidly over 
+the past two months and it is painful, draining yellow fluid. 
+Patient has taken multiple courses of antibiotics and 
+antivirals, including treatment-dose TMP-SMX and Valtrex without 
+improvement.  
+On ___, patient was seen in the ___, where he was told 
+lesion did not look viral but could be skin cancer. On ___, 
+patient was seen in the ___ ___ where his lesion was I&D's. He 
+was started on Keflex and treatment-dose TMP-SMX and referred to 
+Dermatology. He was seen by ___ Dermatology on ___, where 
+the lesion was biopsied. On ___, micro grew MRSA and patient 
+was started on minocycline and vicodin for pain control. Biopsy 
+also showed epidermal necrosis with multinucleated keratinocytes 
+consistent with HSV infection. Fungal culture is still pending.  
+
+In the ___, initial VS were 99.0 82 123/74 18 100%. Exam showed a 
+3 x 5 cm yellow crusted lesion extending from the R lip to the R 
+chin without involvement of mucous membranes. Labs were notable 
+for normal electrolytes, normal WBC. The patient was seen by 
+plastic surgery who recommeded admission to medicine for IV 
+antibiotics and raised concern that this rapidly growing lesion 
+could represent malignancy. Received vancomycin 1 gram and was 
+admitted to the medicine service for futher management.  
+On arrival to the floor, vital signs were 98.2 118/74 79 16 99 
+RA, 78.9 kg. Patient denies fevers, chills, nausea, vomiting, 
+abdominal pain, night sweats, weight loss. There is no family 
+history of skin cancer; patient has a history of anal 
+condyloma/AIN1 but no malignancy. No history of excessive sun 
+exposure.  
+ 
+Review of Systems: per HPI. Also specifically denies mouth pain, 
+gum pain, dysphagia, difficulty swallowing.  
+ 
+ 
+Past Medical History:
+- Dizziness  
+- HIV  
+- Hepatitis C  
+- HSV  
+- HPV  
+- Hypertension  
+- Rectal mass: anal condylomata, surgically removed ___ (AIN I, 
+low-grade dysplasia)  
+- Shoulder pain  
+- Abnormal LFT's  
+- Anemia  
+- Tinea cruris  
+- Diarrhea  
+- Hip pain (bilateral): previously on narcotics contract  
+- DJD right hip  
+- R hip labral tear, chronic  
+- Dysplastic hips  
+- Knee derangement  
+- Hyperlipidemia  
+- Hypertension  
+- Tobacco use  
+- Presbyopia  
+- Polysubstace abuse (cocaine, crystal meth, MJ)  
+- Depression  
+ 
+Social History:
+___
+Family History:
+Includes breast, lung cancer. No skin cancers.
+ 
+Physical Exam:
+ADMISSION PHYSICAL EXAM:  
+Vitals- 98.2 118/74 79 16 99 RA  
+General- Alert, oriented, no acute distress  
+HEENT- Sclera anicteric, MMM with minimal white exudate on 
+bilateral buccal mucosa but no erythema or lesions in mouth. 2cm 
+x 2.5 cm hypertrophic lesion on R lower ___ border of lip 
+with satellite 1 x 1 cm lesion on R chin draining serosanguinous 
+fluis, portions ulcerated, tender to palpation. Does not extend 
+into mucosa.  
+Neck- Supple, JVP not elevated, submandibular LAD  
+Lungs- Clear to auscultation bilaterally, no wheezes, rales, 
+ronchi  
+CV- Regular rate and rhythm, normal S1 + S2, no murmurs, rubs, 
+gallops  
+Abdomen- soft, non-tender, non-distended, bowel sounds present, 
+no rebound tenderness or guarding, no organomegaly  
+GU- no foley  
+Ext- warm, well perfused, 2+ pulses, no clubbing, cyanosis or 
+edema  
+Neuro- CNs2-12 intact, A+O x 3  
+
+DISCHARGE PHYSICAL EXAM:
+Vitals-  Tm98.9 ___ 98-99%RA
+General- Alert, oriented, no acute distress  
+HEENT- Dressing clean, no drainage noted.  2cm x 2 cm fungating 
+yellow lesion on R lower ___ border of lip with satellite 
+lesion 0.8, biopsied. Minimal exudate. Does not extend into 
+mucosa.  
+Lungs- Clear to auscultation bilaterally, no wheezes, rales, 
+rhonchi  
+CV- Regular rate and rhythm, normal S1 + S2, no murmurs, rubs, 
+gallops  
+Abdomen- soft, non-tender, non-distended, bowel sounds present 
+GU- no foley  
+Ext- warm, well perfused, no edema  
+ 
+
+ 
+Pertinent Results:
+Admission Labs
+___ 04:50PM BLOOD WBC-4.2 RBC-5.16 Hgb-12.9* Hct-41.1 
+MCV-80* MCH-25.0* MCHC-31.3 RDW-15.4 Plt ___
+___ 04:50PM BLOOD Neuts-44.7* ___ Monos-5.5 
+Eos-7.9* Baso-0.7
+___ 04:50PM BLOOD Glucose-73 UreaN-11 Creat-0.9 Na-139 
+K-4.0 Cl-103 HCO3-27 AnGap-13
+___ 08:05AM BLOOD ALT-83* AST-48* AlkPhos-56 TotBili-0.4
+___ 08:05AM BLOOD Calcium-9.2 Phos-4.0 Mg-1.9
+___ 04:50PM BLOOD Neuts-44.7* ___ Monos-5.5 
+Eos-7.9* Baso-0.7
+
+Pertinent Labs
+___ 08:22AM BLOOD  WBC-4.7 Lymph-41 Abs ___ CD3%-84 
+Abs CD3-1610 CD4%-6 Abs CD4-119* CD8%-74 Abs CD8-1417* 
+CD4/CD8-0.1*
+___ 08:05AM BLOOD ALT-83* AST-48* AlkPhos-56 TotBili-0.4
+___ 06:02AM BLOOD ALT-125* AST-80* AlkPhos-49 TotBili-1.2
+___ 06:04AM BLOOD ALT-113* AST-66* AlkPhos-51 TotBili-1.4
+___ 06:02AM BLOOD Vanco-4.5*
+
+Discharge Labs
+___ 06:04AM BLOOD WBC-6.0 RBC-4.30* Hgb-10.8* Hct-34.4* 
+MCV-80* MCH-25.1* MCHC-31.4 RDW-16.0* Plt ___
+___ 06:04AM BLOOD Glucose-110* UreaN-11 Creat-1.0 Na-140 
+K-3.7 Cl-105 HCO3-28 AnGap-11
+___ 06:04AM BLOOD Calcium-9.6 Phos-5.0* Mg-1.7
+
+__________________________________________________________
+Time Taken Not Noted     Log-In Date/Time: ___ 4:29 pm
+      SKIN SCRAPINGS
+
+                            **FINAL REPORT ___
+
+   VIRAL CULTURE: R/O HERPES SIMPLEX VIRUS (Final ___: 
+      HERPES SIMPLEX VIRUS TYPE 2. 
+         CONFIRMED BY MONOCLONAL FLUORESCENT ANTIBODY.. 
+
+   VARICELLA-ZOSTER CULTURE (Final ___: 
+      NO FURTHER WORK UP. 
+      Refer to Herpes simplex viral culture for further 
+information. 
+__________________________________________________________
+___ 8:22 am IMMUNOLOGY
+
+                            **FINAL REPORT ___
+
+   HIV-1 Viral Load/Ultrasensitive (Final ___: 
+      34 copies/ml. 
+      Performed using the Cobas Ampliprep / Cobas Taqman HIV-1 
+Test v2.0. 
+      Detection Range: ___ copies/mL. 
+      This test is approved for monitoring HIV-1 viral load in 
+known
+      HIV-positive patients. It is not approved for diagnosis of 
+acute HIV
+      infection. 
+      In symptomatic acute HIV infection (acute retroviral 
+syndrome), the
+      viral load is usually very high (>>1000 copies/mL). If 
+acute HIV
+      infection is clinically suspected and there is a 
+detectable but low
+      viral load, please contact the laboratory for 
+interpretation. 
+      It is recommended that any NEW positive HIV-1 viral load 
+result, in
+      the absence of positive serology, be confirmed by 
+submitting a new
+      sample FOR HIV-1 PCR, in addition to serological testing. 
+__________________________________________________________
+___ 8:15 am BLOOD CULTURE      #2. 
+
+   Blood Culture, Routine (Pending): 
+__________________________________________________________
+___ 8:05 am BLOOD CULTURE      #1. 
+
+   Blood Culture, Routine (Pending): 
+__________________________________________________________
+___ 4:50 pm BLOOD CULTURE
+
+                            **FINAL REPORT ___
+
+   Blood Culture, Routine (Final ___:    NO GROWTH. 
+
+___ PICC LINE INSERTION
+In comparison with the earlier study of this date, the PICC line 
+
+has been re-directed with the tip in the region of the mid 
+portion of the SVC. 
+
+___ Skin biopsy right chin mass: PENDING
+ 
+Brief Hospital Course:
+___ M with HIV (on HAART; ___ CD4+: 136, CD4%: 5, VL: <75) 
+and recently diagnosed hepatitis C with a R lip/chin lesion 
+rapidly increasing in size, positive for MRSA and resistant to 
+acyclovir, bactrim, keflex, minocycline. 
+
+Patient with HIV (CD4 119, VL 34 on this admission) on HAART 
+presented with rapidly enlarging lip/chin lesion/mass over past 
+three months, resistant to bactrim, acyclovir, keflex. It was 
+positive for MRSA without improvement on minocycline. He was 
+admitted for IV vanc, and evaluated by derm and ID and felt to 
+be HSV (possibly verrucous HSV per derm) vs malignancy with MRSA 
+superinfection. He was treated with IV vanc and initially 
+high-dose acyclovir then switched to foscarnet per ID and derm 
+consult recs. Viral culture of lesion was positive for HSV-2. 
+Biopsy of the satellite newer lesion is pending at discharge.  A 
+PICC line was placed for IV abx with home ___. He is to continue 
+foscarnet for ___ weeks (exact duration to be determined on 
+outpatient followup) with 500cc normal saline infusion prior to 
+each foscarnet infusion.  Electrolytes and renal function to be 
+checked twice weekly while on foscarnet.  Vancomycin was 
+increased from 1g Q12H dosing to 1750mg Q12H due to low vanc 
+trough. He is to continue vancomycin through ___ with trough to 
+be checked on ___.  Follow up with PCP ___, and 
+___ clinic were scheduled at discharge.
+
+# HIV Infection: Checked with CD4 count ___.  
+Continued on atazanavir, ritonavir, abacavir-lamivudine, Bactrim 
+ppx.  
+
+# Hepatitis C: Recently diagnosed with LFTs elevated, which were 
+stable/downtrending at discharge.  Previously referred to Dr. 
+___ with no appointments made.  He will follow up with 
+___ clinic for current lip/chin lesion and will subsequently be 
+scheduled for followup for his hepatitis C. 
+
+CHRONIC ISSUES:
+# Hip Pain: Bilateral, chronic. managed on tramadol, naproxen 
+and tylenol.
+# Substance Abuse: History of cocaine and crystal meth abuse 
+(reports none in past 4 months). Uses MJ for pain.  Patient 
+should continue counseling at Adcare (1hr x 2d/week) at 
+discharge. 
+# HTN  
+- Continued amlodipine, losartan, HCTZ  
+# Cardiac prophylaxis  
+- Continued aspirin 81 mg daily  
+
+TRANSITIONAL ISSUES:
+**Continue foscarnet for ___ weeks (exact duration to be 
+determined on outpatient followup). Please monitor electrolytes 
+twice weekly while on foscarnet. Should have 500cc normal saline 
+infusion prior to each foscarnet infusion.
+**Continue vancomycin through ___. Trough to be checked ___.
+**Elevated LFTs which were stable/down trending at discharge. 
+**Pending at discharge: pathology from biopsy of right lip/chin.
+**Ordered for chem panel, LFTs and vanc trough on ___.  
+**Patient needs to schedule a visit with ID for hepatitis C; has 
+___ clinic f/u for now regarding current lip/chin lesion on ___. 
+ 
+**Biopsy sutures can be removed at derm appointment ___.
+ 
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Atazanavir 300 mg PO DAILY 
+2. RiTONAvir 100 mg PO DAILY 
+3. abacavir-lamivudine 600-300 mg oral daily 
+4. Minocycline 100 mg PO Q12H 
+5. TraMADOL (Ultram) 50 mg PO Q6H:PRN pain 
+6. Sulfameth/Trimethoprim DS 1 TAB PO DAILY 
+7. Naproxen 500 mg PO Q12H 
+8. Acetaminophen 1000 mg PO Q6H:PRN pain 
+9. Amlodipine 5 mg PO DAILY 
+10. losartan-hydrochlorothiazide 50-12.5 mg oral daily 
+11. Aspirin 81 mg PO DAILY 
+12. Cialis (tadalafil) 10 mg oral 1 hour prior to sexual 
+activity as needed 
+13. Docusate Sodium 100 mg PO BID:PRN constipation 
+14. Senna 1 TAB PO HS 
+
+ 
+Discharge Medications:
+1. Acetaminophen 1000 mg PO Q6H:PRN pain 
+2. Amlodipine 5 mg PO DAILY 
+3. Aspirin 81 mg PO DAILY 
+4. Atazanavir 300 mg PO DAILY 
+5. Docusate Sodium 100 mg PO BID:PRN constipation 
+6. Naproxen 500 mg PO Q12H 
+7. RiTONAvir 100 mg PO DAILY 
+8. abacavir-lamivudine 600-300 mg oral daily 
+9. losartan-hydrochlorothiazide 50-12.5 mg oral daily 
+10. Cialis (tadalafil) 10 mg oral 1 hour prior to sexual 
+activity as needed 
+11. Foscarnet Sodium 4500 mg IV Q12H 
+RX *foscarnet 24 mg/mL 4500 mg IV q12 h Disp ___ Milligram 
+Refills:*0
+12. IV fluids
+Normal Saline (0.9%) 500ml to be given with each Foscarnet 
+infusion.
+
+Dispense- quantity sufficient for 3 week course of foscarnet
+13. Sulfameth/Trimethoprim DS 1 TAB PO DAILY 
+14. TraMADOL (Ultram) 50 mg PO Q6H:PRN pain 
+15. Senna 1 TAB PO HS 
+16. Vancomycin 1750 mg IV Q 12H 
+RX *vancomycin 750 mg 750 mg IV every twelve hours Disp #*9 Vial 
+Refills:*0
+RX *vancomycin 1 gram 1 gram IV every twelve hours Disp #*9 Vial 
+Refills:*0
+
+ 
+Discharge Disposition:
+Home With Service
+ 
+Facility:
+___
+ 
+Discharge Diagnosis:
+Herpes simplex virus infection
+Methicillin resistant staphylococcus aureus
+Human immunodeficiency virus with acquired immune deficiency 
+syndrome
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+ 
+Discharge Instructions:
+Dear Mr. ___,
+
+You were admitted for IV treatment of your lip and chin 
+ulcer/mass.  You were evaluated by dermatology and infectious 
+disease, and your ulcer/mass was thought to be a herpes lesion 
+with a bacterial (MRSA) infection.  The mass was biopsied and 
+sent for pathology, which is still pending.  You were treated 
+for MRSA with vancomycin, and HSV was treated at first with 
+acyclovir, then switched to foscarnet.  You will continue 
+vancomycin through ___ and foscarnet for ___ weeks (exact 
+duration to be determined at outpatient visit). 
+
+You will need frequent laboratory monitoring of your kidney 
+function while on the foscarnet.  Please go to the ___ clinic 
+lab on ___ between ___ AM (before your morning vancomycin 
+infusion) for your lab draw. 
+
+It was a pleasure caring for you.
+Sincerely,
+Your ___ Care Team
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Male
+- **Service:** Medicine
+- **Attending:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Lip and chin mass
+
+**Major Procedures:**
+- Biopsy of right chin mass
+
+**History of Present Illness:**
+- Patient with HIV (on HAART, CD4: 136, VL: <75) and hepatitis C presented with a rapidly enlarging, painful, draining lesion on the right chin, initially treated unsuccessfully with multiple antibiotics and antivirals. Biopsy revealed MRSA and HSV infection.
+
+**Hospital Course:**
+- Admitted for IV antibiotics (vancomycin) and antiviral treatment (initially acyclovir, then switched to foscarnet). Viral culture confirmed HSV-2. A PICC line was placed for home IV antibiotics. Discharge labs showed stable/downtrending LFTs.
+
+**Discharge Condition:**
+- Mental Status: Clear and coherent
+- Level of Consciousness: Alert and interactive
+- Activity Status: Ambulatory - Independent
+
+**Discharge Diagnosis:**
+1. Herpes simplex virus infection
+2. Methicillin-resistant Staphylococcus aureus (MRSA)
+3. Human immunodeficiency virus (HIV) with acquired immune deficiency syndrome (AIDS)
+
+**Discharge Medications:**
+1. Acetaminophen 1000 mg PO Q6H PRN pain
+2. Amlodipine 5 mg PO daily
+3. Aspirin 81 mg PO daily
+4. Atazanavir 300 mg PO daily
+5. Docusate Sodium 100 mg PO BID PRN constipation
+6. Naproxen 500 mg PO Q12H
+7. Ritonavir 100 mg PO daily
+8. Abacavir-lamivudine 600-300 mg PO daily
+9. Losartan-hydrochlorothiazide 50-12.5 mg PO daily
+10. Cialis (tadalafil) 10 mg PO as needed
+11. Foscarnet Sodium 4500 mg IV Q12H
+12. Normal Saline 500 ml with each Foscarnet infusion
+13. Sulfameth/Trimethoprim DS 1 TAB PO daily
+14. Tramadol (Ultram) 50 mg PO Q6H PRN pain
+15. Senna 1 TAB PO HS
+16. Vancomycin 1750 mg IV Q12H
+
+**Follow-Up Instructions:**
+- Continue foscarnet for [duration to be determined] weeks with 500cc normal saline infusion prior to each dose.
+- Continue vancomycin through [date], with trough levels to be checked on [date].
+- Monitor electrolytes and renal function twice weekly while on foscarnet.
+- Follow up with PCP and [clinic] for current lip/chin lesion and hepatitis C management.
+- Biopsy sutures to be removed at dermatology appointment on [date].
+
+**Discharge Disposition:**
+- Home with service
+
+**Discharge Instructions:**
+- You were treated for a herpes lesion with a bacterial (MRSA) infection. Continue your medications as prescribed and attend all follow-up appointments. Monitor your kidney function regularly while on foscarnet. 
+
+**Follow-Up Appointments:**
+- [Clinic] on [date]
+- Lab draw at [clinic] on [date] between [time]
+
+**Sincerely,**
+Your [Hospital] Care Team

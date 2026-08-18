@@ -1,0 +1,433 @@
+Patient ID: 51
+
+Clinical History & Examination:
+Name:  ___                 Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: MEDICINE
+ 
+Allergies: 
+No Known Allergies / Adverse Drug Reactions
+ 
+Attending: ___.
+ 
+Chief Complaint:
+Hematuria with supratherapeutic INR
+ 
+Major Surgical or Invasive Procedure:
+None
+
+ 
+History of Present Illness:
+ This is a ___ ___ Female with a PMH significant for chronic 
+persistent atrial fibrillation (on anticoagulation), essential 
+hypertension, obesity, IgG multiple myeloma (started C28 of 
+Lenalidomide ___ who presents from clinic with recent 
+hematuria and evidence of a supratherapeutic INR.  
+.  
+The patient presented for a routine ___ clinic visit 
+on ___ and was found to have an INR of 10.7 and there was 
+concern for gross hematuria for several days. She was instructed 
+to take Vitamin K 5 mg PO x 1 an hold her Coumadin, and she was 
+to proceed to the ___ ED. On ___ her INR was 2.6.  
+.  
+Of note, the patient also has a recent history of neck pain 
+since ___ which has been managed by her PCP. There was no 
+inciting event or trauma. She described vague posterior neck 
+pain that is intermittent and achy, worse with flexion and 
+relieved with rest. She denies weakness, numbness or tingling in 
+her upper extremities. She was prescribed warm compresses and 
+Tramadol 50 mg PO Q6H for pain control. Since starting the 
+Tramadol, she had noted episodes of dizziness and 
+lightheadedness with ambulation. She felt the need to support 
+herself with railing and started utilizing a cane more 
+frequently. She denies lower extremity weakness or paresthesias. 
+Her only medication changes was the Tramadol. She has no chest 
+pain or trouble breathing. She denies nausea, emesis or 
+abdominal pain. She has no headaches, vision changes. She denies 
+trauma or recent falls. No true syncope events or LOC were 
+noted. She denies vertiginous symptoms, tinnitus or hearing 
+loss. Overall, with discontinuation of the Tramadol, her 
+symptoms improved - thus her PCP felt this was the precipitant 
+of her ___ complaints.  
+.  
+In the ___ ED, initial VS 97.3 ___ 16 99% RA. 
+Laboratory studies were notable for a WBC 3.9 (ANC > 1500), HCT 
+34.8%, PLT 322. INR was 9.6. Creatinine 1.0. Troponin < 0.01. 
+Lactate 2.1. A U/A showed 21 WBCs, 4 RBCs with moderate 
+bacteria. An EKG demonstrated A.fib @ 127, LAD/NI and 
+___. A CXR was without focal consolidation 
+or effusion. She received Ceftriaxone 1 gram IV x 1 and 
+Lopressor 5 mg IV x 1 followed by Metoprolol tartrate 100 mg PO 
+x 1 in the ED given evidence of rapid ventricular response to 
+the ___.  
+.  
+On arrival to the floor, she is mentating well and has minimal 
+complaints.  
+
+ 
+Past Medical History:
+Atrial Fibrillation: Persistent, Chronic, on Coumadin
+Multiple Myeloma: described below
+HTN
+Obesity
+Fibroids s/p TAH
+
+ONCOLOGIC HISTORY: Presented with anemia in ___. 
+Further testing demonstrated an ___ of approximately 3.3 
+g/dL, IgG was 5800 mg/dL. Eventually, the patient was referred 
+to Hematology, IgG increased to 7100 mg/dL at the start of 
+treatment. Bone marrow biopsy revealed 60% of her bone marrow 
+occupied by plasma cells, cytogenetics demonstrated 
+translocation of chromosomes 11 and 14, also monosomy 13. 
+Skeletal survey was negative. Initial beta 2 microglobulin was 
+4.08.
+
+___ - C1 ___  
+___ - pneumonia, leukopenia admission to ___  
+___ - severe back pain, L3 vertebral compression fracture  
+___ - resumed Revlimid at 15 mg with Dexamethasone 20 mg 
+weekly; started Zometa every 3 months  
+___ - more pronounced leukopenia  
+___ - C19 ___ was down to 0.6 
+g/dL), reduced Revlimid to 10 mg daily because of neutropenia  
+___ - back to Revlimid 15 mg given ___ increase to 0.8 
+g/dL  
+___ - C27 ___  
+___ - started Biaxin  
+___ - C31 ___ 
+# Afib: found incidentally in ___
+# htn
+# s/p CCY
+# s/p TAH for fibroids
+ 
+Social History:
+___
+Family History:
+Her parents died in their ___ or ___ of "old age."  Her parents
+and multiple siblings have hypertension.  There is no family 
+history of significant arrhythmia or premature coronary disease.
+ 
+Physical Exam:
+PHYSICAL EXAM on admission:  
+VITALS: 97.6 112 131/84 18 100% RA  
+GENERAL: Appears in no acute distress. Alert and interactive. 
+Well nourished appearing female.  
+HEENT: Normocephalic, atraumatic. EOMI. PERRL. Nares clear. 
+Mucous membranes moist.  
+NECK: supple without lymphadenopathy. JVD not elevated. Thyroid 
+barely palpable.  
+___: Irregularly irregular rhythm, without murmurs, rubs or 
+gallops. S1 and S2 normal.  
+RESP: Decreased breath sounds at bases with faint inspiratory 
+crackles at bases. No wheezing, rhonchi. Stable inspiratory 
+effort.  
+ABD: soft, ___, with normoactive bowel 
+sounds. No palpable masses or peritoneal signs.  
+EXTR: no cyanosis, clubbing or edema, 2+ peripheral pulses  
+NEURO: CN ___ intact throughout. Alert and oriented x 3. DTRs 
+2+ throughout, strength ___ bilaterally, sensation grossly 
+intact. Gait deferred.  
+
+Physical Exam on discharge:
+AFebrile ___  ___  ___ sat 99% on RA
+Gen: NAD, lying in bed
+HEENT: moist mucosa
+CV: irregularly irregular, normal rate, no murmur
+Pulm: few crackles at bases, no wheezes, good air movement
+Abd: NT, ND, soft
+Ext: no peripheral edema
+Skin: no skin lesions noted 
+
+ 
+Pertinent Results:
+___ 05:34AM BLOOD ___ 
+___ Plt ___
+___ 05:34AM BLOOD ___ 
+___
+___ 05:34AM BLOOD ___ ___
+___ 06:15AM BLOOD ___ ___
+___ 10:25PM BLOOD ___ ___
+___ 05:34AM BLOOD ___
+___ 11:40PM URINE ___ Sp ___
+___ 11:40PM URINE ___  ___ 
+___
+___ 11:40PM URINE ___ 
+___
+
+CXR:
+The lungs are well expanded and clear.  Mild cephalization of 
+the pulmonary
+vessels is unchanged.  The cardiac silhouette is enlarged.  The 
+mediastinal
+silhouette and hilar contours are normal.  No pleural effusion 
+or pneumothorax
+is present.
+ 
+IMPRESSION:
+ 
+Moderate, unchanged cardiomegaly. No edema.
+ 
+Brief Hospital Course:
+___ with a PMH significant for chronic persistent atrial 
+fibrillation (on anticoagulation), HTN, obesity, IgG multiple 
+myeloma (started C28 of Lenalidomide ___ who presents from 
+clinic with reported recent hematuria and evidence of a 
+supratherapeutic INR in the setting of anticoagulation.
+
+# Supratherapeutic INR/Coagulopathy - Likely due to use of 
+tramadol over past 2 weeks for neck pain. INR was 2.6 on 
+___. Coumadin managed by the ___. INR 
+noted to be 10.7 in clinic on ___ (previously 2.6 in ___. 
+Of note patient started on clarithromycin to increase the 
+potency of her chemotherapy regimen in ___ and has not 
+had INR issues in the past with this drug. She seems compliant 
+with her medications. She had no clinical evidence of bleeding. 
+Her U/A has 4 RBCs and she has no gross hematuria. No neurologic 
+deficits or mental clouding to suggest ICH or bleeding. 
+- no acute indication for FFP given no active bleeding concerns  
+
+- received Vitamin K 5 mg PO x 1 with improvement in INR   
+- held coumadin in hospital and recommended coumadin 2.5mg po 
+qHS on ___ followed by 5mg po for ___ per ___ 
+___ at ___ where patient followed. 
+Patient will have INR drawn on ___.
+  
+# AFib: Chronic, persistent, w/ episodic RVR. Clinic visits 
+noted HR has been in the ___ bpm range at baseline per 
+Atrius records. Has previously utilized Digoxin for rate 
+control, but now remains on Metoprolol for ___ blockade. In 
+the ED, had evidence of A.fib with persistent RVR - she had 
+skipped afternoon dosing of Metoprolol. On arrival to floor, HR 
+stabilized with oral Metoprolol home dosing.  
+- rate control: continued home Metoprolol tartrate 100 mg PO TID 
+ 
+- rhythm control: deferred  
+- anticoagulation: held given supratherapeutic INR    
+ 
+# Asymptomatic Bacteruira - Reports no dysuria or hematuria. U/A 
+on admission demonstrating 21 WBCs and moderate bacteria without 
+epithelial cells; no ___ or nitrites. Received IV Ceftriaxone 1 g 
+in the ED prior to admission. Her picture is more consistent 
+with asymptomatic bacteruria. Afebrile. Leukopenic without 
+neutropenia.  
+- Did not continue antibiotics 
+- no signs of infection 
+- f/u urine cx : NGTD for 24+ hr
+
+# IgG Multiple Myeloma- Presented with anemia in ___. 
+Further testing demonstrated an ___ of approximately 3.3 
+g/dL, IgG was 5800 mg/dL. Eventually, the patient was referred 
+to Hematology, IgG increased to 7100 mg/dL at the start of 
+treatment. Bone marrow biopsy revealed 60% of her bone marrow 
+occupied by plasma cells, cytogenetics demonstrated 
+translocation of chromosomes 11 and 14, also monosomy 13. 
+Skeletal survey was negative. Now on cycle 28 (as of ___ of 
+Lenalidomide with weekly Dexamethasone and Biaxin per Oncology. 
+___ > 1500 on admission.  
+- discussed patient with ___ attending Dr. ___
+- continued C28 of Lenalidomide 15 mg PO daily (discuss with 
+pharmacy)  
+- continued Biaxin and held Dexamethasone dosing  
+- bone metabolism - will continue Zometa every ___ (due 
+___  
+- trended ___: ___ 1500+  
+ 
+# HTN - Stable on home regimen.
+- continued home Lisinopril 20 mg PO daily  
+- continued home Amlodipine 2.5 mg PO daily  
+- continued home Metoprolol tartrate 100 mg PO TID  
+- continued home Lasix 40 mg PO daily  
+
+# Microscopic hematuria:  In the setting of high INR.  Please 
+repeat UA on follow up.  Referral to urology recommended if 
+persists.
+ 
+# FEN/GI - Cardiac healthy diet, IVF and electrolyte repletion 
+prn  
+# COMMUNICATION - ___ (husband) - ___  
+# CODE STATUS - FULL CODE (confirmed with patient)  
+# Dispo: D/C'd to home with husband; ___ did not recommend any 
+home services.
+
+Transitional Issues:
+- Follow up microhematuria with U/A via PCP
+- ___ INR with appropriate coumadin adjustment via ___ 
+___
+
+ 
+Medications on Admission:
+Preadmission medications listed are correct and complete.  
+Information was obtained from Patient.
+1. ___ 10 *NF* (potassium chloride) 10 mEq Oral DAILY 
+2. Warfarin 5 mg PO DAILY16 
+except ___ pills on ___ and ___ when INR is low 
+3. Amlodipine 2.5 mg PO DAILY 
+4. Vitamin D 1000 UNIT PO DAILY 
+5. Furosemide 40 mg PO DAILY 
+6. Lisinopril 20 mg PO DAILY 
+7. Metoprolol Tartrate 100 mg PO TID 
+8. Lenalidomide 15 mg PO DAILY 
+9. Clarithromycin 250 mg PO DAILY 
+10. Zometa *NF* (zoledronic acid;<br>zoledronic 
+___ 4 mg/5 mL Injection every 3 months 
+11. Dexamethasone 20 mg PO 1X/WEEK (MO) 
+
+ 
+Discharge Medications:
+1. Amlodipine 2.5 mg PO DAILY 
+2. Clarithromycin 250 mg PO DAILY 
+3. Furosemide 40 mg PO DAILY 
+4. Lisinopril 20 mg PO DAILY 
+5. Metoprolol Tartrate 100 mg PO TID 
+6. Vitamin D 1000 UNIT PO DAILY 
+7. Lenalidomide 15 mg PO DAILY 
+8. ___ 10 *NF* (potassium chloride) 10 mEq ORAL DAILY 
+9. Dexamethasone 20 mg PO 1X/WEEK (MO) 
+10. Zoledronic Acid *NF* (zoledronic acid;<br>zoledronic 
+___ 4 mg/5 mL INJECTION EVERY 3 MONTHS 
+11. Warfarin 5 mg PO DAILY16 
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+Primary Diagnosis:
+Elevated INR
+
+Secondary Diagnosis:
+Atrial Fibrillation CHADS Score 2
+Multiple Myeloma
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+ 
+Discharge Instructions:
+It was a pleasure taking care of you at ___ 
+___.  You were admitted to the hospital for an 
+elevated INR that is now coming down to normal.  You had no 
+signs of bleeding and your blood pressure and heart rate were 
+normal once we restarted your home dose of metoprolol.  Your INR 
+is normal at 2.4 and the goal is to keep it between ___.  You 
+will have your INR drawn on ___ and it will continue 
+to be managed by ___.  We feel that you are 
+ready for discharge and can continue to have your other medical 
+conditions managed by your outpatient provider. Tonight, please 
+take 2.5mg (one half of your normal dose). Please resume you 
+normal dose of 5mg tomorrow and ___. Close follow up 
+for your coumadin and INR is very important. Please stop taking 
+your tramadol at home, because we believe this was increasing 
+your INR to dangerous levels.
+
+Please have urinalysis performed on a urine sample at next 
+primary care visit, and follow up with Urology is blood is found 
+in the urine. While you were here, there was no blood in your 
+urine, but you reportedly did in the past.
+
+Weigh yourself every morning, call your primary care provider if 
+weight goes up more than 3 lbs.
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Female
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+- **Service:** Medicine
+- **Attending:** [Redacted]
+- **Allergies:** No Known Allergies
+
+**Chief Complaint:**
+- Hematuria with supratherapeutic INR
+
+**History of Present Illness:**
+- Female with chronic atrial fibrillation (on anticoagulation), hypertension, obesity, and IgG multiple myeloma presented with hematuria and an INR of 10.7. Managed with Vitamin K and holding Coumadin. INR improved to 2.6.
+
+**Past Medical History:**
+- Atrial Fibrillation
+- Multiple Myeloma
+- Hypertension
+- Obesity
+- Fibroids (s/p TAH)
+
+**Physical Exam on Admission:**
+- Vitals: 97.6°F, HR 112, BP 131/84, RR 18, SpO2 100% RA
+- General: No acute distress
+- HEENT: Normocephalic, atraumatic, moist mucous membranes
+- Neck: Supple, no lymphadenopathy
+- CV: Irregularly irregular rhythm, no murmurs
+- Resp: Decreased breath sounds at bases, faint crackles
+- Abd: Soft, non-tender, normoactive bowel sounds
+- Ext: No cyanosis, clubbing, or edema
+- Neuro: Alert, oriented, CN intact, DTRs 2+, strength intact
+
+**Physical Exam on Discharge:**
+- Afebrile, HR [Redacted], BP [Redacted], SpO2 99% RA
+- General: NAD, lying in bed
+- HEENT: Moist mucosa
+- CV: Irregularly irregular, normal rate, no murmur
+- Pulm: Few crackles at bases, good air movement
+- Abd: NT, ND, soft
+- Ext: No peripheral edema
+- Skin: No lesions
+
+**Pertinent Results:**
+- INR: 9.6 on admission, improved to 2.6
+- U/A: 21 WBCs, 4 RBCs, moderate bacteria
+- CXR: Mild cardiomegaly, no edema
+
+**Hospital Course:**
+- **Supratherapeutic INR/Coagulopathy:** Likely due to Tramadol. Managed with Vitamin K and holding Coumadin. INR improved.
+- **Atrial Fibrillation:** Managed with Metoprolol.
+- **Asymptomatic Bacteriuria:** No antibiotics continued.
+- **IgG Multiple Myeloma:** Continued Lenalidomide, Biaxin, and Zometa.
+- **Hypertension:** Stable on home regimen.
+- **Microscopic Hematuria:** Repeat U/A on follow-up.
+
+**Discharge Medications:**
+1. Amlodipine 2.5 mg PO daily
+2. Clarithromycin 250 mg PO daily
+3. Furosemide 40 mg PO daily
+4. Lisinopril 20 mg PO daily
+5. Metoprolol Tartrate 100 mg PO TID
+6. Vitamin D 1000 UNIT PO daily
+7. Lenalidomide 15 mg PO daily
+8. Potassium Chloride 10 mEq PO daily
+9. Dexamethasone 20 mg PO weekly
+10. Zoledronic Acid 4 mg/5 mL injection every 3 months
+11. Warfarin 5 mg PO daily
+
+**Discharge Disposition:**
+- Home
+
+**Discharge Diagnosis:**
+- Primary: Elevated INR
+- Secondary: Atrial Fibrillation, Multiple Myeloma
+
+**Discharge Condition:**
+- Mental Status: Clear and coherent
+- Level of Consciousness: Alert and interactive
+- Activity Status: Ambulatory, independent
+
+**Discharge Instructions:**
+- Follow up with PCP for INR management and urinalysis.
+- Resume normal Warfarin dose with close monitoring.
+- Stop Tramadol.
+- Weigh daily and report significant weight gain to PCP.
+
+**Follow-up Instructions:**
+- [Redacted]

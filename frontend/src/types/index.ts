@@ -95,3 +95,34 @@ export interface ReportResponse {
   report: ClinicalReport;
   evidence: EvidenceData;
 }
+
+// ── Naive RAG Types ───────────────────────────────────────────────────────────
+
+export interface RetrievedChunk {
+  patient_id: string;
+  chunk_id: number;
+  source: string;
+  score: number;
+  text_preview: string;
+}
+
+export interface RAGCompareRequest {
+  query: string;
+}
+
+export interface RAGCompareResponse {
+  query: string;
+  direct_response: string;
+  direct_duration_s: number;
+  rag_response: string;
+  rag_duration_s: number;
+  retrieved_context: RetrievedChunk[];
+}
+
+export interface RAGStatusResponse {
+  ready: boolean;
+  message: string;
+  index_path: string;
+  metadata_path: string;
+}
+

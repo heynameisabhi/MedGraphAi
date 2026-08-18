@@ -12,11 +12,13 @@ from pydantic import BaseModel, Field
 
 class DiagnosisStartRequest(BaseModel):
     message: str = Field(..., description="Free-text patient complaint (e.g. 'I have fever and cough')")
+    mode: Optional[str] = Field("graph", description="Questioning mode ('graph' for Graph RAG or 'biomistral' for BioMistral questioning)")
 
 
 class AnswerRequest(BaseModel):
     sessionId: str = Field(..., description="Unique consultation session ID")
     answer: bool = Field(..., description="True for 'Yes' (confirm symptom), False for 'No' (deny symptom)")
+    mode: Optional[str] = Field(None, description="Optional questioning mode override ('graph' or 'biomistral')")
 
 
 # ── Response Models ────────────────────────────────────────────────────────
@@ -54,3 +56,36 @@ class ReportResponse(BaseModel):
     sessionId: str
     report: Dict[str, Any] = Field(..., description="Structured ClinicalReport dictionary")
     evidence: Dict[str, Any] = Field(..., description="Graph evidence, confirmed/denied symptoms, and candidate rankings")
+
+
+# ── Naive RAG Models ───────────────────────────────────────────────────────
+
+class RAGCompareRequest(BaseModel):
+    query: str = Field(..., description="Free-text medical question to run through both pipelines")
+
+
+class RetrievedChunk(BaseModel):
+    patient_id: str = Field(..., description="MIMIC-IV patient identifier")
+    chunk_id: int = Field(..., description="Chunk index within the patient document")
+    source: str = Field(..., description="Source filename")
+    score: float = Field(..., description="Similarity score (0–1, higher is more similar)")
+    text_preview: str = Field(..., description="First 300 characters of the retrieved chunk")
+
+
+class RAGCompareResponse(BaseModel):
+    query: str
+    direct_response: str = Field(..., description="BioMistral response with no retrieved context")
+    direct_duration_s: float = Field(..., description="Wall-clock seconds for direct pipeline")
+    rag_response: str = Field(..., description="BioMistral response augmented with retrieved patient history")
+    rag_duration_s: float = Field(..., description="Wall-clock seconds for Naive RAG pipeline")
+    retrieved_context: List[RetrievedChunk] = Field(
+        default_factory=list,
+        description="Top-K patient history chunks retrieved by FAISS",
+    )
+
+
+class RAGStatusResponse(BaseModel):
+    ready: bool = Field(..., description="True if the FAISS index and metadata are available")
+    message: str
+    index_path: str
+    metadata_path: str

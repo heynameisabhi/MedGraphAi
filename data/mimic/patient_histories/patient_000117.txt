@@ -1,0 +1,195 @@
+Patient ID: 117
+
+Clinical History & Examination:
+Name:  ___.              Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: ORTHOPAEDICS
+ 
+Allergies: 
+Penicillins / Abacavir
+ 
+Attending: ___.
+ 
+Chief Complaint:
+R knee ACL rupture
+ 
+Major Surgical or Invasive Procedure:
+R knee ACL reconstruction.
+
+ 
+History of Present Illness:
+___ w/ R knee ACL rupture, electively admit for ACL 
+reconstruction. Stayed overnight due to difficulty ambulating 
+secondary to nerve block.
+ 
+Past Medical History:
+HIV, Alcoholism, psoriasis, Hypertension, depression
+
+ 
+Social History:
+___
+Family History:
+Mother: died of MI in ___
+Father: died of ___ at 100.
+
+ 
+Physical Exam:
+NAD
+AOx3
+AVSS
+___ intact
++DP
+___ locked in extension.
+ 
+Brief Hospital Course:
+Hospital course:
+The patient was admitted to the Orthopaedic Surgery Service for 
+R knee ACL reconstruction.  The patient was taken to the OR and 
+underwent an above procedure. The patient tolerated the 
+procedure without complications and was transferred to the PACU 
+in stable condition. Please see the operative report for further 
+details. Postoperatively pain was controlled with a PCA/PO pain 
+meds as tolerated. Perioperative antibiotics and DVT prophylaxis 
+were given as per routine. The patient tolerated diet 
+advancement without difficulty and made steady progress with 
+physical therapy as indicated for mobility. The patient was 
+discharged home in stable condition with written precautionary 
+instructions and instructions for the appropriate follow-up 
+care.
+ 
+ 
+Medications on Admission:
+see list.
+ 
+Discharge Medications:
+1. oxycodone 5 mg Tablet Sig: ___ Tablets PO Q4H (every 4 hours) 
+as needed for pain.  
+2. aspirin 325 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).  
+3. atenolol 50 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).  
+4. bupropion HCl 150 mg Tablet Extended Release Sig: Two (2) 
+Tablet Extended Release PO QAM (once a day (in the morning)).  
+5. clobetasol 0.05 % Solution Sig: One (1) Appl Topical Q 24H 
+(Every 24 Hours).  
+6. diphenoxylate-atropine 2.5-0.025 mg Tablet Sig: One (1) 
+Tablet PO Q6H (every 6 hours) as needed for diarrhea.  
+7. efavirenz 600 mg Tablet Sig: One (1) Tablet PO QPM (once a 
+day (in the evening)).  
+8. emtricitabine 200 mg Capsule Sig: One (1) Capsule PO Q24H 
+(every 24 hours).  
+9. tenofovir disoproxil fumarate 300 mg Tablet Sig: One (1) 
+Tablet PO DAILY (Daily).  
+10. fluoxetine 20 mg Capsule Sig: Three (3) Capsule PO DAILY 
+(Daily).  
+11. metoclopramide 10 mg Tablet Sig: One (1) Tablet PO Q8H 
+(every 8 hours) as needed for nausea.  
+12. pantoprazole 40 mg Tablet, Delayed Release (E.C.) Sig: One 
+(1) Tablet, Delayed Release (E.C.) PO Q24H (every 24 hours).  
+13. tretinoin 0.025 % Cream Sig: One (1) Appl Topical Q 24H 
+(Every 24 Hours).  
+14. quetiapine 200 mg Tablet Sig: One (1) Tablet PO QHS (once a 
+day (at bedtime)).  
+
+ 
+Discharge Disposition:
+Home With Service
+ 
+Facility:
+___
+ 
+Discharge Diagnosis:
+R knee ACL rupture.
+
+ 
+Discharge Condition:
+Stable
+AOx3
+AVSS
+___ intact
++DP.
+___ locked in extension.
+
+ 
+Discharge Instructions:
+See attached note in d/c packet as given out routine for ACL 
+reconstruction.
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **Date of Birth:** [Redacted]
+- **Sex:** Male
+- **Service:** Orthopaedics
+- **Attending:** [Redacted]
+
+**Admission and Discharge:**
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Right knee ACL rupture
+
+**Major Surgical Procedure:**
+- Right knee ACL reconstruction
+
+**History of Present Illness:**
+- Patient admitted for elective ACL reconstruction. Stayed overnight due to difficulty ambulating secondary to nerve block.
+
+**Past Medical History:**
+- HIV, Alcoholism, Psoriasis, Hypertension, Depression
+
+**Social History:**
+- [Redacted]
+
+**Family History:**
+- Mother: Died of MI
+- Father: Died at 100
+
+**Physical Exam:**
+- NAD, AOx3, AVSS, [Redacted] intact, +DP, [Redacted] locked in extension
+
+**Brief Hospital Course:**
+- Admitted for right knee ACL reconstruction. Procedure completed without complications. Postoperative pain managed with PCA/PO medications. Perioperative antibiotics and DVT prophylaxis administered. Diet advanced without difficulty. Steady progress with physical therapy. Discharged home in stable condition with instructions for follow-up care.
+
+**Medications on Admission:**
+- See list
+
+**Discharge Medications:**
+1. Oxycodone 5 mg: PO Q4H PRN pain
+2. Aspirin 325 mg: PO Daily
+3. Atenolol 50 mg: PO Daily
+4. Bupropion HCl 150 mg: PO QAM
+5. Clobetasol 0.05% Solution: Topical Q24H
+6. Diphenoxylate-atropine 2.5-0.025 mg: PO Q6H PRN diarrhea
+7. Efavirenz 600 mg: PO QPM
+8. Emtricitabine 200 mg: PO Q24H
+9. Tenofovir disoproxil fumarate 300 mg: PO Daily
+10. Fluoxetine 20 mg: PO Daily
+11. Metoclopramide 10 mg: PO Q8H PRN nausea
+12. Pantoprazole 40 mg: PO Q24H
+13. Tretinoin 0.025% Cream: Topical Q24H
+14. Quetiapine 200 mg: PO QHS
+
+**Discharge Disposition:**
+- Home with service
+
+**Discharge Diagnosis:**
+- Right knee ACL rupture
+
+**Discharge Condition:**
+- Stable, AOx3, AVSS, [Redacted] intact, +DP, [Redacted] locked in extension
+
+**Discharge Instructions:**
+- See attached note in discharge packet for routine ACL reconstruction care
+
+**Follow-up Instructions:**
+- [Redacted]

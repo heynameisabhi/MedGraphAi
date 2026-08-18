@@ -1,0 +1,495 @@
+Patient ID: 137
+
+Clinical History & Examination:
+Name:  ___                   Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: MEDICINE
+ 
+Allergies: 
+No Known Allergies / Adverse Drug Reactions
+ 
+Attending: ___
+ 
+Chief Complaint:
+Mechanical fall
+ 
+Major Surgical or Invasive Procedure:
+Open reduction internal fixation of right hip ___
+ 
+History of Present Illness:
+Mr. ___ is a ___ year-old man with history of hypertension and 
+chronic kidney disease presenting after mechanical fall at work. 
+He walked into the meat freezer and tripped on a drain and fell. 
+He did not hit his head or lose consciousness. He complained of 
+___ left hip pain after the event. He also had left thumb pain 
+after hitting his thumb while using his right hand to break his 
+fall.
+
+In the ED, initial VS: T 98.2 HR 79 BP 151/60 RR 16 SaO2 93%. 
+Hip and femur x-ray showed right proximal femur fracture. He had 
+a CT of his head and and c-spine that showed no intracranial 
+hemorrhage and no fracture. Patient received morphine 8 mg, 
+possibly aspirin 81 mg (it is unclear if he actually received 
+this in ED), and 1 L NS. His initial EKG showed ST depressions 
+in V3, V4, and V5. Patient was admitted to medicine to exclude 
+myocardial infarction prior to planned orthopedic surgery.
+
+At the time of admission, patient was doing well, complaing of 
+right hip pain. Pain was relieved by morphine in the ED, but it 
+returnned as his analgesics wore off. He reported no chest pain, 
+nausea, vomiting, or diaphoresis. At baseline, he can walk one 
+flight of stairs and stops to rest when he gets to the top. He 
+has never had chest pain, dyspnea on exertion, orthopnea, or 
+paroxysmal nocturnal dyspnea.
+
+ROS: Denies fever, chills, night sweats, headache, vision 
+changes, rhinorrhea, congestion, sore throat, cough, shortness 
+of breath, chest pain, abdominal pain, nausea, vomiting, 
+diarrhea, constipation, BRBPR, melena, hematochezia, dysuria, 
+hematuria.
+ 
+Past Medical History:
+Hypertension
+Chronic kidney disease
+Macular degeneration
+Cateracts
+S/P hernia repair
+ 
+Social History:
+___
+Family History:
+Mother had MI at age ___, otherwise non-contributory
+ 
+Physical Exam:
+Admission:
+GENERAL - elderly gentleman appearing slightly uncomfortable, 
+with appropriate affect
+VS - Temp 97.6 F, BP 140/70, HR 78, R 18, O2-sat 97% on RA
+HEENT - NC/AT, EOMI, sclerae anicteric, MMM, OP clear
+NECK - supple, no thyromegaly, no JVD, no carotid bruits
+LUNGS - CTA bilaterally; no wheezes, rales, rhonchi
+HEART - RRR, S1, S2; no murmurs, rubs, gallops
+ABDOMEN - Bowel sounds present, soft, non-tender, non-distended
+EXTREMITIES - warm and well perfused; no clubbing, cyanosis or 
+edema; right leg shortened and externally rotated
+NEURO - awake, A&Ox3, CNs II-XII grossly intact, muscle strength 
+___ throughout (not assessed in RLE due to pain), sensation 
+grossly intact in upper and lower extremities, no protanor drift
+
+Discharge:
+VS- T 96-98, BP 92-136/50-64, HR 61-81, SaO2 93-100% on RA
+I/O- ___ on day of discharge, ___ on prior day  
+Weight: 91 <- 83.5 <- 87.5 <- 86.3
+GENERAL- Awake and alert in NAD
+NECK- Supple, no JVP
+LUNGS- CTA bilaterally; no wheezes, rales, rhonchi
+HEART- RRR, S1, S2; no murmurs, rubs, gallops
+ABDOMEN- Soft, NT/ND, BS present
+EXTREMITIES - No gross deformity. No obvious deformity of right 
+hip/thigh. 1+ edema R>L. Intact pulses distally.
+NEURO - A&Ox3, CN II-XII intact, strength ___ although with some 
+pain on right hip movement against resistance. Sensation intact 
+throughout.
+ 
+Pertinent Results:
+___ 01:05PM BLOOD WBC-19.7* RBC-3.77* Hgb-12.3* Hct-35.2* 
+MCV-93 MCH-32.5* MCHC-34.9 RDW-13.9 Plt ___
+___ 06:46AM BLOOD WBC-13.7* RBC-3.27* Hgb-10.4* Hct-29.5* 
+MCV-90 MCH-31.8 MCHC-35.2* RDW-15.5 Plt ___
+___ 06:52AM BLOOD WBC-14.4* RBC-3.15* Hgb-9.9* Hct-27.8* 
+MCV-88 MCH-31.3 MCHC-35.6* RDW-15.4 Plt ___
+___ 06:55AM BLOOD WBC-12.9* RBC-4.14*# Hgb-12.4*# Hct-37.0* 
+MCV-89 MCH-29.9 MCHC-33.5 RDW-16.8* Plt ___
+___ 01:26PM BLOOD Hct-36.7*
+
+___ 01:05PM BLOOD ___ PTT-24.6 ___
+
+___ 01:05PM BLOOD Glucose-117* UreaN-34* Creat-1.6* Na-142 
+K-4.1 Cl-106 HCO3-22 AnGap-18
+___ 06:55AM BLOOD Glucose-110* UreaN-59* Creat-2.0* Na-136 
+K-4.1 Cl-103 HCO3-23 AnGap-14
+
+___ 01:05PM BLOOD cTropnT-<0.01
+___ 09:00AM BLOOD CK-MB-8 cTropnT-0.09*
+___ 09:15PM BLOOD CK-MB-10 MB Indx-1.4 cTropnT-0.11*
+___ 07:05AM BLOOD CK-MB-12* MB Indx-1.7 cTropnT-0.12*
+
+___ 09:15PM BLOOD Calcium-8.4 Phos-4.0 Mg-2.1
+___ 09:00AM BLOOD Cholest-134 Triglyc-80 HDL-38 CHOL/HD-3.5 
+LDLcalc-80
+
+___ 02:48AM URINE Color-Yellow Appear-Hazy Sp ___
+___ 02:48AM URINE Blood-MOD Nitrite-NEG Protein-30 
+Glucose-NEG Ketone-NEG Bilirub-NEG Urobiln-NEG pH-5.0 Leuks-SM 
+___ 02:48AM URINE RBC-8* WBC-14* Bacteri-NONE Yeast-NONE 
+Epi-<1
+___ 02:48AM URINE CastGr-3*
+___ 02:48AM URINE Hours-RANDOM UreaN-830 Creat-133 Na-34 
+K-66 Cl-50
+___ 2:48 am URINE      Source: ___. 
+      PSEUDOMONAS AERUGINOSA.    10,000-100,000 ORGANISMS/ML.. 
+
+___ 3:56:22 ___ ECG
+Baseline artifact. Sinus rhythm with ST segment depressions in 
+leads V3-V5 suggestive of myocardial ischemia. No previous 
+tracing available for comparison.
+
+___ Hip X-ray
+Single AP view of the pelvis and AP and lateral views of the 
+right hip were obtained. There is a comminuted fracture of the 
+very proximal right femoral shaft with varus angulation of the 
+proximal fragment and femoral head. No dislocation is seen. The 
+pubic symphysis and sacroiliac joints are not widened. There is 
+diffuse osteopenia. Degenerative changes are seen in the 
+visualized lower lumbar spine. Multiple pelvic phleboliths are 
+seen.
+IMPRESSION: Comminuted fracture of the proximal right femoral 
+shaft with varus angulation of the proximal fragment.
+
+___ Hand X-ray
+  AP, oblique, and lateral views of the left hand were obtained. 
+There is diffuse osteopenia, which limits evaluation for subtle 
+fracture. Given this, no acute fracture or dislocation is seen. 
+Mild degenerative change at the first carpometacarpal joint and 
+triscaphe joint are seen.
+  AP, oblique, and navicular views of the left wrist were 
+obtained. No definite acute fracture or dislocation is seen. 
+There is diffuse osteopenia. Mild degenerative changes are noted 
+at the first carpometacarpal and the triscaphe joint.
+IMPRESSION: Diffuse osteopenia, which makes evaluation for 
+subtle fractures suboptimal, however, given this, no evidence of 
+acute fracture or dislocation.
+
+___ Head CT 
+There is no evidence of acute intra- or extra-axial hemorrhage, 
+edema, mass effect or shift of normally midline structures. 
+Scattered periventricular white matter hypodensities are 
+compatible with chronic small vessel ischemic disease. The 
+gray-white matter interface is otherwise well preserved without 
+evidence of acute major vascular territorial infarct. The 
+ventricles and sulci are proportionally enlarged consistent with 
+age-related involutional changes. Vascular calcifications of the 
+bilateral vertebral arteries and carotid siphons are 
+incidentally noted. The extra-calvarial soft tissues show no 
+evidence of trauma. The bony calvarium and skull base are intact 
+without fractures. The mastoid air cells are well pneumatized. 
+The ethmoid air cells, sphenoid sinus, and left maxillary sinus 
+show evidence of sinus disease.
+IMPRESSION: 
+1. No acute intracranial process. 
+2. Chronic small vessel ischemic disease and age-related global 
+atrophy. 
+3. Ethmoid air cells, sphenoid sinus, and left maxillary sinus 
+show evidence of sinus disease. 
+
+___ C-Spine:
+There is diffuse osteopenia which limits detection of subtle 
+cervical fractures. No definite cervical fracture or acute 
+malalignment is seen. There is loss of normal cervical lordosis 
+with grade 1 anterolisthesis of C3 on C4 and C4 on C5 with 
+associated facet disease, endplate sclerosis, anterior 
+osteophytes, and small posterior disc-osteophyte complex 
+formation.  There is no prevertebral soft tissue swelling. The 
+atlantooccipital and atlantoaxial articulations are well 
+maintained. The vertebral body heights are preserved. There is 
+multilevel degenerative change predominantly in the form of 
+cascading anterior osteophytes with posterior disc-osteophyte 
+complexes, most prominent at C5-C6 showing marginal to moderate 
+encroachment on the central canal. Multilevel facet disease and 
+uncovertebral hypertrophy is also noted. 
+   The visualized lung apices are clear with minimal apical 
+thickening or scarring. The thyroid gland is not completely 
+visualized.
+IMPRESSION: 
+1. Diffusely osteopenic spine with no definite cervical fracture 
+seen. 
+2. Grade 1 anterolisthesis of C3 on C4 and C4 on C5 is of 
+indeterminate age, but given adjacent degenerative disease and 
+associated facet disease, may be chronic. 
+3. Multilevel degenerative changes as detailed above with loss 
+of normal 
+cervical lordosis. 
+
+CXR ___
+Single supine AP portable view of the chest was obtained. The 
+lungs are hyperinflated with flattening of the diaphragms, 
+suggesting chronic obstructive pulmonary disease. No focal 
+consolidation, pleural effusion, or evidence of pneumothorax is 
+seen. The aorta is unfolded and calcified. The cardiac 
+silhouette is top normal. No overt pulmonary edema is seen. The 
+bones are diffusely osteopenic.
+
+___ AP/ Lat Femur in OR
+Multiple views of the right proximal femur. Status post ORIF of 
+the right femur with an intramedullary nail, hip screw, and 
+interlocking screws. The fracture is in improved alignment. 
+Total intraoperative fluoroscopic imaging time is 108.1 seconds. 
+Please see operative report for further details. 
+
+___ Echocardiogram 
+The left atrium is mildly dilated. Left ventricular wall 
+thickness, cavity size, and global systolic function are normal 
+(LVEF>55%). Due to suboptimal technical quality, a focal wall 
+motion abnormality cannot be fully excluded. Right ventricular 
+chamber size and free wall motion are normal. The ascending 
+aorta is mildly dilated. The aortic arch is mildly dilated. The 
+number of aortic valve leaflets cannot be determined. There is 
+no aortic valve stenosis. Trace aortic regurgitation is seen. 
+The estimated pulmonary artery systolic pressure is normal. 
+There is no pericardial effusion. 
+IMPRESSION: Normal global biventricular systolic function. No 
+clinically-significant valvular disease seen.  
+ 
+Brief Hospital Course:
+___ year old man with history of hypertension, Chronic Kidney 
+Disease (stage 3), S/P mechanical fall with right 
+subtrochanteric femur fracture transferred to ___ for worsening 
+electrocardiographic ST depressions and rising troponins without 
+chest pain following surgical repair of his hip fracture.
+
+# Non-ST-Elevation Myocardial Infarction: Per report, patient 
+had initial small ST depressions on admission EKG in V3-V6, 
+which became progressivly deeper following surgery with peak 
+troponin-T to 0.12 and CKMB 12 (in setting of peak CK 702).  
+Patient was loaded with Plavix and given IV heparin overnight 
+initially with resolution of ST depressions the following day. 
+Throughout the whole event, patient was free of chest pain. A 
+follow up echocardiogram did not detect any wall motion 
+abnormalities and showed an EF of >55%. The option of coronary 
+angiography for risk stratification with ad hoc angioplasty if 
+suitable to prevent re-infarction was broached with the patient, 
+however, he consistently declined it under all circumstances. 
+Accordingly, non-invasive risk stratification (i.e., stress 
+testing) was not pursued, as he would not have agreed to 
+coronary angiography even if the test showed large areas of 
+myocardium at risk with residual ischemia. Patient was continued 
+on aspirin 81 mg daily and prophylactic Lovenox 30mg q24h for 
+total of 2 weeks (___). The decision was made to not use 
+Plavix while the patient was on Lovenox, however, resuming 
+Plavix for at least a month for post-MI secondary prevention 
+should be considered by his primary care physician and new 
+cardiologist. Patient was also started on Metoprolol 50 mg BID 
+(stopping atenolol given his CKD) and atorvastatin 80 mg daily.
+  
+# Right Subtrochanteric Femur Fracture: Now S/P Open Reduction 
+Internal Fixation ___. Patient had NSTEMI following surgery 
+which was asymptomatic. Patient was relatively pain free 
+throughout the hospitalization and required a total of 2 tabs of 
+oxycodone. Per ortho, patient was allowed to weight bear as 
+tolerated and is to complete a two week course of Lovenox for 
+DVT prophylaxis.
+
+# Anemia/bleeding: The patient had a falling Hct after surgery 
+(35.2 at presentation, nadir 27.5). This was felt most likely 
+related to bleeding into his thigh. He also had guaiac (+) 
+stools (but has an MCV of 89) and known external hemorrhoids. 
+Patient was transfused a total of 6 units (1 prior to surgery 
+and 5 post surgery over 4 days) as above with appropriate 
+response. There was no evidence of bleeding based on the hip 
+exam and lack of ecchymosis. Hct was stable at 36.7 on the day 
+of discharge.
+
+# Leukocytosis: 19.7K, which fluctuated during the admission and 
+was 12.9 at discharge. Patient was afebrile and without focal 
+infectious findings. Most likely etiology is still stress 
+response following surgery and NSTEMI. A urine culture was 
+preliminary positive for GRAM NEGATIVE ROD(S) 10,000-100,000 
+ORGANISMS/ML at time of discharge (subsequently returned as 
+Pseudomonas). Patient did have a Foley catheter during the 
+hospitalization and was empirically begun on ciprofloxacin (to 
+which the Pseudomonas was ultimately deemed to be sensitive).
+
+# Hypertension: Patient's home regimen was altered, taking off 
+the Hyzaar and adding back HCTZ 12.5 mg daily. Patient was also 
+switched from atenolol to metoprolol 50 mg BID. An ACE-inhibitor 
+can be considered in outpatient setting for renal protection and 
+secondary prevention post-MI when creatinine recovers.
+
+# Chronic kidney disease: Unknown baseline, but patient reports 
+his creatinine has been elevated in past. FeNA calculated to be 
+0.43 indictating likely pre-renal component to the creatinine 
+rise. Creatinine max was 2.3, at discharge he was 2.0.  
+Medications were renally dosed, Hyzaar was held, and NSAIDs 
+avoided.
+
+# Transitional:
+-Plavix 75 mg daily starting ___ with cessation of lovenox.
+-ACE inhibitor (patient with no known allergy) (or ___ if 
+unable to tolerate an ACE-I) can be considered as an outpatient 
+with stabilization of creatinine.
+-Urine cultures positive for ___ org/mL at time of 
+discharge but patient asymptomatic. Started treatment with Cipro 
+250mg daily x 7 days (until ___
+ 
+Medications on Admission:
+aspirin 81 mg daily
+Acular 4% as directed both eyes QID
+atenolol 50 mg daily
+slunisolide 25 mcg nasally BID
+Hyzaar 12.5-50 mg 1 tab daily
+naproxen 250mg PRN
+nifedipine 90 mg daily
+potassium chloride slow release 10 mEq daily
+ 
+Discharge Medications:
+1. aspirin 325 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+2. Acular LS 0.4 % Drops Sig: One (1) drop Ophthalmic four times 
+a day.
+3. flunisolide 25 mcg (0.025 %) Spray, Non-Aerosol Sig: One (1) 
+puff Nasal twice a day.
+4. hydrochlorothiazide 12.5 mg Tablet Sig: One (1) Tablet PO 
+once a day.
+5. nifedipine 90 mg Tablet Extended Release Sig: One (1) Tablet 
+Extended Release PO DAILY (Daily).
+6. atorvastatin 80 mg Tablet Sig: One (1) Tablet PO DAILY 
+(Daily).
+7. metoprolol tartrate 50 mg Tablet Sig: One (1) Tablet PO BID 
+(2 times a day).
+8. enoxaparin 30 mg/0.3 mL Syringe Sig: One (1)  Subcutaneous 
+Q24H (every 24 hours) for 10 days: Last dose ___ am.
+9. cholecalciferol (vitamin D3) 400 unit Tablet Sig: Two (2) 
+Tablet PO DAILY (Daily).
+10. calcium carbonate 200 mg calcium (500 mg) Tablet, Chewable 
+Sig: One (1) Tablet, Chewable PO TID (3 times a day).
+11. Plavix 75 mg Tablet Sig: One (1) Tablet PO once a day: START 
+___. Tablet(s
+12. oxycodone-acetaminophen ___ mg Tablet Sig: One (1) Tablet 
+PO twice a day for 5 days.
+13. Cipro 250 mg Tablet Sig: One (1) Tablet PO once a day for 6 
+days: Day ___.
+14. docusate sodium 100 mg Tablet Sig: One (1) Tablet PO twice a 
+day as needed for constipation for 7 days.
+ 
+Discharge Disposition:
+Extended Care
+ 
+Facility:
+___
+ 
+___ Diagnosis:
+Mechanical fall with right subtrochanteric femur fracture
+Non-ST segment elevation myocardial infarction
+Coronary artery disease
+Hypertension
+Acute on chronic kidney disease (stage 3 at presentation)
+Acute blood loss anemia
+Urinary tract infection
+Macular degeneration
+Leukocytosis
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker 
+or cane).
+
+ 
+Discharge Instructions:
+Dear Mr. ___,
+
+It was our pleasure to take care of you at ___.
+
+You were admitted following a mechanical fall in which you broke 
+your hip.  During the operation, you suffered a small heart 
+attack.  We found on looking at the squeezing function of your 
+hear that there were no lasting defects, although you likely 
+have disease and narrowing in your coronary arteries.
+
+We made the following changes to your medications:
+STOP atenolol
+STOP Hyzaar
+STOP Naprosyn
+STOP KCL
+CHANGE ASA to 325mg daily from 81mg daily
+START Hydrochlorothiazide 12.5mg daily
+START Atorvastatin 80mg daily
+START Metoprolol 50mg twice daily
+START Vitamin D 800U daily
+START Calcium Carbonate 500mg three times daily
+START Lovenox until ___ for 2 weeks
+START Ciprofloxacin 250mg daily until ___
+START Oxycodone/ Acetaminophen ___ twice daily for 5 days 
+until ___.
+START Docusate 100mg Twice daily as needed for constipation for 
+7 days until ___.
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Male
+- **Service:** Medicine
+- **Attending:** [Redacted]
+
+**Admission and Discharge:**
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Mechanical fall
+
+**Major Surgical Procedure:**
+- Open reduction internal fixation of right hip
+
+**History of Present Illness:**
+- Patient, a [Redacted]-year-old male with hypertension and chronic kidney disease, presented after a mechanical fall at work resulting in right proximal femur fracture. No head injury or loss of consciousness. Complained of right hip pain and left thumb pain.
+
+**Hospital Course:**
+- **Non-ST-Elevation Myocardial Infarction (NSTEMI):** Post-surgery, patient had ST depressions and elevated troponins without chest pain. Treated with Plavix, IV heparin, and aspirin. Declined coronary angiography.
+- **Right Subtrochanteric Femur Fracture:** Post-ORIF, allowed weight-bearing as tolerated. Pain managed with minimal oxycodone.
+- **Anemia/Bleeding:** Post-surgery Hct drop managed with transfusions. Stable at discharge.
+- **Leukocytosis:** Likely stress response. Treated empirically for UTI with ciprofloxacin.
+- **Hypertension:** Adjusted medications, switched from atenolol to metoprolol.
+- **Chronic Kidney Disease:** Managed with renally dosed medications, creatinine stable at discharge.
+
+**Discharge Medications:**
+1. Aspirin 325 mg daily
+2. Acular LS 0.4% drops, four times daily
+3. Flunisolide 25 mcg nasal spray, twice daily
+4. Hydrochlorothiazide 12.5 mg daily
+5. Nifedipine 90 mg daily
+6. Atorvastatin 80 mg daily
+7. Metoprolol tartrate 50 mg twice daily
+8. Enoxaparin 30 mg subcutaneous daily for 10 days
+9. Cholecalciferol (Vitamin D3) 400 units, two tablets daily
+10. Calcium carbonate 500 mg, three times daily
+11. Plavix 75 mg daily
+12. Oxycodone-acetaminophen as needed for pain
+13. Ciprofloxacin 250 mg daily for 6 days
+14. Docusate sodium 100 mg twice daily as needed for constipation
+
+**Discharge Disposition:**
+- Extended Care Facility
+
+**Discharge Diagnosis:**
+- Mechanical fall with right subtrochanteric femur fracture
+- Non-ST segment elevation myocardial infarction
+- Coronary artery disease
+- Hypertension
+- Acute on chronic kidney disease (stage 3)
+- Acute blood loss anemia
+- Urinary tract infection
+- Macular degeneration
+- Leukocytosis
+
+**Discharge Condition:**
+- Mental Status: Clear and coherent
+- Level of Consciousness: Alert and interactive
+- Activity Status: Ambulatory with assistance (walker or cane)
+
+**Discharge Instructions:**
+- Medication changes: STOP atenolol, Hyzaar, Naprosyn, KCL; CHANGE ASA to 325 mg daily; START Hydrochlorothiazide, Atorvastatin, Metoprolol, Vitamin D, Calcium Carbonate, Lovenox, Ciprofloxacin, Oxycodone/Acetaminophen, Docusate.
+- Follow-up: [Redacted]
+
+**Follow-up Instructions:**
+- [Redacted]

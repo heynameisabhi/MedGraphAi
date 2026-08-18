@@ -1,0 +1,416 @@
+Patient ID: 150
+
+Clinical History & Examination:
+Name:  ___                 Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: MEDICINE
+ 
+Allergies: 
+No Known Allergies / Adverse Drug Reactions
+ 
+Attending: ___.
+ 
+Chief Complaint:
+DOE and Chest pressure
+ 
+Major Surgical or Invasive Procedure:
+Cardiac catheterization
+
+ 
+History of Present Illness:
+This is a ___ year old male in his USOH with CAD and previous 4 
+vessel CABG who presented to an OSH ED on ___ after two days 
+of DOE and palpiations. The palpiatations were initially ___ 
+on with exertion, and he had not lightheadedness or dizziness. 
+He rested the following day, and when he took his son to the 
+train station he noted a similar palpitations. He went to an OSH 
+ED where a stress echo, cardiac enzymes and ECG were negative. 
+He then had a similar episode of DOE when he was climbing stairs 
+at work on ___. He began to feel lightheaded, and noticed 
+a pronouced swelling and choking feeling in his throat. He had 
+not palpiatations at that time. He went to the OSH ED where a 
+ddimer, CXR, and troponin were negative. He was sent home to be 
+followed by his PCP. He presented to clinic today where he was 
+thought to have crescendo angina. He was sent to ___ ED for 
+evaluation for a cardiac catheritization.  
+.  
+In the ED, initial vitals were 97.1 135/76 74 18 100 RA. In the 
+ED he was guiac negative and given plavix 300 mg PO x 1. He was 
+seen by the At___ Cardiologist who recommended plavix 300 mg PO 
+daily, and a cardiac catheritization.  
+.  
+He underwent a Left heart cath with a right groin cath that was 
+notable for the findings listed below.  
+.  
+On arrival to the floor, the patient was feeling well. He had no 
+complaints. His vitals are listed below.  
+.  
+On review of systems, s/he denies any prior history of stroke, 
+TIA, deep venous thrombosis, pulmonary embolism, bleeding at the 
+time of surgery, black stools or red stools. S/he denies recent 
+fevers, chills or rigors. S/he denies exertional buttock or calf 
+pain. All of the other review of systems were negative.  
+.  
+Cardiac review of systems is notable for paroxysmal nocturnal 
+dyspnea, orthopnea, ankle edema, palpitations, syncope or 
+presyncope.  
+.  
+
+ 
+Past Medical History:
+1. CARDIAC RISK FACTORS: Diabetes, (+)Dyslipidemia [recent labs 
+noted below], (+)Hypertension  
+2. CARDIAC HISTORY:  
+-CABG: ___: CABG x 4 bypass grafts 35% Proximal LAD, 85% 
+Mid-LAD, 85% distal LAD, 80% D1, 90% Mid RCA, 80% Cx L lateral. 
+Had vein graft to first OM, and to RCA, mammary to LAD. No post 
+op complications.  
+-PERCUTANEOUS CORONARY INTERVENTIONS:  
+-PACING/ICD:  
+3. OTHER PAST MEDICAL HISTORY:  
+Hyperlipidemia ___ Chol 136, HDL 48, LDL 76  
+Urethra hematoma after Bike Trauma  
+Fecal Occult positive Stool (___). No colonoscopy  
+Colonic Poly (___) Adenoma, removed  
+Retinal Tear  
+Vitreous Degeneration  
+Cataract  
+Sensorineural hearing loss  
+GERD  
+CAD  
+Urinary Frequency/Urgency  
+Loss of Height  
+
+ 
+Social History:
+___
+Family History:
+Brother with ___ Cancer  
+Maternal Grandmother with cerebral hemorrhage  
+Father - CAD/CABG.  
+Mother HTN, ___ CA  
+Brother- ___ CA  
+
+ 
+Physical Exam:
+VS: T=AF BP=127/69 HR= 72 RR=20 O2 sat= 98  
+GENERAL: in NAD. Oriented x3. Mood, affect appropriate.  
+HEENT: NCAT. Sclera anicteric. PERRL, EOMI. Conjunctiva were 
+pink, no pallor or cyanosis of the oral mucosa. No xanthalesma.  
+
+NECK: Supple  
+CARDIAC: PMI located in ___ intercostal space, midclavicular 
+line. RR, normal S1, S2. No m/r/g. No thrills, lifts. No S3 or 
+S4.  
+LUNGS: No chest wall deformities, scoliosis or kyphosis. Resp 
+were unlabored, no accessory muscle use. CT anteriorly. No 
+crackles, wheezes or rhonchi.  
+ABDOMEN: Soft, NTND. No HSM or tenderness.  
+EXTREMITIES: No c/c/e. Angio seal in place.  
+SKIN: No stasis dermatitis, ulcers, scars, or xanthomas.  
+PULSES:  
+Right: Carotid 2+[No carotid bruits], DP 2+ ___ 2+  
+Left: Carotid 2+[No carotid bruits],DP 2+ ___ 2+  
+
+ 
+Pertinent Results:
+Admission Labs:
+___ 08:52PM BLOOD Hct-38.0* Plt ___
+___ 08:52PM BLOOD ___ PTT-36.1* ___
+___ 08:52PM BLOOD Glucose-143* UreaN-15 Creat-0.9 Na-137 
+K-3.9 Cl-105 HCO3-25 AnGap-11
+___ 08:52PM BLOOD CK(CPK)-72
+___ 06:30AM BLOOD CK-MB-3
+___ 08:52PM BLOOD Calcium-8.6 Phos-3.6 Mg-2.2
+.
+Cardiac Catheterization
+COMMENTS:      
+1. Coronary angiography in this right-dominant system 
+demonstrated 
+three-vessel disease. The LMCA had no angiographically apparent 
+disease. The LAD was occluded in its mid-portion an had a 
+moderate sized 
+D1 with a highly angulated and tortuous 80% stenosis. The LCx 
+was 
+occluded proximally. The RCA had a 40% proximal stenosis and a 
+90% mid 
+stenosis. 
+2. Arterial conduit angiography demonstrated an atretic 
+LIMA-LAD. The 
+SVG-Diag and SVG-OM1 were patent. The SVG-RCA was occluded at 
+its 
+origin. 
+3. Limited resting hemodynamics revealed mild systemic arterial 
+hypertension with SBP 143mmHg and DBP 80mmHg. 
+4. Successful PTCA/stenting of the mid RCA with a Promus Rx 
+3.0x15 mm 
+drug-eluting stent (DES) post-dilated with 3.5 mm then 4.0 mm 
+balloons 
+inflated at 18 atm. Final angiography revealed normal TIMI 3 
+flow, no 
+angiographically apparent dissection and 0% residual stenosis in 
+the new 
+stent. (see ___ comments) 
+5. R ___ femoral artery angioseal closure device deployed 
+without 
+complications (see ___ comments) 
+  
+FINAL DIAGNOSIS:     
+1. Three vessel coronary artery disease. 
+2. Patent SVG-OM1, SVG-Diag. Occluded SVG-RCA. 
+3. Atretic LIMA-LAD. 
+4. Successful PTCA/stenting of the native mid RCA with a Promus 
+Rx 
+3.0x15 mm drug-eluting stent (DES) post-dilated with a 3.5 mm 
+then 4.0 
+mm balloon. (see ___ comments) 
+5. R ___ femoral artery angioseal closure device deployed 
+without 
+complications (see ___ comments) 
+6. Other territories of potential ischemia include retrograde 
+limb of 
+OM2 and DIAG1. DIAG1 size and anatomy suboptimal for PCI, but if 
+ongoing 
+angina would onsider PCI of OM2 retrograde limb stenosis by 
+going 
+through SVG. 
+7. ASA indefinitely; plavix (clopidogrel) for a minimal of 12 
+months.
+.
+ECHO:
+The left atrium is mildly dilated. Left ventricular wall 
+thickness, cavity size and regional/global systolic function are 
+normal (LVEF >55%). Tissue Doppler imaging suggests a normal 
+left ventricular filling pressure (PCWP<12mmHg). Right 
+ventricular chamber size and free wall motion are normal. The 
+diameters of aorta at the sinus, ascending and arch levels are 
+normal. The aortic valve leaflets (3) are mildly thickened but 
+aortic stenosis is not present. The mitral valve leaflets are 
+structurally normal. There is no mitral valve prolapse. Mild 
+(1+) mitral regurgitation is seen. The estimated pulmonary 
+artery systolic pressure is high normal. There is no pericardial 
+effusion. 
+.
+IMPRESSION: Normal biventricular cavity sizes with preserved 
+global and regional biventricular systolic function. Mild mitral 
+regurgitation with normal valve morphology. No pericardial 
+effusion.
+.
+CLINICAL IMPLICATIONS: 
+Based on ___ AHA endocarditis prophylaxis recommendations, the 
+echo findings indicate prophylaxis is NOT recommended. Clinical 
+decisions regarding the need for prophylaxis should be based on 
+clinical and echocardiographic data.  
+.
+Duplex Arterial US
+INDICATION: ___ male status post recent right groin 
+catheterization.  
+Now with femoral bruit. Evaluate for pseudoaneurysm. 
+COMPARISON: None. 
+FINDINGS: 
+Ultrasnographic evaluation of the right common femoral vessels 
+was performed.  There are normal arterial and venous waveforms 
+seen, without evidence of pseudoaneurysm, fistula, or hematoma. 
+IMPRESSION: Normal right common femoral vessels, without 
+pseudoaneurysm, 
+fistula, or hematoma. 
+  
+
+ 
+Brief Hospital Course:
+Active Issues:
+Chest pain: ___ year old male with known s/p CABG/CAD and 
+worsening angina but biomarkers and ECG non consistent with 
+Unstable angina who presented to the ED after his symptoms 
+remained unabated despite medical therapy. He has 3 vessel CAD, 
+with a new DES to mid RCA, with a focal stenosis in the 
+retrograde limb of the SVG to OM1 bypass graft. He also has a 
+LIMA to LAD that is atretic. After his RCA stent was placed he 
+had some chest pain, consistent in character and quality of his 
+previous chest pain which was positional.   Due to a recent 
+stent, there was concern about acute thrombosis, but his ECG did 
+not demonstrate profound ST elevation, etiologies for his chest 
+pain after his cath included: Distal embolization from RCA 
+stent, Repolarization abnormalities from reperfusion, versus 
+pericarditis.  His cardiac enzymes were cycled again and he was 
+placed on heparin.  The following morning he was chest pain 
+free, and an US of the groin did not demonstrate any 
+pseudoaneurysm or abnormality.  He also had a headache that was 
+treated with tylenol.    
+.  
+Chronic Medical Problems:
+For his dyslipidemia, and GERD he was continued on his home 
+medications.  
+ 
+Medications on Admission:
+Aspirin 325 mg PO daily (___)  
+Lisinopril 2.5 mg PO qAM (___)  
+Niaspan (Niacin) 1000 mg daily (___)  
+Crestor 20 mg PO daily (___)  
+Nitrostat 0.4 mg sublingual q5 min PRN  
+Metorpolol 12.5 mg PO BID (___)  
+Ranitidine 150 mg BID (___)  
+
+ 
+Discharge Medications:
+1. ranitidine HCl 150 mg Tablet Sig: One (1) Tablet PO BID (2 
+times a day).  
+2. lisinopril 5 mg Tablet Sig: 0.5 Tablet PO DAILY (Daily).  
+3. clopidogrel 75 mg Tablet Sig: One (1) Tablet PO DAILY (Daily) 
+as needed for CAD: s/p mid RCA DES.
+Disp:*30 Tablet(s)* Refills:*0*
+4. aspirin 325 mg Tablet, Delayed Release (E.C.) Sig: One (1) 
+Tablet, Delayed Release (E.C.) PO DAILY (Daily) as needed for 
+CAD: s/p mid RCA DES.
+Disp:*30 Tablet, Delayed Release (E.C.)(s)* Refills:*0*
+5. rosuvastatin 20 mg Tablet Sig: One (1) Tablet PO DAILY 
+(Daily).  
+6. niacin 500 mg Capsule, Sustained Release Sig: Two (2) 
+Capsule, Sustained Release PO DAILY (Daily).  
+7. isosorbide mononitrate 30 mg Tablet Sustained Release 24 hr 
+Sig: One (1) Tablet Sustained Release 24 hr PO DAILY (Daily).
+Disp:*30 Tablet Sustained Release 24 hr(s)* Refills:*0*
+8. nitroglycerin 0.4 mg Tablet, Sublingual Sig: One (1) Tablet, 
+Sublingual Sublingual ASDIR (AS DIRECTED): Please take every 
+five minutes for 3 doses.  If your chest pain is not relieved 
+after three doses, please call your physician ___ 911.
+Disp:*30 Tablet, Sublingual(s)* Refills:*0*
+9. metoprolol succinate 25 mg Tablet Sustained Release 24 hr 
+Sig: Three (3) Tablet Sustained Release 24 hr PO once a day.
+Disp:*90 Tablet Sustained Release 24 hr(s)* Refills:*0*
+10. guaifenesin 100 mg/5 mL Syrup Sig: ___ MLs PO Q6H (every 6 
+hours) as needed for cough for 5 days.  
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+Primary Diagnosis:
+Angina/Coronary Vasospasm
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+ 
+Discharge Instructions:
+Dear Mr. ___-
+
+___ were admitted to the hospital for chest pain.  ___ underwent 
+a cardiac catheterization which showed that ___ had coronary 
+artery disease and an occluded vein graft from your prior 
+coronary bypass surgery.  ___ had a stent placed in your right 
+coronary artery.  ___ will need to follow up with your primary 
+care physician and your cardiologist.
+
+The following medication changes were made:
+ADDED: plavix, isosorbide mononitrate, guaifenesin
+CHANGED: Metoprolol
+STOPPED: None
+
+ 
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+- **Date of Birth:** [Redacted]
+- **Sex:** Male
+- **Service:** Medicine
+- **Attending:** [Redacted]
+- **Allergies:** No Known Allergies / Adverse Drug Reactions
+
+**Chief Complaint:**
+- Dyspnea on exertion (DOE) and chest pressure
+
+**Major Procedure:**
+- Cardiac catheterization
+
+**History of Present Illness:**
+- [Redacted] year-old male with CAD and previous 4-vessel CABG presented with two days of DOE and palpitations. Initial evaluations at an outside hospital (OSH) were negative. He experienced similar symptoms again and was referred for cardiac catheterization.
+
+**Past Medical History:**
+1. **Cardiac Risk Factors:** Diabetes, Dyslipidemia, Hypertension
+2. **Cardiac History:** 
+   - CABG x 4
+   - No post-op complications
+3. **Other Medical History:** Hyperlipidemia, urethra hematoma, fecal occult positive stool, colonic polyp, retinal tear, vitreous degeneration, cataract, sensorineural hearing loss, GERD, CAD, urinary frequency/urgency, loss of height
+
+**Social History:**
+- [Redacted]
+
+**Family History:**
+- Brother with cancer, maternal grandmother with cerebral hemorrhage, father with CAD/CABG, mother with hypertension and cancer, brother with cancer
+
+**Physical Exam:**
+- Vitals: T=AF, BP=127/69, HR=72, RR=20, O2 sat=98%
+- General: No acute distress, oriented x3
+- HEENT: Normal
+- Neck: Supple
+- Cardiac: Normal S1, S2, no murmurs/rubs/gallops
+- Lungs: Clear
+- Abdomen: Soft, non-tender
+- Extremities: No edema, angio seal in place
+- Skin: Normal
+- Pulses: Normal
+
+**Pertinent Results:**
+- **Admission Labs:** Hct-38.0, Glucose-143, UreaN-15, Creat-0.9, Na-137, K-3.9, Cl-105, HCO3-25, AnGap-11, CK(CPK)-72, CK-MB-3, Calcium-8.6, Phos-3.6, Mg-2.2
+- **Cardiac Catheterization:** Three-vessel disease, successful PTCA/stenting of mid RCA with drug-eluting stent, no complications
+- **ECHO:** Normal biventricular function, mild mitral regurgitation, no pericardial effusion
+- **Duplex Arterial US:** Normal right common femoral vessels
+
+**Brief Hospital Course:**
+- **Chest Pain:** Managed with stenting of mid RCA, post-procedure chest pain resolved, no pseudoaneurysm or abnormality on US
+- **Chronic Medical Problems:** Continued on home medications for dyslipidemia and GERD
+
+**Medications on Admission:**
+- Aspirin, Lisinopril, Niaspan, Crestor, Nitrostat, Metoprolol, Ranitidine
+
+**Discharge Medications:**
+1. Ranitidine 150 mg BID
+2. Lisinopril 5 mg daily
+3. Clopidogrel 75 mg daily
+4. Aspirin 325 mg daily
+5. Rosuvastatin 20 mg daily
+6. Niacin 500 mg SR daily
+7. Isosorbide mononitrate 30 mg SR daily
+8. Nitroglycerin 0.4 mg SL as needed
+9. Metoprolol succinate 25 mg SR daily
+10. Guaifenesin 100 mg/5 mL as needed for cough
+
+**Discharge Disposition:**
+- Home
+
+**Discharge Diagnosis:**
+- Primary: Angina/Coronary Vasospasm
+
+**Discharge Condition:**
+- Mental Status: Clear and coherent
+- Level of Consciousness: Alert and interactive
+- Activity Status: Ambulatory - Independent
+
+**Discharge Instructions:**
+- Underwent cardiac catheterization revealing coronary artery disease and occluded vein graft. A stent was placed in the right coronary artery. Follow up with primary care physician and cardiologist.
+
+**Medication Changes:**
+- **Added:** Plavix, isosorbide mononitrate, guaifenesin
+- **Changed:** Metoprolol
+- **Stopped:** None
+
+**Follow-up Instructions:**
+- [Redacted]

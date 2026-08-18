@@ -1,0 +1,423 @@
+Patient ID: 180
+
+Clinical History & Examination:
+Name:  ___                    Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   M
+ 
+Service: MEDICINE
+ 
+Allergies: 
+No Known Allergies / Adverse Drug Reactions
+ 
+Attending: ___.
+ 
+Chief Complaint:
+Substernal Chest pain; ST Elevation myocardial infarction 
+complicated by complete heart block. 
+ 
+Major Surgical or Invasive Procedure:
+___: Cardiac catheterization via right radial artery with 
+PCI;  
+Percutaneous Coronary Intervention: Percutaneous coronary 
+intervention (PCI) was performed on an ad hoc basis based on the 
+coronary angiographic findings from the diagnostic portion of 
+this procedure. A 6 ___ JR4 guide provided adequate support. 
+Crossed with a Choice ___ wire into the distal PDA.
+Predilated with a 2.0 mm balloon. A 3.0 mm x 15 mm DES was 
+deployed. The stent was post dilated again with a 3.5 NC 
+balloon. Final angiography revealed normal flow, no dissection 
+and 0% residual
+stenosis.
+ 
+History of Present Illness:
+Mr. ___ is a ___ y/o M w/ HTN, GERD, treated HCV, and 
+pre-diabetes, presenting ___ for chest pain, found to have 
+anterolateral STEMI complicated by complete heart block. 
+
+Patient was in his usual state of health until ___ afternoon. 
+He states early in the afternoon he started to notice some 
+abdominal pain after eating, around 17:00. He took a few tums, 
+and then took a nap. After the nap, he noted no improvement in 
+his pain, and had new, substernal chest pressure. The pain did 
+not radiate, but gradually worsened, and he became more 
+diaphoretic. This
+prompted him to call EMS who transported him here. 
+
+While in transport, he was found to have EKG findings concerning 
+for a STEMI and 3rd degree heart block, however he remained 
+normotensive, with HR ___. He was given a full dose ASA and 
+fentanyl.
+
+In the ED,  
+- Initial vitals were: HR: 56 BP: 129/81 Resp: 12 O2 Sat: 100 on
+RA
+- Exam notable for: Patient appeared ill, was diaphoretic. Noted
+to be bradycardic.    
+- Labs notable for: Trop <0.1 and CK-MB 4 
+- Studies notable for: EKG with complete heart block, ST
+elevation in II, III, aVF, V3-V6   
+- Patient was given: Atorvastatin, Ticagrelor loading dose, and
+started on Heparin ggt 
+
+Patient was immediately taken to the cath lab where the culprit 
+lesion was felt to be a 100% stenosis of the proximal RCA, for 
+which a DES was placed. He was also noted to have 80% stenosis 
+of the mid segment of the LAD, which was not intervened upon. 
+The procedural course was complicated by worsening bradycardia 
+and hypotension, thought likely to be a vagal response given 
+increased sensitivity in the setting of his RCA lesion. 
+Following intervention, his EKG returned to normal sinus rhythm, 
+with symptomatic and hemodynamic improvement. 
+
+On arrival to the CCU, patient reiterates story as above. His 
+biggest complaint is nausea, but notes his chest pain has 
+improved markedly.  
+
+ 
+Past Medical History:
+Cardiac History:  
+- HTN 
+Other PMH:  
+- GERD
+- HCV treated with ribavirin and interferon in ___. Neg VL in
+___, no evidence of cirrhosis 
+ 
+Social History:
+___
+Family History:
+Father who passed away from an MI in his ___. Mother with MI in
+her ___. 
+ 
+Physical Exam:
+ADMISSION PHYSICAL EXAMINATION:  
+VS: Reviewed in Metavision   
+GENERAL: Fatigued appearing male in no acute distress 
+HEENT: Normocephalic, atraumatic. No JVD appreciated.  
+CARDIAC: Normal rate, regular rhythm. No murmurs, rubs, or
+gallops.  
+LUNGS: No increased work of breathing, clear to auscultation
+bilaterally  
+ABDOMEN: Soft, non-tender, non-distended.
+EXTREMITIES: Warm, well perfused. No clubbing, cyanosis, or
+peripheral edema. TR band in place over right wrist, small
+hematoma directly proximal. Larger hematoma near antecubital
+fossa     
+NEURO: CNII-XII grossly intact  
+ 
+DISCHARGE PHYSICAL EXAMINATION:
+117/73, 58, 16, 94%ra, 97.9 
+General: no acute distress, well appearing 
+Cardiovascular: Regular rate/rhythm, no murmur
+Respiratory: Lungs clear bilaterally, breathing non-labored
+Abdomen: Soft, Non-tender, +BS 
+Extremities: BLE warm, no ___ edema 
+Skin: Warm, dry and intact 
+Neuro: Alert, oriented, appropriate, no focal deficits
+Access site: Right radial access site with fading bruising, area 
+is soft to palpation with intact radial pulse and distal 
+sensation.   
+
+ 
+Pertinent Results:
+CARDIAC CATHETERIZATION ___:
+The coronary circulation is right dominant.
+LM: The Left Main, arising from the left cusp, is a large 
+caliber vessel. This vessel bifurcates into the Left Anterior 
+Descending and Left Circumflex systems.
+LAD: The Left Anterior Descending artery, which arises from the 
+LM, is a large caliber vessel. There is an 80% stenosis in the 
+mid segment.
+The Diagonal, arising from the proximal segment, is a medium 
+caliber vessel.
+Cx: The Circumflex artery, which arises from the LM, is a large 
+caliber vessel. There is a 30% stenosis in the mid segment.
+The ___ Obtuse Marginal, arising from the proximal segment, is a 
+medium caliber vessel.
+The ___ Obtuse Marginal, arising from the mid segment, is a 
+medium caliber vessel.
+RCA: The Right Coronary Artery, arising from the right cusp, is 
+a large caliber vessel. There is a 100% stenosis in the proximal 
+segment. There is a 40% stenosis in the mid segment.
+The Right Posterior Descending Artery, arising from the distal 
+segment, is a medium caliber vessel.
+The Right Posterolateral Artery, arising from the distal 
+segment, is a medium caliber vessel.
+
+Percutaneous Coronary Intervention: Percutaneous coronary 
+intervention (PCI) was performed on an ad hoc basis based on the 
+coronary angiographic findings from the diagnostic portion of 
+this procedure. A 6
+___ JR4 guide provided adequate support. Crossed with a 
+Choice ___ wire into the distal PDA. Predilated with a 2.0 mm 
+balloon. A 3.0 mm x 15 mm DES was deployed. The stent was post 
+dilated again with a 3.5 NC balloon. Final angiography revealed 
+normal flow, no dissection and 0% residual
+stenosis.
+
+TRANSTHORACIC ECHOCARDIOGRAM ___: 
+CONCLUSION:
+The left atrial volume index is normal. There is normal left 
+ventricular wall thickness with a normal cavity size.
+There is moderate regional left ventricular systolic dysfunction 
+with basal inferoseptal and inferior akinesis as well as basal 
+to mid inferolateral hypokinesis (see schematic). Overall left 
+ventricular systolic function is mildly depressed. Quantitative 
+biplane left ventricular ejection fraction is 55 % (normal 
+54-73%). Left ventricular cardiac index is normal (>2.5 
+L/min/m2). There is no resting left ventricular outflow tract 
+gradient. There is Grade I diastolic dysfunction. Normal right 
+ventricular cavity size with mild global free wall hypokinesis. 
+The aortic sinus diameter is normal for gender with normal 
+ascending aorta diameter for gender. The aortic valve leaflets 
+(3) appear structurally normal. There is no aortic valve 
+stenosis. There is no aortic regurgitation. The mitral valve 
+leaflets appear structurally normal with no mitral valve 
+prolapse. There is trivial mitral regurgitation. The pulmonic 
+valve leaflets are normal. The tricuspid valve leaflets appear 
+structurally normal. There is mild to moderate [___] tricuspid 
+regurgitation. The estimated pulmonary artery systolic pressure 
+is normal. There is no pericardial effusion.
+IMPRESSION: 1) Mild global and moderate focal LV systolic 
+dysfunction c/w prior myocardial infarction in RCA territory 
+with large PLV branch to supply inferolateral wall.
+
+ADMISSION LABS:
+___ 07:49PM BLOOD WBC-11.1* RBC-5.04 Hgb-14.0 Hct-45.2 
+MCV-90 MCH-27.8 MCHC-31.0* RDW-13.1 RDWSD-42.5 Plt ___
+___ 07:49PM BLOOD Neuts-67.3 ___ Monos-7.3 Eos-1.4 
+Baso-0.3 Im ___ AbsNeut-7.48* AbsLymp-2.57 AbsMono-0.81* 
+AbsEos-0.15 AbsBaso-0.03
+___ 07:49PM BLOOD Glucose-186* UreaN-16 Creat-1.1 Na-140 
+K-3.6 Cl-104 HCO3-20* AnGap-16
+___ 07:49PM BLOOD ALT-44* AST-50* LD(___)-208 CK(CPK)-175 
+AlkPhos-65 TotBili-0.4
+___ 07:49PM BLOOD Albumin-4.2 Calcium-8.8 Phos-3.8 Mg-1.9
+___ 07:49PM BLOOD cTropnT-<0.01
+___ 07:49PM BLOOD CK-MB-4 proBNP-69
+___ 06:20AM BLOOD %HbA1c-5.5 eAG-111
+___ 11:27PM BLOOD Triglyc-54 HDL-39* CHOL/HD-3.3 LDLcalc-80
+
+DISCHARGE LABS:
+___ 06:09AM BLOOD WBC-10.1* RBC-4.99 Hgb-13.8 Hct-43.2 
+MCV-87 MCH-27.7 MCHC-31.9* RDW-13.2 RDWSD-41.0 Plt ___
+___ 06:09AM BLOOD UreaN-16 Creat-1.2 Na-141 K-4.4 Cl-106 
+HCO3-23 AnGap-12
+___ 06:09AM BLOOD ALT-48* AST-77*
+
+Liver Function Tests
+--------------------
+___ 07:49PM BLOOD ALT-44* AST-50* LD(___)-208 CK(CPK)-175 
+AlkPhos-65 TotBili-0.4
+___ 06:20AM BLOOD ALT-74* AST-251* AlkPhos-52 TotBili-0.9
+___ 07:58AM BLOOD ALT-56* AST-124* AlkPhos-52 TotBili-1.2
+___ 06:09AM BLOOD ALT-48* AST-77*
+ 
+Brief Hospital Course:
+ ___ s/p STEMI c/b complete heart block s/p PCI to 100% 
+proximal RCA occlusion with additional findings of 80% mid LAD 
+disease. 
+
+#CORONARIES: LAD 80%, LCx 30%, RCA 100% stenosis s/p ___ 1  
+#PUMP: EF 55%   
+#RHYTHM: Sinus   
+
+#. Inferior STEMI: Initial EKG with inferolateral STE (III>II) 
+with ST depressions in aVL and complete heart block. EKG on 
+discharge with t wave inversions and Q waves II, III and AvF and 
+TWI V3-V6. Sinus rhythm rate 65 normal intervals. 
+ Now s/p revascularization as above. 
+- Aspirin 81mg daily 
+- Ticagrelor loaded, continue at 90mg BID 
+- Atorvastatin 80mg daily 
+- Metoprolol Succinate 25mg daily 
+- Losartan home dose 50mg daily resumed on ___ 
+- Needs PCI for 80% mid LAD disease, recommended to be done this
+admission however patient strongly prefers to go home and return
+for planned PCI at a later date ***** 
+- Outpt cardiac rehab once LAD revascularized
+
+#. Complete Heart Block, resolved 
+New onset in setting of inferolateral STEMI ___ RCA occlusion.
+Resolved following revascularization   
+
+#. Transaminitis: Improved during recovery 
+
+#. Hypertension: 
+- Home Losartan resumed on ___ 
+- Metoprolol added as noted  
+
+ 
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Losartan Potassium 50 mg PO DAILY 
+2. Clindamycin 1% Solution 1 Appl TP BID 
+
+ 
+Discharge Medications:
+1.  Aspirin 81 mg PO DAILY  
+2.  Atorvastatin 80 mg PO QPM  
+3.  Metoprolol Succinate XL 25 mg PO DAILY  
+4.  Nitroglycerin SL 0.4 mg SL Q5MIN:PRN chest pain  
+5.  TiCAGRELOR 90 mg PO BID  
+6.  Clindamycin 1% Solution 1 Appl TP BID  
+7.  Losartan Potassium 50 mg PO DAILY  
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+Coronary Artery Disease 
+STEMI 
+Hypertension 
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+VS: 117/73, 58, 16, 94%ra, 97.9  
+General: Alert, no acute distress 
+Cardiovascular: Regular rate/rhythm, no murmur
+Respiratory: Lungs clear bilaterally, breathing non-labored
+Abdomen: Soft, Non-tender, +BS 
+Extremities: BLE warm, no ___ edema 
+Skin: Warm, dry and intact 
+Neuro: Alert, oriented, appropriate 
+Access site: Right radial access site with surrounding bruising, 
+area is soft to palpation with intact radial pulse and distal 
+sensation. 
+
+ 
+Discharge Instructions:
+ You were admitted to the hospital because you had a heart 
+attack. 
+ 
+ You had an urgent cardiac catheterization procedure in which a 
+drug coated stent was placed to open a blockage (100%) in your 
+right coronary artery (RCA). Your heart also went into a 
+dangerous rhythm, complete heart block, which resolved following 
+this procedure. 
+
+ It was also found that you have a blockage (80%) in your left 
+anterior descending (LAD) heart artery and this needs to be 
+stented to prevent you from having another heart attack. It was 
+strongly recommended that this be done now, however you have 
+decided to go home and return at a later time for this 
+procedure. Please keep your appointment with ___ 
+___ bellow.
+
+ A number of medications have been given to you and should be 
+continued, these include: 
+#1. Aspirin 81mg daily, you should take this for life 
+#2. Ticagrelor 90mg twice a day, you should take this for a 
+minimum of one year and ONLY stop when told by a cardiologist 
+specifically. Ticagrelor and Aspirin are extremely important 
+medications taken to prevent blood clots from forming in the 
+stents in your heart. Stopping either of these medications too 
+early puts you at high risk for a life threatening heart attack. 
+ 
+#3. Atorvastatin, 80mg, daily (best absorbed when taken in the 
+evening), this medication not only reduces cholesterol, but has 
+been shown to help decrease risk of heart attack in the future 
+for people who have coronary artery (heart) disease. 
+#4. Metoprolol - This medication belongs to a class of 
+medications known as Beta Blockers.  Beta blockers slow the 
+heart down and can lower blood pressure. They help reduce the 
+amount of work the heart has to do, and can reduce risk of 
+future heart attack. 
+#5. Losartan 50mg daily - you were taking this at home and you 
+should continue taking it as prescribed.  
+#6. Nitroglycerin -  Nitroglycerin is a medication that is used 
+as needed for chest pain. If you develop chest pain, place 1 
+tablet under the tongue and allow it to dissolve. If after 5 
+minutes you are still having chest pain, you can repeat this 
+every 5 minutes for UP TO 3 doses.
+
+ It was a pleasure to have participated in your care. 
+ 
+ *Because we know that you have a coronary lesion (blockage) 
+that has not yet been stented, it is extremely important that 
+you return to the hospital right away (call ___ for evaluation 
+if you develop recurrent symptoms. If you have other questions 
+related to recovery from your procedure, you can call the ___ 
+Heart line at ___ to page us and receive a call back 
+from a cardiologist or cardiac nurse practitioner.  
+
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **Unit No:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** M
+- **Service:** Medicine
+- **Attending:** [Redacted]
+- **Allergies:** No Known Allergies
+
+**Admission Details:**
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Substernal chest pain; ST Elevation Myocardial Infarction (STEMI) complicated by complete heart block.
+
+**Major Procedures:**
+- Cardiac catheterization via right radial artery with Percutaneous Coronary Intervention (PCI) for 100% proximal RCA occlusion.
+
+**History of Present Illness:**
+- Patient presented with chest pain, diagnosed with anterolateral STEMI and complete heart block. Underwent PCI for 100% RCA stenosis. Noted 80% stenosis in mid LAD, not intervened upon.
+
+**Past Medical History:**
+- Hypertension (HTN)
+- Gastroesophageal Reflux Disease (GERD)
+- Treated Hepatitis C Virus (HCV)
+- Pre-diabetes
+
+**Family History:**
+- Father deceased from MI in his [age redacted]
+- Mother with MI in her [age redacted]
+
+**Physical Exam:**
+- **Admission:** Ill-appearing, diaphoretic, bradycardic, no acute distress.
+- **Discharge:** No acute distress, well-appearing, regular cardiovascular and respiratory findings, soft abdomen, warm extremities, intact neuro exam.
+
+**Pertinent Results:**
+- **Cardiac Catheterization:** 100% RCA stenosis treated with DES, 80% mid LAD stenosis, 30% mid LCx stenosis.
+- **Transthoracic Echocardiogram:** Mild global and moderate focal LV systolic dysfunction, EF 55%.
+- **Labs:** Elevated liver enzymes, normal cardiac markers, mild transaminitis.
+
+**Hospital Course:**
+- STEMI complicated by complete heart block, treated with PCI to RCA.
+- Post-PCI, EKG normalized, symptomatic improvement.
+- Discharged with medications and follow-up instructions.
+
+**Discharge Medications:**
+1. Aspirin 81 mg daily
+2. Atorvastatin 80 mg daily
+3. Metoprolol Succinate 25 mg daily
+4. Nitroglycerin SL 0.4 mg PRN chest pain
+5. Ticagrelor 90 mg BID
+6. Clindamycin 1% solution BID
+7. Losartan 50 mg daily
+
+**Discharge Condition:**
+- Alert, oriented, no acute distress, stable vitals, regular cardiovascular and respiratory findings, soft abdomen, warm extremities, intact neuro exam.
+
+**Discharge Instructions:**
+- Patient had a heart attack and underwent PCI for RCA occlusion.
+- Needs follow-up PCI for 80% LAD stenosis.
+- Continue medications as prescribed.
+- Return to hospital immediately if symptoms recur.
+- Follow-up with cardiologist as scheduled.
+
+**Follow-up:**
+- [Redacted]

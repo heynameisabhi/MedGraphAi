@@ -1,0 +1,399 @@
+Patient ID: 155
+
+Clinical History & Examination:
+Name:  ___                     Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: MEDICINE
+ 
+Allergies: 
+morphine
+ 
+Attending: ___.
+ 
+Chief Complaint:
+chest pain, fevers, chills
+ 
+Major Surgical or Invasive Procedure:
+Chest tube
+PICC line placement
+
+ 
+History of Present Illness:
+___ generally healthy with no chronic medical conditions or home 
+meds (except IUD) who initially presented to ___ ED on ___ 
+with 2 days of fever, chills, sweats, and left sided chest pain. 
+ She reports being at her baseline state of health previously. 
+Temps were up to 105 by her report. Associated symptoms include 
+non-productive cough, mild sore throat, LUQ pain, nausea, 
+several episodes of NBNB vomiting, lightheadedness w/o vertigo 
+and moderate diffuse headache. She denies diarrhea, rash, visual 
+disturbance, urinary symptoms. She has not had any recent sick 
+contacts. Denies any prolonged immobilization, long car ride or 
+flight. She has not had any animal or wilderness exposures and 
+no recent bites or stings. Her last travel was to ___ 5 
+months ago where she spent 8 days. She denies any recent or past 
+exposures to patient with TB. 
+
+On initial presentation to the ED on AM of ___ VS: 101.1  116  
+129/70 14 100%RA. She was assessed and thought to have flu-like 
+viral illness and discharged home. She represented on ___ for 
+worsening chest pain. Also complained of some left facial 
+numbness and limb weakness (same side as her chest pain) but on 
+serial exams thought to have inconsistent neurological findings 
+and unlikely to have a central neurological issues. Bedside 
+ultrasound did not show a pericardial effusion and he ECG was 
+WNL. Labs were notable for WBC 15.4 with Neu predominance, mild 
+non gap acidosis, trop neg X2, mild normocytic anemia, UA pos 
+for WBC and few bacteria, small blood, ket 40 and SG 1.027. Flu 
+A/B neg.  Urine HCG was neg but serum HcG was equivocal, pelvic 
+US showed normal uterus and ovaries, bilaterally.  Small volume 
+free fluid within the  cul-de-sac.  IUD within the expected 
+location. RLQ US failed to demonstrate an appendix. she was 
+evaluated by OBGYN who found small fluid collection in the 
+pelvis which they thought was c/w recent ovulation and did not 
+think there's an acute gyn issue or pregnancy. CXR showed 
+bilateral  opacities more confluent within the left lower lobe 
+and right middle lobe, which were not seen on CXR on ___ and 
+thought to be c/w pneumonia. She received IV Lovenox, 
+ceftriaxone and IVF as well Ketorolac, oxycodone and Zofran for 
+symptom control. She was admitted to medicine on ___ for 
+further management. 
+   
+On arrival to the floor her main complaint is left sided chest 
+pain which is worsened with deep breathing movement and touch. 
+She feels SOB due to not being able to take a deep breath. She 
+denies any current nausea or vomiting. She does not currently 
+have a headache. She denies any current limb weakness or 
+numbness. She says the weakness she previously reported was 
+mainly related to being limited by pain. 
+
+11 ROS is otherwise negative. 
+ 
+Past Medical History:
+Denies any chronic medical condition
+No past surgeries or hospitalizations. 
+ 
+Social History:
+___
+Family History:
+Reviewed.  None pertinent to this hospitalization
+ 
+Physical Exam:
+Vital Signs:  99.0 106/66 98 22 98 ra 
+GEN: Alert + Oriented X3, conversant and cooperative but is in 
+obvious discomfort when required to move. 
+EYE:  EOMI, PERRL, no conjuctival pallor or irritation. 
+ENT:  MMM, no oral lesions, OP clear
+Neck: no LAD, no nuchal rigidity, JVP WNL
+CV:  RRR, no M/R/G
+RESP: Little air movement is heard d/t antalgic breathing, no 
+obvious wheezes or crackles. She does have very prominent and 
+diffuse TTP over the left chest. Normal and symmetric precussion 
+and fremitus bilaterally. 
+GI: Soft, NTND,  no HSM, Normal Bowel Sounds
+EXT: No cyanosis, clubbing or edema. No signs of DVT. 
+SKIN:  no rash, no  Pressure Ulcers, multiple lipomas on arms. 
+NEURO:  OX3, motor ___ X 4 limbs, no focal sensory deficits
+PSYCH: Calm and Appropriate 
+
+ 
+Pertinent Results:
+___ 06:25AM BLOOD WBC-15.1* RBC-3.71* Hgb-10.4* Hct-32.4* 
+MCV-87 MCH-28.0 MCHC-32.1 RDW-13.6 RDWSD-44.0 Plt ___
+___ 06:25AM BLOOD Neuts-84* Bands-9* Lymphs-6* Monos-1* 
+Eos-0 Baso-0 ___ Myelos-0 AbsNeut-14.04* 
+AbsLymp-0.91* AbsMono-0.15* AbsEos-0.00* AbsBaso-0.00*
+___ 05:30AM BLOOD ___ PTT-29.3 ___
+___ 06:25AM BLOOD Glucose-137* UreaN-6 Creat-0.7 Na-137 
+K-3.1* Cl-102 HCO3-19* AnGap-19
+___ 05:30AM BLOOD ALT-29 AST-40 AlkPhos-55 TotBili-0.5
+___ 05:30AM BLOOD Lipase-14
+___ 03:50PM BLOOD cTropnT-<0.01
+___ 05:30AM BLOOD cTropnT-<0.01
+___ 06:25AM BLOOD Albumin-3.3* Calcium-8.1* Phos-1.6* 
+Mg-1.5*
+___ 05:30AM BLOOD D-Dimer-420
+___ 03:50PM BLOOD HCG-5
+___ 11:45AM BLOOD ASA-NEG Ethanol-NEG Acetmnp-NEG 
+Bnzodzp-NEG Barbitr-NEG Tricycl-NEG
+___ 07:30AM BLOOD ___ pO2-58* pCO2-33* pH-7.34* 
+calTCO2-19* Base XS--6 Comment-PERIPHERAL
+___ 04:02AM BLOOD Lactate-2.2*
+
+___ 08:37PM OTHER BODY FLUID FluAPCR-NEGATIVE 
+FluBPCR-NEGATIVE
+___ 04:53PM OTHER BODY FLUID FluAPCR-NEGATIVE 
+FluBPCR-NEGATIVE
+
+Pleural fluid, left pleural effusion: 
+___ 05:32PM PLEURAL TNC-___* RBC-___* Polys-86* Lymphs-7* 
+Monos-6* Atyps-1*
+___ 05:32PM PLEURAL TotProt-2.9 Glucose-24 LD(LDH)-1285 
+Albumin-1.8 Cholest-32 Triglyc-18. Ph:7.12
+
+___ 5:32 pm PLEURAL FLUID      LEFT PLEURAL EFFUSION. 
+      ADD-ON REQUEST FROM ___ FOR ACID FAST(TB) 
+CULTURE AND
+      SMEAR ON ___ @0610. 
+
+   GRAM STAIN (Final ___: 
+      4+   (>10 per 1000X FIELD):   POLYMORPHONUCLEAR 
+LEUKOCYTES. 
+      NO MICROORGANISMS SEEN. 
+      FLUID CULTURE (Final ___:    NO GROWTH. 
+      ANAEROBIC CULTURE (Final ___:    NO GROWTH. 
+      ACID FAST SMEAR (Final ___: NO ACID FAST BACILLI 
+SEEN ON DIRECT SMEAR. 
+      ACID FAST CULTURE (Pending): 
+      Pleural fluid cytology: NEGATIVE FOR MALIGNANT CELLS.  
+Numerous neutrophils, scattered mesothelial cells, lymphocytes, 
+and histiocytes.
+
+Studies:
+
+Admission CXR, pelvic US, RLQ US: described above
+
+Admission ECG: SR, NA/NI, isoelectric ST segments, no evidence 
+of ischemia or pericarditis. 
+
+# Chest CTA (___): 1.  Linear filling defects in the main 
+pulmonary artery is likely an artifact related to pulsations on 
+this non gated study, however an underlying pulmonary artery  
+dissection- although rare is a consideration. Better evaluation 
+of
+this finding with a gated CT is recommended. 
+2.  Marked interval increase in the patient's left sided pleural 
+effusion with underlying  atelectasis versus airspace disease.  
+More patchy airspace opacities in the right lung are concerning 
+for multifocal pneumonia. 3. No evidence for pulmonary embolism.
+
+# TTE (___): EF 60%.  Normal study - no evidence of dissection 
+of the pulmonary artery or aorta 
+
+# R chest tube placement (___)
+
+# R PICC Line (___)
+
+# Chest noncont CT (___) - Slight interval improvement in 
+bibasal consolidations. Loculated left pleural effusion most 
+likely representing empyema as described. Interval decrease in 
+size in right pleural effusion and right basal consolidation. 
+
+# Injection of tPA (#1) ___
+# Injection of tPA (#2), Dornase ___
+
+# Chest CT noncon (___): Substantial improvement in the volume 
+of left hydropneumothorax since ___.  The only area of 
+regional increase in volume is the fissural component scratch 
+loculated in the left major fissure.  Previous small right 
+pleural effusion is resolved.  No pericardial effusion.  No 
+chest wall collection.
+    Moderate left basal consolidate and milder consult in both 
+the lingula and right lower lobe have improved; what remains is 
+probably just atelectasis.    
+    Paraesophageal mediastinal adenopathy presumably reactive. 
+
+# Injection of tPA (#3), Dornase (___)
+
+DC LABS:
+___ 05:18AM BLOOD WBC-8.3 RBC-4.12 Hgb-11.4 Hct-35.5 MCV-86 
+MCH-27.7 MCHC-32.1 RDW-14.4 RDWSD-44.9 Plt ___
+___ 06:00AM BLOOD ___ PTT-32.3 ___
+___ 06:00AM BLOOD Glucose-93 UreaN-13 Creat-0.6 Na-137 
+K-4.6 Cl-100 HCO3-25 AnGap-17
+___ 06:00AM BLOOD ALT-30 AST-29 AlkPhos-62 TotBili-<0.___ generally healthy with no chronic medical conditions or home 
+meds (except IUD) who initially presented to ___ ED on ___ 
+with 2 days of fever, chills, sweats, and left sided chest pain 
+and found to have bil multifocal CAP c/b by complicated 
+paraneumonic effusion vs. empyema
+
+# bil multifocal CAP c/b by complicated left paraneumonic 
+effusion vs. empyema: presented with fever, leukocytosis, left 
+sided pleuritic chest pain. CTA on ___ ruled out PE and showed 
+large left pleural effusion with LLL collapse, multifocal 
+opacities in right lung and small right pleural effusion. s/p 
+Chest tube placement ___ with drainage of PMN predominated 
+exudative effusion (with low effusion Ph and Gluc, high LDH,  
+negative gram stain, cytology showing numerous neutrophils, 
+scattered mesothelial cells, lymphocytes, and histiocytes and no 
+growth on pleural fluid cultures). Neg FluA/B PCR, neg 
+respiratory viral screen, neg urine legionella antigen, neg TB 
+Quant Gold. Neg pleural fluid AFB smear and cytology for 
+malignant cells.  Given that pleural fluid was obtained after 
+more then 24h of antibiotics and had Ph 7.12 and Glu 24, empyema 
+could not be reliably ruled out on the basis of neg gram stain 
+and culture and thus planned for 4 week antibiotic course. 
+
+Initially on IV vanco, Flagyl, Ceftriaxone, Azithro.  On ___ as 
+MRSA screen was negative, fevers have not recurred and cultures 
+have been neg for > 48h, held Vanco and continued treatment with 
+IV ceftriaxone + PO Flagyl as well as completion of ___ue to evidence of persistent loculated effusions, Ms. ___ 
+underwent infusion of tPA and Dornase through the Chest tube.  
+Thoracic surgery was also consulted for consideration of VATS 
+decortication, however, due to significant improvement in the 
+pleural loculations after infusions, the decision was to hold 
+off on any surgical intervention.  The chest tube was ultimately 
+discontinued.
+
+There remained a persistent located effusion in the L oblique 
+fissure.  After deliberation with IP and with ___, the decision 
+was made to defer any invasive drainage in favor of antibiotics 
+and interval imaging.  The patient will follow up with IP 1 week 
+after discharge with repeat CXR and CBC.
+
+The pleural infection was attributed most to strep (predilection 
+for empyema, quick sterilization after abx, and ASO positivity). 
+ Anti-DNAase is presently pending - and if positive, would 
+further support Strep (beta-hemolytic - likely) as the cause.  
+She should complete a 4 week treatment of IV ceftriaxone (last 
+day ___.  She has follow up with IP and repeat imaging is 
+recommended.
+
+# right pleural effusion: this developed on the floor and was 
+thought to be simple paraneumonic effusion vs. transudative 
+effusion ___ to aggressive IV hydration in the setting of 
+pleural inflammation and hypoalbuminemia. Treated with IV 
+diureses and improved on subsequent imaging studies. 
+
+# dyspepsia/heartburn/epigastric pain: likely some 
+GERD/gastritis in the setting of her acute illness. Managed with 
+PPI + PRN Maalox.  Did not continue therapy on DC as symptoms 
+had resolved
+
+   
+ 
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. This patient is not taking any preadmission medications
+
+ 
+Discharge Medications:
+1.  Acetaminophen 1000 mg PO Q6H:PRN Pain - Mild/Fever  
+2.  CefTRIAXone 2 gm IV Q24H 
+RX *ceftriaxone in dextrose,iso-os 2 gram/50 mL 2 GM IV Q24H 
+Disp #*20 Intravenous Bag Refills:*0 
+3.Outpatient Lab Work
+CEFTRIAXONE: WEEKLY: CBC with differential, BUN, Cr, AST, ALT, 
+Total Bili, ALK PHOS
+
+ALL LAB RESULTS SHOULD BE SENT TO:
+ATTN: ___ CLINIC - FAX: ___
+
+4.Outpatient Lab Work
+Please check CBC on ___ PRIOR to Pulmonology appointment
+
+ 
+Discharge Disposition:
+Home With Service
+ 
+Facility:
+___
+ 
+Discharge Diagnosis:
+Bilateral multifocal community Acquired Pneumonia
+Left Pleural Effusion: complicated paraneumonic effusion vs. 
+empyema 
+Reactive thrombocytosis
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+ 
+Discharge Instructions:
+Mrs ___, 
+
+___ were admitted to ___ due to lung infection (pneumonia) 
+which was complicated by development of inflammation and fluid 
+surrounding your left lung. ___ were treated with antibiotics 
+and a tube was inserted into the left side of your chest in 
+order to drain the fluid. A long term IV line (PICC) was 
+inserted through your right arm to allow continuation of 
+intravenous antibiotics for 4 weeks (to be completed on ___.  
+
+Due to incomplete emptying of the fluid (from scarring and 
+fibrosis), ___ underwent several infusions of medications that 
+would break down the scarring particles.  Over time, this helped 
+to eliminate material around the lungs, and the chest tube was 
+removed.  There is still a small pocket of fluid for which ___ 
+will need follow up chest X ray and pulmonology follow up to 
+ensure this goes away.  As soon as the antibiotics is completed 
+on ___, the intravenous line can be removed.
+
+___ will need to have a chest X ray and blood work done before 
+your appointment with pulmonology next week.  Please call to 
+schedule the chest X ray
+
+We wish ___ the best of luck,
+Your ___ Team
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Female
+- **Service:** Medicine
+- **Attending:** [Redacted]
+- **Allergies:** Morphine
+
+**Admission Details:**
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+- **Chief Complaint:** Chest pain, fevers, chills
+
+**Procedures:**
+- Chest tube placement
+- PICC line placement
+
+**History of Present Illness:**
+- Presented with 2 days of fever, chills, sweats, and left-sided chest pain.
+- Initial ED visit: Diagnosed with flu-like illness, discharged.
+- Returned with worsening symptoms, including left facial numbness and limb weakness.
+- Labs: Elevated WBC, mild anemia, negative flu tests, equivocal HCG, normal pelvic US, pneumonia on CXR.
+- Admitted for further management.
+
+**Hospital Course:**
+- Diagnosed with bilateral multifocal community-acquired pneumonia complicated by left pleural effusion vs. empyema.
+- Initial treatment: IV Lovenox, ceftriaxone, IVF, Ketorolac, oxycodone, Zofran.
+- Further imaging: CTA ruled out PE, showed large left pleural effusion.
+- Chest tube placed, pleural fluid analysis indicated exudative effusion.
+- Antibiotics: Initially on IV vancomycin, Flagyl, ceftriaxone, azithromycin. Adjusted to IV ceftriaxone and PO Flagyl after negative cultures.
+- tPA and Dornase infusions administered for loculated effusions.
+- Thoracic surgery consulted; no surgical intervention needed due to improvement.
+- Chest tube removed after significant improvement.
+
+**Discharge Plan:**
+- **Medications:**
+  1. Acetaminophen 1000 mg PO Q6H PRN for pain/fever
+  2. Ceftriaxone 2 gm IV Q24H (4-week course)
+- **Follow-up:**
+  - Weekly CBC, BUN, Cr, AST, ALT, Total Bili, ALK PHOS
+  - Chest X-ray and CBC before pulmonology appointment next week
+- **Discharge Disposition:** Home with service
+- **Discharge Diagnosis:**
+  - Bilateral multifocal community-acquired pneumonia
+  - Left pleural effusion: complicated paraneumonic effusion vs. empyema
+  - Reactive thrombocytosis
+- **Discharge Condition:** Alert, coherent, ambulatory
+
+**Instructions:**
+- Continue IV antibiotics for 4 weeks.
+- Schedule and complete follow-up chest X-ray and blood work before pulmonology appointment.
+- Monitor for any worsening symptoms and follow up as instructed.
+
+**Follow-up:**
+- Pulmonology appointment next week with required lab work and imaging.
+
+**Best wishes,**
+Your [Hospital] Team

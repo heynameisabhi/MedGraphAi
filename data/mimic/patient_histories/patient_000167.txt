@@ -1,0 +1,565 @@
+Patient ID: 167
+
+Clinical History & Examination:
+Name:  ___                 Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: MEDICINE
+ 
+Allergies: 
+No Known Allergies / Adverse Drug Reactions
+ 
+Attending: ___.
+ 
+Chief Complaint:
+Leaking paracentesis site 
+Confusion  
+
+ 
+Major Surgical or Invasive Procedure:
+Diagnostic paracentesis ___
+
+ 
+History of Present Illness:
+Ms. ___ is a ___ year old woman with a history of 
+alcoholic
+cirrhosis decompensated by ascites who presents with confusion,
+ascites and leaking ascites from a prior paracentesis site. 
+
+She states that on ___ she presented to ___
+with worsening ascites and had a paracentesis. Since then, she's
+had draining at her paracentesis site requiring dressing changes
+about ___. She denies any abdominal pain or history of SBP.
+She doesn't feel that her abdomen has reaccumulated fluid since
+then. She had therapeutic paracenteses here on ___ and ___
+(5L). 
+
+She's also had some increased forgetfulness and possibly
+confusion as well. She noticed that she couldn't open the
+steering wheel lock on her car the other day, but wasn't sure if
+it was just the lock acting up. She doesn't think she's been
+overtly confused otherwise, but may be more forgetful for the
+past few days. She typically has 1 bowel movement daily,
+sometimes up to 3, and does not use lactulose. 
+
+She has not had fevers. She sometimes has chills at night. No
+nausea, vomiting, hematochezia, melena, dysuria, hematuria,
+abdominal pain, weakness, headache, vision change, dyspnea, 
+chest
+pain. She endorses significant fatigue. 
+
+Her last drink was around ___. She denies any alcohol since
+then. 
+
+Today she met with Dr. ___ the above, she was sent 
+to
+the ED. 
+
+Regarding her history of cirrhosis, she reports being diagnosed
+about ___ years ago. She was drinking ___ cocktails daily since 
+her
+teenage years. She started drinking again this ___ and then
+was hospitalized at ___ and had a 5L paracentesis. She may have
+had an EGD in ___ without EV. She has never had SBP. She's been
+seen in nephrology at ___ due to CKD and the concern is for
+hepatorenal syndrome as an etiology. 
+
+EMERGENCY DEPARTMENT COURSE
+Initial vital signs were notable for:  
+- T 98.7, HR 106, BP "102/859", RR 18, O2 98% RA 
+ 
+Exam notable for: 
+- General: Appearing stated age
+- HEENT: NCAT, PEERL, MMM 
+- Neck: Supple, trachea midline
+- Heart: RRR, no MRG. No peripheral edema. 
+- Lungs: CTAB. No wheezes, rales, or rhonchi.
+- Abd: Soft, NTND. Bandage applied to RLQ is clean and dry. 
+- MSK: No obvious limb deformities.
+- Derm: Skin warm and dry
+- Neuro: Awake, alert, moves all extremities. Asterixis present.
+A&O x3.
+- Psych: Appropriate affect and behavior
+
+Labs were notable for:  
+- Cr 1.3, BUN 31
+- Bicarbonate 18
+- Tbili 1.6
+- Hb 8.6, PLT 79
+- INR 1.5 
+
+Patient was given:  
+- Lactulose 30mL 
+
+Consults: 
+- Hepatology
+
+Vital signs prior to transfer: 
+- 98.4, HR 98, BP 105/63, RR 20, O2 100% RA 
+
+Upon arrival to the floor: 
+- She reports some cramping abdominal pain after taking 
+lactulose
+
+ 
+Past Medical History:
+- CV: HLD, HTN
+- GI: Esophageal stricture, GERD, Childs B EtOH Cirrhosis 
+(MELD-Na 15) decompensated by encephalopathy, ascites
+- MSK: arthritis 
+
+Past Surgical History 
+- Appendectomy 
+
+ 
+Social History:
+___
+Family History:
+- No family history of liver disease
+- Father had a cancer of unknown origin
+- Mother is in her ___ 
+ 
+Physical Exam:
+ADMISSION EXAM
+====================
+VITALS: 24 HR Data (last updated ___ @ 005)
+    Temp: 98.0 (Tm 98.3), BP: 120/75 (120-123/74-75), HR: 99
+(91-104), RR: 18, O2 sat: 100%, O2 delivery: Ra    
+GENERAL: Comfortable appearing, sitting up in bed speaking to me
+in no distress
+HEENT: Pupils equal and reactive, no scleral icterus, moist
+mucous membranes
+CARDIAC: S1/S2 regular with no murmurs, rubs or S3/S4 
+LUNGS: Clear bilaterally
+ABDOMEN: Soft, distended, no pain to palpation. Bandage on RLQ
+paracentesis site appears clean and dry. Small reducible
+umbilical hernia. 
+EXTREMITIES: No lower extremity edema. 
+NEUROLOGIC: A+Ox3 though was confused about the day of the week
+and occasionally very mildly forgetful during our conversation.
+___ intact. She has bilateral asterixis. 
+
+DISCHARGE EXAM
+====================
+VITALS:T: 99, BP 102/65, HR 93, RR 16, O2 Sat 98% on RA 
+GENERAL: Comfortable appearing, sitting up in bed speaking to me 
+in no distress
+HEENT: Pupils equal and reactive, no scleral icterus, moist 
+mucous membranes
+CARDIAC: S1/S2 regular with no murmurs, rubs or S3/S4 
+LUNGS: Clear bilaterally, no wheezes or crackles. 
+ABDOMEN: soft, NTND, +BS throughout 
+EXTREMITIES: No lower extremity edema. 
+NEUROLOGIC: A+Ox3, able to state day of week, location, name. 
+___ intact. No asterixis on exam 
+ 
+Pertinent Results:
+ADMISSION LABS
+====================
+___ 12:20PM BLOOD WBC-5.4 RBC-2.73* Hgb-8.6* Hct-27.9* 
+MCV-102* MCH-31.5 MCHC-30.8* RDW-13.9 RDWSD-51.0* Plt Ct-79*
+___ 12:20PM BLOOD ___ PTT-28.5 ___
+___ 12:20PM BLOOD Glucose-116* UreaN-31* Creat-1.3* Na-141 
+K-4.6 Cl-105 HCO3-18* AnGap-18
+___ 12:20PM BLOOD ALT-15 AST-24 AlkPhos-97 TotBili-1.6*
+___ 12:20PM BLOOD Lipase-76*
+___ 06:27AM BLOOD calTIBC-411 VitB12-1429* Folate->20 
+Ferritn-27 TRF-316
+
+DISCHARGE LABS 
+====================
+___ 06:43AM BLOOD WBC-5.2 RBC-2.40* Hgb-7.7* Hct-24.4* 
+MCV-102* MCH-32.1* MCHC-31.6* RDW-13.5 RDWSD-50.4* Plt Ct-66*
+___ 06:43AM BLOOD Glucose-117* UreaN-28* Creat-1.2* Na-138 
+K-3.8 Cl-108 HCO3-15* AnGap-15
+___ 06:43AM BLOOD Calcium-9.4 Phos-3.6 Mg-1.7
+
+MICROBIOLOGY
+=====================
+___ URINE CULTURE
+                            **FINAL REPORT ___
+
+   URINE CULTURE (Final ___: 
+      ESCHERICHIA COLI.    >100,000 CFU/mL.  PRESUMPTIVE 
+IDENTIFICATION. 
+         Cefazolin interpretative criteria are based on a dosage 
+regimen of
+         2g every 8h. 
+
+                              SENSITIVITIES: MIC expressed in 
+MCG/ML
+                      
+_________________________________________________________
+                             ESCHERICHIA COLI
+                             |   
+AMPICILLIN------------     8 S
+AMPICILLIN/SULBACTAM--     4 S
+CEFAZOLIN-------------   <=4 S
+CEFEPIME--------------   <=1 S
+CEFTAZIDIME-----------   <=1 S
+CEFTRIAXONE-----------   <=1 S
+CIPROFLOXACIN---------<=0.25 S
+GENTAMICIN------------   <=1 S
+MEROPENEM-------------<=0.25 S
+NITROFURANTOIN--------  <=16 S
+PIPERACILLIN/TAZO-----   <=4 S
+TOBRAMYCIN------------   <=1 S
+TRIMETHOPRIM/SULFA----   <=1 S
+
+___: BLOOD CULTURE: pending, no growth to date 
+___: BLOOD CULTURE: pending, no growth to date 
+
+___ 11:56 am PERITONEAL FLUID      PERITONEAL. 
+   GRAM STAIN (Final ___: 
+      THIS IS A CORRECTED REPORT (___). 
+      Reported to and read back by ___ (___) AT 3:53 
+___
+      ___. 
+      1+    (<1 per 1000X FIELD):   POLYMORPHONUCLEAR 
+LEUKOCYTES. 
+      NO MICROORGANISMS SEEN. 
+      This is a concentrated smear made by cytospin method, 
+please refer to
+      hematology for a quantitative white blood cell count, if 
+applicable. 
+      PREVIOUSLY REPORTED AS (___). 
+      4+   (>10 per 1000X FIELD):   POLYMORPHONUCLEAR 
+LEUKOCYTES. 
+      1+    (<1 per 1000X FIELD):   GRAM NEGATIVE ROD(S). 
+      This is a concentrated smear made by cytospin method, 
+please refer to
+      hematology for a quantitative white blood cell count, if 
+applicable. 
+      Reported to and read back by ___ ___ 15:06. 
+
+   FLUID CULTURE (Preliminary): pending, no growth to date       
+
+   ANAEROBIC CULTURE (Preliminary): pending, no growth to date
+
+IMAGING 
+=====================
+___ RUQ U/S:
+1. Cirrhotic liver with no evidence of portal vein thrombosis. 
+2. Small-to-moderate amount of ascites. 
+
+___ ___ DIAGNOSTIC PARACENTESIS:
+1. Technically successful ultrasound guided diagnostic 
+paracentesis. 
+2. 20 cc of fluid were removed and sent for requested analysis. 
+
+ 
+Brief Hospital Course:
+PATIENT SUMMARY
+============== 
+Ms. ___ is a ___ woman w/ Child's B decompensated EtOH 
+cirrhosis (MELD-Na 15) w/ ascites necessitating recurrent 
+paracentesis (last ___, admitted to ___ on ___ for further 
+evaluation and management of urinary symptoms, confusion 
+concerning for hepatic encephalopathy and leaking ascites from 
+paracentesis site. With regards to the urinary symptoms, she was 
+found to have a UTI, and was started on antibiotics with 
+improvement, with plan for completion of 7-day course of 
+ciprofloxacin. With regards to the confusion concerning for 
+hepatic encephalopathy, this was assessed and felt most likely 
+to be precipitated by the urinary infection. Her mental status 
+cleared with initiation of lactulose/rifaximin, and she was 
+discharged with plan for continued lactulose therapy to reduce 
+the chance of future episodes of hepatic encephalopathy. With 
+regards to the paracentesis site, it was no longer leaking upon 
+arrival to the floor. It was monitored closely and her abdomen 
+was assessed by ___ for tappable pocket given concern for 
+possible SBP, with small pocket of straw-colored fluid obtained. 
+The fluid analyses showed evidence of portal HTN (SAAG 2.5), low 
+total protein (0.9), and negative neutrophil criteria for SBP 
+(PMNs 235), without any culture growth to date at the time of 
+discharge.
+
+ACTIVE ISSUES: 
+============== 
+#Decompensated EtOH cirrhosis c/b volume refractory ascites 
+#Concern for spontaneous bacterial peritonitis 
+The patient has a history of refractory ascites secondary to her 
+cirrhosis which has historically required frequent LVP (~5L, 
+___. When the patient reported to her outpatient 
+hepatology office following her most recent paracentesis (___), 
+she reported ongoing leakage of yellow fluid from her 
+paracentesis site necessitating ___ dressing changes/day, 
+without any ascites reaccumulation. Per patient, this has 
+happened once before with a prior paracentesis and self-resolved 
+after ___ days, nonetheless, her outpatient hepatologist Dr. 
+___ was concerned that she might have an evolving complication 
+at the site of the paracentesis and sent her to the emergency 
+room for further evaluation. By the time the patient arrived at 
+the ___ ED on ___, the drainage from the paracentesis site 
+had dramatically decreased; and by the time she reached the 
+floor on the morning of ___, the drainage had entirely stopped, 
+with only scant yellow drainage appreciable on the gauze 
+padding. Despite the cessation in drainage and quiescent 
+appearance of paracentesis site w/o erythema or induration or 
+purulence, given the potential for clinically silent SBP she 
+underwent ___ assessment for tappable pocket, during which 20 mL 
+of straw-colored fluid were obtained. The fluid analyses showed 
+evidence of portal HTN (SAAG 2.5), low total protein (0.9), and 
+negative neutrophil criteria for SBP (PMNs 235), negative gram 
+stain, without any culture growth to date at the time of 
+discharge, and thus low concern for SBP at this point.
+
+#UTI:
+The patient's UA on admission showed nitrites and rare bacteria, 
+and subsequently grew out pan-sensitive E-coli. Despite absence 
+of urinary symptoms (dysuria, hematuria, suprapubic discomfort, 
+flank tenderness), given altered mental status and laboratory 
+findings was treated for presumed UTI, initially with CTX (___) 
+with subsequent transfer to ciprofloxacin 500 mg BID with plan 
+to complete seven day course. 
+
+___: 
+The patient was noted to have a Cr bump to 1.3 from admission 
+(up from baseline 1, has been as high as 1.7 in past). She has 
+known b/l renal cysts demonstrated on US imaging as recently as 
+___. Her change in Cr this admission was felt to be most 
+likely pre-renal in the setting of volume depletion from the 
+UTI. She did not meet criteria for further evaluation for HRS, 
+given no evidence of ascites, and Cr <1.5. Her Cr remained 
+stable at 1.2-1.3 during the admission; she was discharged with 
+close outpatient hepatology follow-up. 
+
+#Hepatic Encephalopathy: 
+Prior to this admission, the patient had no history of hepatic 
+encephalopathy and reported regular BM ___ without 
+lactulose. However, on days preceding this admission she became 
+more forgetful, and was noted to have b/l asterixis on admission 
+exam and to have confusion about day of the week, concerning for 
+first-episode of hepatic encephalopathy, likely triggered by her 
+urinary tract infection. She was evaluated with US and lab w/u 
+for concomitant clot or bleed trigger, and this work-up was 
+negative. She was treated with lactulose/rifaximin and her 
+mental status cleared, with concomitant improvement in her 
+asterixis. She was discharged on maintenance lactulose taken as 
+needed with titration for goal ___ BMs/day, with plan for close 
+hepatology follow-up. 
+
+#Screening/Maintenance 
+The patient's status with regards to screening and surveillance 
+was assessed as a component of routine inpatient cirrhosis care 
+to ensure ongoing optimization. With regards to vaccination, she 
+was noted to have had both pneumococcal vaccines (completed 
+___ influenza this year (___), HAV vaccination 
+(___), and HBV immunity by serologies (___), with the 
+majority of this information documented in the ___ 
+system. With regards to malignancy screenings, her last ___ 
+screening was ___, and showed coarsened hepatic echotexture 
+with nodular capsular contour, and no masses concerning for ___. 
+With regards to behaviors mediating her cirrhosis, she reported 
+no current alcohol use, with last drink ___ months ago. 
+
+#GERD:
+- The patient reported she had not been taking the omeprazole on 
+her PAML recently due to issues with insurance coverage of 
+omeprazole. She experienced some GERD symptoms during the 
+admission, predominantly burning in chest, w/o frank sense of 
+acid refluxing back to her throat or other symptoms, which she 
+associated temporally with the initiation of the 
+lactulose/rifaximin. She was treated symptomatically with 
+calcium carbonate for these symptoms and improved; we recommend 
+that she follow up with her primary care provider about 
+alternate GERD medication if her symptoms continue to be 
+bothersome, as detailed in transitional issues. 
+
+CHRONIC ISSUES 
+============== 
+#HLD: 
+- The patient's home simvastatin was continued during the 
+admission without issue. 
+
+TRANSITIONAL ISSUES 
+============== 
+-NEW MEDICATIONS: The patient was started on one new long term 
+medication this admission, lactulose 30 mL PO/NG TID with goal 
+to titrate to ___ daily. She was also discharged on a seven 
+day course of ciprofloxacin, which she is due to complete on 
+___.
+
+-PRIMARY CARE: 
+[] Follow-up on the patient's Cr at the next scheduled visit, as 
+this remained mildly elevated at 1.2 ___ 1.0) at the time of 
+discharge. She was discharged on her home diuretic regimen.
+[] We recommend further discussion of alternate medications for 
+GERD management that might be covered by the patient's insurance 
+at the next routine primary care appointment if the patient is 
+continuing to report significant and ongoing GERD symptoms. 
+[] We also recommend follow-up regarding to the patient's 
+urinary symptoms, to ensure resolution after completion of the 
+antibiotic course. 
+
+-HEPATOLOGY: 
+[] We recommend follow-up on the final peritoneal fluid 
+cultures, which were pending at the time of discharge.
+[] Follow up ascites and need for repeat paracentesis and need 
+for long-term lactulose therapy.
+
+ 
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Simvastatin 20 mg PO QPM 
+2. Spironolactone 50 mg PO DAILY 
+3. Furosemide 20 mg PO DAILY 
+
+ 
+Discharge Medications:
+1.  Ciprofloxacin HCl 500 mg PO Q12H Urinary tract infection 
+Duration: 10 Doses 
+RX *ciprofloxacin HCl 500 mg 1 tablet(s) by mouth twice a day 
+Disp #*10 Tablet Refills:*0 
+2.  Lactulose 30 mL PO TID 
+Take as needed once daily with goal of having ___ bowel 
+movements a day.  
+RX *lactulose 10 gram/15 mL 30 mL by mouth three times a day 
+Disp #*___ Milliliter Milliliter Refills:*0 
+3.  Furosemide 20 mg PO DAILY  
+4.  Simvastatin 20 mg PO QPM  
+5.  Spironolactone 50 mg PO DAILY  
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+Primary diagnosis: 
+-UTI
+-Hepatic encephalopathy 
+-Leakage from paracentesis site 
+Secondary diagnosis: 
+-EtOH Cirrhosis 
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+ 
+Discharge Instructions:
+Dear Ms. ___,  
+
+It was a pleasure taking part in your care here at ___!  
+
+Why was I admitted to the hospital?  
+You were admitted for further evaluation of confusion and fluid 
+that was continuing to leak from your paracentesis site (the 
+site where your outpatient providers had used a needle to take 
+5L of fluid out of your belly on ___. 
+
+What was done for me while I was in the hospital?  
+-We treated you with medications called LACTULOSE and RIFAXIMIN 
+to help you remove the toxins which might have been contributing 
+your confusion, and you improved with this treatment. 
+-We found on laboratory testing of your urine that you had a 
+urinary tract infection, which also could have contributed to 
+your confusion. We treated you with antibiotics for this 
+infection. 
+-We evaluated your paracentesis site to further evaluate why it 
+had been leaking. Fortunately, by the time you were brought up 
+to the ___ hospital floors, the site was not leaking 
+anymore, so we watched the site closely but did not need to do 
+any further treatment. 
+-We used special imaging techniques to look for pockets of fluid 
+in your belly, we found a small pocket of fluid which was 
+sampled. The sample did not show any signs of bacteria growing 
+at the time of your discharge. 
+
+What should I do when I leave the hospital?  
+- You should follow-up with your outpatient providers as 
+scheduled. 
+- You should take your medications as prescribed for the 
+duration of time specified on the prescription, including the 
+new antibiotic medication to treat your urinary tract infection 
+(CIPROFLOXACIN), as well as the new medication to help you avoid 
+further episodes of confusion by removing out more of the 
+contributing toxins (LACTULOSE)
+- You should watch for new/or worsening symptoms, especially 
+those listed below in the section entitled "Danger Signs". If 
+you do not feel like you are getting better or have any other 
+concerns, please call your doctor to discuss or return to the 
+emergency room.  
+
+Sincerely,  
+
+Your ___ Care Team  
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Female
+- **Service:** Medicine
+- **Attending:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Leaking paracentesis site
+- Confusion
+
+**Major Procedures:**
+- Diagnostic paracentesis
+
+**History of Present Illness:**
+- [Redacted] is a [Redacted]-year-old woman with alcoholic cirrhosis decompensated by ascites, presenting with confusion and leaking ascites from a prior paracentesis site. She had a paracentesis on [Redacted] and has had draining at the site since. No abdominal pain or history of SBP. Increased forgetfulness and confusion noted. No fever, nausea, vomiting, or other significant symptoms. Last alcohol intake was [Redacted].
+
+**Emergency Department Course:**
+- Vital signs: T 98.7, HR 106, BP 102/59, RR 18, O2 98% RA
+- Exam: No significant findings except for asterixis.
+- Labs: Cr 1.3, BUN 31, Bicarbonate 18, Tbili 1.6, Hb 8.6, PLT 79, INR 1.5
+- Treatment: Lactulose 30mL
+- Consults: Hepatology
+
+**Hospital Course:**
+- **Decompensated EtOH Cirrhosis:** Managed with lactulose and rifaximin for hepatic encephalopathy. No evidence of SBP from paracentesis fluid analysis.
+- **UTI:** Treated with ciprofloxacin for E. coli infection.
+- **Renal Function:** Monitored for Cr levels, stable at 1.2-1.3.
+- **Hepatic Encephalopathy:** Improved with lactulose/rifaximin. Discharged on maintenance lactulose.
+- **GERD:** Managed symptomatically with calcium carbonate.
+
+**Discharge Condition:**
+- Mental Status: Clear and coherent
+- Level of Consciousness: Alert and interactive
+- Activity Status: Ambulatory - Independent
+
+**Discharge Medications:**
+1. Ciprofloxacin 500 mg PO Q12H (10 doses)
+2. Lactulose 30 mL PO TID
+3. Furosemide 20 mg PO DAILY
+4. Simvastatin 20 mg PO QPM
+5. Spironolactone 50 mg PO DAILY
+
+**Discharge Instructions:**
+- Follow-up with outpatient providers as scheduled.
+- Take medications as prescribed.
+- Watch for new or worsening symptoms, especially confusion or signs of infection.
+
+**Follow-up:**
+- Primary care for renal function and GERD management.
+- Hepatology for ascites management and follow-up on peritoneal fluid cultures.
+
+**Discharge Diagnosis:**
+- Primary: UTI, Hepatic encephalopathy, Leakage from paracentesis site
+- Secondary: EtOH Cirrhosis
+
+**Discharge Disposition:**
+- Home
+
+**Sincerely,**
+- Your [Redacted] Care Team

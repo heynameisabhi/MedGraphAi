@@ -1,0 +1,502 @@
+Patient ID: 135
+
+Clinical History & Examination:
+Name:  ___                  Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: MEDICINE
+ 
+Allergies: 
+No Known Allergies / Adverse Drug Reactions
+ 
+Attending: ___.
+ 
+Chief Complaint:
+s/p fall
+ 
+Major Surgical or Invasive Procedure:
+None
+
+ 
+History of Present Illness:
+___ h/o HTN, dementia, anemia, gait instability, hypothyroidism, 
+c/o fall today. She notes that last week she fell in the 
+bathroom after slipping on her rug, but today she remembers 
+taking a shower and the next thing she remembers is waking up on 
+the floor of her bathroom naked. She had head pain after that 
+but denies any subsequent or recent CP, SOB, palpitations, 
+lightheadedness, fever, cough, rash, dysuria or other symptoms. 
+After the fall she got up and resumed her usual daily activities 
+but noticed a bump on the back of her head so called EMS.  
+.  
+In the ED, initial vs were: 97.8 76 153/73 16 97% RA. Labs 
+notable for WBC count of 15 with 4 bands. CK mildly elevated at 
+865, normal creatinine, troponin negative. U/A negative. CXR ok. 
+CT head showed acute left cerebral subdural hematoma with NO 
+midline shift. C-spine without fracture. Neuro exam without any 
+focal deficits. Neurosurgery was consulted and recommended CT 
+head in the early AM to re-eval the bleed but no need to start 
+an ___ follow along. VS:  
+.  
+On the floor, patient reports that she has chronic hip pain from 
+osteoarthritis that is not any worse than usual, but denies 
+vision change, loss of sensation, muscular weakness, increased 
+confusion, difficulty speaking, or headache.  
+.  
+Review of systems:  
+(+) Per HPI  
+(-) Denies fever, night sweats, recent weight loss or gain. 
+Denies sinus tenderness, rhinorrhea or congestion. Denied cough, 
+shortness of breath. Denied chest pain or tightness, 
+palpitations. Denied nausea, vomiting, diarrhea, constipation or 
+abdominal pain. No recent change in bowel or bladder habits. No 
+dysuria.  
+
+ 
+Past Medical History:
+HTN,  
+Dementia ___ SLUMS,  
+anemia,  
+Vitamin b12 deficiency,  
+high cholesterol,  
+gait abnormality,  
+urge ncontinence,  
+hypothyroidism,  
+osteoarthritis of the bilateral hips, s/p steroid injection in 
+___  
+Mild thrombocytopenia and anemia with occasional increased 
+monocyte percentage followed by Heme/ONC and felt to be early 
+MDS vs. normal variant, JAK2 negative  
+
+ 
+Social History:
+___
+Family History:
+Father had a heart attack and several of his  
+family members had diabetes. Brother had stomach cancer and  
+brother had colon cancer.  
+
+ 
+Physical Exam:
+Vitals: T: BP:170/83 P:100 R: 18 O2: 96% on RA  
+General: Alert, oriented, no acute distress  
+HEENT: Sclera anicteric, MMM, oropharynx clear, PERRL, EOMI  
+Neck: supple, JVP not elevated, no LAD  
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, 
+ronchi  
+CV: Regular rate and rhythm, normal S1 + S2, no murmurs, rubs, 
+gallops  
+Abdomen: soft, non-tender, non-distended, bowel sounds present, 
+no rebound tenderness or guarding, no organomegaly  
+Ext: Warm, well perfused, 2+ pulses, no clubbing, cyanosis or 
+edema  
+Neuro: A&O x3, CN ___ intact. Strength and sensation intact 
+bilaterally and symmetric. Finger to nose intact. Gait deferred. 
+
+ 
+Pertinent Results:
+___ 04:45PM BLOOD WBC-15.6*# RBC-3.88* Hgb-12.2 Hct-35.9* 
+MCV-93 MCH-31.4 MCHC-33.9 RDW-13.4 Plt ___
+___ 07:02AM BLOOD WBC-6.7# RBC-3.34* Hgb-10.6* Hct-29.8* 
+MCV-89 MCH-31.6 MCHC-35.5* RDW-13.6 Plt ___
+___ 04:45PM BLOOD Neuts-80* Bands-4 Lymphs-5* Monos-8 Eos-1 
+Baso-0 Atyps-2* ___ Myelos-0
+.
+___ 04:45PM BLOOD Hypochr-NORMAL Anisocy-OCCASIONAL 
+Poiklo-NORMAL Macrocy-NORMAL Microcy-NORMAL Polychr-NORMAL
+.
+___ 07:53PM BLOOD ___ PTT-25.9 ___
+___ 04:45PM BLOOD Glucose-167* UreaN-40* Creat-1.1 Na-133 
+K-4.7 Cl-100 HCO3-23 AnGap-15
+___ 07:02AM BLOOD Glucose-104* UreaN-26* Creat-0.9 Na-136 
+K-4.5 Cl-105 HCO3-25 AnGap-11
+.
+___ 04:45PM BLOOD CK(CPK)-865*
+___ 11:10PM BLOOD CK(CPK)-611*
+___ 07:02AM BLOOD CK(CPK)-429*
+___ 04:45PM BLOOD cTropnT-0.02*
+___ 11:10PM BLOOD cTropnT-0.03*
+___ 07:02AM BLOOD CK-MB-13* MB Indx-3.0 cTropnT-0.02*
+.
+___ 04:45PM BLOOD Calcium-10.0 Phos-3.9 Mg-1.9
+___ 07:02AM BLOOD Calcium-8.8 Phos-3.1 Mg-1.9 Cholest-155
+.
+___ 07:02AM BLOOD VitB12-1156*
+___ 07:02AM BLOOD Triglyc-76 HDL-65 CHOL/HD-2.4 LDLcalc-75
+___ 07:02AM BLOOD TSH-1.4
+.
+___ 06:00PM URINE Color-Yellow Appear-Clear Sp ___
+___ 06:00PM URINE Blood-MOD Nitrite-NEG Protein-25 
+Glucose-NEG Ketone-NEG Bilirub-NEG Urobiln-NEG pH-5.0 Leuks-NEG
+___ 06:00PM URINE ___ Bacteri-NONE Yeast-NONE 
+___
+
+___ 6:00 pm URINE     Site: CLEAN CATCH  **FINAL REPORT 
+___
+URINE CULTURE (Final ___: MIXED BACTERIAL FLORA ( >= 3 
+COLONY TYPES), CONSISTENT WITH SKIN AND/OR GENITAL 
+CONTAMINATION. 
+
+CT C-spine    
+FINDINGS: There is no acute cervical fracture or malalignment. 
+The vertebral body heights are well preserved. The prevertebral 
+soft tissues are unremarkable. Thickening fo the transverse 
+ligament noted. Multilevel 
+degenerative changes are moderate with tiny posterior 
+osteophytes but without significant narrowing of the spinal 
+canal. The visualized lung apices are unremarkable. Tiny mucosal 
+thickening is noted at the right maxillary sinus. The remaining 
+visualized paranasal sinuses and mastoid air cells are clear.    
+
+IMPRESSION: No acute cervical fracture or malalignment. 
+
+CT head ___  Preliminary Report 
+TECHNIQUE: Non-contrast MDCT images were acquired through the 
+head.  
+Multiplanar reformatted images were obtained for evaluation. 
+FINDINGS: There is a predominantly hyperdense extra-axial 
+crescentic 
+collection along the left cerebral convexity, with maximum 
+thickness of 9 mm (image 2:14), with a small hypodense component 
+alno noted. Findings are 
+compatible with acute on chronic subdural hematoma. Effacement 
+of the 
+adjacent sulci is mild, and there is no shift of midline 
+structures. The 
+ventricles remain symmetric in configuration. Mild 
+periventricular white 
+matter hypodensities are compatible with mild chronic 
+microvascular ischemic disease. The gray-white matter 
+differentiation is grossly preserved. There is no acute 
+fracture. The visualized paranasal sinuses and mastoid air cells 
+are clear. A small subgaleal hematoma is noted in the left 
+occiput.  
+IMPRESSION: 
+1. Acute on chronic left cerebral subdural hematoma with maximum 
+thickness of 9 mm. 
+2. Small subgaleal hematoma in the left occiput. 
+
+CT head repeat ___  Final Report 
+INDICATION: ___ woman status post fall with subdural 
+hematoma, repeat CT to assess interval change.   
+COMPARISON: CT head without contrast, ___.   
+TECHNIQUE: MDCT images were acquired through the head without 
+intravenous 
+contrast. Saggital and coronal reformats were generated and 
+reviewed. 
+FINDINGS: Again seen is a heterogeneously hypodense left 
+subdural collection extending along the entire left cerebral 
+convexity, maximally measuring 9 mm in breadth (2:18), unchanged 
+since the prior study. There is interval redistribution of the 
+hyperdense hematoma, with a fluid-fluid level now present. There 
+is mild effacement of the left cerebral hemispheric sulci, 
+without significant shift of midline structures. There is mild 
+compression of the left lateral ventricle, predominantly the 
+left temporal horn, unchanged since the prior study. The 
+gray-white matter differentiation is preserved. No 
+intraparenchymal or intraventricular hemorrhage is detected. A 
+small left occipital scalp contusion (2:12) is unchanged. No 
+acute bony injury is identified. The mastoid air cells, external 
+auditory canals, and imaged paranasal sinuses are clear. 
+  
+IMPRESSION:   
+1. Acute-on-chronic subdural hematoma surrounding the entire 
+left cerebral 
+convexity, is unchanged in size since prior study. 
+2. Mild mass effect on the adjacent sulci persists, without 
+significant shift of midline structures.  
+3. A small left occipital subgaleal hematoma, which is stable. 
+
+Chest xray   Final Report 
+HISTORY: ___ woman status post fall. Assess for acute 
+process. 
+COMPARISON: None.   
+SINGLE SUPINE CHEST RADIOGRAPH: There is increased opacity 
+projecting over 
+the left lower lung which most likely represent calcified 
+costochondral 
+cartilages. There is no definite airspace consolidation. No 
+pneumothorax or pleural effusion is noted. The cardiomediastinal 
+silhouette is top normal. The hilar contours and pulmonary 
+vasculature are unremarkable. Moderate degenerative changes are 
+noted in the thoracolumbar spine, with multiple clips in the 
+right upper quadrant.   
+IMPRESSION: No acute cardiopulmonary process. 
+
+ 
+Brief Hospital Course:
+This is an ___ year old female s/p fall with subdural hematoma.  
+.  
+# Subdural Hematoma: Pt had no focal neurologic findings on exam 
+and was observed to be stable on serial exams. ___ diagnosed on 
+admission head CT and followed on repeat study which showed 
+stable findings. Neurosurgery signed off with no indication for 
+acute intervention. Aspirin therapy discontinued on admission 
+with plan to continue to hold any anticoagulation or 
+antiplatelet therapy pending a one month follow up with 
+neurosurgery. Acute mental status change would prompt need for 
+urgent re-evaluation by neurosurgery team and reimaging to 
+assess interval change of subdural hematoma. Currently pt is 
+AOx3, normal neurological exam, and at baseline MS. 
+*Systolic blood pressure goals 140-160s in setting of recent 
+head bleed.
+*Continue holding all antiplatelet agents, aspirin, or 
+anticoagulation therapies.   
+.  
+# s/p fall: Unclear why patient fell as no clear preceding 
+symptoms and no post-ictal symptoms but clear LOC. DDX includes 
+arrhythmia, vaso-vagal episode after getting out of hot shower 
+into cold bathroom, decreased cerebral perfusion from 
+hypotension due to medications or valvular issue, or possibly 
+just a mechanical fall. Patient does not have memory of the 
+event. Cardiac event unlikely as no chest pain. Only new 
+medication is celebrex (initiated 10 days ago) - rarely 
+associated w CNS symptoms and instability. Pt noted to be 
+orthostatic on admission and after 1 liter IVF hydration her 
+orthostasis resolved. No abnormalities noted on telemetry. 
+Cardiac enzymes flat and did not indicated ACS. Creatinine 
+kinase elevated on admission and downtrended likely ___ down 
+status and fall. Physical therapy evaluated pt and recommended 
+short stay at rehab to regain full baseline function s/p 
+hospitalization. TSH and B12 levels wnl.  
+*Given significant orthostatic hypotension, now resolved, would 
+check BPs in standing position. 
+.  
+# Leukocytosis: Resolved. Felt to be ___ fall, as no infectious 
+symtptoms. U/A negative with negative culture. CXR without PNA. 
+Patient may also have an underlying MDS per ___ records 
+however leukocytosis resolved after HD1. 
+.  
+# Elevated CK: Likely ___ fall, time spent down. Cardiac enzymes 
+currently downtrending. 
+.  
+# Hypertension: In setting of subdural hematoma, systolic BP 
+goal 140-160 which was in goal on home lisinopril dose of 20mg 
+daily. Would follow closely and assure in proper range.
+*Holding all aspirin/antiplatelet/anticoagulation agents in the 
+setting of head bleed. To be cleared by neurosurgery at 1mo 
+followup.
+.  
+# Hyperlipidemia: Pt not on ___ statin despite diagnosis of 
+hyperlipidemia. Fasting lipids found to be wnl during stay. No 
+indication to start statin therapy.
+.  
+# Hypothyroidism: Continued on home levothyroxine. TSH wnl.
+.  
+# Osteoarthritis: Pt recently started on celebrex after steroid 
+injection 2 weeks ago. Rarely celebrex is associated with CNS 
+disturbances and could lead to fall. She does report dizziness 
+and eye discomfort that started with the intiation of this 
+medication. Celebrex discontinued with resolution of her 
+symptoms. She was continued on home vitamin D and calcium. She 
+was treated with lidocaine patches and high dose standing 
+tylenol. Also started low dose oxycodone 2.5mg Q8hours for her 
+arthritis pain in avoidance of NSAIDs or aspirin.
+*Plan to assess pain control once engaging in physical therapy 
+and uptitrate oxycodone frequency as needed.   
+.  
+#History of B12 deficiency: B12 level wnl. Continued on home PO 
+B12 supplement.
+.  
+# Prophylaxis: pneumoboots, no indication for ppi, bowel regimen 
+ 
+# Access: peripherals  
+# Code: Full-patient states she has never discussed this before 
+and would like to think about it. 
+# Communication: Patient and ___ (daughter) 
+___  
+
+ 
+Medications on Admission:
+Miralax  
+Caclium and D  
+Tylenol ___ mg 2 q 6  
+Levoxyl 75 mcg cdaily  
+Celebrex ___ mg BID  
+Lidoderm patch  
+Vitamin B6  
+Lisinopril 20 mg ddaily  
+Vitamin b12 250 mcg daily  
+Betoptic-s 0.25% as directed twice a day  
+Asa 81 mg daily (not recently taking)  
+
+ 
+Discharge Medications:
+1. docusate sodium 100 mg Capsule Sig: One (1) Capsule PO BID (2 
+times a day).  
+2. senna 8.6 mg Tablet Sig: One (1) Tablet PO HS (at bedtime).  
+3. polyethylene glycol 3350 17 gram/dose Powder Sig: One (1)  PO 
+DAILY (Daily) as needed for constipation.  
+4. lidocaine 5 %(700 mg/patch) Adhesive Patch, Medicated Sig: 
+One (1) Adhesive Patch, Medicated Topical DAILY (Daily).  
+5. multivitamin     Tablet Sig: One (1) Tablet PO DAILY (Daily). 
+ 
+6. calcium carbonate 200 mg (500 mg) Tablet, Chewable Sig: One 
+(1) Tablet, Chewable PO TID (3 times a day).  
+7. cholecalciferol (vitamin D3) 400 unit Tablet Sig: Two (2) 
+Tablet PO DAILY (Daily).  
+8. levothyroxine 75 mcg Tablet Sig: One (1) Tablet PO DAILY 
+(Daily): take this medication by itself on an empty stomach.  
+9. cyanocobalamin (vitamin B-12) 250 mcg Tablet Sig: One (1) 
+Tablet PO DAILY (Daily).  
+10. betaxolol 0.25 % Drops, Suspension Sig: One (1) Drop 
+Ophthalmic BID (2 times a day).  
+11. Tylenol Extra Strength 500 mg Tablet Sig: Two (2) Tablet PO 
+every six (6) hours: not to exceed 4 grams daily.  
+12. lisinopril 20 mg Tablet Sig: One (1) Tablet PO DAILY 
+(Daily): SBP goal 140-160 in setting of subdural hematoma.  
+13. oxycodone 5 mg Tablet Sig: one half Tablet PO Q8H (every 8 
+hours) as needed for arthritis pain.  
+14. bisacodyl 5 mg Tablet Sig: Two (2) Tablet PO DAILY (Daily) 
+as needed for constipation.  
+15. bisacodyl 10 mg Suppository Sig: One (1)  Rectal HS (at 
+bedtime) as needed for constipation.  
+
+ 
+Discharge Disposition:
+Extended Care
+ 
+Facility:
+___
+ 
+Discharge Diagnosis:
+Primary: subdural hematoma
+Secondary: orthostatic hypotension
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker 
+or cane).
+
+ 
+Discharge Instructions:
+You were admitted to the hospital after falling at home. You hit 
+your head and on imaging with a CT scan it shows that you have a 
+large bruise called a subdural hematoma. It is not increasing in 
+size and will likely resolve without any additional 
+intervention. You will need to follow up with neurosurgery after 
+discharge (Dr. ___ in 1 month with a repeat CT scan of your 
+head to assess any interval changes in the bruise.
+You will need to avoid taking aspirin or other blood thinner 
+until you see Dr. ___.
+.
+Due to the nature of the hematoma in your brain, it is important 
+to keep your blood pressure in the range of 140s-160s.
+.
+The following changes were made to your medications:
+STOPPED Aspirin, this medication will need to be held until you 
+see Dr. ___ Celebrex, this medication may have been causing your 
+dizziness and eye discomfort
+STARTED Tylenol (acetaminophen) for your arthritis pain
+STARTED Oxycodone 2.5mg every 8 hours for your arthritis pain, 
+the rehab center should increase this is your pain is not 
+controlled. 
+STARTED Dulcolax, suppositories that need to be used while you 
+are using the oxycodone. 
+CONTINUE miralax, senna, docusate. These are your regular bowel 
+medications.
+CONTINUE other home medications including: levothyroxine, 
+lisinopril, vitamins, and eye drops.
+.
+Please follow up with your doctors as listed below.
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Female
+- **Service:** Medicine
+- **Attending:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Chief Complaint:**
+- Status post fall
+
+**History of Present Illness:**
+- Patient with history of hypertension, dementia, anemia, gait instability, and hypothyroidism fell at home. She experienced head pain but no other significant symptoms. Initial evaluation revealed a subdural hematoma without midline shift.
+
+**Major Surgical or Invasive Procedure:**
+- None
+
+**Physical Exam:**
+- Vitals: BP 170/83, P 100, R 18, O2 96% on RA
+- General: Alert, oriented, no acute distress
+- HEENT: Clear, PERRL, EOMI
+- Lungs: Clear bilaterally
+- CV: Regular rate and rhythm
+- Abdomen: Soft, non-tender
+- Extremities: No edema, 2+ pulses
+- Neuro: A&O x3, no focal deficits
+
+**Pertinent Results:**
+- Labs: Elevated WBC, CK, and glucose initially; downtrended over time
+- Imaging: CT head showed acute on chronic subdural hematoma, stable on repeat imaging. No acute cervical fracture on CT C-spine. Chest X-ray unremarkable.
+
+**Hospital Course:**
+1. **Subdural Hematoma:**
+   - Stable on serial exams and imaging. No acute intervention needed. Aspirin discontinued. Follow-up with neurosurgery in one month.
+2. **s/p Fall:**
+   - Orthostatic hypotension resolved with hydration. No cardiac event noted. Physical therapy recommended short stay at rehab.
+3. **Leukocytosis:**
+   - Resolved, likely due to fall.
+4. **Elevated CK:**
+   - Likely due to fall and time spent down.
+5. **Hypertension:**
+   - Managed with home lisinopril. BP goal 140-160.
+6. **Hyperlipidemia:**
+   - No statin therapy indicated.
+7. **Hypothyroidism:**
+   - Continued on home levothyroxine.
+8. **Osteoarthritis:**
+   - Celebrex discontinued due to possible side effects. Managed with Tylenol, lidocaine patches, and low-dose oxycodone.
+9. **B12 Deficiency:**
+   - Continued on home supplement.
+
+**Discharge Medications:**
+1. Docusate sodium 100 mg PO BID
+2. Senna 8.6 mg PO HS
+3. Polyethylene glycol 3350 17g PO daily as needed
+4. Lidocaine 5% patch daily
+5. Multivitamin PO daily
+6. Calcium carbonate 200 mg PO TID
+7. Cholecalciferol 400 units PO daily
+8. Levothyroxine 75 mcg PO daily
+9. Cyanocobalamin 250 mcg PO daily
+10. Betaxolol 0.25% drops BID
+11. Tylenol Extra Strength 500 mg PO every 6 hours
+12. Lisinopril 20 mg PO daily
+13. Oxycodone 2.5 mg PO every 8 hours as needed
+14. Bisacodyl 5 mg PO daily as needed
+15. Bisacodyl 10 mg suppository rectal HS as needed
+
+**Discharge Disposition:**
+- Extended Care Facility
+
+**Discharge Diagnosis:**
+- Primary: Subdural hematoma
+- Secondary: Orthostatic hypotension
+
+**Discharge Condition:**
+- Mental Status: Clear and coherent
+- Level of Consciousness: Alert and interactive
+- Activity Status: Ambulatory with assistance
+
+**Discharge Instructions:**
+- Follow up with neurosurgery in one month with a repeat CT scan.
+- Avoid aspirin or blood thinners until cleared by neurosurgery.
+- Maintain blood pressure in the range of 140-160.
+- Medication changes: Stopped aspirin and Celebrex; started Tylenol and oxycodone for pain; continued bowel regimen and other home medications.
+
+**Follow-up Instructions:**
+- [Redacted]

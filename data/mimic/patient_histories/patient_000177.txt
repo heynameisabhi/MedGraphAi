@@ -1,0 +1,451 @@
+Patient ID: 177
+
+Clinical History & Examination:
+Name:  ___                       Unit No:   ___
+ 
+Admission Date:  ___              Discharge Date:   ___
+ 
+Date of Birth:  ___             Sex:   F
+ 
+Service: MEDICINE
+ 
+Allergies: 
+Lactose
+ 
+Attending: ___.
+ 
+Chief Complaint:
+pneumonia
+ 
+Major Surgical or Invasive Procedure:
+none
+
+ 
+History of Present Illness:
+Pt is a ___ y.o female with h.o thyroid cancer s/p thyroidectomy 
+on chemo, esophageal stricture, recurrent aspiration PNA, IBS 
+who presented to primary care clinic today with reports of "not 
+feeling well". Pt states that this sensation has developed and 
+overall worsened since ___ when she returned from a long 
+___ vacation. She reports feeling weak, tired, and having 
+signficant esophageal tightening/difficulty swallowing. She 
+presented to GI suite today to have a planned esophageal 
+dilation and reported that she did not feel well enough to 
+undergo anesthesia and was then sent to PCP for urgent 
+appointment. There, she reported that she lowered herself to the 
+ground last night in the bathroom. Denied LOC, presyncopal 
+symptoms, and stating that her "legs gave out" and she could not 
+get up from the ground due to "weakness". She has felt week 
+(generalized) since and that her husband has to transport her. 
+Last night she felt "cold" and developed a signficant cough. She 
+reports that she has a chronic cough productive of clear sputum 
+and sore throat. She reports SOB with excessive talking and 
+exertion that has been present for some time. She reports 
+feeling fatigued over the last few days as she has not slept 
+well per her report due to not being able to swallow her 
+lorazepam. It has been getting stuck and coming back up. She 
+reports a chronic inability to tolerate PO as she has no desire 
+to eat and eating poses a significant challenge due to 
+stricture-coughing with eating and food/medications returning 
+into her mouth.  Usually drinks 3 nutritional supplements daily 
+per her husband's request. Occasionally takes in pasta and 
+liquids, does not drink water often. As above, she report 
+chronic ST, worsened cough, chronic SOB, ___ dull abdominal 
+pain due to constipation x1 day, +nausea/dry heaves x1 day, 
++chronic b/l hand tingling, R.leg weakness after surgery.  
+Otherwise, denies fever, headache, dizziness, blurred vision, 
+CP, palpitations, vomiting, diarrhea, melena, brbpr, dysuria, 
+hematuria, joint pain, skin rash.
+.
+Currently, Pt reports that she feels very tired and weak.
+
+ 
+Past Medical History:
+Medullary thyroid Ca s/p thyroidectomy and XRT in ___ with 
+elevated calcitonin treated with monthly octreotide  
+Papillary thyroid Ca,  
+Esophageal strictures secondary to radiation s/p esophageal 
+balloon dilatations appx q1months,  
+PEG tube placement,  
+recurrent aspiration PNA,  
+heart murmur,  
+lactose intolerance,  
+IBS,  
+s/p TAH,  
+basal cell carcinoma face/arms,  
+varicose veins s/p stripping,  
+eye surgery for strabismus as a child,  
+osteopenia 
+Notable is a past medical history of radiation-associated
+cervical myelopathy as well as a foot drop, as documented in
+___ neurology note.
+Also notable, cxr ___ documented small residual pleural 
+effusion
+after last pneumonia.
+.
+PSH: thyroidectomy, hysterectomy
+ 
+Social History:
+___
+Family History:
+Her father had gastric cancer and died from this, mom had 
+leukemia and died from this brother had skin cancer, other 
+brother with DM, and daughter also had papillary thyroid cancer. 
+
+ 
+Physical Exam:
+GEN: very thin appearing, frail woman, NAD, can speak in full 
+sentences
+vitals: T 98.8, BP 136/71, HR 83, RR 18, sat 96% on ___
+clinic:Supine BP 124/78  HR 80
+Sitting Bp 130/64 HR 80
+Standing BP 104/60 HR 80
+HEENT: ncat eomi anicteric, dry MM
+neck: +tight skin and sequela of prior radiation therapy. Firm 
+tissues, no obvious LAD or JVP
+chest: b/l ae no w/c/r
+heart: s1s2 RR +systolic flow murmur, no r/g
+abd: +bs, soft, +mild diffuse tenderness to deep palp, ND, no 
+guarding or rebound
+back: non tender, no CVA tenderness
+ext: no c/c/e 2+pulses
+neuro: AAOx3, CN2-12 intact, motor ___ UE b/l, ___ ___ RLE, 4+/5 
+LLE, sensation equal and intact to LT, no tremor able to perform 
+heel shin testing
+psych: calm, cooperative
+ 
+Pertinent Results:
+.
+Radiology ___: CXR
+IMPRESSION: 
+1. Right upper lobe opacity with multifocal right lower and 
+middle lobe 
+opacities. In this clinical setting, this would be most 
+concerning for 
+multifocal pneumonia. However, given the patient's history of 
+malignancy, 
+repeat imaging after appropriate therapy should be performed to 
+exclude 
+metastatic disease. 
+.
+___ CXR:
+IMPRESSION:  
+1. Multifocal pneumonia, most prominent in right upper lung. 
+Recommend 
+repeat imaging after therapy to assess for resolution given 
+known malignancy. 
+2. Unchanged biapical scarring with traction bronchiectasis. 
+.
+EKG: NSR @ 87 na/ni, QIII, TWF AVL, appears similar to prior on 
+___.
+.
+___ SPUTUM GRAM STAIN-FINAL; RESPIRATORY 
+CULTURE-FINAL INPATIENT 
+___ SPUTUM GRAM STAIN-FINAL; RESPIRATORY 
+CULTURE-FINAL INPATIENT 
+___ URINE URINE CULTURE-FINAL {KLEBSIELLA 
+PNEUMONIAE} INPATIENT 
+___ BLOOD CULTURE Blood Culture, Routine-PENDING 
+INPATIENT 
+___ BLOOD CULTURE Blood Culture, Routine-PENDING 
+INPATIENT 
+___ URINE URINE CULTURE-FINAL {KLEBSIELLA 
+PNEUMONIAE} ___. 
+.
+___ 07:20AM BLOOD WBC-5.6 RBC-3.71* Hgb-11.1* Hct-33.0* 
+MCV-89 MCH-29.9 MCHC-33.6 RDW-13.3 Plt ___
+___ 07:10AM BLOOD WBC-8.5 RBC-3.40* Hgb-10.1* Hct-30.4* 
+MCV-90 MCH-29.8 MCHC-33.4 RDW-13.4 Plt ___
+___ 03:02PM BLOOD Hct-32.1*
+___ 07:15AM BLOOD WBC-12.1* RBC-3.54* Hgb-10.2* Hct-31.3* 
+MCV-88 MCH-28.7 MCHC-32.4 RDW-14.0 Plt ___
+___ 01:33PM BLOOD WBC-22.3*# RBC-4.50 Hgb-13.0 Hct-39.7 
+MCV-88 MCH-28.8 MCHC-32.6 RDW-13.9 Plt ___
+___ 01:33PM BLOOD Hypochr-NORMAL Anisocy-NORMAL 
+Poiklo-NORMAL Macrocy-NORMAL Microcy-NORMAL Polychr-NORMAL 
+Ovalocy-OCCASIONAL
+___ 07:20AM BLOOD Creat-0.5 Na-137 K-4.3 Cl-99
+___ 07:10AM BLOOD Glucose-150* UreaN-13 Creat-0.6 Na-138 
+K-4.1 Cl-105 HCO3-26 AnGap-11
+___ 07:15AM BLOOD Glucose-147* UreaN-27* Creat-0.7 Na-138 
+K-4.4 Cl-102 HCO3-28 AnGap-12
+___ 07:10PM BLOOD Na-137 K-4.4 Cl-98
+___ 01:33PM BLOOD Glucose-122*
+___ 01:33PM BLOOD UreaN-28* Creat-0.9 Na-140 K-5.8* Cl-98 
+HCO3-32 AnGap-16
+___ 07:15AM BLOOD CK(CPK)-54
+___ 01:33PM BLOOD ALT-18 AST-30 CK(CPK)-82 AlkPhos-81 
+TotBili-1.5
+___ 01:33PM BLOOD CK-MB-2 cTropnT-<0.01
+___ 01:33PM BLOOD TSH-0.91
+ 
+Brief Hospital Course:
+Pt is a ___ y.o female with h.o papillary and medullary thyroid 
+cancer s/p resection, radiation, on monthly octreotide, h.o 
+esophageal stricture and aspiration, HTN, who presented to PCP's 
+office with generalized weakness, cough, inability to tolerate 
+PO, found to have PNA on CXR, leukocytosis, and hyperkalemia.  
+.  
+#Acute community acquired+likely aspiration 
+pneumonia/leukocytosis-Pt with history of esophageal stricture 
+with frequent dilatation and reported history of inability to 
+tolerate recent PO and pills with known aspiration. In addition, 
+reported chills, new cough, DOE, found to have a leukocytosis 
+and CXR findings of multifocal R.lobe PNA that is likely c/w 
+infection but could be c/w metastasis given history of 
+malignancy (although clinically pt with PNA). Pt was given IV 
+levofloxacin and IV flagyl to cover for community acquired 
+organisms as well as anerobes. BCX, UCX, and sputum cultures 
+were sent. Sputum was contaminated x2. Pt was given guaifenesin 
+and nebulizers for therapy. Pt was placed on aspiration 
+precautions. Pt was on room air upon admission and then quickly 
+required 3.5-4L of oxygen. Pt remained on this requirement until 
+___ when she required 1.5L. Her leukocytosis improved and her 
+cough became very productive.  She will complete a course of PO 
+antibiotics as an outpatient.  ___ WILL REQUIRE REPEAT EITHER CXR 
+OR CT IMAGING AFTER TX COURSE FOR PNA TO EVALUATE FOR THE 
+POTENTIAL OF MALIGNANCY.
+.  
+#SOB/hypoxia-pt reports SOB is chronic, but worsened recently. 
+Likely due to PNA and recurrent aspiration as above. No CP or 
+suggestion of cardiac event. Pt presented on RA. Hypoxia 
+worsened overnight after IVF. NO signs of clinical CHF. Suspect 
+that PNA has blossomed on imaging after hydration. Pt was ___. 
+Hypoxia improved with treatment of PNA. Upon discharge, oxygen 
+requirement 1.5L via nasal cannula.
+.  
+#hyperkalemia-unclear etiology. Did not appear to be on any 
+medications that can lead to hyperkalemia. Resolved on repeat 
+labs and IVF. EKG did not show signs of hyperkalemia.
+.  
+#h.o radiation induced esophageal stricture-Pt reports 
+signficant symptoms currently. Reports q4wk dilatation and 
+currently due. Reports that the overall trend of 
+symptoms/complications of this condition has worsened and 
+despite tx she continues with aspiration/choking and feeling of 
+tightness in her throat. Reports that GI has told her that she 
+should heal from PNA prior to re-dilation.  Pt was given IV 
+fluids and allowed to eat what she felt she could tolerate. GI 
+has rescheduled her procedure to ___. If this pattern 
+continues and pt does not have relief from dilatations, pt can 
+discuss with her outpatient providers whether she would be a 
+candidate for and interested in tube feeds.  
+.  
+#h.o papillary and medullary thyroid cancer s/p resection, 
+radiation, on monthly octreotide. No known evidence of 
+metastasis. However, CXR raises concern given h/o cancer of 
+metastasis. Pt will need repeat imaging after tx for PNA to 
+evaluation for the possibility of metastasis. TSH was normal. 
+Continued levothyroxine. 
+.  
+#weakness/poor po intake/orthostatic hypotension-?fall. No 
+suggestion of syncopal event per pt history. Overall weakness is 
+likely due to poor po intake given stricture and poor appetite. 
+Pt reports that she drinks 3 cans of isosource daily, but does 
+not regularly drink fluids. This likely lead to orthostasis. Pt 
+was given IV fluids and treatment for PNA. Orthostasis resolved. 
+___ consult was considered, but pt as able to ambulate the halls 
+without difficulty.    
+.  
+#mild abdominal pain/constipation-LFTs are normal. Pt reports 
+pain is due to constipation. However, she initially declined any 
+bowel regimen. Resolved.  
+.  
+#social-Pt reports that overall she is "tired of all this". She 
+has no appetite or desire for food given the complications that 
+arise from eating. She does not want to be in the hospital. She 
+states that she continues to eat and pursue aggressive care 
+including maintaining full code status as that is what her 
+husband wants.  She however, wishes to defer having this 
+discussion as an outpatient with her PCP with her husband 
+present.
+.
+#insomnia-written for benzodiazepenes as an outpatient.  This 
+was continued on this hospitalization.
+.  
+Transitional Issues:
+1.  Will need to complete a course of antibiotics for a total of 
+7 days for multifocal pneumonia.
+2.  She will need to have repeat imaging of her chest, either 
+with chest x-ray or chest CT after her course of antibiotics to 
+assess for the resolution of her infiltrates and exclude any 
+possible malignant metastatic lesions.
+.
+
+ 
+Medications on Admission:
+levothyroxine 125mcg daily
+atenolol 25mg daily
+albuterol
+0.5mg lorazepam ___ QHS
+ca+D
+1000mg vit D
+motrin prn
+octreotide monthly
+ 
+Discharge Medications:
+1. atenolol 25 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).  
+2. salmeterol 50 mcg/dose Disk with Device Sig: One (1) Disk 
+with Device Inhalation Q12H (every 12 hours).  
+3. senna 8.6 mg Tablet Sig: One (1) Tablet PO BID (2 times a 
+day) as needed for c.  
+4. docusate sodium 100 mg Capsule Sig: One (1) Capsule PO BID (2 
+times a day).  
+5. levothyroxine 125 mcg Tablet Sig: One (1) Tablet PO DAILY 
+(Daily).  
+6. Ativan 0.5 mg Tablet Sig: ___ Tablets PO at bedtime as needed 
+for insomnia.  
+7. levofloxacin 750 mg Tablet Sig: One (1) Tablet PO once a day 
+for 4 days: till ___ (4 more days).
+Disp:*4 Tablet(s)* Refills:*0*
+8. Flagyl 500 mg Tablet Sig: One (1) Tablet PO every eight (8) 
+hours for 4 days: till ___ (4 more days).
+Disp:*12 Tablet(s)* Refills:*0*
+9. oxygen therapy
+supplemental oxygen continuous 2 liters 
+
+ 
+Discharge Disposition:
+Home
+ 
+Discharge Diagnosis:
+acute bacterial community acquired/aspiration pneumonia
+history of thyroid cancer
+at risk for malnutrition
+insomnia
+radiation induced esophageal stricture
+orthostatic hypotension
+
+ 
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+ 
+Discharge Instructions:
+You were admitted with reports of not feeling well. You were 
+found to have a pneumonia (in multiple areas of the lung) as 
+well as a urinary tract infection. For this, you were started on 
+IV antibiotic therapy and your symptoms improved. However, you 
+are still requiring oxygen (on ambulation your oxygen saturation 
+was only 86%) at the time of discharge and will be sent home 
+with oxygen.  You will need to complete a course of oral 
+antibiotics.  
+You reported great difficulty with eating and are due for your 
+next esophageal dilation. The GI physicians did not want to 
+perform this procedure in the setting of pneumonia. However, 
+this has been rescheduled to ___. 
+.
+Please be sure you do your best to maintain adequate nutrition 
+at home.
+.
+Medication changes:
+1.levoflox/flagyl till ___
+.
+Please take all of your medications as prescribed and follow up 
+with the appointments below.
+ 
+Followup Instructions:
+___
+
+Summary / Impression:
+**Discharge Summary**
+
+**Patient Information:**
+- **Name:** [Redacted]
+- **DOB:** [Redacted]
+- **Sex:** Female
+- **Service:** Medicine
+- **Attending:** [Redacted]
+- **Admission Date:** [Redacted]
+- **Discharge Date:** [Redacted]
+
+**Allergies:**
+- Lactose
+
+**Chief Complaint:**
+- Pneumonia
+
+**History of Present Illness:**
+- [Redacted] y.o female with history of thyroid cancer (s/p thyroidectomy, on chemo), esophageal stricture, recurrent aspiration pneumonia, and IBS. Presented with weakness, fatigue, esophageal tightening, difficulty swallowing, and significant cough. Noted chronic cough, SOB, poor PO intake, and recent fall due to weakness.
+
+**Past Medical History:**
+- Medullary and papillary thyroid cancer (s/p thyroidectomy, radiation)
+- Esophageal strictures (s/p balloon dilatations)
+- PEG tube placement
+- Recurrent aspiration pneumonia
+- Heart murmur
+- Lactose intolerance
+- IBS
+- Total abdominal hysterectomy
+- Basal cell carcinoma
+- Varicose veins (s/p stripping)
+- Eye surgery for strabismus
+- Osteopenia
+- Radiation-associated cervical myelopathy and foot drop
+
+**Physical Exam:**
+- Very thin, frail, NAD, can speak in full sentences
+- Vitals: T 98.8, BP 136/71, HR 83, RR 18, sat 96%
+- HEENT: Dry mucous membranes
+- Neck: Tight skin, firm tissues, no LAD or JVP
+- Chest: Clear breath sounds
+- Heart: Regular rhythm, systolic flow murmur
+- Abdomen: Mild diffuse tenderness, no guarding or rebound
+- Extremities: No edema, 2+ pulses
+- Neuro: AAOx3, intact cranial nerves, motor strength 4+/5 in LLE
+
+**Pertinent Results:**
+- CXR: Multifocal pneumonia, most prominent in right upper lung
+- EKG: NSR @ 87
+- Blood cultures: Pending
+- Urine culture: Klebsiella pneumoniae
+- Blood tests: Elevated WBC, hyperkalemia, anemia
+
+**Hospital Course:**
+- Treated for acute community-acquired and likely aspiration pneumonia with IV levofloxacin and flagyl. Improved on antibiotics, oxygen therapy, and supportive care.
+- SOB and hypoxia improved with pneumonia treatment.
+- Hyperkalemia resolved with IV fluids.
+- Esophageal stricture management deferred until post-pneumonia recovery.
+- Continued levothyroxine for thyroid cancer management.
+- Addressed weakness and orthostatic hypotension with IV fluids and nutrition.
+- Managed mild abdominal pain and constipation.
+- Discussed patient's fatigue and lack of appetite; deferred further discussion to outpatient setting.
+
+**Discharge Medications:**
+1. Atenolol 25 mg daily
+2. Salmeterol 50 mcg/dose Q12H
+3. Senna 8.6 mg BID as needed
+4. Docusate sodium 100 mg BID
+5. Levothyroxine 125 mcg daily
+6. Ativan 0.5 mg at bedtime as needed
+7. Levofloxacin 750 mg daily for 4 days
+8. Flagyl 500 mg every 8 hours for 4 days
+9. Supplemental oxygen 2 liters continuous
+
+**Discharge Disposition:**
+- Home
+
+**Discharge Diagnosis:**
+- Acute bacterial community-acquired/aspiration pneumonia
+- History of thyroid cancer
+- At risk for malnutrition
+- Insomnia
+- Radiation-induced esophageal stricture
+- Orthostatic hypotension
+
+**Discharge Condition:**
+- Mental Status: Clear and coherent
+- Level of Consciousness: Alert and interactive
+- Activity Status: Ambulatory - Independent
+
+**Discharge Instructions:**
+- Complete the course of oral antibiotics.
+- Maintain adequate nutrition.
+- Follow up with GI for esophageal dilation.
+- Continue prescribed medications.
+- Follow up with PCP and other specialists as scheduled.
+
+**Follow-up Instructions:**
+- [Redacted]
