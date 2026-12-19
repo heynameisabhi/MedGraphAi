@@ -39,7 +39,7 @@ class BioMistralClient:
         tuple : (raw_text: str, duration_seconds: float)
         """
         start_time = time.time()
-        models_to_try = [self.model_name, "biomistral", "hf.co/BioMistral/BioMistral-7B-GGUF:latest", "qwen2.5-coder:3b"]
+        models_to_try = [self.model_name, "hf.co/BioMistral/BioMistral-7B-GGUF:latest", "biomistral"]
 
         # Attempt dynamic discovery from Ollama tags if local server is active
         discovered_model = self._discover_ollama_model()
@@ -64,8 +64,9 @@ class BioMistralClient:
                     "options": {
                         "temperature": 0.3,
                         "top_p": 0.9,
+                        "repeat_penalty": 1.1,
                         "num_predict": 512,
-                        "num_ctx": 2048
+                        "num_ctx": 4096
                     }
                 }).encode("utf-8")
 
@@ -86,6 +87,7 @@ class BioMistralClient:
                         if res_text and len(res_text.strip()) > 30:
                             duration = time.time() - start_time
                             return res_text, duration
+                        last_error = f"Model '{model}' returned an empty or too-short response ({len(res_text.strip())} chars)"
             except urllib.error.URLError as err:
                 last_error = str(err)
                 # If connection refused or server not running, don't retry other model names

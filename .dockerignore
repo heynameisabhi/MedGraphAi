@@ -1,0 +1,32 @@
+# Python & virtualenvs
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+venv*/
+.venv/
+env/
+
+# Secrets
+.env
+.env.*
+
+# Git & IDE
+.git/
+.gitignore
+.vscode/
+.idea/
+
+# Frontend (deployed separately on Vercel)
+frontend/
+node_modules/
+package-lock.json
+
+# Data & local scripts not needed at API runtime
+data/
+datasets/
+csv/
+scripts/
+phase_mdFiles/
+*.md
+*.log

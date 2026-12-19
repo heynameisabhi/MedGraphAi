@@ -188,7 +188,7 @@ class NaiveRAGService:
             score = chunk.get("score", 0.0)
             text = chunk.get("text", "")
             parts.append(
-                f"[Context {i} — Patient {pid}, Chunk {cid}, Similarity {score:.2f}]\n{text}"
+                f"[Context {i} - Patient {pid}, Chunk {cid}, Similarity {score:.2f}]\n{text}"
             )
         return "\n\n".join(parts)
 
@@ -196,14 +196,14 @@ class NaiveRAGService:
     def _build_prompt(query: str, context: str) -> str:
         """Build the RAG prompt: system instruction + context + user query."""
         return (
-            "[INST] You are a medical AI assistant with access to real patient history records.\n\n"
+            "You are a medical AI assistant with access to real patient history records.\n\n"
             "Use the provided patient history records as context to inform your clinical assessment. "
             "Reference specific patient cases from the context when they are relevant. "
             "Do not invent patient information that is not present in the provided context.\n\n"
             "Patient History Context:\n"
-            "────────────────────────\n"
+            "---\n"
             f"{context}\n"
-            "────────────────────────\n\n"
+            "---\n\n"
             f"Patient Query:\n{query}\n\n"
             "Provide a thorough clinical assessment. Structure your response as follows:\n\n"
             "### SUMMARY\n"
@@ -214,8 +214,7 @@ class NaiveRAGService:
             "### RECOMMENDATIONS\n"
             "Suggest next steps for evaluation based on patterns observed in the patient history context.\n\n"
             "### DISCLAIMER\n"
-            "Include a standard medical disclaimer.\n"
-            "[/INST]"
+            "Include a standard medical disclaimer."
         )
 
 

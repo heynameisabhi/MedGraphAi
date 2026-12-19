@@ -65,6 +65,9 @@ yarn-error.log*
 .settings/
 .classpath
 
+# Local Hugging Face Space clone
+/huggingFace/
+
 # OS Generated Files
 .DS_Store
 .DS_Store?

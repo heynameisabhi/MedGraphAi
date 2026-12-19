@@ -64,7 +64,7 @@ class BioMistralService:
     def _build_prompt(query: str) -> str:
         """Build a symptom assessment prompt for direct BioMistral inference (no patient context)."""
         return (
-            "[INST] You are a medical AI assistant performing a preliminary clinical assessment.\n\n"
+            "You are a medical AI assistant performing a preliminary clinical assessment.\n\n"
             "The patient describes the following:\n"
             f"{query}\n\n"
             "Based ONLY on your medical knowledge, provide a thorough clinical assessment. "
@@ -79,8 +79,7 @@ class BioMistralService:
             "### RECOMMENDATIONS\n"
             "Suggest next steps for evaluation (general clinical guidance only).\n\n"
             "### DISCLAIMER\n"
-            "Include a standard medical disclaimer.\n"
-            "[/INST]"
+            "Include a standard medical disclaimer."
         )
 
 
