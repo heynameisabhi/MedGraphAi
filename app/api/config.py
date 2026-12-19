@@ -5,7 +5,11 @@ Central configuration settings for MedGraphAI FastAPI backend.
 """
 
 import os
+from pathlib import Path
+from dotenv import load_dotenv
 from pydantic import BaseModel
+
+load_dotenv(Path(__file__).resolve().parents[2] / ".env")
 
 
 class Settings(BaseModel):
@@ -24,7 +28,7 @@ class Settings(BaseModel):
 
     # Naive RAG configuration
     EMBEDDING_MODEL: str = os.getenv("EMBEDDING_MODEL", "all-MiniLM-L6-v2")
-    TOP_K: int = int(os.getenv("TOP_K", "5"))
+    TOP_K: int = int(os.getenv("TOP_K", "2"))
     VECTOR_INDEX_PATH: str = os.getenv("VECTOR_INDEX_PATH", "vector_store/patient_history.index")
     METADATA_PATH: str = os.getenv("METADATA_PATH", "vector_store/metadata.pkl")
 

@@ -62,12 +62,25 @@ class BioMistralService:
 
     @staticmethod
     def _build_prompt(query: str) -> str:
-        """Build a simple direct-query prompt (no patient context)."""
+        """Build a symptom assessment prompt for direct BioMistral inference (no patient context)."""
         return (
-            "You are a medical information assistant.\n\n"
-            f"Question:\n{query}\n\n"
-            "Answer the question based on your medical knowledge. "
-            "Be clear and concise."
+            "[INST] You are a medical AI assistant performing a preliminary clinical assessment.\n\n"
+            "The patient describes the following:\n"
+            f"{query}\n\n"
+            "Based ONLY on your medical knowledge, provide a thorough clinical assessment. "
+            "Analyze the symptoms described, consider possible differential diagnoses, "
+            "and provide your medical reasoning.\n\n"
+            "Structure your response as follows:\n\n"
+            "### SUMMARY\n"
+            "Summarize the patient's presentation and the most likely conditions.\n\n"
+            "### REASONING\n"
+            "Explain your clinical reasoning, what symptom patterns you identified, "
+            "and why certain diagnoses are more or less likely.\n\n"
+            "### RECOMMENDATIONS\n"
+            "Suggest next steps for evaluation (general clinical guidance only).\n\n"
+            "### DISCLAIMER\n"
+            "Include a standard medical disclaimer.\n"
+            "[/INST]"
         )
 
 

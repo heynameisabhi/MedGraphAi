@@ -196,17 +196,26 @@ class NaiveRAGService:
     def _build_prompt(query: str, context: str) -> str:
         """Build the RAG prompt: system instruction + context + user query."""
         return (
-            "You are a medical information assistant.\n\n"
-            "Use the provided patient history records as context when answering "
-            "the user's question. Do not invent patient information that is not "
-            "present in the provided context.\n\n"
+            "[INST] You are a medical AI assistant with access to real patient history records.\n\n"
+            "Use the provided patient history records as context to inform your clinical assessment. "
+            "Reference specific patient cases from the context when they are relevant. "
+            "Do not invent patient information that is not present in the provided context.\n\n"
             "Patient History Context:\n"
             "────────────────────────\n"
             f"{context}\n"
             "────────────────────────\n\n"
-            f"Question:\n{query}\n\n"
-            "Answer using the available context. Be specific about which patient "
-            "records support your answer."
+            f"Patient Query:\n{query}\n\n"
+            "Provide a thorough clinical assessment. Structure your response as follows:\n\n"
+            "### SUMMARY\n"
+            "Summarize the clinical assessment, referencing relevant patient cases from the context.\n\n"
+            "### REASONING\n"
+            "Explain your clinical reasoning, citing specific evidence from the retrieved patient records "
+            "that supports or informs the assessment.\n\n"
+            "### RECOMMENDATIONS\n"
+            "Suggest next steps for evaluation based on patterns observed in the patient history context.\n\n"
+            "### DISCLAIMER\n"
+            "Include a standard medical disclaimer.\n"
+            "[/INST]"
         )
 
 

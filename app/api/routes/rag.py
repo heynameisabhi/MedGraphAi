@@ -75,17 +75,7 @@ def compare_pipelines(payload: RAGCompareRequest):
             detail="Query cannot be empty.",
         )
 
-    # Pipeline A — Direct BioMistral
-    direct_svc = get_biomistral_service()
-    try:
-        direct_result = direct_svc.generate(query)
-    except Exception as exc:
-        raise HTTPException(
-            status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
-            detail=f"Direct BioMistral pipeline failed: {exc}",
-        )
-
-    # Pipeline B — Naive RAG
+    # Pipeline B — Naive RAG (runs first to warm up the Ollama model on Colab GPU)
     rag_svc = get_naive_rag_service()
     if not rag_svc.is_ready():
         raise HTTPException(
@@ -102,6 +92,16 @@ def compare_pipelines(payload: RAGCompareRequest):
         raise HTTPException(
             status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
             detail=f"Naive RAG pipeline failed: {exc}",
+        )
+
+    # Pipeline A — Direct BioMistral (runs second on the now-warm model)
+    direct_svc = get_biomistral_service()
+    try:
+        direct_result = direct_svc.generate(query)
+    except Exception as exc:
+        raise HTTPException(
+            status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
+            detail=f"Direct BioMistral pipeline failed: {exc}",
         )
 
     return RAGCompareResponse(
