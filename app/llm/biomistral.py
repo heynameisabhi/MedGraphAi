@@ -52,14 +52,6 @@ class BioMistralClient:
                 payload = json.dumps({
                     "model": model,
                     "prompt": prompt,
-                    "system": (
-                        "You are BioMistral, an expert medical AI assistant specializing in "
-                        "clinical decision support. Analyze the patient's symptoms carefully. "
-                        "Provide a thorough medical assessment with your clinical reasoning. "
-                        "Always structure your response with these sections:\n"
-                        "### SUMMARY\n### REASONING\n### RECOMMENDATIONS\n### DISCLAIMER\n"
-                        "Be specific, evidence-based, and thorough in your analysis."
-                    ),
                     "stream": False,
                     "options": {
                         "temperature": 0.3,
