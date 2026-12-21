@@ -39,25 +39,25 @@ class BioMistralClient:
         tuple : (raw_text: str, duration_seconds: float)
         """
         start_time = time.time()
-        models_to_try = [self.model_name, "hf.co/BioMistral/BioMistral-7B-GGUF:latest", "biomistral"]
-
-        # Attempt dynamic discovery from Ollama tags if local server is active
-        discovered_model = self._discover_ollama_model()
-        if discovered_model and discovered_model not in models_to_try:
-            models_to_try.insert(0, discovered_model)
-
+        models_to_try = [self.model_name]
+        tried_discovery = False
+        idx = 0
         last_error = None
-        for model in models_to_try:
+
+        while idx < len(models_to_try):
+            model = models_to_try[idx]
+            idx += 1
             try:
                 payload = json.dumps({
                     "model": model,
                     "prompt": prompt,
                     "stream": False,
+                    "keep_alive": "30m",
                     "options": {
                         "temperature": 0.3,
                         "top_p": 0.9,
                         "repeat_penalty": 1.1,
-                        "num_predict": 512,
+                        "num_predict": 350,
                         "num_ctx": 4096
                     }
                 }).encode("utf-8")
@@ -80,13 +80,22 @@ class BioMistralClient:
                             duration = time.time() - start_time
                             return res_text, duration
                         last_error = f"Model '{model}' returned an empty or too-short response ({len(res_text.strip())} chars)"
+            except urllib.error.HTTPError as err:
+                last_error = str(err)
+                # Only hit /api/tags if the configured model itself isn't found (404)
+                if err.code == 404 and not tried_discovery:
+                    tried_discovery = True
+                    discovered_model = self._discover_ollama_model()
+                    if discovered_model and discovered_model not in models_to_try:
+                        models_to_try.append(discovered_model)
+                continue
             except urllib.error.URLError as err:
                 last_error = str(err)
                 # If connection refused or server not running, don't retry other model names
                 if isinstance(err.reason, (ConnectionRefusedError, OSError)):
                     break
                 continue
-            except (urllib.error.HTTPError, TimeoutError, OSError) as err:
+            except (TimeoutError, OSError) as err:
                 last_error = str(err)
                 continue
 
