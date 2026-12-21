@@ -328,29 +328,6 @@ export const RAGComparePage: React.FC = () => {
 
           {/* Retrieved context */}
           <RetrievedContextCard chunks={result.retrieved_context} />
-
-          {/* Observation prompt */}
-          <div className="bg-slate-50 border border-slate-200 rounded-2xl px-5 py-4">
-            <p className="text-xs font-semibold text-slate-500 uppercase tracking-wide mb-2">Observation Guide</p>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs text-slate-600">
-              <div>
-                <p className="font-semibold text-blue-600 mb-1">Direct BioMistral (Pipeline A)</p>
-                <ul className="space-y-0.5 list-disc list-inside text-slate-500">
-                  <li>Is the response generic?</li>
-                  <li>Does it mention specific patients?</li>
-                  <li>Does it hallucinate details?</li>
-                </ul>
-              </div>
-              <div>
-                <p className="font-semibold text-emerald-600 mb-1">Naive RAG (Pipeline B)</p>
-                <ul className="space-y-0.5 list-disc list-inside text-slate-500">
-                  <li>Does it use retrieved patient history?</li>
-                  <li>Does the answer change meaningfully?</li>
-                  <li>Does retrieval introduce irrelevant info?</li>
-                </ul>
-              </div>
-            </div>
-          </div>
         </div>
       )}
     </div>
