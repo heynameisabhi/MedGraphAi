@@ -23,6 +23,15 @@ class AnswerRequest(BaseModel):
 
 # ── Response Models ────────────────────────────────────────────────────────
 
+class EmergencyWarning(BaseModel):
+    is_emergency: bool = True
+    severity: str = Field(..., description="'critical' or 'urgent'")
+    title: str
+    message: str
+    action: str
+    matched_indicators: List[str] = Field(default_factory=list)
+
+
 class HealthResponse(BaseModel):
     status: str = "healthy"
 
@@ -37,6 +46,7 @@ class DiagnosisResponseSchema(BaseModel):
     topDiseases: List[str] = Field(default_factory=list, description="Top candidate disease names")
     diseasesSupported: Optional[List[str]] = Field(None, description="Diseases supported if answer is yes")
     diseasesRejected: Optional[List[str]] = Field(None, description="Diseases rejected if answer is yes")
+    emergencyWarning: Optional[EmergencyWarning] = Field(None, description="Red-flag emergency warning if detected")
 
 
 class SessionStatusResponse(BaseModel):
@@ -56,6 +66,7 @@ class ReportResponse(BaseModel):
     sessionId: str
     report: Dict[str, Any] = Field(..., description="Structured ClinicalReport dictionary")
     evidence: Dict[str, Any] = Field(..., description="Graph evidence, confirmed/denied symptoms, and candidate rankings")
+    emergencyWarning: Optional[EmergencyWarning] = Field(None, description="Red-flag emergency warning if detected")
 
 
 # ── Naive RAG Models ───────────────────────────────────────────────────────
@@ -82,6 +93,7 @@ class RAGCompareResponse(BaseModel):
         default_factory=list,
         description="Top-K patient history chunks retrieved by FAISS",
     )
+    emergencyWarning: Optional[EmergencyWarning] = Field(None, description="Red-flag emergency warning if detected")
 
 
 class RAGStatusResponse(BaseModel):

@@ -20,6 +20,7 @@ from api.schemas import (
 from api.session_store import SessionStore
 from diagnosis.orchestrator import DiagnosisOrchestrator
 from llm.client import LLMClient
+from services.emergency_detector import detect_emergency
 
 router = APIRouter(prefix="/diagnosis", tags=["Diagnosis Workflow"])
 
@@ -62,6 +63,12 @@ def start_diagnosis(
 
     # Execute orchestrator start
     diag_resp = orch.start(cleaned_message, mode=mode)
+    state = orch.get_state()
+    emergency = detect_emergency(
+        text=cleaned_message,
+        symptoms=list(state.confirmed_symptoms),
+        diagnoses=diag_resp.top_diseases,
+    )
 
     return DiagnosisResponseSchema(
         status=diag_resp.status,
@@ -73,6 +80,7 @@ def start_diagnosis(
         topDiseases=diag_resp.top_diseases,
         diseasesSupported=diag_resp.diseases_supported,
         diseasesRejected=diag_resp.diseases_rejected,
+        emergencyWarning=emergency,
     )
 
 
@@ -98,12 +106,19 @@ def answer_question(
         # If no explicit current_question is set, check asked questions or return error
         if state.is_ready:
             top_name = state.top_disease() or "Unknown"
+            top_list = state.top_disease_names(3)
+            emergency = detect_emergency(
+                text=state.raw_input or "",
+                symptoms=list(state.confirmed_symptoms),
+                diagnoses=top_list,
+            )
             return DiagnosisResponseSchema(
                 status="DIAGNOSIS_READY",
                 sessionId=payload.sessionId,
                 diagnosis=top_name,
                 confidence=state.top_confidence,
-                topDiseases=state.top_disease_names(3),
+                topDiseases=top_list,
+                emergencyWarning=emergency,
             )
         raise HTTPException(
             status_code=status.HTTP_400_BAD_REQUEST,
@@ -113,6 +128,12 @@ def answer_question(
     # Execute orchestrator answer
     mode = getattr(payload, "mode", None)
     diag_resp = orch.answer(symptom=symptom_to_answer, response=payload.answer, mode=mode)
+    updated_state = orch.get_state()
+    emergency = detect_emergency(
+        text=updated_state.raw_input or "",
+        symptoms=list(updated_state.confirmed_symptoms),
+        diagnoses=diag_resp.top_diseases,
+    )
 
     return DiagnosisResponseSchema(
         status=diag_resp.status,
@@ -124,6 +145,7 @@ def answer_question(
         topDiseases=diag_resp.top_diseases,
         diseasesSupported=diag_resp.diseases_supported,
         diseasesRejected=diag_resp.diseases_rejected,
+        emergencyWarning=emergency,
     )
 
 
@@ -150,9 +172,16 @@ def get_final_report(
         "rankedCandidates": state.ranked_diseases[:5],
     }
 
+    emergency = detect_emergency(
+        text=state.raw_input or "",
+        symptoms=list(state.confirmed_symptoms),
+        diagnoses=state.top_disease_names(3),
+    )
+
     return ReportResponse(
         status="COMPLETE",
         sessionId=getattr(state, "session_id", "active_session"),
         report=report_obj.to_dict(),
         evidence=evidence_dict,
+        emergencyWarning=emergency,
     )

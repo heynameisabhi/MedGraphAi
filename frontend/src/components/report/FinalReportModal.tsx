@@ -3,6 +3,7 @@ import { Summary } from './Summary';
 import { Recommendations } from './Recommendations';
 import { Disclaimer } from './Disclaimer';
 import { EvidenceCard } from '../diagnosis/EvidenceCard';
+import { EmergencyBanner } from '../ui/EmergencyBanner';
 import { ReportResponse } from '../../types';
 import { FileText, RotateCcw } from 'lucide-react';
 import { useDiagnosis } from '../../lib/context';
@@ -36,6 +37,9 @@ export const FinalReportModal: React.FC<FinalReportModalProps> = ({ reportData }
           <span>New Assessment</span>
         </button>
       </div>
+
+      {/* Emergency Warning Banner */}
+      <EmergencyBanner warning={reportData.emergencyWarning} />
 
       {/* 1. Hero Summary & Top Diagnosis */}
       <Summary report={report} />

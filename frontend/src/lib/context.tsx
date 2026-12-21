@@ -4,6 +4,7 @@ import {
   ChatMessage,
   AssessmentStatus,
   ReportResponse,
+  EmergencyWarning,
 } from '../types';
 
 interface DiagnosisContextType {
@@ -20,6 +21,7 @@ interface DiagnosisContextType {
   isLoading: boolean;
   isGeneratingReport: boolean;
   reportResponse: ReportResponse | null;
+  emergencyWarning: EmergencyWarning | null;
   error: string | null;
   startAssessment: (input: string) => Promise<void>;
   submitAnswer: (answer: boolean) => Promise<void>;
@@ -43,6 +45,7 @@ export const DiagnosisProvider: React.FC<{ children: ReactNode }> = ({ children 
   const [isLoading, setIsLoading] = useState<boolean>(false);
   const [isGeneratingReport, setIsGeneratingReport] = useState<boolean>(false);
   const [reportResponse, setReportResponse] = useState<ReportResponse | null>(null);
+  const [emergencyWarning, setEmergencyWarning] = useState<EmergencyWarning | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   const addMessage = (text: string, sender: 'system' | 'user', extra?: Partial<ChatMessage>) => {
@@ -60,6 +63,7 @@ export const DiagnosisProvider: React.FC<{ children: ReactNode }> = ({ children 
     setIsLoading(true);
     setError(null);
     setReportResponse(null);
+    setEmergencyWarning(null);
 
     // Add user initial message
     addMessage(input, 'user');
@@ -69,6 +73,9 @@ export const DiagnosisProvider: React.FC<{ children: ReactNode }> = ({ children 
       setSessionId(response.sessionId);
       setConfidence(response.confidence);
       setTopDiseases(response.topDiseases || []);
+      if (response.emergencyWarning) {
+        setEmergencyWarning(response.emergencyWarning);
+      }
 
       if (response.status === 'QUESTION_REQUIRED' && response.question) {
         setStatus('QUESTION_REQUIRED');
@@ -117,6 +124,9 @@ export const DiagnosisProvider: React.FC<{ children: ReactNode }> = ({ children 
       const response = await DiagnosisAPI.answer(sessionId, answer);
       setConfidence(response.confidence);
       setTopDiseases(response.topDiseases || []);
+      if (response.emergencyWarning) {
+        setEmergencyWarning(response.emergencyWarning);
+      }
 
       if (response.status === 'QUESTION_REQUIRED' && response.question) {
         setStatus('QUESTION_REQUIRED');
@@ -159,6 +169,9 @@ export const DiagnosisProvider: React.FC<{ children: ReactNode }> = ({ children 
     try {
       const report = await DiagnosisAPI.getReport(activeSessionId);
       setReportResponse(report);
+      if (report.emergencyWarning) {
+        setEmergencyWarning(report.emergencyWarning);
+      }
       setStatus('COMPLETE');
     } catch (err: any) {
       console.error('Error fetching clinical report:', err);
@@ -187,6 +200,7 @@ export const DiagnosisProvider: React.FC<{ children: ReactNode }> = ({ children 
     setIsLoading(false);
     setIsGeneratingReport(false);
     setReportResponse(null);
+    setEmergencyWarning(null);
     setError(null);
   }, []);
 
@@ -206,6 +220,7 @@ export const DiagnosisProvider: React.FC<{ children: ReactNode }> = ({ children 
         isLoading,
         isGeneratingReport,
         reportResponse,
+        emergencyWarning,
         error,
         startAssessment,
         submitAnswer,

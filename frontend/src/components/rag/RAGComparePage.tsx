@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { RAGAPI } from '../../lib/api';
 import { RAGCompareResponse, RetrievedChunk, RAGStatusResponse } from '../../types';
+import { EmergencyBanner } from '../ui/EmergencyBanner';
 
 // ── Sub-components ────────────────────────────────────────────────────────────
 
@@ -303,6 +304,9 @@ export const RAGComparePage: React.FC = () => {
             </svg>
             <span className="italic">"{result.query}"</span>
           </div>
+
+          {/* Emergency Warning Banner */}
+          <EmergencyBanner warning={result.emergencyWarning} />
 
           {/* Side-by-side response panels */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">

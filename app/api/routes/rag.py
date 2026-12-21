@@ -27,6 +27,7 @@ from api.schemas import (
 )
 from services.biomistral_service import get_biomistral_service
 from services.naive_rag_service import get_naive_rag_service
+from services.emergency_detector import detect_emergency
 
 router = APIRouter(prefix="/rag", tags=["Naive RAG"])
 
@@ -104,6 +105,8 @@ def compare_pipelines(payload: RAGCompareRequest):
             detail=f"Direct BioMistral pipeline failed: {exc}",
         )
 
+    emergency = detect_emergency(text=query)
+
     return RAGCompareResponse(
         query=query,
         direct_response=direct_result["response"],
@@ -111,6 +114,7 @@ def compare_pipelines(payload: RAGCompareRequest):
         rag_response=rag_result["response"],
         rag_duration_s=rag_result["duration_s"],
         retrieved_context=rag_result["retrieved_chunks"],
+        emergencyWarning=emergency,
     )
 
 
@@ -127,7 +131,9 @@ def direct_biomistral(payload: RAGCompareRequest):
 
     svc = get_biomistral_service()
     try:
-        return svc.generate(query)
+        result = svc.generate(query)
+        result["emergencyWarning"] = detect_emergency(text=query)
+        return result
     except Exception as exc:
         raise HTTPException(
             status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
@@ -153,7 +159,9 @@ def naive_rag(payload: RAGCompareRequest):
             detail="Vector store not ready. Run data preparation scripts.",
         )
     try:
-        return svc.generate(query)
+        result = svc.generate(query)
+        result["emergencyWarning"] = detect_emergency(text=query)
+        return result
     except Exception as exc:
         raise HTTPException(
             status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,

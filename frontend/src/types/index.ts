@@ -21,6 +21,15 @@ export interface AnswerRequest {
   answer: boolean;
 }
 
+export interface EmergencyWarning {
+  is_emergency: boolean;
+  severity: 'critical' | 'urgent' | string;
+  title: string;
+  message: string;
+  action: string;
+  matched_indicators: string[];
+}
+
 export interface DiagnosisResponse {
   status: 'QUESTION_REQUIRED' | 'DIAGNOSIS_READY';
   sessionId: string;
@@ -31,6 +40,7 @@ export interface DiagnosisResponse {
   topDiseases: string[];
   diseasesSupported?: string[];
   diseasesRejected?: string[];
+  emergencyWarning?: EmergencyWarning | null;
 }
 
 export interface SessionStatusResponse {
@@ -94,6 +104,7 @@ export interface ReportResponse {
   sessionId: string;
   report: ClinicalReport;
   evidence: EvidenceData;
+  emergencyWarning?: EmergencyWarning | null;
 }
 
 // ── Naive RAG Types ───────────────────────────────────────────────────────────
@@ -117,6 +128,7 @@ export interface RAGCompareResponse {
   rag_response: string;
   rag_duration_s: number;
   retrieved_context: RetrievedChunk[];
+  emergencyWarning?: EmergencyWarning | null;
 }
 
 export interface RAGStatusResponse {
