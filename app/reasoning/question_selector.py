@@ -82,6 +82,11 @@ class QuestionSelector:
                 if ctx["disease"] not in diseases_with
             ]
 
+            question_text = self._format_question(symptom)
+            # Never repeat the exact same formatted question wording
+            if hasattr(session, "is_question_text_asked") and session.is_question_text_asked(question_text):
+                continue
+
             if info_score > best_score:
                 best_score = info_score
                 best_question = Question(
@@ -89,7 +94,7 @@ class QuestionSelector:
                     score=round(info_score, 2),
                     diseases_supported=diseases_with,
                     diseases_rejected=diseases_without,
-                    question=self._format_question(symptom)
+                    question=question_text
                 )
 
         return best_question
@@ -119,9 +124,10 @@ class QuestionSelector:
             "rash":           "Do you have a skin rash?",
         }
 
-        for key, question in templates.items():
-            if key in symptom_lower:
-                return question
+        # Use friendly template on exact match so compound variants
+        # (e.g. "Fever, Unknown Origin") don't collapse to the same question
+        if symptom_lower in templates:
+            return templates[symptom_lower]
 
         # Clean awkward formatting like "Abdomen, Acute" -> "acute abdomen"
         clean_symptom = symptom_lower

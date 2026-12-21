@@ -2,7 +2,6 @@ import React, { useRef, useEffect } from 'react';
 import { MessageBubble } from './MessageBubble';
 import { TypingIndicator } from './TypingIndicator';
 import { InputBox } from './InputBox';
-import { EmergencyBanner } from '../ui/EmergencyBanner';
 import { useDiagnosis } from '../../lib/context';
 import { Stethoscope } from 'lucide-react';
 
@@ -12,34 +11,35 @@ export const ChatWindow: React.FC = () => {
     status,
     isLoading,
     isGeneratingReport,
-    emergencyWarning,
     startAssessment,
     submitAnswer,
   } = useDiagnosis();
 
-  const messagesEndRef = useRef<HTMLDivElement>(null);
+  const chatContainerRef = useRef<HTMLDivElement>(null);
 
   const scrollToBottom = () => {
-    messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
+    // Scroll only the inner chat container so mobile viewports never jump to the sidebar cards
+    const el = chatContainerRef.current;
+    if (el) {
+      el.scrollTo({ top: el.scrollHeight, behavior: 'smooth' });
+    }
   };
 
   useEffect(() => {
-    scrollToBottom();
+    if (messages.length > 0 || isLoading || isGeneratingReport) {
+      scrollToBottom();
+    }
   }, [messages, isLoading, isGeneratingReport]);
 
   const isIdle = status === 'IDLE';
 
   return (
-    <div className="flex flex-col h-[700px] bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
-      {/* Persistent Emergency Red-Flag Banner */}
-      {emergencyWarning && (
-        <div className="p-3 border-b border-slate-200 bg-white">
-          <EmergencyBanner warning={emergencyWarning} />
-        </div>
-      )}
-
+    <div className="flex flex-col h-[65vh] min-h-[420px] sm:h-[700px] bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
       {/* Chat Messages Timeline */}
-      <div className="flex-1 overflow-y-auto p-4 sm:p-6 space-y-2 bg-slate-50/50">
+      <div
+        ref={chatContainerRef}
+        className="flex-1 overflow-y-auto overscroll-contain p-4 sm:p-6 space-y-2 bg-slate-50/50"
+      >
         {isIdle ? (
           <div className="h-full flex flex-col items-center justify-center text-center p-6 text-slate-500 my-auto">
             <div className="w-16 h-16 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center mb-4 shadow-sm">
@@ -69,8 +69,6 @@ export const ChatWindow: React.FC = () => {
             <span>Synthesizing BioMistral Clinical Report from Graph Evidence...</span>
           </div>
         )}
-
-        <div ref={messagesEndRef} />
       </div>
 
       {/* Input Box */}

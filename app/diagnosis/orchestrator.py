@@ -271,8 +271,11 @@ class DiagnosisOrchestrator:
                 top_diseases=top_diseases,
             )
 
-        # Record this question in both session and state
-        self._session.asked.add(q.symptom)
+        # Record this question in both session (symptom + wording) and state
+        if hasattr(self._session, "mark_asked"):
+            self._session.mark_asked(q.symptom, q.question)
+        else:
+            self._session.asked.add(q.symptom)
         self._state.asked_questions.add(q.symptom)
         self._state.current_question = q.symptom
 
